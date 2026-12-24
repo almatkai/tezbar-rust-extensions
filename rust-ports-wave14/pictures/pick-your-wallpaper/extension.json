@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pick-your-wallpaper",
+  "slug": "pick-your-wallpaper",
+  "name": "Pick Your Wallpaper",
+  "version": "0.1.0",
+  "description": "Choose a desktop wallpaper from your own folder and search it by name, mood or style.",
+  "author": "hugomarfani",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pick-your-wallpaper/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "choose-wallpaper",
+      "title": "Choose Wallpaper",
+      "description": "Browse your wallpaper folder and set a picture.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "displaySize",
+          "type": "dropdown",
+          "required": false,
+          "default": "medium",
+          "title": "Display Size",
+          "description": "Size of the pictures in the grid.",
+          "data": [
+            {
+              "title": "Small",
+              "value": "small"
+            },
+            {
+              "title": "Medium",
+              "value": "medium"
+            },
+            {
+              "title": "Large",
+              "value": "large"
+            }
+          ]
+        },
+        {
+          "name": "showTitle",
+          "type": "checkbox",
+          "required": false,
+          "title": "Shows Wallpaper Titles",
+          "label": "Show Wallpaper Titles",
+          "description": "Show file names under the pictures."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 290000,
+      "launcher": {
+        "id": "extcmd:raycast.pick-your-wallpaper:choose-wallpaper",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    },
+    {
+      "name": "set-as-wallpaper",
+      "title": "Set as Wallpaper",
+      "description": "Use the picture selected in your file manager as wallpaper.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 290000,
+      "launcher": {
+        "id": "extcmd:raycast.pick-your-wallpaper:set-as-wallpaper",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "wallpaperFolder",
+      "type": "directory",
+      "required": true,
+      "title": "Wallpaper Folder Directory",
+      "description": "Folder with your wallpapers."
+    }
+  ],
+  "replaces": [
+    "raycast.pick-your-wallpaper",
+    "492b26c4-bffa-4095-af75-99fa38fea048"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "selection.read",
+    "dialog.confirm",
+    "ai.ask",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

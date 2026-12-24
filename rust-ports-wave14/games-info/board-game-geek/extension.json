@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.board-game-geek",
+  "slug": "board-game-geek",
+  "name": "Board Game Geek",
+  "version": "0.1.0",
+  "description": "Search BoardGameGeek and read about a game: players, playing time and description. Needs a BoardGameGeek access token.",
+  "author": "graham_hall",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/board-game-geek/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Board Game Geek",
+      "subtitle": "bgg",
+      "description": "Search games on BoardGameGeek.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.board-game-geek:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": false,
+      "title": "Access Token",
+      "description": "The token of your application from https://boardgamegeek.com/applications",
+      "placeholder": "BoardGameGeek access token"
+    }
+  ],
+  "replaces": [
+    "raycast.board-game-geek",
+    "2939c433-e047-4c03-98ad-ab9864a6b72c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

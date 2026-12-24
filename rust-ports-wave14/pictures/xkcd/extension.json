@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.xkcd",
+  "slug": "xkcd",
+  "name": "XKCD Comics",
+  "version": "0.1.0",
+  "description": "Read xkcd comics, see which ones are new to you, get a random unread one and look up its explanation.",
+  "author": "maggie",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/xkcd/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Explore xkcd Comics",
+      "subtitle": "xkcd",
+      "description": "Browse xkcd comics by title and keep track of what you have read.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.xkcd:index",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.xkcd",
+    "ca4256e5-327b-45f5-9e8f-57259337afa8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeImage",
+    "clipboard.writeFiles",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

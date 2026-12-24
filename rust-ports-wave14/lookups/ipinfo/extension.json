@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ipinfo",
+  "slug": "ipinfo",
+  "name": "IP Info",
+  "version": "0.1.0",
+  "description": "See the location and provider of your own or any other IP address, from ipinfo.io.",
+  "author": "narghev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ipinfo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "my-ip",
+      "title": "My IP",
+      "subtitle": "ipinfo.io",
+      "description": "See your public IP address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ipinfo:my-ip",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ip-info",
+      "title": "IP Info",
+      "subtitle": "ipinfo.io",
+      "description": "Look up an IP address",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "ipAddress",
+          "placeholder": "IP Address",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ipinfo:ip-info",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "IP Info History",
+      "subtitle": "IP Info",
+      "description": "See the addresses you looked up",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ipinfo:history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Your ipinfo.io token. A free account has one.",
+      "placeholder": "Enter your API token"
+    }
+  ],
+  "replaces": [
+    "raycast.ipinfo",
+    "24f6b82f-5411-4129-8067-5605aa50d294"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

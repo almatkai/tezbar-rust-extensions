@@ -1,0 +1,199 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.date-inserter",
+  "slug": "date-inserter",
+  "name": "Date Inserter",
+  "version": "0.1.0",
+  "description": "Pick a day in a calendar and paste it in your own date format.",
+  "author": "namikaze-40p",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/date-inserter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "insert-date",
+      "title": "Insert Date",
+      "description": "Choose a day and paste it into the current app",
+      "mode": "view",
+      "keywords": [
+        "date",
+        "calendar",
+        "insert",
+        "paste",
+        "today",
+        "format",
+        "datepicker"
+      ],
+      "preferences": [
+        {
+          "name": "format1",
+          "type": "textfield",
+          "required": false,
+          "default": "yyyy-MM-dd",
+          "title": "Date Format 1",
+          "description": "Unicode date pattern, for example yyyy-MM-dd or yyyy/MM/dd (EEE)",
+          "placeholder": "yyyy-MM-dd"
+        },
+        {
+          "name": "format2",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "title": "Date Format 2",
+          "description": "A second pattern to switch to in the calendar. Leave empty for none",
+          "placeholder": "e.g. MMM d, yyyy"
+        },
+        {
+          "name": "defaultFormat",
+          "type": "dropdown",
+          "required": false,
+          "default": "1",
+          "title": "Initial Format",
+          "description": "The format that is active when the calendar opens",
+          "data": [
+            {
+              "title": "Date Format 1",
+              "value": "1"
+            },
+            {
+              "title": "Date Format 2",
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "name": "language",
+          "type": "dropdown",
+          "required": false,
+          "default": "en",
+          "title": "Language",
+          "description": "Language of month and day names in the calendar and in the date",
+          "data": [
+            {
+              "title": "Deutsch",
+              "value": "de"
+            },
+            {
+              "title": "English",
+              "value": "en"
+            },
+            {
+              "title": "Español",
+              "value": "es"
+            },
+            {
+              "title": "Français",
+              "value": "fr"
+            },
+            {
+              "title": "Italiano",
+              "value": "it"
+            },
+            {
+              "title": "日本語",
+              "value": "ja"
+            },
+            {
+              "title": "한국어",
+              "value": "ko"
+            },
+            {
+              "title": "ไทย",
+              "value": "th"
+            },
+            {
+              "title": "Tiếng Việt",
+              "value": "vi"
+            },
+            {
+              "title": "简体中文",
+              "value": "zh-CN"
+            },
+            {
+              "title": "繁體中文",
+              "value": "zh-TW"
+            }
+          ]
+        },
+        {
+          "name": "weekStart",
+          "type": "dropdown",
+          "required": false,
+          "default": "0",
+          "title": "Week Start",
+          "description": "First day of each calendar row",
+          "data": [
+            {
+              "title": "Sunday",
+              "value": "0"
+            },
+            {
+              "title": "Monday",
+              "value": "1"
+            }
+          ]
+        },
+        {
+          "name": "weekNumbers",
+          "type": "dropdown",
+          "required": false,
+          "default": "off",
+          "title": "Week Numbers",
+          "description": "Count of the weeks. Auto is ISO for weeks from Monday and Western for weeks from Sunday",
+          "data": [
+            {
+              "title": "Off",
+              "value": "off"
+            },
+            {
+              "title": "ISO 8601",
+              "value": "iso"
+            },
+            {
+              "title": "Western Traditional",
+              "value": "western"
+            },
+            {
+              "title": "Middle Eastern",
+              "value": "middle-eastern"
+            },
+            {
+              "title": "Auto (Based on Week Start)",
+              "value": "auto"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.date-inserter:insert-date",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.date-inserter",
+    "770d8ef6-44d1-4009-91f4-40bd7e108a20"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

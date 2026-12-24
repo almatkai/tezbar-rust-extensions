@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fumadocs",
+  "slug": "fumadocs",
+  "name": "Fumadocs",
+  "version": "0.1.0",
+  "description": "Search the documentation of Fumadocs and of other sites that are built with it.",
+  "author": "ridemountainpig",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fumadocs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-documentation",
+      "title": "Search Documentation",
+      "description": "Find a page in one of your documentation sources",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fumadocs:search-documentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-docs",
+      "title": "Manage Documentation Sources",
+      "description": "Add, hide or delete documentation sources",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fumadocs:manage-docs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.fumadocs",
+    "ed261efb-8ded-46dd-876e-d1f263445c32"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.port-from-project-name",
+  "slug": "port-from-project-name",
+  "name": "Port from Project Name",
+  "version": "0.1.0",
+  "description": "Get the same four-digit development port for a project name every time, and keep a list of the ports in use.",
+  "author": "sopheakvethya_syna",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/port-from-project-name/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-port",
+      "title": "Generate Port",
+      "subtitle": "Port From Project Name",
+      "description": "Work out the port that belongs to a project name",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "projectName",
+          "placeholder": "Project Name",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.port-from-project-name:generate-port",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-port-history",
+      "title": "Port History",
+      "subtitle": "Port From Project Name",
+      "description": "Copy, change or delete the ports of your projects",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.port-from-project-name:view-port-history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.port-from-project-name",
+    "8939ad4d-50f1-488e-80f7-4f376779f3a5"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

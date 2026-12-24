@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "lucide-animated",
+    "storeId": "bdb904c5-da1e-43be-9f4b-0f06fb2fc519",
+    "storeUrl": "https://www.raycast.com/shivraj-roy/lucide-animated",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lucide-animated/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-icons": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bootstrap-icons",
+    "storeId": "ad4312cb-50ef-4197-944c-1e839aabad77",
+    "storeUrl": "https://www.raycast.com/Rob/bootstrap-icons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bootstrap-icons/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-bootstrap-icons": "view"
+    },
+    "aiToolsNotPorted": [
+      "find-the-perfect-bootstrap-icon"
+    ]
+  },
+  {
+    "slug": "lobehub-icons",
+    "storeId": "3169822a-cc3e-4a19-8f6b-06bbb8a8ae10",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/lobehub-icons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lobehub-icons/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-icons": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "selfh-st-icons",
+    "storeId": "afaa10d7-9c6a-4159-863d-d64b16eaa116",
+    "storeUrl": "https://www.raycast.com/greirson/selfh-st-icons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/selfh-st-icons/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "icons": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "soaring-symbols",
+    "storeId": "843d8e06-5e53-43c8-bca8-4ee3ea92a96b",
+    "storeUrl": "https://www.raycast.com/anhthang/soaring-symbols",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/soaring-symbols/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "browse-airlines": "view",
+      "browse-alliances": "view",
+      "airline-info": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fontshare",
+    "storeId": "124e1b2e-a48b-47b1-b91f-4e3f396f9035",
+    "storeUrl": "https://www.raycast.com/Berenger/fontshare",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fontshare/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-fonts": "view",
+      "search-pairings": "view",
+      "preview-text": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "figma-shortcuts",
+    "storeId": "b1817832-38fa-49b2-a211-3cab10eb9eb1",
+    "storeUrl": "https://www.raycast.com/arturdz/figma-shortcuts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/figma-shortcuts/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-shortcuts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sanity-icons",
+    "storeId": "4411f279-c221-4903-be7c-72730b154813",
+    "storeUrl": "https://www.raycast.com/Spratch/sanity-icons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sanity-icons/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "noun-project",
+    "storeId": "22eddce8-7876-4408-b82b-983b7df7fb6f",
+    "storeUrl": "https://www.raycast.com/Rob/noun-project",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/noun-project/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "brand-fetch",
+    "storeId": "71391f4a-1726-45a3-a39a-304e5378df6b",
+    "storeUrl": "https://www.raycast.com/dilutedev/brand-fetch",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/brand-fetch/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

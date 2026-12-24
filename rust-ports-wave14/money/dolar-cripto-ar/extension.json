@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dolar-cripto-ar",
+  "slug": "dolar-cripto-ar",
+  "name": "DolarCripto AR",
+  "version": "0.1.0",
+  "description": "El precio del dólar en Argentina y de las principales criptomonedas, siempre a la vista en la barra de menú.",
+  "author": "manuel_de_la_torre",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dolar-cripto-ar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "DolarCripto AR",
+      "description": "Muestra en la barra de menú la cotización que elijas: dólar oficial, blue, MEP o CCL, BTC, ETH o USDT.",
+      "mode": "menu-bar",
+      "interval": "3m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.dolar-cripto-ar:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.dolar-cripto-ar",
+    "44a76f73-6322-41b8-983a-94b5250d884a"
+  ],
+  "capabilities": [
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.infisical",
+  "slug": "infisical",
+  "name": "Infisical",
+  "version": "0.1.0",
+  "description": "Browse Infisical projects and folders, and view, copy, edit or export their secrets.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/infisical/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-projects",
+      "title": "Manage Projects",
+      "subtitle": "Infisical",
+      "description": "Projects with their environments, folders and secrets",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.infisical:manage-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "siteUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "https://app.infisical.com",
+      "title": "Site URL",
+      "description": "Change this only for your own Infisical server",
+      "placeholder": "https://app.infisical.com"
+    },
+    {
+      "name": "organizationId",
+      "type": "textfield",
+      "required": true,
+      "title": "Organization ID",
+      "description": "The ID in the settings of your organization",
+      "placeholder": "<organization-id>"
+    },
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": true,
+      "title": "Client ID",
+      "description": "From the universal login of a machine identity",
+      "placeholder": "<machine-identity-client-id>"
+    },
+    {
+      "name": "clientSecret",
+      "type": "password",
+      "required": true,
+      "title": "Client Secret",
+      "description": "From the universal login of a machine identity",
+      "placeholder": "<machine-identity-client-secret>"
+    },
+    {
+      "name": "disableTokenVerification",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Disable Token Verification",
+      "description": "Has no effect here: tokens are never saved, so there is nothing to verify"
+    }
+  ],
+  "replaces": [
+    "raycast.infisical",
+    "a08b0dad-0b7e-4409-9fa1-aadc5b637d2a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

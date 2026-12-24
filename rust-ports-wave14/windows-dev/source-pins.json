@@ -1,0 +1,180 @@
+[
+  {
+    "slug": "adb",
+    "storeId": "847c268a-de28-4209-989d-69fc05ba56d7",
+    "storeUrl": "https://www.raycast.com/Quentin23Soleil/adb",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/adb/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "adb-current-activity": "no-view",
+      "adb-screenshots": "no-view",
+      "adb-open-locale-settings": "no-view",
+      "adb-open-developer-settings": "no-view",
+      "adb-toggle-layout-bounds": "no-view",
+      "adb-wifi": "no-view",
+      "adb-airplane": "no-view",
+      "adb-dark-mode": "no-view",
+      "adb-uninstall": "no-view",
+      "adb-clear-app-data": "no-view",
+      "adb-force-stop": "no-view",
+      "adb-soft-kill": "no-view",
+      "adb-font-size": "no-view",
+      "adb-display-size": "no-view",
+      "adb-large-font-display": "no-view",
+      "adb-reset-font-display": "no-view",
+      "adb-open-url": "no-view",
+      "adb-write": "no-view",
+      "adb-animation-scale": "no-view",
+      "adb-restart": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "scoop",
+    "storeId": "4f4e5b66-3829-4514-9ba6-ddb5290e4114",
+    "storeUrl": "https://www.raycast.com/zsombor_biro/scoop",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/scoop/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "installed": "view",
+      "search": "view",
+      "outdated": "view",
+      "list-buckets": "view",
+      "add-bucket": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wsl-manager",
+    "storeId": "7b74052b-b0a9-49ae-9679-5aeba24dd35f",
+    "storeUrl": "https://www.raycast.com/luke_esterhuizen/wsl-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wsl-manager/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-distros": "view",
+      "open-project": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "windows-environment-variables",
+    "storeId": "ca40cc7a-37a4-4778-9f28-e37da01c9353",
+    "storeUrl": "https://www.raycast.com/ohmycodedev/windows-environment-variables",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/windows-environment-variables/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-envvars": "view",
+      "edit-path": "view",
+      "add-envvar": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "windows-domain",
+    "storeId": "68f608aa-2324-4298-bbab-dcc40b0f3742",
+    "storeUrl": "https://www.raycast.com/tonka3000/windows-domain",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/windows-domain/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "my-user": "view",
+      "search-user": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kill-node-modules",
+    "storeId": "9768e037-efde-44a4-9ccb-18bb9a03d2d6",
+    "storeUrl": "https://www.raycast.com/NicolasMontone/kill-node-modules",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kill-node-modules/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "kill-node-modules": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "port-from-project-name",
+    "storeId": "8939ad4d-50f1-488e-80f7-4f376779f3a5",
+    "storeUrl": "https://www.raycast.com/sopheakvethya_syna/port-from-project-name",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/port-from-project-name/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-port": "view",
+      "view-port-history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "git-co-authors",
+    "storeId": "6bab7ca3-fcfd-4d32-b975-5563a5fe041e",
+    "storeUrl": "https://www.raycast.com/nickradford/git-co-authors",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/git-co-authors/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "choose-coauthor": "view",
+      "add-or-edit-author": "view",
+      "clear-authors": "no-view",
+      "load-co-authors": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "git-batch-tools",
+    "storeId": "c3ee3af5-09c7-4f96-81cf-9bcc88a81487",
+    "storeUrl": "https://www.raycast.com/Logan-8f/git-batch-tools",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/git-batch-tools/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "batch-pull": "view",
+      "batch-status": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chmod-lookup",
+    "storeId": "6c17bb55-1a63-45e1-ab25-7e934868187a",
+    "storeUrl": "https://www.raycast.com/taha_harradi/chmod-lookup",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chmod-lookup/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "chmod": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.youform",
+  "slug": "youform",
+  "name": "Youform",
+  "version": "0.1.0",
+  "description": "Look at your Youform forms, their blocks and the answers.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/youform/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "forms",
+      "title": "Search Forms",
+      "description": "See forms, blocks and submissions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.youform:forms",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Shown in the settings of your Youform account",
+      "placeholder": "ey...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.youform",
+    "32c3995e-a2c0-4f38-8277-e5522c943b0a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

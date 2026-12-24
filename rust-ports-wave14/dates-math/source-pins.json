@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "bed-time-calculator",
+    "storeId": "e7cc1496-6fc2-4f4f-9332-1f5a2fd10010",
+    "storeUrl": "https://www.raycast.com/khlebobul/bed-time-calculator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bed-time-calculator/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "sleep-now": "view",
+      "sleep-at": "view",
+      "wake-up-at": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nepali-calendar",
+    "storeId": "c2908b50-f25e-41a6-9b19-1feb3fe08832",
+    "storeUrl": "https://www.raycast.com/adarshdoesntcode/nepali-calendar",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nepali-calendar/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "vietnamese-calendar",
+    "storeId": "56cba468-d5fc-4731-b68f-a8c46318a425",
+    "storeUrl": "https://www.raycast.com/hoando/vietnamese-calendar",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vietnamese-calendar/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "view-calendar": "view",
+      "view-events": "view",
+      "convert-date": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "date-inserter",
+    "storeId": "770d8ef6-44d1-4009-91f4-40bd7e108a20",
+    "storeUrl": "https://www.raycast.com/namikaze-40p/date-inserter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/date-inserter/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "insert-date": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dated-folder",
+    "storeId": "83d9c8ad-10af-45ba-a56e-7f3633ebbca3",
+    "storeUrl": "https://www.raycast.com/fhf1121/dated-folder",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dated-folder/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-dated-folder": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "real-calc",
+    "storeId": "4701356d-67cd-44d0-9dc8-40817ea5c096",
+    "storeUrl": "https://www.raycast.com/xilopaint/real-calc",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/real-calc/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "update-value-by-index": "view",
+      "get-adjustment-factors": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "yield-calculator",
+    "storeId": "20662eb6-b618-4a77-ad5e-199474cb5518",
+    "storeUrl": "https://www.raycast.com/Decrypt/yield-calculator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/yield-calculator/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "yield-calculator": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "unsure-calc",
+    "storeId": "2836c712-4823-4d3e-986a-daf61ad4befb",
+    "storeUrl": "https://www.raycast.com/PythonicNinja/unsure-calc",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/unsure-calc/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "calc": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "qalc",
+    "storeId": "3ef474fd-715a-4f40-b349-9ef5cd091ea0",
+    "storeUrl": "https://www.raycast.com/vlad2305m/qalc",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/qalc/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "qalc": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "graphcalc",
+    "storeId": "969cd95f-e950-4918-bf4d-63751eb34e9e",
+    "storeUrl": "https://www.raycast.com/conner_luzier/graphcalc",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/graphcalc/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

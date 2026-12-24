@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.freshrss",
+  "slug": "freshrss",
+  "name": "FreshRSS",
+  "version": "0.1.0",
+  "description": "Read, search and star the articles of your FreshRSS server.",
+  "author": "semyon_surkov",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/freshrss/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Browse Articles",
+      "description": "Browse and search all articles.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.freshrss:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "today",
+      "title": "Today's Articles",
+      "description": "Read what came in today.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.freshrss:today",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "starred",
+      "title": "Starred Articles",
+      "description": "Read the articles you starred.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.freshrss:starred",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "random",
+      "title": "Random Article",
+      "description": "Open any one of your unread articles.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.freshrss:random",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "feeds",
+      "title": "Feed List",
+      "description": "Pick a feed or a group and read its articles.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.freshrss:feeds",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "baseUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "FreshRSS Base URL",
+      "description": "Address of your FreshRSS server.",
+      "placeholder": "https://rss.example.com"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "The name you sign in with.",
+      "placeholder": "alice"
+    },
+    {
+      "name": "apiPassword",
+      "type": "password",
+      "required": true,
+      "title": "API Password",
+      "description": "Set it in FreshRSS under Settings, Profile. Search needs it to equal your normal password."
+    },
+    {
+      "name": "debugLogging",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Debug Logging",
+      "label": "Log requests",
+      "description": "Writes the name and result of each request to the extension log. Passwords are never written."
+    }
+  ],
+  "replaces": [
+    "raycast.freshrss",
+    "cbdb8825-cc0b-4905-a94b-662dfe5fc470"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

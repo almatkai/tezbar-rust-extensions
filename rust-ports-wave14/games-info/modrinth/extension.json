@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.modrinth",
+  "slug": "modrinth",
+  "name": "Modrinth",
+  "version": "0.1.0",
+  "description": "Search Modrinth for Minecraft mods, packs, plugins and shaders, read about them and get their files.",
+  "author": "soradotwav",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/modrinth/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Browse Modrinth",
+      "description": "Find Minecraft projects and their versions.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.modrinth:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.modrinth",
+    "234d954e-5237-4ed8-825c-1bc6ff1e0496"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sanity-icons",
+  "slug": "sanity-icons",
+  "name": "Sanity Icons",
+  "version": "0.1.0",
+  "description": "Search the Sanity icon set and copy names, imports and SVG files.",
+  "author": "spratch",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sanity-icons/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Sanity Icons",
+      "description": "Browse and search all Sanity icons.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.sanity-icons:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.sanity-icons",
+    "4411f279-c221-4903-be7c-72730b154813"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

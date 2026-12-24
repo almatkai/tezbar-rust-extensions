@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.git-batch-tools",
+  "slug": "git-batch-tools",
+  "name": "Git Batch Tools",
+  "version": "0.1.0",
+  "description": "Pull all Git repositories of a project folder in one go, or see the state of each of them in one list.",
+  "author": "Logan-8f",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/git-batch-tools/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "batch-pull",
+      "title": "Batch Pull",
+      "subtitle": "Git Batch Tools",
+      "description": "Pull every repository in a project folder and see what changed",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.git-batch-tools:batch-pull",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "batch-status",
+      "title": "Batch Status",
+      "subtitle": "Git Batch Tools",
+      "description": "See which repositories have changes or differ from their remote",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.git-batch-tools:batch-status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "projectPaths",
+      "type": "textfield",
+      "required": true,
+      "title": "Project Paths",
+      "description": "Folders that hold your repositories, with commas between them",
+      "placeholder": "~/dev/group-a, ~/dev/group-b"
+    },
+    {
+      "name": "editorApp",
+      "type": "appPicker",
+      "required": false,
+      "title": "Editor",
+      "description": "Editor in which to open a repository"
+    },
+    {
+      "name": "editorAppAlt",
+      "type": "appPicker",
+      "required": false,
+      "title": "Alternate Editor",
+      "description": "A second editor in which to open a repository"
+    },
+    {
+      "name": "terminalApp",
+      "type": "appPicker",
+      "required": false,
+      "title": "Terminal App",
+      "description": "Terminal in which to open a repository. Without a choice the system's own is used."
+    },
+    {
+      "name": "maxParallelProcesses",
+      "type": "textfield",
+      "required": false,
+      "default": "10",
+      "title": "Max Parallel Processes",
+      "description": "How many repositories to work on at the same time, up to 32"
+    }
+  ],
+  "replaces": [
+    "raycast.git-batch-tools",
+    "c3ee3af5-09c7-4f96-81cf-9bcc88a81487"
+  ],
+  "capabilities": [
+    "settings.open",
+    "apps.list",
+    "shell.reveal",
+    "shell.openWithApp",
+    "clipboard.write",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

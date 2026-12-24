@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.spaceship",
+  "slug": "spaceship",
+  "name": "Spaceship",
+  "version": "0.1.0",
+  "description": "Check whether a domain is free, and manage your Spaceship domains with their DNS records, nameservers and transfer lock.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/spaceship/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "check-domain-availability",
+      "title": "Check Domain Availability",
+      "description": "Find out whether a domain is free",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "domain",
+          "placeholder": "example.com",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.spaceship:check-domain-availability",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-domains",
+      "title": "Manage Domains",
+      "description": "Your domains and their DNS settings",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.spaceship:manage-domains",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "textfield",
+      "required": true,
+      "title": "API Key",
+      "description": "From the API Manager at Spaceship",
+      "placeholder": "XXXx...xXXX"
+    },
+    {
+      "name": "apiSecret",
+      "type": "password",
+      "required": true,
+      "title": "API Secret",
+      "description": "Shown once when the key is created",
+      "placeholder": "XxX...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.spaceship",
+    "5b484f63-b30e-4fc5-9432-8ab72fc62452"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

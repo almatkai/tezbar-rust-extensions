@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zacks-stock-ranking",
+  "slug": "zacks-stock-ranking",
+  "name": "Zacks Stock Ranking",
+  "version": "0.1.0",
+  "description": "See the Zacks Rank, price and key figures of a stock.",
+  "author": "joshmillgate",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zacks-stock-ranking/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "zacks-search",
+      "title": "Zacks Search",
+      "subtitle": "Search for any stock ticker",
+      "description": "Find a stock by ticker or company and see its Zacks Rank and figures.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zacks-stock-ranking:zacks-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "zacks-recents",
+      "title": "Zacks Recents",
+      "subtitle": "View recently searched stocks",
+      "description": "Return to the stocks you looked at last, with their current prices.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zacks-stock-ranking:zacks-recents",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "zacks-quick",
+      "title": "Zacks",
+      "subtitle": "Enter ticker directly",
+      "description": "Type a ticker and go straight to its Zacks Rank and figures.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "ticker",
+          "placeholder": "AAPL",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zacks-stock-ranking:zacks-quick",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.zacks-stock-ranking",
+    "375da213-c0a6-4af5-85e7-02460eee0ce5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

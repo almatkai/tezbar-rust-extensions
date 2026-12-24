@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.noun-project",
+  "slug": "noun-project",
+  "name": "Noun Project",
+  "version": "0.1.0",
+  "description": "Search the Noun Project and copy icons as image, SVG, HTML, React or Vue, or download them.",
+  "author": "Rob",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/noun-project/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Icons",
+      "description": "Find icons by keyword, in the color you choose.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "keyword",
+          "placeholder": "Search over 7M icons",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "color",
+          "placeholder": "Icon color",
+          "type": "dropdown",
+          "required": false,
+          "defaultValue": "000000",
+          "data": [
+            {
+              "title": "Black",
+              "value": "000000"
+            },
+            {
+              "title": "White",
+              "value": "FFFFFF"
+            }
+          ]
+        },
+        {
+          "name": "customColor",
+          "placeholder": "Custom Color",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.noun-project:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "textfield",
+      "required": true,
+      "title": "API Key",
+      "description": "The key of your app at https://thenounproject.com/developers/apps/"
+    },
+    {
+      "name": "apiSecret",
+      "type": "password",
+      "required": true,
+      "title": "API Secret",
+      "description": "The secret of the same app at https://thenounproject.com/developers/apps/"
+    },
+    {
+      "name": "publicDomain",
+      "type": "dropdown",
+      "required": false,
+      "title": "Limit Search to Icons in the Public Domain",
+      "description": "Show only icons in the public domain. Other icons need a paid API plan.",
+      "data": [
+        {
+          "title": "No",
+          "value": "0"
+        },
+        {
+          "title": "Yes",
+          "value": "1"
+        }
+      ]
+    },
+    {
+      "name": "showUsage",
+      "type": "dropdown",
+      "required": false,
+      "title": "API Usage",
+      "description": "Show how much of the monthly API limit is used.",
+      "data": [
+        {
+          "title": "No",
+          "value": "false"
+        },
+        {
+          "title": "Yes",
+          "value": "true"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.noun-project",
+    "22eddce8-7876-4408-b82b-983b7df7fb6f"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.writeImage",
+    "settings.open",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

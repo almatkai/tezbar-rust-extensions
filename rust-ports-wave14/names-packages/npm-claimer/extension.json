@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.npm-claimer",
+  "slug": "npm-claimer",
+  "name": "npm Claimer",
+  "version": "0.1.0",
+  "description": "Check whether an npm package name is free and reserve it with a small placeholder package.",
+  "author": "HugoRCD",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/npm-claimer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "claim-npm-package",
+      "title": "Claim npm Package",
+      "description": "Reserve a free package name on npm",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.npm-claimer:claim-npm-package",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "npmToken",
+      "type": "password",
+      "required": true,
+      "title": "NPM Token",
+      "description": "An npm access token that may publish packages. Create it on npmjs.com under Access Tokens."
+    }
+  ],
+  "replaces": [
+    "raycast.npm-claimer",
+    "4435b64c-8a1b-4e16-8c24-f97abf6661aa"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

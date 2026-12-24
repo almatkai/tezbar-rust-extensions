@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.firefly-iii",
+  "slug": "firefly-iii",
+  "name": "Firefly III",
+  "version": "0.1.0",
+  "description": "Add transactions and look through accounts on your own Firefly III server.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/firefly-iii/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-transaction",
+      "title": "Create Transaction",
+      "description": "Record a withdrawal, a deposit or a transfer.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.firefly-iii:create-transaction",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-accounts",
+      "title": "Search Accounts",
+      "description": "Find an account, see its balance and transactions, or create a new one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.firefly-iii:search-accounts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "firefly_url",
+      "type": "textfield",
+      "required": true,
+      "title": "Firefly III URL",
+      "description": "The address of your Firefly III server.",
+      "placeholder": "https://demo.firefly-iii.org/"
+    },
+    {
+      "name": "firefly_pat",
+      "type": "password",
+      "required": true,
+      "title": "Firefly PAT",
+      "description": "A personal access token from your Firefly III profile, under OAuth.",
+      "placeholder": "ey...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.firefly-iii",
+    "53ea4b35-dfa3-4b2a-8a22-3c6bd49c0fbb"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

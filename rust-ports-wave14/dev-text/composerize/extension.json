@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.composerize",
+  "slug": "composerize",
+  "name": "Composerize",
+  "version": "0.1.0",
+  "description": "Convert docker run commands to a Compose file, and a Compose file to docker run commands.",
+  "author": "j3lte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/composerize/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "docker-to-compose",
+      "title": "Convert Docker to Docker Compose",
+      "subtitle": "Composerize",
+      "description": "Turn docker run commands into a Compose file.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.composerize:docker-to-compose",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "compose-to-docker",
+      "title": "Convert Docker Compose to Docker",
+      "subtitle": "Composerize",
+      "description": "Turn a Compose file into docker run commands.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.composerize:compose-to-docker",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.composerize",
+    "22261bfd-647f-45a9-82de-4a38b2e48ed5"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.chmod-lookup",
+  "slug": "chmod-lookup",
+  "name": "Chmod Lookup",
+  "version": "0.1.0",
+  "description": "Translate Unix file permissions between numbers such as 640 and letters such as rw-r-----.",
+  "author": "taha_harradi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/chmod-lookup/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "chmod",
+      "title": "Look up Chmod Mode",
+      "description": "Type a mode as digits or letters and see it in the other form, with every bit explained",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "input",
+          "placeholder": "770 or rwxrwx---",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chmod-lookup:chmod",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.chmod-lookup",
+    "6c17bb55-1a63-45e1-ab25-7e934868187a"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

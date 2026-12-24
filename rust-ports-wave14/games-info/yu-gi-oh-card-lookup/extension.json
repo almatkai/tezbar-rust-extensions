@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.yu-gi-oh-card-lookup",
+  "slug": "yu-gi-oh-card-lookup",
+  "name": "Yu-Gi-Oh! Card Lookup",
+  "version": "0.1.0",
+  "description": "Search Yu-Gi-Oh! cards and see their text, values and prices.",
+  "author": "ApopeOS",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/yu-gi-oh-card-lookup/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-card",
+      "title": "Search Yu-Gi-Oh! Card",
+      "description": "Find a card by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yu-gi-oh-card-lookup:search-card",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.yu-gi-oh-card-lookup",
+    "e39727df-a895-4bd2-8912-8d15df80afb6"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

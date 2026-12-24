@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lapack-blas-documentation-search",
+  "slug": "lapack-blas-documentation-search",
+  "name": "LAPACK/BLAS Documentation Search",
+  "version": "0.1.0",
+  "description": "Search the LAPACK and BLAS routines and read what they do.",
+  "author": "FariaF22",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lapack-blas-documentation-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "lapack-blas-docs",
+      "title": "LAPACK/BLAS Docs",
+      "subtitle": "Search through LAPACK/BLAS documentation",
+      "description": "Find a routine by name or purpose and read its reference.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.lapack-blas-documentation-search:lapack-blas-docs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.lapack-blas-documentation-search",
+    "afadfe0f-2abd-4aa9-bf9f-37dbfee4bdd8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

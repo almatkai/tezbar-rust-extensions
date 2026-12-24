@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bring",
+  "slug": "bring",
+  "name": "Bring!",
+  "version": "0.1.0",
+  "description": "Look up articles and put them on your Bring! shopping lists.",
+  "author": "amuelli",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bring/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Add Items to List",
+      "description": "See a shopping list, add to it and tick things off.",
+      "mode": "view",
+      "keywords": [
+        "shopping",
+        "bring",
+        "groceries"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bring:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": true,
+      "default": "",
+      "title": "Email",
+      "description": "The email address of your Bring! account."
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "The password of your Bring! account."
+    }
+  ],
+  "replaces": [
+    "raycast.bring",
+    "ec3b0642-9877-4335-aa40-bb13e71d861e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

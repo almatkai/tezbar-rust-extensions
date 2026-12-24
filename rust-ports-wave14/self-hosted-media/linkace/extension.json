@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.linkace",
+  "slug": "linkace",
+  "name": "Linkace",
+  "version": "0.1.0",
+  "description": "Save links to your LinkAce server, with a form or straight from the clipboard.",
+  "author": "jaspermayone",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/linkace/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "add-link-to-linkace",
+      "title": "Add Link to Linkace",
+      "description": "Save a link with title, description and tags.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.linkace:add-link-to-linkace",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-add-link",
+      "title": "Quick Add Link to LinkAce",
+      "description": "Save the given address, or the one in the clipboard.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "type": "text",
+          "placeholder": "URL",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.linkace:quick-add-link",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "LinkAce Base URL",
+      "description": "Address of your LinkAce server.",
+      "placeholder": "https://linkace.example.com"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create one in LinkAce under your user settings."
+    },
+    {
+      "name": "defaultTags",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Tags",
+      "description": "Tags for every new link, separated by commas.",
+      "placeholder": "raycast, bookmarks"
+    },
+    {
+      "name": "isPrivateByDefault",
+      "type": "checkbox",
+      "required": false,
+      "title": "Private by Default",
+      "label": "Save new links as private",
+      "description": "New links are visible to you only."
+    }
+  ],
+  "replaces": [
+    "raycast.linkace",
+    "b4c5d35f-3760-46e9-9e32-76d44f7022fe"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gumroad",
+  "slug": "gumroad",
+  "name": "Gumroad Sales",
+  "version": "0.1.0",
+  "description": "See your Gumroad sales and products with their details.",
+  "author": "eddiesigner",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gumroad/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-sales",
+      "title": "View Sales",
+      "subtitle": "Gumroad",
+      "description": "Browse your sales, filter them by product, and copy a customer's email.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.gumroad:view-sales",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-products",
+      "title": "View Products",
+      "subtitle": "Gumroad",
+      "description": "Browse your products with their price and number of sales.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.gumroad:view-products",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": false,
+      "title": "Gumroad Token",
+      "description": "An access token for your Gumroad account. Create one at https://app.gumroad.com/settings/advanced.",
+      "placeholder": "OPTIONAL"
+    }
+  ],
+  "replaces": [
+    "raycast.gumroad",
+    "406c2bce-b899-4a77-b51d-df53c29f58af"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

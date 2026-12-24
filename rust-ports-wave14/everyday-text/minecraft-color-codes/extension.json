@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.minecraft-color-codes",
+  "slug": "minecraft-color-codes",
+  "name": "Minecraft Color Codes",
+  "version": "0.1.0",
+  "description": "Find Minecraft chat codes for colors and text styles, and copy them.",
+  "author": "luisafk",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/minecraft-color-codes/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Color Codes",
+      "description": "Search the color and style codes and copy one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.minecraft-color-codes:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "hexUpperCase",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Uppercase hex code",
+      "description": "Write hex color values with capital letters."
+    },
+    {
+      "name": "prefix1",
+      "type": "textfield",
+      "required": false,
+      "default": "§",
+      "title": "Primary prefix",
+      "description": "The sign before a code while the primary prefix is chosen."
+    },
+    {
+      "name": "prefix2",
+      "type": "textfield",
+      "required": false,
+      "default": "&",
+      "title": "Secondary prefix",
+      "description": "The sign before a code while the secondary prefix is chosen."
+    }
+  ],
+  "replaces": [
+    "raycast.minecraft-color-codes",
+    "14b63cec-04da-4a73-af25-d830b7b14563"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

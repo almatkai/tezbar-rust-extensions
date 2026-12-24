@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.alwaysdata",
+  "slug": "alwaysdata",
+  "name": "alwaysdata",
+  "version": "0.1.0",
+  "description": "See the domains, DNS records, mailboxes, sites and API tokens of an alwaysdata account, and add or delete entries.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/alwaysdata/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "domains",
+      "title": "Manage Domains",
+      "subtitle": "alwaysdata",
+      "description": "Domains and their DNS records",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.alwaysdata:domains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "emails",
+      "title": "Manage Emails",
+      "subtitle": "alwaysdata",
+      "description": "Mailboxes, sorted by domain",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.alwaysdata:emails",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sites",
+      "title": "Manage Sites",
+      "subtitle": "alwaysdata",
+      "description": "Sites and their addresses",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.alwaysdata:sites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tokens",
+      "title": "Manage Tokens",
+      "subtitle": "alwaysdata",
+      "description": "API tokens of the account",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.alwaysdata:tokens",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Made in the alwaysdata administration under your profile",
+      "placeholder": "xx...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.alwaysdata",
+    "1e68868e-78b0-46db-aa09-062c7750ab56"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

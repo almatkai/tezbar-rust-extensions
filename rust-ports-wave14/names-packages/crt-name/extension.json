@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.crt-name",
+  "slug": "crt-name",
+  "name": "CRT Name",
+  "version": "0.1.0",
+  "description": "List the subdomains of a domain that crt.name found in certificate logs, with the date each was first seen.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/crt-name/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-apex",
+      "title": "Search Apex",
+      "subtitle": "crt.name",
+      "description": "List the known subdomains of a domain",
+      "mode": "view",
+      "keywords": [
+        "certificate",
+        "transparency",
+        "ct",
+        "subdomain"
+      ],
+      "arguments": [
+        {
+          "name": "apex",
+          "type": "text",
+          "placeholder": "example.com",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.crt-name:search-apex",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.crt-name",
+    "a40cf09d-83aa-4a13-8bd6-46b9f73bae5f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

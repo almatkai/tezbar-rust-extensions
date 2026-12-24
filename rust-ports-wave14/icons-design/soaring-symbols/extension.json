@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.soaring-symbols",
+  "slug": "soaring-symbols",
+  "name": "Soaring Symbols",
+  "version": "0.1.0",
+  "description": "Browse logos, icons and tail marks of airlines and alliances as SVG, and look up facts about airlines.",
+  "author": "anhthang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/soaring-symbols/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "browse-airlines",
+      "title": "Browse Airlines",
+      "subtitle": "Soaring Symbols",
+      "description": "Find an airline and copy or download its marks.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.soaring-symbols:browse-airlines",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-alliances",
+      "title": "Browse Alliances",
+      "subtitle": "Soaring Symbols",
+      "description": "See airline alliances, their marks and their members.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.soaring-symbols:browse-alliances",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "airline-info",
+      "title": "Airline Information",
+      "subtitle": "Soaring Symbols",
+      "description": "Look up codes, callsign, country, alliance, hubs and more.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.soaring-symbols:airline-info",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.soaring-symbols",
+    "843d8e06-5e53-43c8-bca8-4ee3ea92a96b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

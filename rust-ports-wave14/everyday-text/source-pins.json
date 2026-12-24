@@ -1,0 +1,163 @@
+[
+  {
+    "slug": "comma-separator",
+    "storeId": "ff462b06-f380-4c04-85b4-b30bc4b1c24a",
+    "storeUrl": "https://www.raycast.com/siddharth_rastogi/comma-separator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/comma-separator/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "comma-separator": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wrap-text",
+    "storeId": "d889d7f1-ec4c-4564-b7e7-d416dc9d4ef4",
+    "storeUrl": "https://www.raycast.com/candemet/wrap-text",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wrap-text/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "wrap_brackets": "no-view",
+      "wrap_single_quotes": "no-view",
+      "wrap_double_quotes": "no-view",
+      "wrap_curly": "no-view",
+      "wrap_parentheses": "no-view",
+      "wrap_custom": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "reading-time",
+    "storeId": "1c5c962c-cacf-4a29-8115-577df8c96907",
+    "storeUrl": "https://www.raycast.com/fromserg/reading-time",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/reading-time/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "clipboard-reading-time": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "link-transformer",
+    "storeId": "a4b168d6-9eef-431c-9765-be433846cafe",
+    "storeUrl": "https://www.raycast.com/dangkhoipro/link-transformer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/link-transformer/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-links": "view",
+      "list-actions": "view",
+      "add-link": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chinese-character-converter",
+    "storeId": "2dc7a606-98ed-4688-bca3-a6be4c70db86",
+    "storeUrl": "https://www.raycast.com/simon_lai/chinese-character-converter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chinese-character-converter/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "chconvert": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rule-of-three",
+    "storeId": "dbb2c99b-cec9-4e28-bcdc-ac99a152bf5f",
+    "storeUrl": "https://www.raycast.com/yaya12085/rule-of-three",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rule-of-three/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "math-functions",
+    "storeId": "35210bb7-5881-4385-8560-7594b822c62e",
+    "storeUrl": "https://www.raycast.com/jesper_sjoberg/math-functions",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/math-functions/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "math-functions": "view",
+      "toggle-degree-radian-mode": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "convt",
+    "storeId": "8d04a12a-6dac-43b2-97dd-c10a245a710c",
+    "storeUrl": "https://www.raycast.com/0xdhrv/convt",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/convt/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "convt": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-targets",
+      "convert-files"
+    ]
+  },
+  {
+    "slug": "paste-safely",
+    "storeId": "b3ed1b38-f5c7-4fc4-8089-06c721be422b",
+    "storeUrl": "https://www.raycast.com/alexi.build/paste-safely",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/paste-safely/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "configure": "view",
+      "paste": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "minecraft-color-codes",
+    "storeId": "14b63cec-04da-4a73-af25-d830b7b14563",
+    "storeUrl": "https://www.raycast.com/luisafk/minecraft-color-codes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/minecraft-color-codes/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

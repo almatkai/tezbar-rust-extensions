@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.binge-clock",
+  "slug": "binge-clock",
+  "name": "Binge Clock",
+  "version": "0.1.0",
+  "description": "See how long it takes to watch a whole TV series or a movie.",
+  "author": "Aayush9029",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/binge-clock/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "calculate-time",
+      "title": "Total Binge Time",
+      "subtitle": "Binge Clock",
+      "description": "Finds a movie or a series and shows its total watch time",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.binge-clock:calculate-time",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.binge-clock",
+    "23c6ce9c-e1dc-4cb1-8c28-d0ef6746f022"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

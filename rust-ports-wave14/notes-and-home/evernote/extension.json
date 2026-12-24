@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.evernote",
+  "slug": "evernote",
+  "name": "Evernote Instant Search",
+  "version": "0.1.0",
+  "description": "Find Evernote notes and open tasks in the copy the desktop app keeps on this computer.",
+  "author": "artpi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/evernote/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-notes",
+      "title": "Search Notes",
+      "subtitle": "Search your Evernote notes",
+      "description": "Find a note by title, notebook or first words.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evernote:search-notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-tasks",
+      "title": "Search Open Tasks",
+      "subtitle": "Search your Evernote tasks within notes",
+      "description": "Find open tasks and the notes they belong to.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evernote:search-tasks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.evernote",
+    "9f574136-4b38-49a3-a5cb-a6c24f1cba9d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

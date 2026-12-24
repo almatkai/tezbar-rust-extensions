@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.scoop",
+  "slug": "scoop",
+  "name": "Scoop",
+  "version": "0.1.0",
+  "description": "Find, install, update and remove Scoop packages, and manage the buckets they come from.",
+  "author": "zsombor_biro",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/scoop/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "installed",
+      "title": "Show Installed",
+      "subtitle": "Scoop",
+      "description": "See what Scoop has installed, and uninstall it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.scoop:installed",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Packages",
+      "subtitle": "Scoop",
+      "description": "Search all buckets and install packages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.scoop:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "outdated",
+      "title": "Show Outdated",
+      "subtitle": "Scoop",
+      "description": "See which packages have a newer version, and update them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.scoop:outdated",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-buckets",
+      "title": "List Buckets",
+      "subtitle": "Scoop",
+      "description": "See the sources of your packages, and remove them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.scoop:list-buckets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-bucket",
+      "title": "Add Bucket",
+      "subtitle": "Scoop",
+      "description": "Add another source of packages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.scoop:add-bucket",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.scoop",
+    "4f4e5b66-3829-4514-9ba6-ddb5290e4114"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

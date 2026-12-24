@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.css-tricks",
+  "slug": "css-tricks",
+  "name": "CSS Tricks",
+  "version": "0.1.0",
+  "description": "Search CSS-Tricks and read articles, or open them in the browser.",
+  "author": "j3lte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/css-tricks/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-css-tricks",
+      "title": "Search CSS Tricks",
+      "subtitle": "CSS Tricks",
+      "description": "Find articles, snippets and pages.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.css-tricks:search-css-tricks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.css-tricks",
+    "6f5d3aac-ff90-4921-bc35-db1bf4013728"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

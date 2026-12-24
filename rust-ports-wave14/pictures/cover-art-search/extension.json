@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cover-art-search",
+  "slug": "cover-art-search",
+  "name": "Cover Art Search",
+  "version": "0.1.0",
+  "description": "Find posters of films, series, anime and games on IMDb, copy them, or use them as covers in Capacities.",
+  "author": "louay.md",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cover-art-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-cover-art",
+      "title": "Search Cover Art",
+      "description": "Search IMDb for posters and covers.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cover-art-search:search-cover-art",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "capacitiesApiToken",
+      "type": "password",
+      "required": false,
+      "title": "Capacities API Token",
+      "description": "Optional. A Capacities access token with the api:read and api:write scopes, to set covers there.",
+      "placeholder": "Personal access token"
+    },
+    {
+      "name": "capacitiesObjectType",
+      "type": "textfield",
+      "required": false,
+      "default": "Media",
+      "title": "Object Type(s)",
+      "description": "Names of the Capacities object types to look in, separated by commas.",
+      "placeholder": "Media, Games"
+    },
+    {
+      "name": "capacitiesCoverProperty",
+      "type": "textfield",
+      "required": false,
+      "default": "Cover image",
+      "title": "Cover Property",
+      "description": "Name of the property that holds the cover image.",
+      "placeholder": "Cover image"
+    },
+    {
+      "name": "capacitiesImageCollection",
+      "type": "textfield",
+      "required": false,
+      "title": "Image Collection",
+      "description": "Optional. Image collection to put the cover in.",
+      "placeholder": "Cover Images"
+    }
+  ],
+  "replaces": [
+    "raycast.cover-art-search",
+    "0735dd9f-3330-4e9f-a25b-3f414acc4ba1"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeImage",
+    "clipboard.writeFiles",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

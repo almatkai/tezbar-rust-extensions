@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lucide-animated",
+  "slug": "lucide-animated",
+  "name": "Lucide Animated",
+  "version": "0.1.0",
+  "description": "Find animated Lucide icons and copy their source code or install command.",
+  "author": "shivraj-roy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lucide-animated/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-icons",
+      "title": "Search Animated Icons",
+      "subtitle": "Lucide Animated",
+      "description": "Search the animated icons and copy one for your project.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lucide-animated:search-icons",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.lucide-animated",
+    "bdb904c5-da1e-43be-9f4b-0f06fb2fc519"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dns-lookup",
+  "slug": "dns-lookup",
+  "name": "DNS Lookup",
+  "version": "0.1.0",
+  "description": "Compare the DNS records of a domain at public resolvers, or from probes around the world.",
+  "author": "valentin_denis",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dns-lookup/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "dns-lookup",
+      "title": "DNS Lookup",
+      "description": "Compare DNS records at Google, Cloudflare, Alibaba, DNS.SB and your own resolver, or worldwide",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "domain",
+          "type": "text",
+          "placeholder": "example.com",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.dns-lookup:dns-lookup",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "fastCheckTransport",
+      "type": "dropdown",
+      "required": false,
+      "default": "auto",
+      "title": "Fast Check Transport",
+      "description": "How Fast Check reaches the resolvers. Auto uses DNS over HTTPS, and classic DNS where HTTPS is blocked.",
+      "data": [
+        {
+          "title": "Auto (DoH, Fallback to UDP 53)",
+          "value": "auto"
+        },
+        {
+          "title": "DNS over HTTPS Only",
+          "value": "doh"
+        },
+        {
+          "title": "Classic DNS Only (UDP 53)",
+          "value": "udp"
+        }
+      ]
+    },
+    {
+      "name": "globalpingToken",
+      "type": "password",
+      "required": false,
+      "title": "Globalping API Key",
+      "description": "Optional. A free key from globalping.io raises the limits of Global Check.",
+      "placeholder": "gp_abc123..."
+    }
+  ],
+  "replaces": [
+    "raycast.dns-lookup",
+    "af0baeaf-13c2-4770-8ca8-0358ea0553dc"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shiori-sh",
+  "slug": "shiori-sh",
+  "name": "Shiori",
+  "version": "0.1.0",
+  "description": "Save links to Shiori, find and sort them, and keep an eye on unread ones.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shiori-sh/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-links",
+      "title": "Search Links",
+      "description": "Find, edit and sort your saved links.",
+      "mode": "view",
+      "keywords": [
+        "bookmarks",
+        "saved",
+        "reading list"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.shiori-sh:search-links",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "save-link",
+      "title": "Save Link",
+      "description": "Save a web address.",
+      "mode": "no-view",
+      "keywords": [
+        "bookmark",
+        "add",
+        "new"
+      ],
+      "arguments": [
+        {
+          "name": "url",
+          "type": "text",
+          "required": true,
+          "placeholder": "https://example.com"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": false,
+          "placeholder": "Custom title (optional)"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.shiori-sh:save-link",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "save-tab",
+      "title": "Save Current Tab",
+      "description": "Save the page in your front browser window.",
+      "mode": "no-view",
+      "keywords": [
+        "bookmark",
+        "browser",
+        "tab",
+        "page"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.shiori-sh:save-tab",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Unread Links",
+      "description": "Unread links in the menu bar or system tray.",
+      "mode": "menu-bar",
+      "interval": "5m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.shiori-sh:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Make one at shiori.sh under Settings, API. It starts with shk_."
+    }
+  ],
+  "replaces": [
+    "raycast.shiori-sh",
+    "f828a710-e7f9-486e-8923-0aa888062431"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

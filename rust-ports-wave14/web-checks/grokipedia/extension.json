@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.grokipedia",
+  "slug": "grokipedia",
+  "name": "Grokipedia",
+  "version": "0.1.0",
+  "description": "Search Grokipedia, the encyclopedia by xAI, and read its articles and sources. No account needed.",
+  "author": "Visual-Studio-Coder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/grokipedia/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-grokipedia",
+      "title": "Search Grokipedia",
+      "description": "Search articles and read them with their sources.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.grokipedia:search-grokipedia",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.grokipedia",
+    "71980619-0093-4c4a-8c30-2bd1ff68172e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

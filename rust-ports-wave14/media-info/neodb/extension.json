@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.neodb",
+  "slug": "neodb",
+  "name": "NeoDB",
+  "version": "0.1.0",
+  "description": "Find books, movies, music, games and more on NeoDB, and see your own collections and reviews.",
+  "author": "SevicheCC",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/neodb/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search",
+      "subtitle": "NeoDB",
+      "description": "Finds items of every kind",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.neodb:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "account",
+      "title": "View Account",
+      "subtitle": "NeoDB",
+      "description": "Lists your collections and reviews",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "token",
+          "type": "password",
+          "required": true,
+          "title": "Access Token",
+          "description": "Access token from https://neodb.social/developer/",
+          "placeholder": "XXxx...xxx"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.neodb:account",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "lang",
+      "type": "dropdown",
+      "required": false,
+      "default": "default",
+      "title": "Preferred Language",
+      "description": "Titles appear in this language when NeoDB has them",
+      "data": [
+        {
+          "title": "Default",
+          "value": "default"
+        },
+        {
+          "title": "English (en)",
+          "value": "en"
+        },
+        {
+          "title": "Chinese (PRC)",
+          "value": "zh-cn"
+        },
+        {
+          "title": "Chinese (Taiwan)",
+          "value": "zh-tw"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.neodb",
+    "c2e7a34c-7904-4d65-aa54-a7681fb128be"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

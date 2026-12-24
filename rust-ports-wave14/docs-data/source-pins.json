@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "lapack-blas-documentation-search",
+    "storeId": "afadfe0f-2abd-4aa9-bf9f-37dbfee4bdd8",
+    "storeUrl": "https://www.raycast.com/FariaF22/lapack-blas-documentation-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lapack-blas-documentation-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "lapack-blas-docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pandas-documentation-search",
+    "storeId": "f5ea5903-8f57-4db7-8166-4b3cbd2c2a86",
+    "storeUrl": "https://www.raycast.com/FariaF22/pandas-documentation-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pandas-documentation-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "pandas-docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "polars-documentation-search",
+    "storeId": "77995e0c-6caf-4bb9-91b8-efa704e578c7",
+    "storeUrl": "https://www.raycast.com/FariaF22/polars-documentation-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/polars-documentation-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "polars-docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "numpy-documentation-search",
+    "storeId": "be5eeea1-55a2-4fef-a6f8-10a883fde3bf",
+    "storeUrl": "https://www.raycast.com/FariaF22/numpy-documentation-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/numpy-documentation-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "numpy-docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "css-tricks",
+    "storeId": "6f5d3aac-ff90-4921-bc35-db1bf4013728",
+    "storeUrl": "https://www.raycast.com/j3lte/css-tricks",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/css-tricks/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-css-tricks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "planning-center-api-docs",
+    "storeId": "b5681fa1-fae3-4d54-b011-bc3eebe02fb5",
+    "storeUrl": "https://www.raycast.com/thomas.harmond/planning-center-api-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/planning-center-api-docs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "roblox-creator-docs",
+    "storeId": "a51ae976-d9c7-47c7-9439-0617bd35c35f",
+    "storeUrl": "https://www.raycast.com/ben_rowlands/roblox-creator-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/roblox-creator-docs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "creator-docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "badges",
+    "storeId": "263044d3-54fd-4a81-8efc-7e6e5fb72eb3",
+    "storeUrl": "https://www.raycast.com/litomore/badges",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/badges/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "createDynamicBadge": "view",
+      "createEndpointBadge": "view",
+      "createSocialBadge": "view",
+      "createStaticBadge": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "djangopackages",
+    "storeId": "112003c2-e3f0-4160-8f1a-cb614a075df4",
+    "storeUrl": "https://www.raycast.com/saadmk11/djangopackages",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/djangopackages/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-packages": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "open-props",
+    "storeId": "d58d7326-d306-4c6d-b5d3-fa2ca0f58b1b",
+    "storeUrl": "https://www.raycast.com/tm.wrnr/open-props",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/open-props/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-css-variables": "view",
+      "search-colors": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

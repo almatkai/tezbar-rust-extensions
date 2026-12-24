@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.brand-fetch",
+  "slug": "brand-fetch",
+  "name": "Brandfetch",
+  "version": "0.1.0",
+  "description": "Find a company and copy or download its logos, colors and fonts with Brandfetch.",
+  "author": "dilutedev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/brand-fetch/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Fetch Brands",
+      "subtitle": "Brandfetch",
+      "description": "Find a brand by name or web address.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "required": true,
+          "placeholder": "Type a brand name",
+          "type": "text"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "bfApiKey",
+          "type": "password",
+          "required": true,
+          "title": "BrandFetch API Key",
+          "description": "Your key from the Brandfetch developer portal."
+        },
+        {
+          "name": "downloadPath",
+          "type": "directory",
+          "required": false,
+          "default": "~/Downloads",
+          "title": "Download Path",
+          "description": "The folder where downloaded files are saved."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.brand-fetch:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.brand-fetch",
+    "71391f4a-1726-45a3-a39a-304e5378df6b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

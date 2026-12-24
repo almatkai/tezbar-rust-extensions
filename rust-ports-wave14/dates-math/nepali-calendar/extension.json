@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nepali-calendar",
+  "slug": "nepali-calendar",
+  "name": "Nepali Calendar",
+  "version": "0.1.0",
+  "description": "A Bikram Sambat month calendar with today's Nepali date.",
+  "author": "adarshdoesntcode",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nepali-calendar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Nepali Calendar",
+      "description": "Show the Bikram Sambat calendar",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nepali-calendar:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "weekStart",
+      "type": "dropdown",
+      "required": true,
+      "default": "0",
+      "title": "First Day of Week",
+      "description": "First Day of Week",
+      "data": [
+        {
+          "title": "Monday",
+          "value": "1"
+        },
+        {
+          "title": "Sunday",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": true,
+      "default": "en",
+      "title": "Language",
+      "description": "Calendar Language",
+      "data": [
+        {
+          "title": "Nepali",
+          "value": "np"
+        },
+        {
+          "title": "English",
+          "value": "en"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.nepali-calendar",
+    "c2908b50-f25e-41a6-9b19-1feb3fe08832"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

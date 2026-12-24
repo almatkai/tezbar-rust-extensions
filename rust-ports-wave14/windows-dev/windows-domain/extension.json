@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.windows-domain",
+  "slug": "windows-domain",
+  "name": "Windows Domain",
+  "version": "0.1.0",
+  "description": "Look up people in your company's Windows domain, and see when your own password expires.",
+  "author": "tonka3000",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/windows-domain/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "my-user",
+      "title": "My User",
+      "description": "See your own domain account and the end date of your password",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-domain:my-user",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-user",
+      "title": "Search User",
+      "description": "Find a colleague and call, write or copy their details",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-domain:search-user",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.windows-domain",
+    "68f608aa-2324-4298-bbab-dcc40b0f3742"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.yield-calculator",
+  "slug": "yield-calculator",
+  "name": "Yield Calculator",
+  "version": "0.1.0",
+  "description": "See how savings grow at an APY or APR, with monthly contributions.",
+  "author": "Decrypt",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/yield-calculator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "yield-calculator",
+      "title": "Calculate Yield",
+      "description": "Balance, interest and a growth chart for a deposit",
+      "mode": "view",
+      "keywords": [
+        "apy",
+        "apr",
+        "interest",
+        "compound",
+        "savings"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.yield-calculator:yield-calculator",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "currency",
+      "type": "dropdown",
+      "required": false,
+      "default": "USD",
+      "title": "Currency",
+      "description": "Currency of the amounts",
+      "data": [
+        {
+          "title": "US Dollar (USD)",
+          "value": "USD"
+        },
+        {
+          "title": "Euro (EUR)",
+          "value": "EUR"
+        },
+        {
+          "title": "British Pound (GBP)",
+          "value": "GBP"
+        },
+        {
+          "title": "Swiss Franc (CHF)",
+          "value": "CHF"
+        },
+        {
+          "title": "Canadian Dollar (CAD)",
+          "value": "CAD"
+        },
+        {
+          "title": "Australian Dollar (AUD)",
+          "value": "AUD"
+        },
+        {
+          "title": "Japanese Yen (JPY)",
+          "value": "JPY"
+        },
+        {
+          "title": "Indian Rupee (INR)",
+          "value": "INR"
+        },
+        {
+          "title": "Brazilian Real (BRL)",
+          "value": "BRL"
+        },
+        {
+          "title": "Singapore Dollar (SGD)",
+          "value": "SGD"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.yield-calculator",
+    "20662eb6-b618-4a77-ad5e-199474cb5518"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

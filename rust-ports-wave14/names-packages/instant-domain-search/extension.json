@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.instant-domain-search",
+  "slug": "instant-domain-search",
+  "name": "Instant Domain Search",
+  "version": "0.1.0",
+  "description": "Check a name under popular domain extensions, get ideas for other names and see names for sale.",
+  "author": "instantdomainsearch",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/instant-domain-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-domains",
+      "title": "Search Domains",
+      "description": "Check domain names, get ideas and see names for sale",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.instant-domain-search:search-domains",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.instant-domain-search",
+    "e9bbb41c-905e-4a49-90bb-3365a16c61b0"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "slug": "bamboohr",
+    "storeId": "0e2b2875-1a73-42db-b39f-76d954bd831c",
+    "storeUrl": "https://www.raycast.com/Rob/bamboohr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bamboohr/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "outToday": "view",
+      "index": "view",
+      "ptoCalculator": "view",
+      "upcomingPto": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "clockodo",
+    "storeId": "808bc5c1-a499-4005-b653-d4aa9e077f46",
+    "storeUrl": "https://www.raycast.com/leomelzer/clockodo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/clockodo/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "start-clock": "view",
+      "stop-clock": "no-view",
+      "get-recent-entries": "view",
+      "week-overview": "view",
+      "open-reports": "no-view",
+      "open-my-timetable": "no-view",
+      "open-my-report": "no-view",
+      "clear-caches": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "get-my-entries",
+      "get-project",
+      "get-customer"
+    ]
+  },
+  {
+    "slug": "timely",
+    "storeId": "199a55ed-2634-4c4a-94fa-371e789a0b35",
+    "storeUrl": "https://www.raycast.com/Dohm/timely",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/timely/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "timely": "view",
+      "create-project": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "teamwork",
+    "storeId": "67d9b38c-a901-4487-b647-6a2f37f39379",
+    "storeUrl": "https://www.raycast.com/defaced/teamwork",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/teamwork/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-tasks": "view",
+      "timer-menu-bar": "menu-bar",
+      "pause-timer": "no-view",
+      "resume-timer": "view",
+      "stop-timer": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "twenty",
+    "storeId": "0625f6d2-62f8-4d51-9ca8-320798d40e5b",
+    "storeUrl": "https://www.raycast.com/NabhagMotivaras/twenty",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/twenty/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-object-record": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "featurebase",
+    "storeId": "9425c7fb-d37d-4365-9164-68111d86ca0e",
+    "storeUrl": "https://www.raycast.com/xmok/featurebase",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/featurebase/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "manage-changelogs": "view",
+      "manage-help-center": "view",
+      "manage-feedback": "view",
+      "manage-users": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tally",
+    "storeId": "5e116eea-87be-4921-b636-11edb62a4016",
+    "storeUrl": "https://www.raycast.com/xmok/tally",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tally/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "forms": "view",
+      "workspaces": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "formizee",
+    "storeId": "05b9b76b-fb4a-4f4c-a3d7-b6f3ff817fe8",
+    "storeUrl": "https://www.raycast.com/xmok/formizee",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/formizee/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-forms": "view",
+      "search-keys": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "youform",
+    "storeId": "32c3995e-a2c0-4f38-8277-e5522c943b0a",
+    "storeUrl": "https://www.raycast.com/xmok/youform",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/youform/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "forms": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "apify",
+    "storeId": "9b4d7990-b278-4dba-9f33-0d9193613a4e",
+    "storeUrl": "https://www.raycast.com/xmok/apify",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/apify/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "actors": "view",
+      "runs": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

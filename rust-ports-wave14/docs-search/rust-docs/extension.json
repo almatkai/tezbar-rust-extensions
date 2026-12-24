@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rust-docs",
+  "slug": "rust-docs",
+  "name": "Rust Documentation",
+  "version": "0.1.0",
+  "description": "Search the Rust standard library and read what each item does.",
+  "author": "patrick-ehimen",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rust-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-std",
+      "title": "Search Standard Library",
+      "subtitle": "Rust Docs",
+      "description": "Find a type, trait, function or macro of the standard library",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.rust-docs:search-std",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.rust-docs",
+    "6f9f34c5-e2f3-41f8-b100-081256e42681"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.featurebase",
+  "slug": "featurebase",
+  "name": "Featurebase",
+  "version": "0.1.0",
+  "description": "Manage Featurebase changelogs, help articles, feedback and users.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/featurebase/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-changelogs",
+      "title": "Manage Changelogs",
+      "subtitle": "Featurebase",
+      "description": "See, create and delete changelogs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.featurebase:manage-changelogs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-help-center",
+      "title": "Manage Help Center",
+      "subtitle": "Featurebase",
+      "description": "See, create and delete help articles",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.featurebase:manage-help-center",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-feedback",
+      "title": "Manage Feedback",
+      "subtitle": "Featurebase",
+      "description": "See, create and delete posts and comments",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.featurebase:manage-feedback",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-users",
+      "title": "Manage Users",
+      "subtitle": "Featurebase",
+      "description": "Find the users of your organization",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.featurebase:manage-users",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "organization_subdomain",
+      "type": "textfield",
+      "required": true,
+      "title": "Organization Subdomain",
+      "description": "The part before .featurebase.app in your address",
+      "placeholder": "example"
+    },
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Shown in Featurebase under Settings, API",
+      "placeholder": "fb-xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.featurebase",
+    "9425c7fb-d37d-4365-9164-68111d86ca0e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

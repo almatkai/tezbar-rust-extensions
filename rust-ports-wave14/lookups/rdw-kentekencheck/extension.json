@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rdw-kentekencheck",
+  "slug": "rdw-kentekencheck",
+  "name": "Dutch License Plate Search",
+  "version": "0.1.0",
+  "description": "Look up vehicles registered in the Netherlands by license plate, brand or model.",
+  "author": "jeffreyvanhees",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rdw-kentekencheck/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Dutch License Plates",
+      "description": "Find a Dutch vehicle by license plate, brand or model",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rdw-kentekencheck:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.rdw-kentekencheck",
+    "9ec6ac4f-82fd-4206-b3b0-7e5701eacdb5"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.twenty",
+  "slug": "twenty",
+  "name": "Twenty",
+  "version": "0.1.0",
+  "description": "Create records of any object in the Twenty CRM.",
+  "author": "NabhagMotivaras",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/twenty/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-object-record",
+      "title": "Create Object Record",
+      "description": "Choose an object and fill in a form for a new record",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.twenty:create-object-record",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create one in Twenty under Settings, APIs & Webhooks",
+      "placeholder": "Enter your Twenty API Key..."
+    },
+    {
+      "name": "url",
+      "type": "textfield",
+      "required": false,
+      "default": "https://api.twenty.com",
+      "title": "Self Host API URL",
+      "description": "Address of your own server. Leave it empty for Twenty Cloud",
+      "placeholder": "https://api.twenty.com (default)"
+    },
+    {
+      "name": "object_creation_form_behaviour",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "object creation behavior",
+      "label": "keep object form open after record creation",
+      "description": "Empty the form for the next record instead of closing it"
+    }
+  ],
+  "replaces": [
+    "raycast.twenty",
+    "0625f6d2-62f8-4d51-9ca8-320798d40e5b"
+  ],
+  "capabilities": [
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

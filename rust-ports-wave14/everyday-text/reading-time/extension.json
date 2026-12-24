@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.reading-time",
+  "slug": "reading-time",
+  "name": "Reading Time",
+  "version": "0.1.0",
+  "description": "See how long the copied text takes to read.",
+  "author": "fromserg",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/reading-time/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "clipboard-reading-time",
+      "title": "Clipboard Reading Time",
+      "subtitle": "Reading Time",
+      "description": "Count the words you copied and estimate the time to read them",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "readingSpeed",
+          "type": "textfield",
+          "required": false,
+          "default": "200",
+          "title": "Reading Speed (WPM)",
+          "description": "How many words you read in a minute"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.reading-time:clipboard-reading-time",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.reading-time",
+    "1c5c962c-cacf-4a29-8115-577df8c96907"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

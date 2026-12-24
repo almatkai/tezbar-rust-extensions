@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.discogs",
+  "slug": "discogs",
+  "name": "Discogs Database Search",
+  "version": "0.1.0",
+  "description": "Find vinyl and other releases on Discogs by words, catalog number or barcode.",
+  "author": "vigosan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/discogs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Vinyl",
+      "subtitle": "Discogs",
+      "description": "Finds vinyl releases",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.discogs:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-text",
+      "title": "Search for Any Release",
+      "description": "Finds releases in any format",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.discogs:search-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-catno",
+      "title": "Search by Catalog Number",
+      "description": "Finds releases by the number on the label or sleeve",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.discogs:search-catno",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-barcode",
+      "title": "Search by Barcode",
+      "description": "Finds releases by barcode",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.discogs:search-barcode",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-current-track",
+      "title": "Search Current Music Track",
+      "description": "Looks up the song that Apple Music is playing. Mac only.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.discogs:search-current-track",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": false,
+      "title": "Personal Access Token",
+      "description": "Free token from https://www.discogs.com/settings/developers",
+      "placeholder": "a1b2...c3d4"
+    }
+  ],
+  "replaces": [
+    "raycast.discogs",
+    "ef9fbb98-a114-4cfa-84ab-406af3a3bbbe"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

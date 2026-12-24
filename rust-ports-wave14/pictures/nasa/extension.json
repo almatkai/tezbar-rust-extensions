@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nasa",
+  "slug": "nasa",
+  "name": "NASA",
+  "version": "0.1.0",
+  "description": "See NASA's picture of the day and news, who and what is in space right now, and the next rocket launches.",
+  "author": "mSarheed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nasa/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "apod",
+      "title": "Show Astronomy Picture of the Day",
+      "description": "Show today's Astronomy Picture of the Day.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "apiKey",
+          "type": "password",
+          "required": true,
+          "title": "NASA API Key",
+          "description": "A free key from api.nasa.gov.",
+          "placeholder": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.nasa:apod",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    },
+    {
+      "name": "news",
+      "title": "Show NASA News",
+      "description": "Read the latest NASA news releases.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.nasa:news",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    },
+    {
+      "name": "astronauts",
+      "title": "Show Astronauts in Space",
+      "description": "List the people who are in space now.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.nasa:astronauts",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    },
+    {
+      "name": "spacecrafts",
+      "title": "Show Spacecrafts in Space",
+      "description": "List the spacecraft that are in space now.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.nasa:spacecrafts",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    },
+    {
+      "name": "launches",
+      "title": "Show Upcoming Launches",
+      "description": "List the next rocket launches.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.nasa:launches",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.nasa",
+    "a750d4f4-7428-4c01-ba12-c0e814608e53"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeImage",
+    "clipboard.writeFiles",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

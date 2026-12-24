@@ -1,0 +1,276 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.purelymail",
+  "slug": "purelymail",
+  "name": "Purelymail",
+  "version": "0.1.0",
+  "description": "Manage the domains, users and routing rules of your Purelymail account.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/purelymail/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-domains",
+      "title": "List Domains",
+      "subtitle": "Purelymail",
+      "description": "See your domains and whether their DNS records are right.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:list-domains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-domain",
+      "title": "Add Domain",
+      "subtitle": "Purelymail",
+      "description": "Add your own domain to the account.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "domainName",
+          "type": "text",
+          "placeholder": "example.com",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:add-domain",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-ownership-code",
+      "title": "Get Ownership Code",
+      "subtitle": "Purelymail",
+      "description": "See and copy the DNS records a new domain needs.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:get-ownership-code",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "update-domain-settings",
+      "title": "Update Domain Settings",
+      "subtitle": "Purelymail",
+      "description": "Change the options of your own domain.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:update-domain-settings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-users",
+      "title": "List Users",
+      "subtitle": "Purelymail",
+      "description": "Search, change and delete users.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:list-users",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-user",
+      "title": "Create User",
+      "subtitle": "Purelymail",
+      "description": "Add a user to one of your domains.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:create-user",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-routing-rules",
+      "title": "List Routing Rules",
+      "subtitle": "Purelymail",
+      "description": "Search and delete the rules that forward mail.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:list-routing-rules",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-routing-rule",
+      "title": "Create Routing Rule",
+      "subtitle": "Purelymail",
+      "description": "Forward the mail of some addresses to others.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:create-routing-rule",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "check-account-credit",
+      "title": "Check Account Credit",
+      "subtitle": "Purelymail",
+      "description": "See how much credit is left.",
+      "mode": "no-view",
+      "interval": "1h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:check-account-credit",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-app-password",
+      "title": "Create App Password",
+      "subtitle": "Purelymail",
+      "description": "Make a password for one program and copy it.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "userHandle",
+          "type": "text",
+          "placeholder": "USER",
+          "required": true
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "placeholder": "APP_PASSWORD_NAME",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:create-app-password",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "delete-app-password",
+      "title": "Delete App Password",
+      "subtitle": "Purelymail",
+      "description": "Stop an app password from working.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "userName",
+          "type": "text",
+          "placeholder": "USER",
+          "required": true
+        },
+        {
+          "name": "appPassword",
+          "type": "password",
+          "placeholder": "APP_PASSWORD",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.purelymail:delete-app-password",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "Purelymail API Token",
+      "description": "Create one on the Purelymail website, on the Account page.",
+      "placeholder": "pm-live-xxxxxx...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.purelymail",
+    "ddc46748-ee76-442a-bb09-a07651315dcf"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

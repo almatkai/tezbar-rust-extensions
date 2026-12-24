@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bootstrap-icons",
+  "slug": "bootstrap-icons",
+  "name": "Bootstrap Icons",
+  "version": "0.1.0",
+  "description": "Search Bootstrap Icons and copy a name, SVG, sprite, image or font tag. AI can suggest icons.",
+  "author": "Rob",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bootstrap-icons/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-bootstrap-icons",
+      "title": "Search Bootstrap Icons",
+      "description": "Find a Bootstrap icon and copy it in the form you need.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "preferredCopyMethod",
+          "type": "dropdown",
+          "required": false,
+          "default": "iconName",
+          "title": "Preferred Copy Method",
+          "description": "The copy action that comes first for every icon.",
+          "data": [
+            {
+              "title": "Icon Name",
+              "value": "iconName"
+            },
+            {
+              "title": "Embedded SVG",
+              "value": "embeddedSvg"
+            },
+            {
+              "title": "Sprite",
+              "value": "sprite"
+            },
+            {
+              "title": "External Image",
+              "value": "externalImage"
+            },
+            {
+              "title": "Icon Font",
+              "value": "iconFont"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.bootstrap-icons:search-bootstrap-icons",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.bootstrap-icons",
+    "ad4312cb-50ef-4197-944c-1e839aabad77"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

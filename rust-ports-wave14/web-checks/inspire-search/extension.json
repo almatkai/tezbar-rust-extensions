@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.inspire-search",
+  "slug": "inspire-search",
+  "name": "Inspire HEP Search",
+  "version": "0.1.0",
+  "description": "Search physics papers on INSPIRE HEP, follow references and citations, open PDFs and copy BibTeX.",
+  "author": "rpenco",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/inspire-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Inspire HEP",
+      "description": "Search papers on inspirehep.net.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.inspire-search:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "sort",
+      "type": "dropdown",
+      "required": false,
+      "default": "mostrecent",
+      "title": "Default Order",
+      "description": "The order in which papers appear first",
+      "data": [
+        {
+          "title": "Most Recent",
+          "value": "mostrecent"
+        },
+        {
+          "title": "Least Recent",
+          "value": "leastrecent"
+        },
+        {
+          "title": "Most Cited",
+          "value": "mostcited"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.inspire-search",
+    "bcf464ed-ae9c-4a87-87fb-2d654bcb7301"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

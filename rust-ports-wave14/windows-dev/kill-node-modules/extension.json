@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kill-node-modules",
+  "slug": "kill-node-modules",
+  "name": "Kill Node Modules",
+  "version": "0.1.0",
+  "description": "Find node_modules folders, see how large and how old they are, and delete the ones you no longer need.",
+  "author": "NicolasMontone",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kill-node-modules/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "kill-node-modules",
+      "title": "Kill Node Modules",
+      "description": "Look for node_modules in your project folders and delete them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kill-node-modules:kill-node-modules",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.kill-node-modules",
+    "9768e037-efde-44a4-9ccb-18bb9a03d2d6"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "shell.reveal",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

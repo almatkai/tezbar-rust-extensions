@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.graphcalc",
+  "slug": "graphcalc",
+  "name": "GraphCalc",
+  "version": "0.1.0",
+  "description": "Plot a formula, zoom and move the graph, and save it as an image.",
+  "author": "conner_luzier",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/graphcalc/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "GraphCalc",
+      "description": "Plot a formula with x",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "operation",
+          "placeholder": "Operation",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.graphcalc:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "plotDetail",
+      "type": "dropdown",
+      "required": false,
+      "default": "1000",
+      "title": "Plot Detail",
+      "description": "Number of points on the curve. More points help only with very fast curves",
+      "data": [
+        {
+          "title": "Standard – 1,000 points (recommended)",
+          "value": "1000"
+        },
+        {
+          "title": "High – 3,000 points",
+          "value": "3000"
+        },
+        {
+          "title": "Very High – 6,000 points",
+          "value": "6000"
+        },
+        {
+          "title": "Maximum – 12,000 points (slow)",
+          "value": "12000"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.graphcalc",
+    "969cd95f-e950-4918-bf4d-63751eb34e9e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.writeImage",
+    "clipboard.paste",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

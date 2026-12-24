@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.paste-rs",
+  "slug": "paste-rs",
+  "name": "paste.rs",
+  "version": "0.1.0",
+  "description": "Make public paste.rs pages from typed, copied or selected text, and manage your recent ones.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/paste-rs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-paste",
+      "title": "Create Paste",
+      "subtitle": "paste.rs",
+      "description": "Type or insert text, publish it and copy the link.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.paste-rs:create-paste",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "paste-clipboard",
+      "title": "Create Paste from Clipboard",
+      "subtitle": "paste.rs",
+      "description": "Publish the copied text and copy the link.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.paste-rs:paste-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "paste-selected-text",
+      "title": "Paste Selected Text",
+      "subtitle": "paste.rs",
+      "description": "Publish the text selected in another program and copy the link.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.paste-rs:paste-selected-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-pastes",
+      "title": "Browse Recent Pastes",
+      "subtitle": "paste.rs",
+      "description": "Copy, open or delete the pastes you made here.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.paste-rs:recent-pastes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": false,
+      "default": "",
+      "title": "Default Language",
+      "description": "Used for copied and selected text, and offered first in Create Paste. Markdown is shown formatted.",
+      "data": [
+        {
+          "title": "Plain Text",
+          "value": ""
+        },
+        {
+          "title": "Bash",
+          "value": "bash"
+        },
+        {
+          "title": "C",
+          "value": "c"
+        },
+        {
+          "title": "C++",
+          "value": "cpp"
+        },
+        {
+          "title": "C#",
+          "value": "cs"
+        },
+        {
+          "title": "Clojure",
+          "value": "clj"
+        },
+        {
+          "title": "CSS",
+          "value": "css"
+        },
+        {
+          "title": "Diff",
+          "value": "diff"
+        },
+        {
+          "title": "Erlang",
+          "value": "erl"
+        },
+        {
+          "title": "Go",
+          "value": "go"
+        },
+        {
+          "title": "Haskell",
+          "value": "hs"
+        },
+        {
+          "title": "HTML",
+          "value": "html"
+        },
+        {
+          "title": "Java",
+          "value": "java"
+        },
+        {
+          "title": "JavaScript",
+          "value": "js"
+        },
+        {
+          "title": "JSON",
+          "value": "json"
+        },
+        {
+          "title": "Lua",
+          "value": "lua"
+        },
+        {
+          "title": "Markdown",
+          "value": "md"
+        },
+        {
+          "title": "OCaml",
+          "value": "ml"
+        },
+        {
+          "title": "Perl",
+          "value": "pl"
+        },
+        {
+          "title": "PHP",
+          "value": "php"
+        },
+        {
+          "title": "Python",
+          "value": "py"
+        },
+        {
+          "title": "R",
+          "value": "r"
+        },
+        {
+          "title": "Ruby",
+          "value": "rb"
+        },
+        {
+          "title": "Rust",
+          "value": "rs"
+        },
+        {
+          "title": "Scala",
+          "value": "scala"
+        },
+        {
+          "title": "Shell",
+          "value": "sh"
+        },
+        {
+          "title": "SQL",
+          "value": "sql"
+        },
+        {
+          "title": "XML",
+          "value": "xml"
+        },
+        {
+          "title": "YAML",
+          "value": "yaml"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.paste-rs",
+    "91ec587f-d930-413b-9631-46313932f176"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "clipboard.pasteText",
+    "selection.read",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

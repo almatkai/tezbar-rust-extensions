@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.git-co-authors",
+  "slug": "git-co-authors",
+  "name": "Git Co-Authors",
+  "version": "0.1.0",
+  "description": "Keep a list of people you work with and copy their Co-authored-by lines for commit messages.",
+  "author": "nickradford",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/git-co-authors/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "choose-coauthor",
+      "title": "Choose Co-Author",
+      "description": "Select people and copy or paste their Co-authored-by lines",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.git-co-authors:choose-coauthor",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-or-edit-author",
+      "title": "Add Author",
+      "description": "Save the name and email address of a co-author",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.git-co-authors:add-or-edit-author",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clear-authors",
+      "title": "Clear All Authors",
+      "description": "Delete the whole list of saved co-authors",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.git-co-authors:clear-authors",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "load-co-authors",
+      "title": "Load Co-Authors from Folder",
+      "description": "Find people in the history of all Git repositories in a folder",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.git-co-authors:load-co-authors",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.git-co-authors",
+    "6bab7ca3-fcfd-4d32-b975-5563a5fe041e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cdnjs",
+  "slug": "cdnjs",
+  "name": "cdnjs",
+  "version": "0.1.0",
+  "description": "Find libraries on cdnjs and copy the address of their main file.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cdnjs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-libraries",
+      "title": "Search Libraries",
+      "description": "Search the libraries on cdnjs",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "library",
+          "placeholder": "Library",
+          "type": "text",
+          "description": "The library to look for",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "limit",
+          "type": "textfield",
+          "required": false,
+          "default": "20",
+          "title": "Limit",
+          "description": "How many libraries to show, up to 100"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cdnjs:search-libraries",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cdnjs",
+    "96f7c8d1-154d-4df5-b0f7-b89d122cc202"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

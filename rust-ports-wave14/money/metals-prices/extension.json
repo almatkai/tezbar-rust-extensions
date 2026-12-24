@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.metals-prices",
+  "slug": "metals-prices",
+  "name": "Metals Prices",
+  "version": "0.1.0",
+  "description": "See gold, silver, platinum and palladium prices per gram for common purities, with averages over up to a year.",
+  "author": "noice_anas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/metals-prices/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "metals-prices",
+      "title": "Show Metals Prices",
+      "subtitle": "metals.dev",
+      "description": "Show today's metal prices per gram and their averages over 1, 3, 6 and 12 months.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.metals-prices:metals-prices",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "metals.dev API Key",
+      "description": "Your metals.dev key. The free plan at https://metals.dev/pricing has 100 requests a month.",
+      "placeholder": "Paste your metals.dev API key"
+    },
+    {
+      "name": "currency",
+      "type": "dropdown",
+      "required": false,
+      "default": "SAR",
+      "title": "Display Currency",
+      "description": "The currency prices are shown in. Changing it costs one request.",
+      "data": [
+        {
+          "title": "SAR — Saudi Riyal",
+          "value": "SAR"
+        },
+        {
+          "title": "AED — UAE Dirham",
+          "value": "AED"
+        },
+        {
+          "title": "KWD — Kuwaiti Dinar",
+          "value": "KWD"
+        },
+        {
+          "title": "QAR — Qatari Riyal",
+          "value": "QAR"
+        },
+        {
+          "title": "BHD — Bahraini Dinar",
+          "value": "BHD"
+        },
+        {
+          "title": "OMR — Omani Rial",
+          "value": "OMR"
+        },
+        {
+          "title": "USD — US Dollar",
+          "value": "USD"
+        },
+        {
+          "title": "EUR — Euro",
+          "value": "EUR"
+        },
+        {
+          "title": "GBP — British Pound",
+          "value": "GBP"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.metals-prices",
+    "34882648-9aaf-44db-92d1-980495ea5885"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

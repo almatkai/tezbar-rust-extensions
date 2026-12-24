@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.prisma-postgres",
+  "slug": "prisma-postgres",
+  "name": "Prisma Postgres",
+  "version": "0.1.0",
+  "description": "Create a temporary Prisma Postgres database without an account, and find its connection string again until it expires.",
+  "author": "amanvarshney01",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/prisma-postgres/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-prisma-postgres-database",
+      "title": "Create Database",
+      "subtitle": "Prisma Postgres",
+      "description": "Make a new database that exists for 72 hours",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.prisma-postgres:create-prisma-postgres-database",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-databases",
+      "title": "List Databases",
+      "subtitle": "Prisma Postgres",
+      "description": "Databases made here and the time they have left",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.prisma-postgres:list-databases",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultRegion",
+      "type": "dropdown",
+      "required": true,
+      "default": "us-east-1",
+      "title": "Default Region",
+      "description": "Where new databases are created",
+      "data": [
+        {
+          "title": "Asia Pacific (Singapore) - ap-southeast-1",
+          "value": "ap-southeast-1"
+        },
+        {
+          "title": "Asia Pacific (Tokyo) - ap-northeast-1",
+          "value": "ap-northeast-1"
+        },
+        {
+          "title": "Europe (Frankfurt) - eu-central-1",
+          "value": "eu-central-1"
+        },
+        {
+          "title": "Europe (Paris) - eu-west-3",
+          "value": "eu-west-3"
+        },
+        {
+          "title": "US East (N. Virginia) - us-east-1",
+          "value": "us-east-1"
+        },
+        {
+          "title": "US West (N. California) - us-west-1",
+          "value": "us-west-1"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.prisma-postgres",
+    "c8b8c3e4-b021-419f-85b6-f513d4a12658"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

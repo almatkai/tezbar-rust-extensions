@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.windows-default-wallpapers",
+  "slug": "windows-default-wallpapers",
+  "name": "Windows Default Wallpapers",
+  "version": "0.1.0",
+  "description": "Browse the wallpapers that come with Windows and set one without changing your theme.",
+  "author": "muhammadrizo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/windows-default-wallpapers/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "browse-wallpapers",
+      "title": "Browse Wallpapers",
+      "subtitle": "Windows Default Wallpapers",
+      "description": "See the wallpapers that come with Windows.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-default-wallpapers:browse-wallpapers",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "previewWallpaper",
+      "title": "Primary Action",
+      "description": "What Enter does on a wallpaper.",
+      "data": [
+        {
+          "title": "Preview Wallpaper",
+          "value": "previewWallpaper"
+        },
+        {
+          "title": "Set Wallpaper",
+          "value": "setWallpaper"
+        },
+        {
+          "title": "Copy Wallpaper",
+          "value": "copyWallpaper"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.windows-default-wallpapers",
+    "6506a508-67e0-4c88-ac6d-c64d05f46511"
+  ],
+  "capabilities": [
+    "shell.reveal",
+    "clipboard.writeImage",
+    "clipboard.writeFiles"
+  ],
+  "artifacts": {},
+  "files": {}
+}

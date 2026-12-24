@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.clean-agent-text",
+  "slug": "clean-agent-text",
+  "name": "Clean Agent Text",
+  "version": "0.1.0",
+  "description": "Remove frames, pipes and extra indentation from text copied out of a coding agent's terminal.",
+  "author": "rhuk",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/clean-agent-text/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "clean",
+      "title": "Clean Agent Text",
+      "description": "Clean the text on the clipboard and copy it back.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "mode",
+          "type": "dropdown",
+          "required": false,
+          "default": "auto",
+          "title": "Mode",
+          "description": "Join wrapped lines as text, keep them as code, or let the content decide.",
+          "data": [
+            {
+              "title": "Auto",
+              "value": "auto"
+            },
+            {
+              "title": "Text",
+              "value": "text"
+            },
+            {
+              "title": "Code",
+              "value": "code"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.clean-agent-text:clean",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.clean-agent-text",
+    "6249d968-3c09-4463-8a5b-dd06635d40c2"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

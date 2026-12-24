@@ -1,0 +1,159 @@
+[
+  {
+    "slug": "bible",
+    "storeId": "abb80a83-dc93-43b8-92fd-13096550dcc0",
+    "storeUrl": "https://www.raycast.com/josmithua/bible",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bible/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "bibleSearch": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "the-noble-quran",
+    "storeId": "a58db977-4c84-4f17-a1d5-276688a5f1bc",
+    "storeUrl": "https://www.raycast.com/BalliAsghar/the-noble-quran",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/the-noble-quran/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "quran": "view",
+      "favorite": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "viacep",
+    "storeId": "2563f249-e7b9-4ab0-9bb1-bec71cd31fa2",
+    "storeUrl": "https://www.raycast.com/xilopaint/viacep",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/viacep/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "find-address": "view",
+      "find-cep": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cnpj-lookup",
+    "storeId": "e223ec8f-e639-4ca0-a1e6-3ca2237522de",
+    "storeUrl": "https://www.raycast.com/xilopaint/cnpj-lookup",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cnpj-lookup/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "find-cnpj-information": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rdw-kentekencheck",
+    "storeId": "9ec6ac4f-82fd-4206-b3b0-7e5701eacdb5",
+    "storeUrl": "https://www.raycast.com/jeffreyvanhees/rdw-kentekencheck",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rdw-kentekencheck/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "have-i-been-pwned",
+    "storeId": "8f644b57-e7c7-4ba6-a615-d6d132f1ce00",
+    "storeUrl": "https://www.raycast.com/narghev/have-i-been-pwned",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/have-i-been-pwned/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "breached-account": "view",
+      "pwned-password": "view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ipinfo",
+    "storeId": "24f6b82f-5411-4129-8067-5605aa50d294",
+    "storeUrl": "https://www.raycast.com/narghev/ipinfo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ipinfo/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "my-ip": "view",
+      "ip-info": "view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "isdown",
+    "storeId": "c8b63056-cdca-4c19-beba-2ab0fecea73d",
+    "storeUrl": "https://www.raycast.com/nunotomas/isdown",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/isdown/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "duden",
+    "storeId": "89b516c7-1104-4303-a849-51f6e8380640",
+    "storeUrl": "https://www.raycast.com/c76b7srxxm/duden",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/duden/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-duden-de": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "number-research",
+    "storeId": "9083b714-27f7-4cac-95d0-238a7520f79c",
+    "storeUrl": "https://www.raycast.com/0xdhrv/number-research",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/number-research/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "discover-number": "view",
+      "view-stats": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

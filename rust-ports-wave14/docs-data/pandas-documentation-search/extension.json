@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pandas-documentation-search",
+  "slug": "pandas-documentation-search",
+  "name": "Pandas Documentation Search",
+  "version": "0.1.0",
+  "description": "Search the pandas reference and read it in the app.",
+  "author": "FariaF22",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pandas-documentation-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "pandas-docs",
+      "title": "Pandas Docs",
+      "subtitle": "Search through Pandas documentation",
+      "description": "Find functions, classes and methods with their parameters.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.pandas-documentation-search:pandas-docs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "documentationSourceMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "online",
+      "title": "Documentation Source",
+      "description": "Read the docs from the pandas site or from a downloaded folder.",
+      "data": [
+        {
+          "title": "Online",
+          "value": "online"
+        },
+        {
+          "title": "Local Docs Directory",
+          "value": "local"
+        }
+      ]
+    },
+    {
+      "name": "localDocsDirectory",
+      "type": "directory",
+      "required": false,
+      "title": "Local Docs Directory",
+      "description": "Folder with downloaded pandas docs. Its \"stable\" subfolder is read."
+    },
+    {
+      "name": "useShortPrefix",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Use Common Aliases",
+      "label": "Use pd, df, s, and arr aliases",
+      "description": "Show the usual short names, such as pd for pandas and df for DataFrame."
+    },
+    {
+      "name": "hideApiItems",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Hide API Items",
+      "label": "Hide symbols starting with 'api'",
+      "description": "Leave out names that start with \"api\", such as api.types.is_list_like."
+    }
+  ],
+  "replaces": [
+    "raycast.pandas-documentation-search",
+    "f5ea5903-8f57-4db7-8166-4b3cbd2c2a86"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

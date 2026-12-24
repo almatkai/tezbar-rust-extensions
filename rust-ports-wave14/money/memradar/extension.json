@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.memradar",
+  "slug": "memradar",
+  "name": "MemRadar",
+  "version": "0.1.0",
+  "description": "Look up RAM and SSD prices with their lows, highs and history, from MemRadar.",
+  "author": "memradar",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/memradar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-memory-prices",
+      "title": "Search Memory Prices",
+      "subtitle": "MemRadar",
+      "description": "Find a memory kit or drive and see whether its price is good compared to its history.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.memradar:search-memory-prices",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-market-overview",
+      "title": "Show Market Overview",
+      "subtitle": "MemRadar",
+      "description": "See how prices of DDR4, DDR5 and SSDs changed over the last year.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.memradar:show-market-overview",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.memradar",
+    "e8533749-32cf-4ac7-adc3-7286f4f9e5e5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

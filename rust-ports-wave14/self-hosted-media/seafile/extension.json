@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.seafile",
+  "slug": "seafile",
+  "name": "Seafile",
+  "version": "0.1.0",
+  "description": "Find files in your Seafile libraries, see their details and download them.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/seafile/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-files",
+      "title": "Search Files",
+      "description": "Find files and folders in your libraries.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.seafile:search-files",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "seafile_url",
+      "type": "textfield",
+      "required": true,
+      "default": "https://plus.seafile.com/",
+      "title": "Seafile URL",
+      "description": "Address of your Seafile server.",
+      "placeholder": "https://plus.seafile.com/"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "The name or e-mail address you sign in with.",
+      "placeholder": "username"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "The password you sign in with.",
+      "placeholder": "hunter2"
+    }
+  ],
+  "replaces": [
+    "raycast.seafile",
+    "c3ab1893-8cd4-4534-85f3-3505a7ab6f93"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

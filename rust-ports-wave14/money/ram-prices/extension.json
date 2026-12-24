@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ram-prices",
+  "slug": "ram-prices",
+  "name": "RAM Prices",
+  "version": "0.1.0",
+  "description": "Follow the average price of DDR4 and DDR5 memory per GB, in a list or in the menu bar.",
+  "author": "alexi.build",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ram-prices/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-market-trends",
+      "title": "Show Market Trends",
+      "description": "See DDR4 and DDR5 prices per GB, how they changed, and their recent history.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ram-prices:show-market-trends",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "market-trends-menu-bar",
+      "title": "Market Trends Menu Bar",
+      "subtitle": "RAM Prices",
+      "description": "Keep the current DDR4 and DDR5 prices in the menu bar.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ram-prices:market-trends-menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ram-prices",
+    "9e854f3f-d43c-4754-9886-cac409fc585e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

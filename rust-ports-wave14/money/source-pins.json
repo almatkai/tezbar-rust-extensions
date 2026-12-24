@@ -1,0 +1,165 @@
+[
+  {
+    "slug": "unirate-currency",
+    "storeId": "258eac5e-f39e-4add-9529-b01e3a6c682c",
+    "storeUrl": "https://www.raycast.com/rob_brown96cc/unirate-currency",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/unirate-currency/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "convert": "view",
+      "rates": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "metals-prices",
+    "storeId": "34882648-9aaf-44db-92d1-980495ea5885",
+    "storeUrl": "https://www.raycast.com/noice_anas/metals-prices",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/metals-prices/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "metals-prices": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dolar-cripto-ar",
+    "storeId": "44a76f73-6322-41b8-983a-94b5250d884a",
+    "storeUrl": "https://www.raycast.com/manuel_de_la_torre/dolar-cripto-ar",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dolar-cripto-ar/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ram-prices",
+    "storeId": "9e854f3f-d43c-4754-9886-cac409fc585e",
+    "storeUrl": "https://www.raycast.com/alexi.build/ram-prices",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ram-prices/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "show-market-trends": "view",
+      "market-trends-menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "get-market-trends"
+    ]
+  },
+  {
+    "slug": "zacks-stock-ranking",
+    "storeId": "375da213-c0a6-4af5-85e7-02460eee0ce5",
+    "storeUrl": "https://www.raycast.com/joshmillgate/zacks-stock-ranking",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zacks-stock-ranking/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "zacks-search": "view",
+      "zacks-recents": "view",
+      "zacks-quick": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kalshi",
+    "storeId": "986deed3-6486-44c0-98e8-a0d83e766cc3",
+    "storeUrl": "https://www.raycast.com/Osprey/kalshi",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kalshi/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-markets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "memradar",
+    "storeId": "e8533749-32cf-4ac7-adc3-7286f4f9e5e5",
+    "storeUrl": "https://www.raycast.com/memradar/memradar",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/memradar/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-memory-prices": "view",
+      "show-market-overview": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "trustmrr",
+    "storeId": "99e9aade-3f89-4083-970a-2baf382cf379",
+    "storeUrl": "https://www.raycast.com/alexi.build/trustmrr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/trustmrr/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-startups": "view",
+      "get-startup": "view"
+    },
+    "aiToolsNotPorted": [
+      "list-startups",
+      "get-startup"
+    ]
+  },
+  {
+    "slug": "firefly-iii",
+    "storeId": "53ea4b35-dfa3-4b2a-8a22-3c6bd49c0fbb",
+    "storeUrl": "https://www.raycast.com/xmok/firefly-iii",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/firefly-iii/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-transaction": "view",
+      "search-accounts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "gumroad",
+    "storeId": "406c2bce-b899-4a77-b51d-df53c29f58af",
+    "storeUrl": "https://www.raycast.com/eddiesigner/gumroad",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gumroad/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "view-sales": "view",
+      "view-products": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

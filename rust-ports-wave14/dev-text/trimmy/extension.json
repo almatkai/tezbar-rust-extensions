@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.trimmy",
+  "slug": "trimmy",
+  "name": "Trimmy",
+  "version": "0.1.0",
+  "description": "Turn a copied command that spans several lines into one line, and repair wrapped links and paths.",
+  "author": "chrismessina",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/trimmy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "trim",
+      "title": "Trim and Copy",
+      "subtitle": "Trimmy",
+      "description": "Clean the selected or copied text and copy the result.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "aggressiveness",
+          "type": "dropdown",
+          "required": false,
+          "default": "high",
+          "title": "Aggressiveness",
+          "description": "How readily text is treated as a command and joined into one line.",
+          "data": [
+            {
+              "title": "Low (safer)",
+              "value": "low"
+            },
+            {
+              "title": "Normal",
+              "value": "normal"
+            },
+            {
+              "title": "High (eager)",
+              "value": "high"
+            }
+          ]
+        },
+        {
+          "name": "preferSelectionFallback",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Prefer Selection / Finder",
+          "label": "Use the selection before the clipboard",
+          "description": "Take the selected text first, then a selected Finder item, then the clipboard."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.trimmy:trim",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "trim-and-paste",
+      "title": "Trim and Paste",
+      "subtitle": "Trimmy",
+      "description": "Clean the selected or copied text and paste the result.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "aggressiveness",
+          "type": "dropdown",
+          "required": false,
+          "default": "high",
+          "title": "Aggressiveness",
+          "description": "How readily text is treated as a command and joined into one line.",
+          "data": [
+            {
+              "title": "Low (safer)",
+              "value": "low"
+            },
+            {
+              "title": "Normal",
+              "value": "normal"
+            },
+            {
+              "title": "High (eager)",
+              "value": "high"
+            }
+          ]
+        },
+        {
+          "name": "preferSelectionFallback",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Prefer Selection / Finder",
+          "label": "Use the selection before the clipboard",
+          "description": "Take the selected text first, then a selected Finder item, then the clipboard."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.trimmy:trim-and-paste",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "preview-trim",
+      "title": "Trim and Preview",
+      "subtitle": "Trimmy",
+      "description": "Compare the text before and after cleaning, then copy or paste it.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "aggressiveness",
+          "type": "dropdown",
+          "required": false,
+          "default": "normal",
+          "title": "Aggressiveness",
+          "description": "How readily text is treated as a command and joined into one line.",
+          "data": [
+            {
+              "title": "Low (safer)",
+              "value": "low"
+            },
+            {
+              "title": "Normal",
+              "value": "normal"
+            },
+            {
+              "title": "High (eager)",
+              "value": "high"
+            }
+          ]
+        },
+        {
+          "name": "preferSelectionFallback",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Prefer Selection / Finder",
+          "label": "Use the selection before the clipboard",
+          "description": "Take the selected text first, then a selected Finder item, then the clipboard."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.trimmy:preview-trim",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.trimmy",
+    "4c9f43d9-f3dc-4238-a016-8c5096d3d998"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

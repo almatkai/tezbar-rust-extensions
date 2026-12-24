@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.roblox-creator-docs",
+  "slug": "roblox-creator-docs",
+  "name": "Roblox Creator Docs",
+  "version": "0.1.0",
+  "description": "Search the Roblox Creator Docs: engine API, guides and tutorials.",
+  "author": "ben_rowlands",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/roblox-creator-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "creator-docs",
+      "title": "Roblox Creator Docs",
+      "subtitle": "Search Creator Docs",
+      "description": "Find classes, methods, enums and guides.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "hideIcons",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Hide Icons",
+          "label": "Hide icons in search results",
+          "description": "Show results without icons."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.roblox-creator-docs:creator-docs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.roblox-creator-docs",
+    "a51ae976-d9c7-47c7-9439-0617bd35c35f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

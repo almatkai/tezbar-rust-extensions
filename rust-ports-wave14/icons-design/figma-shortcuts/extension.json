@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.figma-shortcuts",
+  "slug": "figma-shortcuts",
+  "name": "Figma Shortcuts",
+  "version": "0.1.0",
+  "description": "Search the keyboard shortcuts of Figma for Mac and Windows, and copy them.",
+  "author": "arturdz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/figma-shortcuts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-shortcuts",
+      "title": "Search Figma Shortcuts",
+      "description": "Find a Figma shortcut by name, group or keys.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "platform",
+          "type": "dropdown",
+          "required": false,
+          "default": "mac",
+          "title": "Platform",
+          "description": "The keyboard whose shortcuts are shown and copied.",
+          "data": [
+            {
+              "value": "mac",
+              "title": "macOS"
+            },
+            {
+              "value": "windows",
+              "title": "Windows"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.figma-shortcuts:search-shortcuts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.figma-shortcuts",
+    "b1817832-38fa-49b2-a211-3cab10eb9eb1"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "xkcd",
+    "storeId": "ca4256e5-327b-45f5-9e8f-57259337afa8",
+    "storeUrl": "https://www.raycast.com/maggie/xkcd",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/xkcd/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nasa",
+    "storeId": "a750d4f4-7428-4c01-ba12-c0e814608e53",
+    "storeUrl": "https://www.raycast.com/mSarheed/nasa",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nasa/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "apod": "view",
+      "news": "view",
+      "astronauts": "view",
+      "spacecrafts": "view",
+      "launches": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "duckduckgo-image-search",
+    "storeId": "aab68956-9491-4700-bf7c-07e7cd6abcfd",
+    "storeUrl": "https://www.raycast.com/jag-k/duckduckgo-image-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/duckduckgo-image-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-image": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hdri-library",
+    "storeId": "84cbd06d-6a91-471e-8564-03973774c1d7",
+    "storeUrl": "https://www.raycast.com/chad_ashley/hdri-library",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hdri-library/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "find-hdri": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "try-museum",
+    "storeId": "8f170f8a-8a03-4b40-8efa-5125612d8498",
+    "storeUrl": "https://www.raycast.com/0xdhrv/try-museum",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/try-museum/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "find-art-by-color": "view",
+      "search-art-from-clipboard": "no-view",
+      "pick-color-from-screen": "view",
+      "random-artwork": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-artworks",
+      "get-artwork-palette"
+    ]
+  },
+  {
+    "slug": "cover-art-search",
+    "storeId": "0735dd9f-3330-4e9f-a25b-3f414acc4ba1",
+    "storeUrl": "https://www.raycast.com/louay.md/cover-art-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cover-art-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-cover-art": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "your-name-in-landsat",
+    "storeId": "0517fa32-0d77-4176-a5f4-3053ae4a4af8",
+    "storeUrl": "https://www.raycast.com/clins1994/your-name-in-landsat",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/your-name-in-landsat/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "generate-name": "view",
+      "show-history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pick-your-wallpaper",
+    "storeId": "492b26c4-bffa-4095-af75-99fa38fea048",
+    "storeUrl": "https://www.raycast.com/hugomarfani/pick-your-wallpaper",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pick-your-wallpaper/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "choose-wallpaper": "view",
+      "set-as-wallpaper": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "search-wallpapers",
+      "suggest-wallpaper",
+      "set-wallpaper"
+    ]
+  },
+  {
+    "slug": "windows-default-wallpapers",
+    "storeId": "6506a508-67e0-4c88-ac6d-c64d05f46511",
+    "storeUrl": "https://www.raycast.com/muhammadrizo/windows-default-wallpapers",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/windows-default-wallpapers/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "browse-wallpapers": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mozaika",
+    "storeId": "8e5b2eca-93f6-4090-b2d5-d386595b347f",
+    "storeUrl": "https://www.raycast.com/sezai_c/mozaika",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mozaika/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "decode-site": "view",
+      "search-references": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

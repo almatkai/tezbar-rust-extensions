@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.immich",
+  "slug": "immich",
+  "name": "Immich",
+  "version": "0.1.0",
+  "description": "Search the photos and videos on your Immich server, look through albums, save files and manage API keys.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/immich/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "api-keys",
+      "title": "API Keys",
+      "description": "List, create and delete API keys.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.immich:api-keys",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "explore",
+      "title": "Explore",
+      "description": "Find photos and videos by what is in them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.immich:explore",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "library",
+      "title": "Library",
+      "description": "Look through your albums.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "page",
+          "placeholder": "PAGE",
+          "type": "dropdown",
+          "data": [
+            {
+              "title": "Albums",
+              "value": "albums"
+            }
+          ],
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.immich:library",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "base_url",
+      "type": "textfield",
+      "required": true,
+      "title": "Base URL",
+      "description": "Address of your Immich server.",
+      "placeholder": "https://demo.immich.app/"
+    },
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create one in Immich under Account Settings, API Keys.",
+      "placeholder": "xXX...Xxx"
+    },
+    {
+      "name": "download_folder",
+      "type": "directory",
+      "required": false,
+      "title": "Download Folder",
+      "description": "Where files are saved. Empty means your Downloads folder.",
+      "placeholder": "~/Downloads"
+    }
+  ],
+  "replaces": [
+    "raycast.immich",
+    "f9776274-1d8f-4e55-a558-6228c992a0f5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

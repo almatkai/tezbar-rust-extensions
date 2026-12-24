@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.litellm",
+  "slug": "litellm",
+  "name": "LiteLLM",
+  "version": "0.1.0",
+  "description": "See what your LiteLLM keys spend, by period and by model.",
+  "author": "Francois",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/litellm/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "menu-bar-usage",
+      "title": "Menu Bar Spend",
+      "subtitle": "LiteLLM",
+      "description": "Keep the spend of today or this month in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.litellm:menu-bar-usage",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "usage",
+      "title": "Usage",
+      "subtitle": "LiteLLM",
+      "description": "See spend, tokens, requests, budget and models, and share a summary.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.litellm:usage",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "baseUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "LiteLLM Base URL",
+      "description": "Address of your LiteLLM proxy.",
+      "placeholder": "https://llm.example.com"
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Virtual Key",
+      "description": "Your virtual key. It starts with sk-.",
+      "placeholder": "sk-..."
+    },
+    {
+      "name": "spendPeriod",
+      "type": "dropdown",
+      "required": false,
+      "default": "daily",
+      "title": "Menu Bar Spend Period",
+      "description": "Whether the menu bar shows today or this month.",
+      "data": [
+        {
+          "title": "Daily",
+          "value": "daily"
+        },
+        {
+          "title": "Monthly",
+          "value": "monthly"
+        }
+      ]
+    },
+    {
+      "name": "showBudgetPercentage",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Menu Bar Budget Percentage",
+      "label": "Show monthly budget percentage in the menu bar title",
+      "description": "Adds how much of a monthly budget is used."
+    },
+    {
+      "name": "refreshInterval",
+      "type": "dropdown",
+      "required": false,
+      "default": "15m",
+      "title": "Menu Bar Usage Refresh Interval",
+      "description": "How often the menu bar asks for new figures. The budget is asked for once a day.",
+      "data": [
+        {
+          "title": "1 Minute",
+          "value": "1m"
+        },
+        {
+          "title": "5 Minutes",
+          "value": "5m"
+        },
+        {
+          "title": "15 Minutes",
+          "value": "15m"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.litellm",
+    "b43eb77e-1d74-4a8e-b5ad-6b521d18bf4b"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.pasteText",
+    "clipboard.write",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

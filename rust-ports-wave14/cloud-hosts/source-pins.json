@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "hetzner",
+    "storeId": "cfcba3db-299d-48f0-a67a-e9601873262d",
+    "storeUrl": "https://www.raycast.com/alex-w0/hetzner",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hetzner/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "addProject": "view",
+      "manageProject": "view",
+      "manageServer": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sevalla",
+    "storeId": "42dc8038-5c39-4f85-8e09-5ea6067d4873",
+    "storeUrl": "https://www.raycast.com/xmok/sevalla",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sevalla/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-databases": "view",
+      "search-static-sites": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "daytona",
+    "storeId": "6f4e0e43-a3ec-4b7d-8171-a27531f5ea3c",
+    "storeUrl": "https://www.raycast.com/jurajstefanic/daytona",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/daytona/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-sandbox": "view",
+      "run-code": "view",
+      "create-snapshot": "view",
+      "instant-sandbox": "no-view",
+      "read-documentation": "no-view",
+      "open-dashboard": "no-view",
+      "web-terminal": "view",
+      "manage-sandboxes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "alwaysdata",
+    "storeId": "1e68868e-78b0-46db-aa09-062c7750ab56",
+    "storeUrl": "https://www.raycast.com/xmok/alwaysdata",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/alwaysdata/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "domains": "view",
+      "emails": "view",
+      "sites": "view",
+      "tokens": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "virtfusion",
+    "storeId": "ac6801bc-32a7-4502-a247-bb2d2db6e967",
+    "storeUrl": "https://www.raycast.com/xmok/virtfusion",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/virtfusion/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "manage-panels": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "freedns",
+    "storeId": "659170f6-89da-4673-a3f1-1660e818e3e3",
+    "storeUrl": "https://www.raycast.com/xmok/freedns",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/freedns/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "dns-records": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "infisical",
+    "storeId": "a08b0dad-0b7e-4409-9fa1-aadc5b637d2a",
+    "storeUrl": "https://www.raycast.com/xmok/infisical",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/infisical/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "manage-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "prisma-postgres",
+    "storeId": "c8b8c3e4-b021-419f-85b6-f513d4a12658",
+    "storeUrl": "https://www.raycast.com/amanvarshney01/prisma-postgres",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/prisma-postgres/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-prisma-postgres-database": "view",
+      "list-databases": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "spaceship",
+    "storeId": "5b484f63-b30e-4fc5-9432-8ab72fc62452",
+    "storeUrl": "https://www.raycast.com/xmok/spaceship",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/spaceship/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "check-domain-availability": "no-view",
+      "manage-domains": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zerossl",
+    "storeId": "55214ae0-a55c-4361-a776-e1a87cbf0695",
+    "storeUrl": "https://www.raycast.com/xmok/zerossl",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zerossl/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "manage-certificates": "view",
+      "validate-csr": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

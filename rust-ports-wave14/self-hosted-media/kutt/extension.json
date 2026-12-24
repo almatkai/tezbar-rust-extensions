@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kutt",
+  "slug": "kutt",
+  "name": "Kutt",
+  "version": "0.1.0",
+  "description": "Shorten links with Kutt, then find, change or delete them and see their visits.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kutt/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-link",
+      "title": "Create Link",
+      "subtitle": "Kutt",
+      "description": "Shorten an address and copy the short link.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.kutt:create-link",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-links",
+      "title": "Search Links",
+      "subtitle": "Kutt",
+      "description": "Find, change and delete short links and see their visits.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.kutt:search-links",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "kutt_url",
+      "type": "textfield",
+      "required": true,
+      "default": "https://kutt.it",
+      "title": "Kutt URL",
+      "description": "Address of the Kutt server. kutt.it now belongs to someone else, so kutt.to is used in its place.",
+      "placeholder": "https://kutt.it"
+    },
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create one in the settings of your Kutt account.",
+      "placeholder": "Your Kutt API Key"
+    }
+  ],
+  "replaces": [
+    "raycast.kutt",
+    "5eca713f-f498-462f-a93d-304299f555e5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

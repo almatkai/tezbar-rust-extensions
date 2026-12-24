@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cnpj-lookup",
+  "slug": "cnpj-lookup",
+  "name": "CNPJ Lookup",
+  "version": "0.1.0",
+  "description": "See the public registration of a Brazilian company by its CNPJ, from ReceitaWS.",
+  "author": "xilopaint",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cnpj-lookup/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "find-cnpj-information",
+      "title": "Find CNPJ Information",
+      "description": "Look up a company by its CNPJ",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "cnpj",
+          "type": "text",
+          "required": true,
+          "placeholder": "CNPJ"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cnpj-lookup:find-cnpj-information",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cnpj-lookup",
+    "e223ec8f-e639-4ca0-a1e6-3ca2237522de"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

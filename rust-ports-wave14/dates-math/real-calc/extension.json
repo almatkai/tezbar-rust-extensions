@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.real-calc",
+  "slug": "real-calc",
+  "name": "Real Calc",
+  "version": "0.1.0",
+  "description": "Adjust amounts for inflation with Brazilian price indices: IPCA, IPCA-E, INPC, IGP-M and INCC.",
+  "author": "xilopaint",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/real-calc/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "update-value-by-index",
+      "title": "Update Value by Price Index",
+      "description": "Bring an amount in reais up to date with a price index",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.real-calc:update-value-by-index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-adjustment-factors",
+      "title": "Get Adjustment Factors for Selected Dates",
+      "description": "Copy the adjustment factor for each selected date",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "endDate",
+          "placeholder": "End date",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "indexName",
+          "placeholder": "Price index",
+          "type": "dropdown",
+          "required": true,
+          "data": [
+            {
+              "title": "IPCA",
+              "value": "433"
+            },
+            {
+              "title": "IPCA-E",
+              "value": "10764"
+            },
+            {
+              "title": "INPC",
+              "value": "188"
+            },
+            {
+              "title": "IGP-M",
+              "value": "189"
+            },
+            {
+              "title": "INCC",
+              "value": "192"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.real-calc:get-adjustment-factors",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.real-calc",
+    "4701356d-67cd-44d0-9dc8-40817ea5c096"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

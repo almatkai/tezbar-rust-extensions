@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.prisma-docs-search",
+  "slug": "prisma-docs-search",
+  "name": "Prisma Docs Search",
+  "version": "0.1.0",
+  "description": "Ask the Prisma docs assistant a question and read its answer with sources.",
+  "author": "petra",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/prisma-docs-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "prisma-docs-search",
+      "title": "Search Prisma Docs",
+      "description": "Ask the Prisma docs assistant a question",
+      "mode": "view",
+      "keywords": [
+        "Prisma",
+        "Search",
+        "Docs"
+      ],
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Ask Prisma Docs AI for?",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preferences": [
+        {
+          "name": "showMetadata",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Result Information",
+          "label": "Show details of the answer",
+          "description": "Shows the time, length, confidence and sources of an answer next to it."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prisma-docs-search:prisma-docs-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.prisma-docs-search",
+    "433c3de0-a945-47dc-bd86-57e4544abe0a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

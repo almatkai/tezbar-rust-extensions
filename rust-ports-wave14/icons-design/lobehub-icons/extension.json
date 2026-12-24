@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lobehub-icons",
+  "slug": "lobehub-icons",
+  "name": "LobeHub Icons",
+  "version": "0.1.0",
+  "description": "Search logos of AI products and models, and copy or download them as SVG, PNG or avatar.",
+  "author": "ridemountainpig",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lobehub-icons/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-icons",
+      "title": "Search Icons",
+      "description": "Find the logo of an AI product, model or company.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lobehub-icons:search-icons",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.lobehub-icons",
+    "3169822a-cc3e-4a19-8f6b-06bbb8a8ae10"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

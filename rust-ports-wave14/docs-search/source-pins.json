@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "svelte-docs",
+    "storeId": "627d2622-e7cd-413e-8719-2b4072ececc6",
+    "storeUrl": "https://www.raycast.com/paolo_ricciuti/svelte-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/svelte-docs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "cli": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-svelte-docs"
+    ]
+  },
+  {
+    "slug": "prisma-docs-search",
+    "storeId": "433c3de0-a945-47dc-bd86-57e4544abe0a",
+    "storeUrl": "https://www.raycast.com/petra/prisma-docs-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/prisma-docs-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "prisma-docs-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "playwright-docs",
+    "storeId": "4926f0b4-e426-4dbb-8287-28448d5e0b6f",
+    "storeUrl": "https://www.raycast.com/AndrewUsher/playwright-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/playwright-docs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "playwright-docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dbt-documentation",
+    "storeId": "3e5e0f69-bd60-40bf-9a64-09418e611871",
+    "storeUrl": "https://www.raycast.com/b-per/dbt-documentation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dbt-documentation/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sql-reference-search",
+    "storeId": "cddc985f-9e7e-4820-bd53-267025447829",
+    "storeUrl": "https://www.raycast.com/FariaF22/sql-reference-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sql-reference-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "sql-lookup": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rust-docs",
+    "storeId": "6f9f34c5-e2f3-41f8-b100-081256e42681",
+    "storeUrl": "https://www.raycast.com/patrick-ehimen/rust-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rust-docs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-std": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "devenv-docs",
+    "storeId": "c730770c-7159-4603-9b89-92296c602349",
+    "storeUrl": "https://www.raycast.com/tmarice/devenv-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/devenv-docs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-devenv-docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fumadocs",
+    "storeId": "ed261efb-8ded-46dd-876e-d1f263445c32",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/fumadocs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fumadocs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-documentation": "view",
+      "manage-docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "webglossary-search",
+    "storeId": "d5ce568d-e28d-4bc0-98ce-bcd857477315",
+    "storeUrl": "https://www.raycast.com/aashwin_patki/webglossary-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/webglossary-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-webglossary": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "typst-universe",
+    "storeId": "13622357-8f19-4749-94d5-4e4878fdcead",
+    "storeUrl": "https://www.raycast.com/cscnk52/typst-universe",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/typst-universe/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-typst-universe": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

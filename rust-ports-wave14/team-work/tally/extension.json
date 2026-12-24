@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tally",
+  "slug": "tally",
+  "name": "Tally",
+  "version": "0.1.0",
+  "description": "Read Tally submissions, change form settings and rename workspaces.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tally/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "forms",
+      "title": "Forms",
+      "subtitle": "Tally",
+      "description": "See forms, their submissions and settings",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.tally:forms",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "workspaces",
+      "title": "Workspaces",
+      "subtitle": "Tally",
+      "description": "See and rename workspaces",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.tally:workspaces",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create one in Tally under Settings, API keys",
+      "placeholder": "tly-XXX...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.tally",
+    "5e116eea-87be-4921-b636-11edb62a4016"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

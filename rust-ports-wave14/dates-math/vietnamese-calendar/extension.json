@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vietnamese-calendar",
+  "slug": "vietnamese-calendar",
+  "name": "Vietnamese Calendar",
+  "version": "0.1.0",
+  "description": "Vietnamese lunar calendar with holidays, day details and a date converter.",
+  "author": "hoando",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/vietnamese-calendar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-calendar",
+      "title": "View Calendar",
+      "description": "Month calendar with solar and lunar dates",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.vietnamese-calendar:view-calendar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-events",
+      "title": "View Events",
+      "description": "Holidays and full moons of a year",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.vietnamese-calendar:view-events",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-date",
+      "title": "Convert Date",
+      "description": "Convert a date between the solar and the lunar calendar",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.vietnamese-calendar:convert-date",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.vietnamese-calendar",
+    "56cba468-d5fc-4731-b68f-a8c46318a425"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

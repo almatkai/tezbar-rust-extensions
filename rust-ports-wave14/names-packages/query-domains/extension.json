@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.query-domains",
+  "slug": "query-domains",
+  "name": "Query.Domains",
+  "version": "0.1.0",
+  "description": "Check a name under many domain extensions at once, with registration dates and traffic from Query.Domains.",
+  "author": "nextwalkerovo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/query-domains/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "check-domain-availability",
+      "title": "Query Domains",
+      "subtitle": "Domain Availability Checker",
+      "description": "Check which domains are free and when the others were registered",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.query-domains:check-domain-availability",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your API key from query.domains",
+      "placeholder": "Enter your API key"
+    },
+    {
+      "name": "tldList",
+      "type": "textfield",
+      "required": false,
+      "default": "com,ai,org,net,io,app,dev,xyz,co,me,tech,online",
+      "title": "TLD List",
+      "description": "The extensions to check, separated by commas, such as com,ai,org",
+      "placeholder": "com,ai,org,net,io"
+    }
+  ],
+  "replaces": [
+    "raycast.query-domains",
+    "d75fb4b5-a712-449c-8b77-80793533d13e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

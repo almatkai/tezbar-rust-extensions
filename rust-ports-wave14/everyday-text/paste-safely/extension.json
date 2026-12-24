@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.paste-safely",
+  "slug": "paste-safely",
+  "name": "Paste Safely",
+  "version": "0.1.0",
+  "description": "Get asked before the clipboard goes into an app or website you did not approve.",
+  "author": "alexi.build",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/paste-safely/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "configure",
+      "title": "Configure",
+      "description": "Choose the apps and websites where pasting needs your approval",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paste-safely:configure",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "paste",
+      "title": "Paste",
+      "description": "Paste the copied text, after a question where your settings ask for one",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paste-safely:paste",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.paste-safely",
+    "b3ed1b38-f5c7-4fc4-8089-06c721be422b"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "window.visibility",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

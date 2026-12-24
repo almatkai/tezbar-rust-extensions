@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.formizee",
+  "slug": "formizee",
+  "name": "Formizee",
+  "version": "0.1.0",
+  "description": "Manage Formizee forms, submissions and API keys.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/formizee/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-forms",
+      "title": "Search Forms",
+      "description": "See, create and delete forms and read submissions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.formizee:search-forms",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-keys",
+      "title": "Search Keys",
+      "description": "See, create and delete API keys",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.formizee:search-keys",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create one in the settings of your Formizee workspace",
+      "placeholder": "fz_123456789"
+    }
+  ],
+  "replaces": [
+    "raycast.formizee",
+    "05b9b76b-fb4a-4f4c-a3d7-b6f3ff817fe8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

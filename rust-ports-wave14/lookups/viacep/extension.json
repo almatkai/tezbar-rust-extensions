@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.viacep",
+  "slug": "viacep",
+  "name": "ViaCEP",
+  "version": "0.1.0",
+  "description": "Find a Brazilian address by its CEP, or the CEP of an address, with ViaCEP.",
+  "author": "xilopaint",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/viacep/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "find-address",
+      "title": "Find Address",
+      "subtitle": "ViaCEP",
+      "description": "Find the address of a CEP",
+      "mode": "view",
+      "keywords": [
+        "cep"
+      ],
+      "arguments": [
+        {
+          "name": "cep",
+          "type": "text",
+          "required": false,
+          "placeholder": "CEP"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.viacep:find-address",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "find-cep",
+      "title": "Find CEP",
+      "subtitle": "ViaCEP",
+      "description": "Find the CEP of a street",
+      "mode": "view",
+      "keywords": [
+        "address"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.viacep:find-cep",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.viacep",
+    "2563f249-e7b9-4ab0-9bb1-bec71cd31fa2"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

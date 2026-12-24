@@ -1,0 +1,165 @@
+[
+  {
+    "slug": "genius-lyrics",
+    "storeId": "2dbb2213-709b-420b-aea5-8d5e384d08e9",
+    "storeUrl": "https://www.raycast.com/tkdkid1000/genius-lyrics",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/genius-lyrics/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "lyric-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "odesli",
+    "storeId": "b5aee9b1-72cc-4d07-ad58-081a90660bab",
+    "storeUrl": "https://www.raycast.com/annedouwe/odesli",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/odesli/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "no-view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "setlist-fm",
+    "storeId": "6c0bec68-7f97-4dd6-b376-5d150e434ec9",
+    "storeUrl": "https://www.raycast.com/csigritz/setlist-fm",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/setlist-fm/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-by-artist": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-artist",
+      "search-setlists"
+    ]
+  },
+  {
+    "slug": "letterboxd",
+    "storeId": "8d663093-ab85-4733-8648-64c5811c3ebb",
+    "storeUrl": "https://www.raycast.com/rafael_garcia/letterboxd",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/letterboxd/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-movies-page": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-movies",
+      "get-movie-details"
+    ]
+  },
+  {
+    "slug": "series-rating-graphs",
+    "storeId": "eb9c56df-b2b3-4068-b526-54067fa1d0a8",
+    "storeUrl": "https://www.raycast.com/muhammadrizo/series-rating-graphs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/series-rating-graphs/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-shows": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "binge-clock",
+    "storeId": "23c6ce9c-e1dc-4cb1-8c28-d0ef6746f022",
+    "storeUrl": "https://www.raycast.com/Aayush9029/binge-clock",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/binge-clock/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "calculate-time": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "discogs",
+    "storeId": "ef9fbb98-a114-4cfa-84ab-406af3a3bbbe",
+    "storeUrl": "https://www.raycast.com/vigosan/discogs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/discogs/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "search-text": "view",
+      "search-catno": "view",
+      "search-barcode": "view",
+      "search-current-track": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "spanish-tv-guide",
+    "storeId": "8bc275c3-1ab5-450b-a89b-99d26ce613ad",
+    "storeUrl": "https://www.raycast.com/doktor500/spanish-tv-guide",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/spanish-tv-guide/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "metacritic",
+    "storeId": "9545124d-4aaf-4296-a61e-b34075be5f9c",
+    "storeUrl": "https://www.raycast.com/Rob/metacritic",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/metacritic/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-metacritic": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "neodb",
+    "storeId": "c2e7a34c-7904-4d65-aa54-a7681fb128be",
+    "storeUrl": "https://www.raycast.com/SevicheCC/neodb",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/neodb/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "account": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

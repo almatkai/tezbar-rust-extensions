@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.simple-login",
+  "slug": "simple-login",
+  "name": "SimpleLogin",
+  "version": "0.1.0",
+  "description": "Create SimpleLogin email aliases and manage the ones you have.",
+  "author": "ciko",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/simple-login/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-random-alias",
+      "title": "Create Random Alias",
+      "subtitle": "SimpleLogin",
+      "description": "Make a random alias and copy it.",
+      "mode": "no-view",
+      "keywords": [
+        "email",
+        "alias",
+        "random",
+        "generate"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.simple-login:create-random-alias",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-custom-alias",
+      "title": "Create Custom Alias",
+      "subtitle": "SimpleLogin",
+      "description": "Make an alias with a name of your choice.",
+      "mode": "view",
+      "keywords": [
+        "email",
+        "alias",
+        "custom",
+        "create"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.simple-login:create-custom-alias",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-aliases",
+      "title": "My Aliases",
+      "subtitle": "SimpleLogin",
+      "description": "Search, copy, pin and switch off your aliases.",
+      "mode": "view",
+      "keywords": [
+        "email",
+        "alias",
+        "search",
+        "list",
+        "view"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.simple-login:my-aliases",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create one on the SimpleLogin website under API Keys.",
+      "placeholder": "Enter your SimpleLogin API key"
+    }
+  ],
+  "replaces": [
+    "raycast.simple-login",
+    "1be0e9ba-b7c1-4bc4-854c-ba60c47a1f9f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

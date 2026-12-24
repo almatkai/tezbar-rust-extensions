@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.playwright-docs",
+  "slug": "playwright-docs",
+  "name": "Playwright Documentation",
+  "version": "0.1.0",
+  "description": "Search the Playwright documentation and open its pages in the browser.",
+  "author": "AndrewUsher",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/playwright-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "playwright-docs",
+      "title": "Search Documentation",
+      "subtitle": "Playwright",
+      "description": "Find a guide or an API page of Playwright",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.playwright-docs:playwright-docs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.playwright-docs",
+    "4926f0b4-e426-4dbb-8287-28448d5e0b6f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

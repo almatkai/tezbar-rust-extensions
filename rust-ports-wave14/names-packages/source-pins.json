@@ -1,0 +1,156 @@
+[
+  {
+    "slug": "cdnjs",
+    "storeId": "96f7c8d1-154d-4df5-b0f7-b89d122cc202",
+    "storeUrl": "https://www.raycast.com/xmok/cdnjs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cdnjs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-libraries": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "npm-claimer",
+    "storeId": "4435b64c-8a1b-4e16-8c24-f97abf6661aa",
+    "storeUrl": "https://www.raycast.com/HugoRCD/npm-claimer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/npm-claimer/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "claim-npm-package": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "repology-search",
+    "storeId": "4d15b341-ba61-4f64-9561-b0686cd549e5",
+    "storeUrl": "https://www.raycast.com/sebdanielsson/repology-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/repology-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "apis-guru-search",
+    "storeId": "f3ff8254-5412-4b60-9a96-d6707f911fe9",
+    "storeUrl": "https://www.raycast.com/zebapy/apis-guru-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/apis-guru-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-apis": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "crt-name",
+    "storeId": "a40cf09d-83aa-4a13-8bd6-46b9f73bae5f",
+    "storeUrl": "https://www.raycast.com/0xdhrv/crt-name",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/crt-name/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-apex": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-subdomains"
+    ]
+  },
+  {
+    "slug": "dns-lookup",
+    "storeId": "af0baeaf-13c2-4770-8ca8-0358ea0553dc",
+    "storeUrl": "https://www.raycast.com/valentin_denis/dns-lookup",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dns-lookup/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "dns-lookup": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "query-domains",
+    "storeId": "d75fb4b5-a712-449c-8b77-80793533d13e",
+    "storeUrl": "https://www.raycast.com/nextwalkerovo/query-domains",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/query-domains/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "check-domain-availability": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "search-domain",
+    "storeId": "4bf93b68-c7ad-42cf-9481-1377ab2cc01f",
+    "storeUrl": "https://www.raycast.com/hasanakay/search-domain",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/search-domain/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-domain": "view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "whost",
+    "storeId": "ab3ee13b-bd41-4934-a17b-b28acaef02cb",
+    "storeUrl": "https://www.raycast.com/abstyle/whost",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/whost/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "whost": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "instant-domain-search",
+    "storeId": "e9bbb41c-905e-4a49-90bb-3365a16c61b0",
+    "storeUrl": "https://www.raycast.com/instantdomainsearch/instant-domain-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/instant-domain-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-domains": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-domains"
+    ]
+  }
+]

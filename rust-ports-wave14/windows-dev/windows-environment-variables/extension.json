@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.windows-environment-variables",
+  "slug": "windows-environment-variables",
+  "name": "Windows Environment Variables",
+  "version": "0.1.0",
+  "description": "See and change the environment variables of your account and of Windows, including the folders in PATH.",
+  "author": "ohmycodedev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/windows-environment-variables/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-envvars",
+      "title": "List Environment Variables",
+      "subtitle": "Windows Environment Variables",
+      "description": "Search, copy, change and delete environment variables",
+      "mode": "view",
+      "keywords": [
+        "env",
+        "environment",
+        "variable",
+        "path",
+        "system"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-environment-variables:list-envvars",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "edit-path",
+      "title": "Edit PATH Variable",
+      "subtitle": "Windows Environment Variables",
+      "description": "See which PATH folders exist, and add, remove or reorder them",
+      "mode": "view",
+      "keywords": [
+        "path",
+        "directory",
+        "folder",
+        "bin"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-environment-variables:edit-path",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-envvar",
+      "title": "Add Environment Variable",
+      "subtitle": "Windows Environment Variables",
+      "description": "Create an environment variable for you or for everyone",
+      "mode": "view",
+      "keywords": [
+        "add",
+        "create",
+        "new",
+        "env",
+        "variable"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-environment-variables:add-envvar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.windows-environment-variables",
+    "ca40cc7a-37a4-4778-9f28-e37da01c9353"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

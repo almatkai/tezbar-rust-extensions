@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "grokipedia",
+    "storeId": "71980619-0093-4c4a-8c30-2bd1ff68172e",
+    "storeUrl": "https://www.raycast.com/Visual-Studio-Coder/grokipedia",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/grokipedia/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-grokipedia": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-articles",
+      "get-article"
+    ]
+  },
+  {
+    "slug": "downdetector",
+    "storeId": "efb56dee-7000-4da2-809d-2040dd223e12",
+    "storeUrl": "https://www.raycast.com/camille_maurel/downdetector",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/downdetector/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-service": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "similarweb",
+    "storeId": "055af987-5943-4845-8792-601e0f2f5319",
+    "storeUrl": "https://www.raycast.com/alexi.build/similarweb",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/similarweb/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "show-website-data": "view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "inspire-search",
+    "storeId": "bcf464ed-ae9c-4a87-87fb-2d654bcb7301",
+    "storeUrl": "https://www.raycast.com/rpenco/inspire-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/inspire-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "llms-txt",
+    "storeId": "b1fd5bbe-ff05-466a-a305-184dc576d6f6",
+    "storeUrl": "https://www.raycast.com/thedaviddias/llms-txt",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/llms-txt/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-websites": "view",
+      "view-history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "open-graph",
+    "storeId": "3b6a909b-4f0b-43d3-acda-34dd3b1af8a3",
+    "storeUrl": "https://www.raycast.com/1weiho/open-graph",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/open-graph/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "open-graph": "view",
+      "open-graph-extension": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "get-open-graph",
+      "export-open-graph"
+    ]
+  },
+  {
+    "slug": "url-parse",
+    "storeId": "3b0a23d5-45d3-480a-a9d7-5eeb53ba2abf",
+    "storeUrl": "https://www.raycast.com/Johnson/url-parse",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/url-parse/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "parse": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "http-observatory",
+    "storeId": "f1cde07b-f932-4317-8557-5bb05fc05d60",
+    "storeUrl": "https://www.raycast.com/j3lte/http-observatory",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/http-observatory/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "scan-your-domain": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "can-i-php",
+    "storeId": "9808dc2f-0d58-4941-b9d3-a876d563b796",
+    "storeUrl": "https://www.raycast.com/diana_scharf/can-i-php",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/can-i-php/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "versions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "end-of-life",
+    "storeId": "415a2a67-1a76-4ddc-a6d8-f292707476e0",
+    "storeUrl": "https://www.raycast.com/csigritz/end-of-life",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/end-of-life/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.coolify",
+  "slug": "coolify",
+  "name": "Coolify",
+  "version": "0.1.0",
+  "description": "Look after a Coolify server: servers, projects, resources, private keys and deployments.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/coolify/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "servers",
+      "title": "View Servers",
+      "description": "See your servers with their state and resources, and add one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.coolify:servers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "resources",
+      "title": "View Resources",
+      "description": "Deploy, redeploy, stop or delete applications, services and databases.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.coolify:resources",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar-deployments",
+      "title": "Menu Bar Deployments",
+      "description": "Keep the latest deployments in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "interval": "15m",
+      "preferences": [
+        {
+          "name": "maxDeployments",
+          "type": "textfield",
+          "required": false,
+          "title": "Max Deployments",
+          "description": "How many deployments the menu shows. By default 10.",
+          "placeholder": "10"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.coolify:menu-bar-deployments",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-deployments",
+      "title": "Search Deployments",
+      "description": "Find recent deployments of all applications.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.coolify:search-deployments",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "teams",
+      "title": "View Teams",
+      "description": "See teams and who is in them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.coolify:teams",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "projects",
+      "title": "View Projects",
+      "description": "See, add, change and delete projects, and look into their environments.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.coolify:projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "private-keys",
+      "title": "View Private Keys",
+      "description": "See and copy the SSH keys Coolify uses.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.coolify:private-keys",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "coolify_url",
+      "type": "textfield",
+      "required": true,
+      "default": "https://app.coolify.io/",
+      "title": "Coolify URL",
+      "description": "Address of your Coolify server.",
+      "placeholder": "https://app.coolify.io/"
+    },
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "API token from Keys & Tokens in Coolify.",
+      "placeholder": "x|xxxx...xxxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.coolify",
+    "91e7262e-ea5b-4b48-9152-97d65ac5aa4b"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.number-research",
+  "slug": "number-research",
+  "name": "Number Research",
+  "version": "0.1.0",
+  "description": "See whether anyone searched for a number before on numberresearch.xyz, and which numbers are popular.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/number-research/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "discover-number",
+      "title": "Discover Number",
+      "description": "Search for a number. The site counts every search",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "number",
+          "placeholder": "Number",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.number-research:discover-number",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-stats",
+      "title": "Number Stats",
+      "description": "See the number of the day and the most searched numbers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.number-research:view-stats",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.number-research",
+    "9083b714-27f7-4cac-95d0-238a7520f79c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

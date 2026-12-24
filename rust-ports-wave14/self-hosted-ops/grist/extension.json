@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.grist",
+  "slug": "grist",
+  "name": "Grist",
+  "version": "0.1.0",
+  "description": "Browse Grist from organizations down to single records.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/grist/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-organizations",
+      "title": "Search Organizations",
+      "description": "Go through organizations, workspaces, documents, tables and records.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.grist:search-organizations",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "grist_url",
+      "type": "textfield",
+      "required": true,
+      "default": "https://docs.getgrist.com",
+      "title": "Grist URL",
+      "description": "Address of Grist. By default the hosted one.",
+      "placeholder": "https://docs.getgrist.com"
+    },
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "API key from your Grist profile settings.",
+      "placeholder": "776c874dbc7643160f989f58907da497947de662"
+    }
+  ],
+  "replaces": [
+    "raycast.grist",
+    "51cc4490-01ea-4ba3-b43b-c0d17dae23c8"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

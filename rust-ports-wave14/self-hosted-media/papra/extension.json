@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.papra",
+  "slug": "papra",
+  "name": "Papra",
+  "version": "0.1.0",
+  "description": "Browse, import and delete the documents, tags and organizations of your Papra archive.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/papra/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "organizations",
+      "title": "Organizations",
+      "description": "Open your organizations with their documents and tags.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.papra:organizations",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "papra_url",
+      "type": "textfield",
+      "required": true,
+      "default": "https://dashboard.papra.app/",
+      "title": "Papra URL",
+      "description": "Keep this for the hosted service, or enter the address of your own server.",
+      "placeholder": "https://dashboard.papra.app/"
+    },
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create one in Papra under API keys.",
+      "placeholder": "ppapi_XX...xx"
+    }
+  ],
+  "replaces": [
+    "raycast.papra",
+    "5cb4da4d-8088-4494-9abe-8c4adc43ceb9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

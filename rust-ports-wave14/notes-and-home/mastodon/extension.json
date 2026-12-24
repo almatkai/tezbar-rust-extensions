@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mastodon",
+  "slug": "mastodon",
+  "name": "Mastodon",
+  "version": "0.1.0",
+  "description": "Write Mastodon posts, read your home timeline and bookmarks, and see new notifications in the menu bar.",
+  "author": "SevicheCC",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mastodon/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "post-simple-status",
+      "title": "Add Simple Status",
+      "subtitle": "Mastodon",
+      "description": "Write a text post.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.mastodon:post-simple-status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "post-status",
+      "title": "Add Status",
+      "subtitle": "Mastodon",
+      "description": "Write a post with attachments, now or for later.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.mastodon:post-status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "bookmark",
+      "title": "View Bookmarks",
+      "subtitle": "Mastodon",
+      "description": "Posts you bookmarked.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "bookmarkLimit",
+          "type": "textfield",
+          "required": false,
+          "title": "Maximum number of bookmarks",
+          "description": "How many to load, at most 40.",
+          "placeholder": "default value : 20"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.mastodon:bookmark",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-status",
+      "title": "View My Status",
+      "subtitle": "Mastodon",
+      "description": "Your own posts.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "statusLimit",
+          "type": "textfield",
+          "required": false,
+          "title": "Maximum number of statuses",
+          "description": "How many to load, at most 40.",
+          "placeholder": "default value : 20"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.mastodon:my-status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "home",
+      "title": "View Home Timeline",
+      "subtitle": "Mastodon",
+      "description": "New posts of the people you follow.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "statusLimit",
+          "type": "textfield",
+          "required": false,
+          "title": "Maximum number of statuses",
+          "description": "How many to load, at most 40.",
+          "placeholder": "default value : 20"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.mastodon:home",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar-notifications",
+      "title": "Menu Bar Notifications",
+      "subtitle": "Mastodon",
+      "description": "Notifications in the menu bar or system tray.",
+      "mode": "menu-bar",
+      "interval": "5m",
+      "preferences": [
+        {
+          "name": "openNotificationWith",
+          "type": "appPicker",
+          "required": false,
+          "title": "Open notification with",
+          "description": "The app that opens notifications. Empty means your browser."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.mastodon:menu-bar-notifications",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "instance",
+      "type": "textfield",
+      "required": true,
+      "title": "Instance's URL",
+      "description": "The server your account is on.",
+      "placeholder": "such as: mastodon.social"
+    },
+    {
+      "name": "enableMarkdown",
+      "type": "checkbox",
+      "required": true,
+      "label": "Built-in Markdown Support",
+      "description": "Turn this on only if your server supports Markdown posts."
+    },
+    {
+      "name": "defaultVisibility",
+      "type": "dropdown",
+      "required": false,
+      "title": "Default Visiblity",
+      "description": "Who sees a new post unless you change it.",
+      "data": [
+        {
+          "title": "🌎 Public",
+          "value": "public"
+        },
+        {
+          "title": "🔓 Unlisted",
+          "value": "unlisted"
+        },
+        {
+          "title": "🔒 Followers only",
+          "value": "private"
+        },
+        {
+          "title": "✉️ Mentioned people only",
+          "value": "direct"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.mastodon",
+    "e7c0e118-2995-4a9e-9b4d-c2c5c63e649f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.openWithApp",
+    "clipboard.write",
+    "clipboard.read",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

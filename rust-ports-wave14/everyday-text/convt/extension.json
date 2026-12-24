@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.convt",
+  "slug": "convt",
+  "name": "Convt",
+  "version": "0.1.0",
+  "description": "Convert images, videos, audio and documents on this computer with the Convt app.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/convt/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convt",
+      "title": "Convert Files",
+      "subtitle": "Convt",
+      "description": "Convert the selected files, or files you choose, to another format",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.convt:convt",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "binaryPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Convt CLI Path",
+      "description": "Full path of the convt program. Leave it empty to find the installed one."
+    }
+  ],
+  "replaces": [
+    "raycast.convt",
+    "8d04a12a-6dac-43b2-97dd-c10a245a710c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "selection.read",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

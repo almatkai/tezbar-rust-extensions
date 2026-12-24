@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.umami",
+  "slug": "umami",
+  "name": "Umami",
+  "version": "0.1.0",
+  "description": "See the visitors of your websites in Umami Cloud or on your own Umami server, also from the tray.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/umami/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-profile",
+      "title": "Show Profile",
+      "subtitle": "Umami",
+      "description": "See your account and change its password.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.umami:show-profile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-websites",
+      "title": "View Websites",
+      "subtitle": "Umami",
+      "description": "See the last 24 hours of each website; add or delete websites.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.umami:view-websites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-users",
+      "title": "View Users",
+      "subtitle": "Umami",
+      "description": "List the users of your own server and their websites.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.umami:view-users",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-websites-menu-bar",
+      "title": "View Websites (Menu Bar)",
+      "subtitle": "Umami",
+      "description": "Keep the last 24 hours of your websites in the menu bar or tray.",
+      "mode": "menu-bar",
+      "interval": "5m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.umami:view-websites-menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "UMAMI_API_CLIENT_ENDPOINT",
+      "type": "textfield",
+      "required": true,
+      "default": "https://api.umami.is/v1",
+      "title": "Umami Endpoint",
+      "description": "Keep this for Umami Cloud. For your own server, enter its address followed by /api.",
+      "placeholder": "UMAMI_API_CLIENT_ENDPOINT"
+    },
+    {
+      "name": "UMAMI_API_CLIENT_USER_ID",
+      "type": "textfield",
+      "required": false,
+      "title": "Umami User ID (Self-Hosted)",
+      "description": "Own server only: the ID of the user to sign in as.",
+      "placeholder": "UMAMI_API_CLIENT_USER_ID"
+    },
+    {
+      "name": "UMAMI_API_CLIENT_SECRET",
+      "type": "password",
+      "required": false,
+      "title": "Umami Client Secret (Self-Hosted)",
+      "description": "Own server only: the same text as APP_SECRET on the server.",
+      "placeholder": "UMAMI_API_CLIENT_SECRET"
+    },
+    {
+      "name": "UMAMI_API_KEY",
+      "type": "password",
+      "required": false,
+      "title": "Umami API Key (Cloud)",
+      "description": "Umami Cloud only: a key from the account settings.",
+      "placeholder": "UMAMI_API_KEY"
+    }
+  ],
+  "replaces": [
+    "raycast.umami",
+    "b51d6a72-0aa3-44a2-9e10-d1393af0bb42"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

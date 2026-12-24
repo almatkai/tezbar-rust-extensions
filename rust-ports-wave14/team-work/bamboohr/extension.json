@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bamboohr",
+  "slug": "bamboohr",
+  "name": "BambooHR",
+  "version": "0.1.0",
+  "description": "See who is out, look up colleagues and check your time off in BambooHR.",
+  "author": "Rob",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bamboohr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "outToday",
+      "title": "Who's Out Today?",
+      "subtitle": "BambooHR",
+      "description": "People and holidays on the absence list for today",
+      "mode": "view",
+      "interval": "1h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bamboohr:outToday",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "index",
+      "title": "Employee Directory",
+      "subtitle": "BambooHR",
+      "description": "Find a colleague and email, call or open the profile",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bamboohr:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ptoCalculator",
+      "title": "PTO Calculator",
+      "subtitle": "BambooHR",
+      "description": "Your time off balances and what you used this year",
+      "mode": "view",
+      "interval": "1h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bamboohr:ptoCalculator",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upcomingPto",
+      "title": "Upcoming PTO",
+      "subtitle": "BambooHR",
+      "description": "Time off requests for the rest of this year",
+      "mode": "view",
+      "interval": "1h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bamboohr:upcomingPto",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "bamboo_api_key",
+      "type": "password",
+      "required": true,
+      "title": "BambooHR API Key",
+      "description": "Create one under API Keys in your BambooHR account menu",
+      "placeholder": "Enter your API key from BambooHR"
+    },
+    {
+      "name": "bamboo_subdomain",
+      "type": "textfield",
+      "required": true,
+      "title": "BambooHR Subdomain",
+      "description": "The part before .bamboohr.com in your address",
+      "placeholder": "company-name"
+    },
+    {
+      "name": "bamboo_user_id",
+      "type": "textfield",
+      "required": false,
+      "title": "BambooHR User ID",
+      "description": "Needed for the PTO Calculator: the number in the address of your profile page",
+      "placeholder": "1234"
+    }
+  ],
+  "replaces": [
+    "raycast.bamboohr",
+    "0e2b2875-1a73-42db-b39f-76d954bd831c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

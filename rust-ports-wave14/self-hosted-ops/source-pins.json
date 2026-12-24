@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "coolify",
+    "storeId": "91e7262e-ea5b-4b48-9152-97d65ac5aa4b",
+    "storeUrl": "https://www.raycast.com/xmok/coolify",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/coolify/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "servers": "view",
+      "resources": "view",
+      "menu-bar-deployments": "menu-bar",
+      "search-deployments": "view",
+      "teams": "view",
+      "projects": "view",
+      "private-keys": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "gotify",
+    "storeId": "2f007614-62e8-448b-aa70-cf0d272fb9bc",
+    "storeUrl": "https://www.raycast.com/Lemon/gotify",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gotify/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "messages": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "changedetection-io",
+    "storeId": "af0c773a-21cd-40f4-a739-6805fe35163e",
+    "storeUrl": "https://www.raycast.com/xmok/changedetection-io",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/changedetection-io/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-watches": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "litellm",
+    "storeId": "b43eb77e-1d74-4a8e-b5ad-6b521d18bf4b",
+    "storeUrl": "https://www.raycast.com/Francois/litellm",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/litellm/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "menu-bar-usage": "menu-bar",
+      "usage": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tududi",
+    "storeId": "e7cc1187-13bf-4437-bd41-321b42bc7d50",
+    "storeUrl": "https://www.raycast.com/david_leibovych/tududi",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tududi/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "all-tasks": "view",
+      "create-task": "view",
+      "create-note": "view",
+      "all-notes": "view",
+      "today-tasks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shelve",
+    "storeId": "e0bbbe90-c02b-4258-8382-1e6390b98117",
+    "storeUrl": "https://www.raycast.com/xulobeats/shelve",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shelve/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "encrypt": "view",
+      "decrypt": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "grist",
+    "storeId": "51cc4490-01ea-4ba3-b43b-c0d17dae23c8",
+    "storeUrl": "https://www.raycast.com/xmok/grist",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/grist/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-organizations": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "archisteamfarm",
+    "storeId": "a9e4d7c8-03ec-4610-8734-2b26e7c945c9",
+    "storeUrl": "https://www.raycast.com/nazzy_wazzy_lu/archisteamfarm",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/archisteamfarm/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "dashboard": "view",
+      "copy-2fa": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sendportal",
+    "storeId": "0ebc6d68-6ed1-407f-bf05-006a98d76858",
+    "storeUrl": "https://www.raycast.com/xmok/sendportal",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sendportal/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "subscribers": "view",
+      "templates": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "picgo",
+    "storeId": "4eddec81-fed8-4855-97fc-0d15bcb0b038",
+    "storeUrl": "https://www.raycast.com/rubisco0211/picgo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/picgo/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "upload-images": "view",
+      "plugin-search": "view",
+      "plugin-management": "view",
+      "uploader-management": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

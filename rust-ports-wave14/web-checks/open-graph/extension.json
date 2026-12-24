@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.open-graph",
+  "slug": "open-graph",
+  "name": "Open Graph",
+  "version": "0.1.0",
+  "description": "Preview how a web page looks when it is shared: its Open Graph and Twitter Card tags and images.",
+  "author": "1weiho",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/open-graph/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-graph",
+      "title": "Preview Open Graph",
+      "description": "Preview the sharing tags and images of a web page.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "URL",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.open-graph:open-graph",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-graph-extension",
+      "title": "Preview Open Graph (Browser Extension)",
+      "description": "Preview the page in the active browser tab (macOS).",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.open-graph:open-graph-extension",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.open-graph",
+    "3b6a909b-4f0b-43d3-acda-34dd3b1af8a3"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

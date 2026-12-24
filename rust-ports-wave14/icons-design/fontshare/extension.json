@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fontshare",
+  "slug": "fontshare",
+  "name": "Fontshare",
+  "version": "0.1.0",
+  "description": "Search free Fontshare fonts, see font pairings, preview your own text and download families.",
+  "author": "Berenger",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fontshare/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-fonts",
+      "title": "Search Fonts",
+      "subtitle": "Fontshare",
+      "description": "Search fonts by name, designer, category or use.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.fontshare:search-fonts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-pairings",
+      "title": "Search Font Pairings",
+      "subtitle": "Fontshare",
+      "description": "See pairs of fonts that Fontshare recommends.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.fontshare:search-pairings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "preview-text",
+      "title": "Preview Text",
+      "subtitle": "Fontshare",
+      "description": "See your own text in every Fontshare font.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "Text",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.fontshare:preview-text",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.fontshare",
+    "124e1b2e-a48b-47b1-b91f-4e3f396f9035"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

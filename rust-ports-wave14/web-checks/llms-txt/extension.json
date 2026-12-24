@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.llms-txt",
+  "slug": "llms-txt",
+  "name": "LLMs Txt",
+  "version": "0.1.0",
+  "description": "Find websites that publish llms.txt and llms-full.txt files, and open or copy the addresses.",
+  "author": "thedaviddias",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/llms-txt/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-websites",
+      "title": "Search llms.txt",
+      "description": "Search the llms.txt directory by name or category.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.llms-txt:search-websites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-history",
+      "title": "View History",
+      "description": "See the llms.txt files you opened or copied.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.llms-txt:view-history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "copy_llms",
+      "title": "Primary Action",
+      "description": "What Enter does on a website",
+      "data": [
+        {
+          "title": "View llms.txt",
+          "value": "view_llms"
+        },
+        {
+          "title": "Copy llms.txt URL",
+          "value": "copy_llms"
+        },
+        {
+          "title": "View llms-full.txt, or llms.txt if there is none",
+          "value": "view_llms_full"
+        },
+        {
+          "title": "Copy llms-full.txt URL, or llms.txt if there is none",
+          "value": "copy_llms_full"
+        }
+      ]
+    },
+    {
+      "name": "defaultCategory",
+      "type": "dropdown",
+      "required": false,
+      "default": "all",
+      "title": "Default Category Filter",
+      "description": "The category shown when the search opens",
+      "data": [
+        {
+          "title": "All Categories",
+          "value": "all"
+        },
+        {
+          "title": "AI & Machine Learning",
+          "value": "ai-ml"
+        },
+        {
+          "title": "Data & Analytics",
+          "value": "data-analytics"
+        },
+        {
+          "title": "Developer Tools",
+          "value": "developer-tools"
+        },
+        {
+          "title": "Infrastructure & Cloud",
+          "value": "infrastructure-cloud"
+        },
+        {
+          "title": "Integration & Automation",
+          "value": "integration-automation"
+        },
+        {
+          "title": "Security & Identity",
+          "value": "security-identity"
+        },
+        {
+          "title": "Other",
+          "value": "other"
+        }
+      ]
+    },
+    {
+      "name": "showDescriptions",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show Descriptions",
+      "label": "Show website descriptions",
+      "description": "Show what each website is about"
+    },
+    {
+      "name": "historySize",
+      "type": "textfield",
+      "required": false,
+      "default": "50",
+      "title": "History: Maximum Size",
+      "description": "How many history entries to keep",
+      "placeholder": "50"
+    },
+    {
+      "name": "historyRetention",
+      "type": "textfield",
+      "required": false,
+      "default": "30",
+      "title": "History: Retention Period",
+      "description": "Remove history entries older than this many days. 0 keeps them.",
+      "placeholder": "Number of Days"
+    },
+    {
+      "name": "cacheDuration",
+      "type": "textfield",
+      "required": false,
+      "default": "24",
+      "title": "Cache: Duration",
+      "description": "Load the list of websites again after this many hours",
+      "placeholder": "Number of Hours"
+    }
+  ],
+  "replaces": [
+    "raycast.llms-txt",
+    "b1fd5bbe-ff05-466a-a305-184dc576d6f6"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.penpot",
+  "slug": "penpot",
+  "name": "Penpot",
+  "version": "0.1.0",
+  "description": "Find Penpot files and projects and open them in the browser.",
+  "author": "bobbymannino",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/penpot/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-files",
+      "title": "Search Files",
+      "description": "The files of a project, with previews.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.penpot:search-files",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-projects",
+      "title": "Search Projects",
+      "description": "All projects of your teams.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.penpot:search-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "Access Token",
+      "description": "Make one at https://design.penpot.app/#/settings/access-tokens"
+    }
+  ],
+  "replaces": [
+    "raycast.penpot",
+    "f5562f13-1c59-4cf1-bb17-7a0e5718b630"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

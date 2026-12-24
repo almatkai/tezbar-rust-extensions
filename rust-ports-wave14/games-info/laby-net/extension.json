@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.laby-net",
+  "slug": "laby-net",
+  "name": "Laby.net",
+  "version": "0.1.0",
+  "description": "Look up Minecraft players and browse popular skins and capes from laby.net.",
+  "author": "niklaswa",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/laby-net/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "profile-search",
+      "title": "Search Profiles",
+      "description": "Find a player by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.laby-net:profile-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "skin-search",
+      "title": "Search Skins",
+      "description": "Browse and search skins.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.laby-net:skin-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cape-search",
+      "title": "Search Capes",
+      "description": "Browse and search capes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.laby-net:cape-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.laby-net",
+    "2750059b-ec3c-49a7-b84d-74ef929842d9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hetzner",
+  "slug": "hetzner",
+  "name": "Hetzner",
+  "version": "0.1.0",
+  "description": "Power Hetzner Cloud servers on and off, see their details and addresses, and switch between projects.",
+  "author": "alex-w0",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hetzner/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "addProject",
+      "title": "Add Project",
+      "description": "Save a project with its API token",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.hetzner:addProject",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manageProject",
+      "title": "Manage Projects",
+      "description": "Choose the default project, or edit and delete saved ones",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.hetzner:manageProject",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manageServer",
+      "title": "Manage Servers",
+      "subtitle": "Hetzner",
+      "description": "Servers of the default project, with power actions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.hetzner:manageServer",
+        "recommendation": 0
+      },
+      "refreshMs": 3000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.hetzner",
+    "cfcba3db-299d-48f0-a67a-e9601873262d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

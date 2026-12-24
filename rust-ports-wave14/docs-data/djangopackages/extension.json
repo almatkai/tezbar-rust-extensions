@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.djangopackages",
+  "slug": "djangopackages",
+  "name": "Django Packages",
+  "version": "0.1.0",
+  "description": "Search djangopackages.org and look at package details.",
+  "author": "saadmk11",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/djangopackages/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-packages",
+      "title": "Search Django Packages",
+      "subtitle": "djangopackages.org",
+      "description": "Find packages, filter by category, and open their docs, PyPI page or repository.",
+      "mode": "view",
+      "keywords": [
+        "django",
+        "packages",
+        "python",
+        "search",
+        "djangopackages"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.djangopackages:search-packages",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.djangopackages",
+    "112003c2-e3f0-4160-8f1a-cb614a075df4"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

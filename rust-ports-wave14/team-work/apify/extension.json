@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.apify",
+  "slug": "apify",
+  "name": "Apify",
+  "version": "0.1.0",
+  "description": "Look at your Apify Actors and their runs.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/apify/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "actors",
+      "title": "List Actors",
+      "description": "See the Actors of your account",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.apify:actors",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "runs",
+      "title": "List Runs",
+      "description": "See the latest runs and their status",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.apify:runs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Shown in Apify Console under Settings, API & Integrations",
+      "placeholder": "apify_api_xx...xx"
+    }
+  ],
+  "replaces": [
+    "raycast.apify",
+    "9b4d7990-b278-4dba-9f33-0d9193613a4e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

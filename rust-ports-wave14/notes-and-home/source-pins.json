@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "evernote",
+    "storeId": "9f574136-4b38-49a3-a5cb-a6c24f1cba9d",
+    "storeUrl": "https://www.raycast.com/artpi/evernote",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/evernote/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-notes": "view",
+      "search-tasks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hackmd",
+    "storeId": "12d7054d-f477-422c-884f-130a74198b13",
+    "storeUrl": "https://www.raycast.com/Yukai/hackmd",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hackmd/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "browse-notes": "view",
+      "view-release-notes": "view",
+      "create-note": "view",
+      "view-history": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-current-user",
+      "get-recent-notes",
+      "get-team-workspace-notes",
+      "get-personal-workspace-notes",
+      "view-note",
+      "create-note",
+      "update-note",
+      "delete-note"
+    ]
+  },
+  {
+    "slug": "lunatask",
+    "storeId": "8cb16d42-1b1f-41cf-9e4b-2385f151c399",
+    "storeUrl": "https://www.raycast.com/posthardcode/lunatask",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lunatask/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "new-task": "view",
+      "add-area": "view",
+      "list-areas": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "workflowy-inbox",
+    "storeId": "0ed2c680-d26b-4185-80ec-0acd13496acb",
+    "storeUrl": "https://www.raycast.com/cameron_pak/workflowy-inbox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/workflowy-inbox/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "view": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "twos",
+    "storeId": "040846f8-c9da-4ad2-a4ae-0e8837933eaf",
+    "storeUrl": "https://www.raycast.com/parker_klein/twos",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/twos/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "add-thing": "view",
+      "search-things": "view",
+      "create-list": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shiori-sh",
+    "storeId": "f828a710-e7f9-486e-8923-0aa888062431",
+    "storeUrl": "https://www.raycast.com/0xdhrv/shiori-sh",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shiori-sh/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-links": "view",
+      "save-link": "no-view",
+      "save-tab": "no-view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "save-bookmark",
+      "search-bookmarks",
+      "find-unread-bookmarks"
+    ]
+  },
+  {
+    "slug": "mastodon",
+    "storeId": "e7c0e118-2995-4a9e-9b4d-c2c5c63e649f",
+    "storeUrl": "https://www.raycast.com/SevicheCC/mastodon",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mastodon/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "post-simple-status": "view",
+      "post-status": "view",
+      "bookmark": "view",
+      "my-status": "view",
+      "home": "view",
+      "menu-bar-notifications": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bring",
+    "storeId": "ec3b0642-9877-4335-aa40-bb13e71d861e",
+    "storeUrl": "https://www.raycast.com/amuelli/bring",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bring/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "homey",
+    "storeId": "a4209ac3-b9d3-4a91-af6e-3b5f630a36cf",
+    "storeUrl": "https://www.raycast.com/DominicVonk/homey",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/homey/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "flows": "view",
+      "devices": "view"
+    },
+    "aiToolsNotPorted": [
+      "homey-exec",
+      "homey-devices",
+      "homey-flows"
+    ]
+  },
+  {
+    "slug": "penpot",
+    "storeId": "f5562f13-1c59-4cf1-bb17-7a0e5718b630",
+    "storeUrl": "https://www.raycast.com/bobbymannino/penpot",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/penpot/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-files": "view",
+      "search-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

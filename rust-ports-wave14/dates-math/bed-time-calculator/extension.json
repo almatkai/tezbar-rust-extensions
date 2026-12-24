@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bed-time-calculator",
+  "slug": "bed-time-calculator",
+  "name": "Bed Time Calculator",
+  "version": "0.1.0",
+  "description": "Find bedtimes and alarm times that match whole sleep cycles.",
+  "author": "khlebobul",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bed-time-calculator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "sleep-now",
+      "title": "Sleep Now",
+      "description": "When to wake up if you go to bed now",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.bed-time-calculator:sleep-now",
+        "recommendation": 0
+      },
+      "refreshMs": 60000
+    },
+    {
+      "name": "sleep-at",
+      "title": "Sleep At",
+      "description": "When to wake up if you go to bed at a given time",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "sleepAtTime",
+          "placeholder": "Sleep At (HH:MM)",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.bed-time-calculator:sleep-at",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wake-up-at",
+      "title": "Wake up At",
+      "description": "When to go to bed to wake up at a given time",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "wakeUpTime",
+          "placeholder": "Wake Up Time (HH:MM)",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.bed-time-calculator:wake-up-at",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.bed-time-calculator",
+    "e7cc1496-6fc2-4f4f-9332-1f5a2fd10010"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

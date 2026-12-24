@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hdri-library",
+  "slug": "hdri-library",
+  "name": "HDRI Library",
+  "version": "0.1.0",
+  "description": "Find free HDRI environment maps on Poly Haven and download them in the size and format you need.",
+  "author": "chad_ashley",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hdri-library/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "find-hdri",
+      "title": "Browse HDRIs",
+      "subtitle": "Poly Haven",
+      "description": "Search Poly Haven HDRIs and download them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.hdri-library:find-hdri",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "downloadDirectory",
+      "type": "directory",
+      "required": false,
+      "title": "Download Directory",
+      "description": "Folder for downloads. Leave empty for your Downloads folder."
+    },
+    {
+      "name": "defaultResolution",
+      "type": "dropdown",
+      "required": false,
+      "default": "4k",
+      "title": "Default Resolution",
+      "description": "Resolution used by Quick Download.",
+      "data": [
+        {
+          "title": "1k",
+          "value": "1k"
+        },
+        {
+          "title": "2k",
+          "value": "2k"
+        },
+        {
+          "title": "4k",
+          "value": "4k"
+        },
+        {
+          "title": "8k",
+          "value": "8k"
+        }
+      ]
+    },
+    {
+      "name": "defaultFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": "exr",
+      "title": "Default Format",
+      "description": "File format used by Quick Download.",
+      "data": [
+        {
+          "title": "EXR",
+          "value": "exr"
+        },
+        {
+          "title": "HDR",
+          "value": "hdr"
+        },
+        {
+          "title": "JPG",
+          "value": "jpg"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.hdri-library",
+    "84cbd06d-6a91-471e-8564-03973774c1d7"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

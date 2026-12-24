@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.choose-a-license",
+  "slug": "choose-a-license",
+  "name": "Choose a License",
+  "version": "0.1.0",
+  "description": "Compare open source licenses and copy, paste or open the full text.",
+  "author": "sandypockets",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/choose-a-license/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Choose a License",
+      "subtitle": "choosealicense.com",
+      "description": "Browse open source licenses and get their text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.choose-a-license:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.choose-a-license",
+    "ca500e50-89c4-4539-bdba-8dd31859380a"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

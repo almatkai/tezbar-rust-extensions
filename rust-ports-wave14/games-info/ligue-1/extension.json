@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ligue-1",
+  "slug": "ligue-1",
+  "name": "Ligue 1",
+  "version": "0.1.0",
+  "description": "Standings, matches and clubs of Ligue 1 and Ligue 2, back to the 2023 season.",
+  "author": "anhthang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ligue-1/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "table",
+      "title": "Standings",
+      "description": "See the table of a season.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.ligue-1:table",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "result",
+      "title": "Fixtures & Results",
+      "description": "See the matches and scores of a game week.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.ligue-1:result",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "club",
+      "title": "Clubs",
+      "description": "See the clubs of a season.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.ligue-1:club",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "club",
+      "type": "dropdown",
+      "required": false,
+      "default": "all",
+      "title": "Favorite Club",
+      "description": "This club gets a star in the standings.",
+      "data": [
+        {
+          "title": "All Clubs",
+          "value": "all"
+        },
+        {
+          "title": "AJ Auxerre",
+          "value": "2"
+        },
+        {
+          "title": "Angers SCO",
+          "value": "37"
+        },
+        {
+          "title": "AS Monaco",
+          "value": "9"
+        },
+        {
+          "title": "ESTAC Troyes",
+          "value": "33"
+        },
+        {
+          "title": "FC Lorient",
+          "value": "7"
+        },
+        {
+          "title": "Havre Athletic Club",
+          "value": "5"
+        },
+        {
+          "title": "Le Mans FC",
+          "value": "26"
+        },
+        {
+          "title": "LOSC Lille",
+          "value": "158"
+        },
+        {
+          "title": "OGC Nice",
+          "value": "30"
+        },
+        {
+          "title": "Olympique de Marseille",
+          "value": "1"
+        },
+        {
+          "title": "Olympique Lyonnais",
+          "value": "159"
+        },
+        {
+          "title": "Paris FC",
+          "value": "90"
+        },
+        {
+          "title": "Paris Saint-Germain",
+          "value": "13"
+        },
+        {
+          "title": "RC Lens",
+          "value": "6"
+        },
+        {
+          "title": "RC Strasbourg Alsace",
+          "value": "15"
+        },
+        {
+          "title": "Stade Brestois 29",
+          "value": "44"
+        },
+        {
+          "title": "Stade Rennais FC",
+          "value": "14"
+        },
+        {
+          "title": "Toulouse FC",
+          "value": "16"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.ligue-1",
+    "2f9a392b-3d22-4ea5-8f36-a35ce425eecc"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lol-esports",
+  "slug": "lol-esports",
+  "name": "LoL Esports",
+  "version": "0.1.0",
+  "description": "League of Legends esports: matches and standings by league. Upcoming matches can go to your calendar app.",
+  "author": "vimtor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lol-esports/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-schedule",
+      "title": "Show Schedule",
+      "subtitle": "LoL Esports",
+      "description": "See upcoming, live and finished matches of a league.",
+      "mode": "view",
+      "keywords": [
+        "lol",
+        "esports",
+        "league",
+        "legends",
+        "matches"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.lol-esports:show-schedule",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-standings",
+      "title": "Show Standings",
+      "subtitle": "LoL Esports",
+      "description": "See how the teams of a league stand.",
+      "mode": "view",
+      "keywords": [
+        "lol",
+        "esports",
+        "league",
+        "legends",
+        "ranking"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.lol-esports:show-standings",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.lol-esports",
+    "8988c75f-6ec2-4b9a-a0af-1c705a0bcb8f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

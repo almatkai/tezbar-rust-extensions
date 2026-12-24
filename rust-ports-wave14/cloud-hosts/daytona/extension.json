@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.daytona",
+  "slug": "daytona",
+  "name": "Daytona",
+  "version": "0.1.0",
+  "description": "Create Daytona sandboxes and snapshots, run code in a fresh sandbox, and open a sandbox in a web terminal.",
+  "author": "jurajstefanic",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/daytona/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-sandbox",
+      "title": "Create Sandbox",
+      "description": "Set up a new sandbox",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.daytona:create-sandbox",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "run-code",
+      "title": "Run Code",
+      "description": "Run a piece of code in a sandbox made only for it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.daytona:run-code",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-snapshot",
+      "title": "Create Snapshot",
+      "description": "Make a snapshot from a container image",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.daytona:create-snapshot",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "instant-sandbox",
+      "title": "Instant Sandbox",
+      "description": "Create a standard sandbox and copy its ID",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.daytona:instant-sandbox",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "read-documentation",
+      "title": "Read Documentation",
+      "description": "Open the Daytona documentation",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.daytona:read-documentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-dashboard",
+      "title": "Open Dashboard",
+      "description": "Open the Daytona dashboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.daytona:open-dashboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "web-terminal",
+      "title": "Web Terminal",
+      "description": "Open a terminal of a sandbox in the browser",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.daytona:web-terminal",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-sandboxes",
+      "title": "Manage Sandboxes",
+      "description": "Start, stop, archive and delete sandboxes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.daytona:manage-sandboxes",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "A key from the Daytona dashboard"
+    },
+    {
+      "name": "apiUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://app.daytona.io/api",
+      "title": "API URL",
+      "description": "Change this only for your own Daytona server"
+    },
+    {
+      "name": "target",
+      "type": "dropdown",
+      "required": false,
+      "default": "auto",
+      "title": "Default Target",
+      "description": "Region for new sandboxes",
+      "data": [
+        {
+          "title": "Auto",
+          "value": "auto"
+        },
+        {
+          "title": "US",
+          "value": "us"
+        },
+        {
+          "title": "EU",
+          "value": "eu"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.daytona",
+    "6f4e0e43-a3ec-4b7d-8171-a27531f5ea3c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

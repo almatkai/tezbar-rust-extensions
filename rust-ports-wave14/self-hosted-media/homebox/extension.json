@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.homebox",
+  "slug": "homebox",
+  "name": "HomeBox",
+  "version": "0.1.0",
+  "description": "Search your HomeBox inventory, add items and labels, and see its totals.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/homebox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "home",
+      "title": "Home",
+      "description": "See how much you own and what it is worth.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.homebox:home",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-items",
+      "title": "Search Items",
+      "description": "Find, create and delete items.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.homebox:search-items",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-labels",
+      "title": "Search Labels",
+      "description": "Find, create and delete labels.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.homebox:search-labels",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-locations",
+      "title": "Search Locations",
+      "description": "Find locations.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.homebox:search-locations",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "url",
+      "type": "textfield",
+      "required": true,
+      "title": "HomeBox URL",
+      "description": "Address of your HomeBox server.",
+      "placeholder": "https://demo.homebox.software/"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "The e-mail address you sign in with.",
+      "placeholder": "demo@example.com"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "The password you sign in with.",
+      "placeholder": "demo"
+    }
+  ],
+  "replaces": [
+    "raycast.homebox",
+    "344b8c11-feb9-46a6-b26e-7fd2fd26bb4f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

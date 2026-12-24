@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.changedetection-io",
+  "slug": "changedetection-io",
+  "name": "ChangeDetection.io",
+  "version": "0.1.0",
+  "description": "Follow the pages your changedetection.io server watches: what changed, snapshots and history.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/changedetection-io/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-watches",
+      "title": "List Watches",
+      "description": "See your watches, read snapshots and history, mark changes as seen, add and delete watches.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.changedetection-io:list-watches",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "instance_url",
+      "type": "textfield",
+      "required": true,
+      "title": "Instance URL",
+      "description": "Address of your changedetection.io server.",
+      "placeholder": "https://changedetection.example.com"
+    },
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "API key from Settings, API.",
+      "placeholder": "xxx...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.changedetection-io",
+    "af0c773a-21cd-40f4-a739-6805fe35163e"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

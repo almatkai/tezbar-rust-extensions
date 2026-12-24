@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hackmd",
+  "slug": "hackmd",
+  "name": "HackMD",
+  "version": "0.1.0",
+  "description": "Find, read, write and pin HackMD notes, your own and those of your teams.",
+  "author": "Yukai",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hackmd/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "browse-notes",
+      "title": "Browse Notes",
+      "subtitle": "HackMD",
+      "description": "Your notes and team notes, with pins.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.hackmd:browse-notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-release-notes",
+      "title": "View Release Notes",
+      "subtitle": "HackMD",
+      "description": "What is new in HackMD.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.hackmd:view-release-notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-note",
+      "title": "Create Note",
+      "subtitle": "HackMD",
+      "description": "Write a new note in Markdown.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.hackmd:create-note",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-history",
+      "title": "View History",
+      "subtitle": "HackMD",
+      "description": "Notes you opened recently.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.hackmd:view-history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "HackMD API Token",
+      "description": "Make one in HackMD under Settings, API."
+    },
+    {
+      "name": "api_base_url",
+      "type": "textfield",
+      "required": false,
+      "default": "https://api.hackmd.io/v1",
+      "title": "HackMD API Base URL",
+      "description": "Change it only for your own HackMD server."
+    },
+    {
+      "name": "instance_url",
+      "type": "textfield",
+      "required": false,
+      "default": "https://hackmd.io",
+      "title": "HackMD Instance URL",
+      "description": "The website your notes open on."
+    }
+  ],
+  "replaces": [
+    "raycast.hackmd",
+    "12d7054d-f477-422c-884f-130a74198b13"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

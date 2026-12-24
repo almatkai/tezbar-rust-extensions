@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mozaika",
+  "slug": "mozaika",
+  "name": "Mozaika — Decode Design Systems",
+  "version": "0.1.0",
+  "description": "See the colors, fonts and sizes a website uses, and search a library of real product screens.",
+  "author": "sezai_c",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mozaika/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "decode-site",
+      "title": "Decode a Site",
+      "subtitle": "Mozaika",
+      "description": "Read the design system of a website and copy it.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "linear.app",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 100000,
+      "launcher": {
+        "id": "extcmd:raycast.mozaika:decode-site",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    },
+    {
+      "name": "search-references",
+      "title": "Search Design References",
+      "subtitle": "Mozaika",
+      "description": "Search screens of real products.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 100000,
+      "launcher": {
+        "id": "extcmd:raycast.mozaika:search-references",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "mozaikaToken",
+      "type": "password",
+      "required": false,
+      "title": "Mozaika Token",
+      "label": "Unlimited decodes",
+      "description": "Optional. A token from mozaika.design/connect that lifts the daily limit."
+    }
+  ],
+  "replaces": [
+    "raycast.mozaika",
+    "8e5b2eca-93f6-4090-b2d5-d386595b347f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

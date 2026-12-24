@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bit-parser",
+  "slug": "bit-parser",
+  "name": "Bit Parser",
+  "version": "0.1.0",
+  "description": "See which bits are set in a decimal, hexadecimal or binary number of 8 to 64 bits, with your own bit names.",
+  "author": "TwoMental",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bit-parser/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "parse-bit",
+      "title": "Parse Bits",
+      "description": "Show each bit of a number.",
+      "mode": "view",
+      "keywords": [
+        "binary",
+        "hex",
+        "bitmask",
+        "fault code",
+        "status word"
+      ],
+      "arguments": [
+        {
+          "name": "value",
+          "placeholder": "0x8103, 33027, or 0b100101",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.bit-parser:parse-bit",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.bit-parser",
+    "c980957c-2fce-4187-bdd7-d1d59b1c27d7"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

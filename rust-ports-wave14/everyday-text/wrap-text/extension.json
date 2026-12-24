@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wrap-text",
+  "slug": "wrap-text",
+  "name": "Wrap Text",
+  "version": "0.1.0",
+  "description": "Put brackets, quotes or any other characters around the selected text.",
+  "author": "candemet",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wrap-text/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "wrap_brackets",
+      "title": "Wrap with Brackets",
+      "description": "Put [ ] around the selected text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.wrap-text:wrap_brackets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wrap_single_quotes",
+      "title": "Wrap with Single Quotes",
+      "description": "Put ' ' around the selected text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.wrap-text:wrap_single_quotes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wrap_double_quotes",
+      "title": "Wrap with Double Quotes",
+      "description": "Put \" \" around the selected text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.wrap-text:wrap_double_quotes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wrap_curly",
+      "title": "Wrap with Curly Brackets",
+      "description": "Put { } around the selected text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.wrap-text:wrap_curly",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wrap_parentheses",
+      "title": "Wrap with Parentheses",
+      "description": "Put ( ) around the selected text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.wrap-text:wrap_parentheses",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wrap_custom",
+      "title": "Wrap with Custom Characters",
+      "description": "Put your own characters around the selected text. One goes on both sides, two go left and right.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "wrapper",
+          "placeholder": "e.g. * or <>",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.wrap-text:wrap_custom",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.wrap-text",
+    "d889d7f1-ec4c-4564-b7e7-d416dc9d4ef4"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.writeImage",
+    "clipboard.pasteText",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mailersend",
+  "slug": "mailersend",
+  "name": "MailerSend",
+  "version": "0.1.0",
+  "description": "See MailerSend domains, activity, templates and users, and manage API tokens.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mailersend/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "api-quota",
+      "title": "API Quota",
+      "subtitle": "MailerSend",
+      "description": "See how many API requests are left.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mailersend:api-quota",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "domains",
+      "title": "Domains",
+      "subtitle": "MailerSend",
+      "description": "See domains with their activity, webhooks and DNS records.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mailersend:domains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "templates",
+      "title": "Templates",
+      "subtitle": "MailerSend",
+      "description": "Browse templates and open them on the website.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mailersend:templates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tokens",
+      "title": "Tokens",
+      "subtitle": "MailerSend",
+      "description": "Rename, pause and resume API tokens.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.mailersend:tokens",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "users",
+      "title": "Users",
+      "subtitle": "MailerSend",
+      "description": "See who is in your team.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mailersend:users",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create one on the MailerSend website.",
+      "placeholder": "mlsn.xxx...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.mailersend",
+    "79b1483f-8532-4047-a2bc-037a5e9f898c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

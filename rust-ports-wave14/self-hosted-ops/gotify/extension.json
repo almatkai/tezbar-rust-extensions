@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gotify",
+  "slug": "gotify",
+  "name": "Gotify",
+  "version": "0.1.0",
+  "description": "Read and delete the messages of your Gotify server.",
+  "author": "Lemon",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gotify/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "messages",
+      "title": "All Messages",
+      "subtitle": "Gotify",
+      "description": "Read messages, filter them by application and delete them.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "token",
+          "type": "password",
+          "required": true,
+          "title": "Token",
+          "description": "Token of a client, not of an application.",
+          "placeholder": "********"
+        },
+        {
+          "name": "endpoint",
+          "type": "textfield",
+          "required": true,
+          "title": "Endpoint",
+          "description": "Address of your Gotify server.",
+          "placeholder": "https://push.example.de"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.gotify:messages",
+        "recommendation": 0
+      },
+      "refreshMs": 10000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.gotify",
+    "2f007614-62e8-448b-aa70-cf0d272fb9bc"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

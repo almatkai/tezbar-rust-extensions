@@ -1,0 +1,1127 @@
+The SQL reference, one block per entry. Read by `parse` in ../sql_reference_search.rs.
+  # Title | kind | search words
+  Summary on one line.
+  only DIALECTS        dialects that have it, all four when left out
+  syntax [DIALECTS]    indented lines follow; the block without a list is for the other dialects
+  example [DIALECTS]   the same
+  - note               or "- mysql: note" for one dialect
+  see A, B             related entries
+
+# SELECT | keyword | query, read, columns, projection, distinct
+Reads rows and chooses the columns of the result.
+syntax
+    SELECT [DISTINCT] column [AS alias], ...
+    FROM table
+    [WHERE condition]
+    [ORDER BY column];
+example
+    SELECT DISTINCT country
+    FROM customers
+    ORDER BY country;
+- Name the columns you need. SELECT * reads more and changes when the table does.
+- DISTINCT compares whole result rows, not only the first column.
+see FROM, WHERE, ORDER BY
+
+# UNION | keyword | combine, append, set, union all
+Puts the rows of two queries into one result.
+syntax
+    query_1
+    UNION [ALL]
+    query_2;
+example
+    SELECT email FROM customers
+    UNION ALL
+    SELECT email FROM leads;
+- UNION removes duplicates. UNION ALL keeps them and is faster.
+- Both queries need the same number of columns with compatible types.
+see INTERSECT, EXCEPT
+
+# INTERSECT | keyword | common, both, set
+Keeps the rows that both queries return.
+syntax
+    query_1
+    INTERSECT
+    query_2;
+example
+    SELECT customer_id FROM orders_2024
+    INTERSECT
+    SELECT customer_id FROM orders_2025;
+- mysql: Needs MySQL 8.0.31 or newer. Use EXISTS on older servers.
+see UNION, EXCEPT, EXISTS
+
+# EXCEPT | keyword | minus, difference, set
+Keeps the rows of the first query that the second one does not return.
+syntax
+    query_1
+    EXCEPT
+    query_2;
+example
+    SELECT id FROM customers
+    EXCEPT
+    SELECT customer_id FROM orders;
+- The order of the queries matters.
+- mysql: Needs MySQL 8.0.31 or newer. Use NOT EXISTS on older servers.
+see UNION, INTERSECT, EXISTS
+
+# WITH | keyword | cte, common table expression, subquery
+Names a query so that the statement after it can use it like a table.
+syntax
+    WITH name AS (
+      query
+    )
+    SELECT ... FROM name;
+example
+    WITH totals AS (
+      SELECT customer_id, SUM(amount) AS total
+      FROM orders
+      GROUP BY customer_id
+    )
+    SELECT * FROM totals WHERE total > 1000;
+- Separate several names with commas after a single WITH.
+- tsql: The statement before WITH has to end with a semicolon.
+- mysql: Needs MySQL 8.0 or newer.
+see WITH RECURSIVE, SELECT
+
+# WITH RECURSIVE | keyword | cte, tree, hierarchy, loop, series
+A named query that reads its own rows until no new ones appear.
+syntax
+    WITH RECURSIVE name AS (
+      start_query
+      UNION ALL
+      SELECT ... FROM name WHERE stop_condition
+    )
+    SELECT * FROM name;
+syntax tsql
+    WITH name AS (
+      start_query
+      UNION ALL
+      SELECT ... FROM name WHERE stop_condition
+    )
+    SELECT * FROM name
+    OPTION (MAXRECURSION 100);
+example
+    WITH RECURSIVE n AS (
+      SELECT 1 AS value
+      UNION ALL
+      SELECT value + 1 FROM n WHERE value < 10
+    )
+    SELECT value FROM n;
+example tsql
+    WITH n AS (
+      SELECT 1 AS value
+      UNION ALL
+      SELECT value + 1 FROM n WHERE value < 10
+    )
+    SELECT value FROM n;
+- Always write a condition that ends the recursion.
+- tsql: There is no RECURSIVE keyword. The query fails after 100 rounds unless MAXRECURSION allows more.
+- mysql: Stops with an error after cte_max_recursion_depth rounds, 1000 by default.
+see WITH, Recursive CTE
+
+# CREATE TABLE | keyword | ddl, define, schema, primary key, identity, auto increment
+Defines a new table with its columns and constraints.
+syntax
+    CREATE TABLE [IF NOT EXISTS] name (
+      column type [NOT NULL] [DEFAULT value],
+      PRIMARY KEY (column)
+    );
+syntax tsql
+    CREATE TABLE schema.name (
+      column type [NOT NULL] [DEFAULT value],
+      PRIMARY KEY (column)
+    );
+example postgres
+    CREATE TABLE customers (
+      id bigint GENERATED ALWAYS AS IDENTITY PRIMARY KEY,
+      email text NOT NULL UNIQUE,
+      created_at timestamptz NOT NULL DEFAULT now()
+    );
+example mysql
+    CREATE TABLE customers (
+      id BIGINT AUTO_INCREMENT PRIMARY KEY,
+      email VARCHAR(255) NOT NULL UNIQUE,
+      created_at TIMESTAMP NOT NULL DEFAULT CURRENT_TIMESTAMP
+    );
+example sqlite
+    CREATE TABLE customers (
+      id INTEGER PRIMARY KEY,
+      email TEXT NOT NULL UNIQUE,
+      created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+    );
+example tsql
+    CREATE TABLE dbo.customers (
+      id BIGINT IDENTITY(1, 1) PRIMARY KEY,
+      email NVARCHAR(255) NOT NULL UNIQUE,
+      created_at DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
+    );
+- sqlite: An INTEGER PRIMARY KEY column numbers new rows by itself.
+- tsql: IF NOT EXISTS is not available here. Check OBJECT_ID('dbo.name') first.
+see ALTER TABLE, INTEGER, TIMESTAMP
+
+# ALTER TABLE | keyword | ddl, add column, rename, drop column, change type
+Changes the columns or constraints of an existing table.
+syntax
+    ALTER TABLE name ADD COLUMN column type;
+    ALTER TABLE name DROP COLUMN column;
+    ALTER TABLE name RENAME COLUMN old TO new;
+syntax tsql
+    ALTER TABLE name ADD column type;
+    ALTER TABLE name ALTER COLUMN column type;
+    ALTER TABLE name DROP COLUMN column;
+    EXEC sp_rename 'name.old', 'new', 'COLUMN';
+example
+    ALTER TABLE customers ADD COLUMN phone VARCHAR(30);
+example tsql
+    ALTER TABLE customers ADD phone NVARCHAR(30) NULL;
+- Large tables can be locked while they change. Try it on a copy first.
+- postgres: Change a type with ALTER COLUMN name TYPE new_type.
+- mysql: Change a type with MODIFY COLUMN name new_type.
+- sqlite: A column type cannot be changed. Create a new table and copy the rows.
+see CREATE TABLE
+
+# TRANSACTIONS | keyword | begin, commit, rollback, savepoint, atomic, acid
+Makes several statements succeed or fail together.
+syntax
+    BEGIN;
+    -- statements
+    COMMIT;    -- or ROLLBACK;
+syntax mysql
+    START TRANSACTION;
+    -- statements
+    COMMIT;    -- or ROLLBACK;
+syntax tsql
+    BEGIN TRANSACTION;
+    -- statements
+    COMMIT TRANSACTION;    -- or ROLLBACK TRANSACTION;
+example
+    BEGIN;
+    UPDATE accounts SET balance = balance - 50 WHERE id = 1;
+    UPDATE accounts SET balance = balance + 50 WHERE id = 2;
+    COMMIT;
+example mysql
+    START TRANSACTION;
+    UPDATE accounts SET balance = balance - 50 WHERE id = 1;
+    UPDATE accounts SET balance = balance + 50 WHERE id = 2;
+    COMMIT;
+example tsql
+    SET XACT_ABORT ON;
+    BEGIN TRANSACTION;
+    UPDATE accounts SET balance = balance - 50 WHERE id = 1;
+    UPDATE accounts SET balance = balance + 50 WHERE id = 2;
+    COMMIT TRANSACTION;
+- Keep transactions short, because they hold locks.
+- mysql: CREATE TABLE, ALTER TABLE and similar statements commit on their own.
+- tsql: Without XACT_ABORT ON some errors leave the transaction open.
+see Upsert
+
+# FROM | clause | table, source, alias
+Names the tables or subqueries that a query reads.
+syntax
+    FROM table [AS alias]
+    FROM (query) AS alias
+example
+    SELECT o.id, o.amount
+    FROM orders AS o;
+- FROM is evaluated before WHERE and SELECT.
+see SELECT, JOIN
+
+# WHERE | clause | filter, condition, and, or
+Keeps only the rows for which a condition is true.
+syntax
+    WHERE condition [AND | OR condition]
+example
+    SELECT * FROM orders
+    WHERE status = 'paid' AND amount >= 100;
+- A comparison with NULL is never true. Use IS NULL.
+- AND binds tighter than OR, so use brackets when you mix them.
+- Aggregates belong in HAVING.
+see HAVING, IS NULL, IN
+
+# GROUP BY | clause | aggregate, summary, per
+Turns rows with equal values into one row per group.
+syntax
+    SELECT column, AGGREGATE(value)
+    FROM table
+    GROUP BY column;
+example
+    SELECT country, COUNT(*) AS customers
+    FROM customers
+    GROUP BY country;
+- Every selected column has to be grouped or aggregated.
+- sqlite: Other columns are allowed, but their value comes from any row of the group.
+- mysql: The same rule holds while ONLY_FULL_GROUP_BY is on, which is the default.
+see HAVING, COUNT, SUM
+
+# HAVING | clause | filter groups, aggregate condition
+Filters groups after they were aggregated.
+syntax
+    GROUP BY column
+    HAVING AGGREGATE(value) condition
+example
+    SELECT customer_id, SUM(amount) AS total
+    FROM orders
+    GROUP BY customer_id
+    HAVING SUM(amount) > 1000;
+- Put conditions on single rows into WHERE. That leaves less to group.
+see GROUP BY, WHERE
+
+# ORDER BY | clause | sort, asc, desc, nulls last
+Sorts the result.
+syntax
+    ORDER BY column [ASC | DESC], ...
+syntax postgres sqlite
+    ORDER BY column [ASC | DESC] [NULLS FIRST | NULLS LAST], ...
+example
+    SELECT name, created_at
+    FROM customers
+    ORDER BY created_at DESC, id DESC;
+- Without ORDER BY the order of rows is not defined.
+- Add a unique column at the end for a stable order.
+- postgres: NULL counts as larger than any value.
+- mysql: NULL counts as smaller than any value.
+- sqlite: NULL counts as smaller than any value. NULLS LAST needs 3.30 or newer.
+- tsql: NULL counts as smaller than any value.
+see LIMIT, Pagination
+
+# LIMIT | clause | first rows, fetch, top, page size
+Returns no more than a given number of rows.
+syntax
+    ORDER BY column
+    LIMIT count;
+syntax tsql
+    SELECT TOP (count) ... ORDER BY column;
+    -- or
+    ORDER BY column OFFSET 0 ROWS FETCH NEXT count ROWS ONLY;
+example
+    SELECT * FROM orders
+    ORDER BY amount DESC
+    LIMIT 10;
+example tsql
+    SELECT TOP (10) * FROM orders
+    ORDER BY amount DESC;
+- Together with ORDER BY the result is predictable.
+- postgres: FETCH FIRST 10 ROWS ONLY means the same.
+see OFFSET, ORDER BY, Top Clause (T-SQL)
+
+# OFFSET | clause | skip, page
+Skips rows before it returns the rest.
+syntax
+    ORDER BY column
+    LIMIT count OFFSET skipped;
+syntax tsql
+    ORDER BY column
+    OFFSET skipped ROWS FETCH NEXT count ROWS ONLY;
+example
+    SELECT * FROM products
+    ORDER BY id
+    LIMIT 20 OFFSET 40;
+example tsql
+    SELECT * FROM products
+    ORDER BY id
+    OFFSET 40 ROWS FETCH NEXT 20 ROWS ONLY;
+- Skipped rows are still read, so large offsets are slow.
+- tsql: ORDER BY is required.
+see LIMIT, Pagination, Keyset Pagination
+
+# JOIN | clause | inner, left, right, full, cross, on, using, combine tables
+Combines rows of two tables that belong together.
+syntax
+    FROM a
+    [INNER | LEFT | RIGHT | FULL] JOIN b ON a.key = b.key
+    CROSS JOIN c
+syntax mysql
+    FROM a
+    [INNER | LEFT | RIGHT] JOIN b ON a.key = b.key
+    CROSS JOIN c
+example
+    SELECT c.name, o.amount
+    FROM customers AS c
+    LEFT JOIN orders AS o ON o.customer_id = c.id;
+- INNER keeps matches only. LEFT also keeps rows of the first table without a match.
+- After a LEFT JOIN, a WHERE condition on the second table drops the rows without a match. Put it into ON.
+- mysql: FULL JOIN does not exist. Combine a LEFT and a RIGHT JOIN with UNION.
+- sqlite: RIGHT and FULL JOIN need 3.39 or newer.
+see FROM, EXISTS
+
+# COUNT | function | aggregate, number of rows, distinct
+Counts rows or values.
+syntax
+    COUNT(*)
+    COUNT(expression)
+    COUNT(DISTINCT expression)
+example
+    SELECT COUNT(*) AS orders, COUNT(DISTINCT customer_id) AS customers
+    FROM orders;
+- COUNT(column) leaves out NULL. COUNT(*) counts every row.
+- tsql: Use COUNT_BIG when there may be more than about two billion rows.
+see SUM, GROUP BY, Conditional Aggregation
+
+# SUM | function | aggregate, total, add
+Adds up the values of a group.
+syntax
+    SUM(expression)
+example
+    SELECT customer_id, SUM(amount) AS total
+    FROM orders
+    GROUP BY customer_id;
+- NULL values are left out. Without any value the result is NULL, so COALESCE(SUM(x), 0) is common.
+see AVG, COUNT, COALESCE
+
+# AVG | function | aggregate, mean, average
+Averages the values of a group.
+syntax
+    AVG(expression)
+example
+    SELECT AVG(amount) AS average_order
+    FROM orders;
+- NULL values are left out, which is not the same as counting them as 0.
+- tsql: The average of whole numbers is cut to a whole number. Convert to DECIMAL first.
+see SUM, COUNT
+
+# MIN | function | aggregate, smallest, earliest, first
+Finds the smallest value of a group.
+syntax
+    MIN(expression)
+example
+    SELECT customer_id, MIN(created_at) AS first_order
+    FROM orders
+    GROUP BY customer_id;
+- Works with numbers, texts and dates.
+see MAX, Latest Row per Key
+
+# MAX | function | aggregate, largest, latest, last
+Finds the largest value of a group.
+syntax
+    MAX(expression)
+example
+    SELECT customer_id, MAX(created_at) AS last_order
+    FROM orders
+    GROUP BY customer_id;
+- It returns the value only. See the pattern for the latest row to get the other columns.
+see MIN, Latest Row per Key
+
+# STRING_AGG | function | aggregate, group_concat, listagg, join strings, comma separated
+Joins the texts of a group with a separator.
+syntax postgres
+    STRING_AGG(expression, separator [ORDER BY column])
+syntax mysql
+    GROUP_CONCAT(expression [ORDER BY column] [SEPARATOR ', '])
+syntax sqlite
+    GROUP_CONCAT(expression, separator)
+syntax tsql
+    STRING_AGG(expression, separator) [WITHIN GROUP (ORDER BY column)]
+example postgres
+    SELECT order_id, STRING_AGG(sku, ', ' ORDER BY sku) AS skus
+    FROM order_items
+    GROUP BY order_id;
+example mysql
+    SELECT order_id, GROUP_CONCAT(sku ORDER BY sku SEPARATOR ', ') AS skus
+    FROM order_items
+    GROUP BY order_id;
+example sqlite
+    SELECT order_id, GROUP_CONCAT(sku, ', ') AS skus
+    FROM order_items
+    GROUP BY order_id;
+example tsql
+    SELECT order_id, STRING_AGG(sku, ', ') WITHIN GROUP (ORDER BY sku) AS skus
+    FROM order_items
+    GROUP BY order_id;
+- mysql: The result is cut after group_concat_max_len bytes, 1024 by default.
+- sqlite: The order is not defined. STRING_AGG also works from 3.44 on.
+- tsql: Needs SQL Server 2017 or newer.
+see CONCAT, GROUP BY
+
+# CONCAT | function | string, join, append, plus, pipes
+Joins texts into one.
+syntax
+    CONCAT(text_1, text_2, ...)
+syntax postgres
+    CONCAT(text_1, text_2, ...)
+    text_1 || text_2
+syntax sqlite
+    text_1 || text_2
+example
+    SELECT CONCAT(first_name, ' ', last_name) AS name
+    FROM customers;
+example sqlite
+    SELECT first_name || ' ' || last_name AS name
+    FROM customers;
+- postgres: CONCAT treats NULL as empty text, while || gives NULL.
+- mysql: One NULL makes the whole result NULL. The || sign means OR by default.
+- sqlite: One NULL makes the whole result NULL. CONCAT also works from 3.44 on.
+- tsql: CONCAT treats NULL as empty text. The + sign gives NULL.
+see STRING_AGG, COALESCE
+
+# SUBSTRING | function | string, substr, part, slice
+Cuts a part out of a text.
+syntax
+    SUBSTRING(text, start, length)
+syntax sqlite
+    SUBSTR(text, start, length)
+example
+    SELECT SUBSTRING(phone, 1, 3) AS area_code
+    FROM customers;
+example sqlite
+    SELECT SUBSTR(phone, 1, 3) AS area_code
+    FROM customers;
+- The first character has position 1.
+- tsql: The length is required.
+see LENGTH, TRIM
+
+# LENGTH | function | string, len, char_length, size
+Counts the characters of a text.
+syntax
+    LENGTH(text)
+syntax mysql
+    CHAR_LENGTH(text)
+syntax tsql
+    LEN(text)
+example
+    SELECT name FROM products
+    WHERE LENGTH(name) > 40;
+example mysql
+    SELECT name FROM products
+    WHERE CHAR_LENGTH(name) > 40;
+example tsql
+    SELECT name FROM products
+    WHERE LEN(name) > 40;
+- mysql: LENGTH counts bytes, so other alphabets give larger numbers.
+- tsql: LEN leaves out spaces at the end. DATALENGTH counts bytes.
+see SUBSTRING, TRIM
+
+# TRIM | function | string, whitespace, ltrim, rtrim, strip
+Removes spaces or other characters from both ends of a text.
+syntax
+    TRIM(text)
+    TRIM(BOTH characters FROM text)
+syntax sqlite
+    TRIM(text)
+    TRIM(text, characters)
+syntax tsql
+    TRIM(text)
+    TRIM(characters FROM text)
+example
+    SELECT TRIM(email) AS email
+    FROM leads;
+- LTRIM and RTRIM work on one end.
+- mysql: Removes the given text as a whole, not each of its characters.
+- tsql: Needs SQL Server 2017 or newer. Use LTRIM(RTRIM(text)) before that.
+see LENGTH, LOWER
+
+# LOWER | function | string, lowercase, case
+Changes a text to small letters.
+syntax
+    LOWER(text)
+example
+    SELECT * FROM customers
+    WHERE LOWER(email) = 'ann@example.com';
+- An ordinary index on the column does not help this condition. Index the expression instead.
+- sqlite: Only the letters A to Z change.
+see UPPER, ILIKE
+
+# UPPER | function | string, uppercase, capital, case
+Changes a text to capital letters.
+syntax
+    UPPER(text)
+example
+    SELECT UPPER(country_code) AS country
+    FROM addresses;
+- sqlite: Only the letters a to z change.
+see LOWER
+
+# CURRENT_TIMESTAMP | function | now, getdate, date, time, today
+Gives the current date and time.
+syntax
+    CURRENT_TIMESTAMP
+example
+    UPDATE customers
+    SET updated_at = CURRENT_TIMESTAMP
+    WHERE id = 7;
+- postgres: The time at which the transaction started, with time zone. now() is the same.
+- mysql: The time zone of the session. UTC_TIMESTAMP() gives UTC.
+- sqlite: A text such as 2025-01-31 12:00:00, always in UTC.
+- tsql: The local time of the server. SYSUTCDATETIME() gives UTC.
+see DATE_TRUNC, TIMESTAMP
+
+# DATE_TRUNC | function | date, round, month, week, day, datetrunc, group by month
+Rounds a date down to the start of a day, month or other unit.
+syntax postgres
+    DATE_TRUNC('month', timestamp)
+syntax mysql
+    DATE_FORMAT(date, '%Y-%m-01')
+syntax sqlite
+    date(value, 'start of month')
+syntax tsql
+    DATETRUNC(month, date)
+example postgres
+    SELECT DATE_TRUNC('month', created_at) AS month, COUNT(*) AS orders
+    FROM orders
+    GROUP BY 1
+    ORDER BY 1;
+example mysql
+    SELECT DATE_FORMAT(created_at, '%Y-%m-01') AS month, COUNT(*) AS orders
+    FROM orders
+    GROUP BY month
+    ORDER BY month;
+example sqlite
+    SELECT date(created_at, 'start of month') AS month, COUNT(*) AS orders
+    FROM orders
+    GROUP BY month
+    ORDER BY month;
+example tsql
+    SELECT DATETRUNC(month, created_at) AS month, COUNT(*) AS orders
+    FROM orders
+    GROUP BY DATETRUNC(month, created_at)
+    ORDER BY month;
+- mysql: The result is a text. Put DATE() around it to get a date.
+- tsql: Needs SQL Server 2022. Older versions use DATEFROMPARTS(YEAR(d), MONTH(d), 1).
+see EXTRACT, CURRENT_TIMESTAMP
+
+# EXTRACT | function | date, year, month, day, hour, datepart, strftime
+Takes one part, such as the year, out of a date.
+syntax
+    EXTRACT(part FROM date)
+syntax sqlite
+    strftime('%Y', date)
+syntax tsql
+    DATEPART(part, date)
+example
+    SELECT EXTRACT(YEAR FROM created_at) AS year, COUNT(*) AS orders
+    FROM orders
+    GROUP BY EXTRACT(YEAR FROM created_at);
+example sqlite
+    SELECT CAST(strftime('%Y', created_at) AS INTEGER) AS year, COUNT(*) AS orders
+    FROM orders
+    GROUP BY year;
+example tsql
+    SELECT DATEPART(year, created_at) AS year, COUNT(*) AS orders
+    FROM orders
+    GROUP BY DATEPART(year, created_at);
+- To filter by a period, compare the column with a start and an end. That can use an index.
+- sqlite: strftime returns text.
+see DATE_TRUNC, BETWEEN
+
+# DATEADD / INTERVAL | function | date, add days, subtract, date_add, date_sub, ago
+Adds time to a date or takes it away.
+syntax postgres
+    date + INTERVAL '7 days'
+syntax mysql
+    DATE_ADD(date, INTERVAL 7 DAY)
+    DATE_SUB(date, INTERVAL 7 DAY)
+syntax sqlite
+    datetime(date, '+7 days')
+syntax tsql
+    DATEADD(day, 7, date)
+example postgres
+    SELECT * FROM orders
+    WHERE created_at >= now() - INTERVAL '30 days';
+example mysql
+    SELECT * FROM orders
+    WHERE created_at >= NOW() - INTERVAL 30 DAY;
+example sqlite
+    SELECT * FROM orders
+    WHERE created_at >= datetime('now', '-30 days');
+example tsql
+    SELECT * FROM orders
+    WHERE created_at >= DATEADD(day, -30, SYSUTCDATETIME());
+- sqlite: datetime() only compares well with dates stored in the same text form.
+see CURRENT_TIMESTAMP, DATE_TRUNC
+
+# COALESCE | function | null, default, ifnull, isnull, nvl, fallback
+Returns the first of its values that is not NULL.
+syntax
+    COALESCE(value_1, value_2, ...)
+example
+    SELECT name, COALESCE(phone, email, 'no contact') AS contact
+    FROM customers;
+- All values should have the same kind of type.
+- tsql: ISNULL(a, b) is similar but takes the type of the first value.
+see NULLIF, IS NULL
+
+# NULLIF | function | null, division by zero, empty string
+Returns NULL when two values are equal, otherwise the first one.
+syntax
+    NULLIF(value, unwanted)
+example
+    SELECT revenue / NULLIF(visits, 0) AS revenue_per_visit
+    FROM pages;
+- It avoids a division by zero, because dividing by NULL gives NULL.
+see COALESCE
+
+# JSON_EXTRACT | function | json, path, get, object
+Reads a value from JSON by its path.
+syntax postgres
+    column -> 'key'
+    column #> '{key,0}'
+syntax mysql sqlite
+    JSON_EXTRACT(json, '$.key')
+syntax tsql
+    JSON_VALUE(json, '$.key')
+    JSON_QUERY(json, '$.key')
+example postgres
+    SELECT payload #>> '{address,city}' AS city
+    FROM events;
+example mysql
+    SELECT JSON_UNQUOTE(JSON_EXTRACT(payload, '$.address.city')) AS city
+    FROM events;
+example sqlite
+    SELECT JSON_EXTRACT(payload, '$.address.city') AS city
+    FROM events;
+example tsql
+    SELECT JSON_VALUE(payload, '$.address.city') AS city
+    FROM events;
+- mysql: Texts keep their quotes. JSON_UNQUOTE or the ->> operator removes them.
+- sqlite: Texts and numbers become SQL values. Objects and lists stay JSON.
+- tsql: JSON_VALUE is for single values and JSON_QUERY for objects and lists.
+see JSON_VALUE, JSON Operators
+
+# JSON_VALUE | function | json, scalar, path, returning
+Reads one text, number or boolean from JSON as an SQL value.
+only postgres mysql tsql
+syntax
+    JSON_VALUE(json, '$.key' [RETURNING type])
+syntax tsql
+    JSON_VALUE(json, '$.key')
+example
+    SELECT JSON_VALUE(payload, '$.total' RETURNING DECIMAL(10, 2)) AS total
+    FROM orders;
+example tsql
+    SELECT CAST(JSON_VALUE(payload, '$.total') AS DECIMAL(10, 2)) AS total
+    FROM orders;
+- postgres: Needs PostgreSQL 17 or newer. Use the ->> operator before that.
+- mysql: Needs MySQL 8.0.21 or newer.
+- tsql: The result has at most 4000 characters. Longer values give NULL.
+see JSON_EXTRACT, JSON Operators
+
+# IS NULL | operator | null, missing, is not null, empty
+Checks whether a value is missing.
+syntax
+    expression IS NULL
+    expression IS NOT NULL
+example
+    SELECT * FROM orders
+    WHERE shipped_at IS NULL;
+- A comparison such as = NULL is never true.
+see COALESCE, NULLIF
+
+# LIKE | operator | pattern, wildcard, contains, starts with, search
+Compares a text with a simple pattern.
+syntax
+    text LIKE pattern [ESCAPE character]
+example
+    SELECT * FROM products
+    WHERE name LIKE 'Blue%';
+- % stands for any number of characters and _ for exactly one.
+- A pattern that starts with % cannot use an ordinary index.
+- postgres: Upper and lower case differ. Use ILIKE to ignore that.
+- mysql: Upper and lower case are the same with the usual collations.
+- sqlite: The case of the letters A to Z does not matter.
+- tsql: The collation of the column decides whether case matters.
+see ILIKE, LOWER
+
+# ILIKE | operator | case insensitive, pattern, search
+Works like LIKE but ignores upper and lower case.
+only postgres
+syntax
+    text ILIKE pattern
+example
+    SELECT * FROM customers
+    WHERE name ILIKE '%ann%';
+- An index with pg_trgm makes such searches fast.
+- Other databases compare LOWER(text) with a pattern in small letters.
+see LIKE, LOWER
+
+# EXISTS | operator | subquery, semi join, not exists, anti join
+Checks whether a subquery returns at least one row.
+syntax
+    [NOT] EXISTS (subquery)
+example
+    SELECT * FROM customers AS c
+    WHERE NOT EXISTS (
+      SELECT 1 FROM orders AS o
+      WHERE o.customer_id = c.id
+    );
+- NOT EXISTS is safe when the subquery contains NULL, unlike NOT IN.
+see IN, JOIN
+
+# IN | operator | list, any, subquery, not in
+Checks whether a value is in a list or in the result of a subquery.
+syntax
+    expression [NOT] IN (value_1, value_2, ...)
+    expression [NOT] IN (subquery)
+example
+    SELECT * FROM orders
+    WHERE status IN ('paid', 'shipped');
+- NOT IN finds nothing when the list contains NULL. Use NOT EXISTS there.
+see EXISTS, BETWEEN
+
+# BETWEEN | operator | range, from to, dates
+Checks whether a value lies in a range, both ends included.
+syntax
+    expression [NOT] BETWEEN low AND high
+example
+    SELECT * FROM products
+    WHERE price BETWEEN 10 AND 20;
+- For times, write created_at >= start AND created_at < next_start. BETWEEN would miss or repeat the last moment.
+see WHERE, IN
+
+# JSON Operators | operator | json, jsonb, arrow, contains, key
+Short signs that read or test JSON values.
+only postgres mysql sqlite
+syntax postgres
+    json -> 'key'      -- JSON
+    json ->> 'key'     -- text
+    jsonb @> '{"a": 1}'  -- contains
+    jsonb ? 'key'      -- has key
+syntax mysql
+    column -> '$.key'   -- JSON
+    column ->> '$.key'  -- text
+syntax sqlite
+    json -> '$.key'     -- JSON
+    json ->> '$.key'    -- SQL value
+example postgres
+    SELECT id, payload ->> 'type' AS type
+    FROM events
+    WHERE payload @> '{"source": "web"}';
+example mysql sqlite
+    SELECT id, payload ->> '$.type' AS type
+    FROM events
+    WHERE payload ->> '$.source' = 'web';
+- postgres: A GIN index on a jsonb column makes @> and ? fast.
+- mysql: The left side has to be a column, not an expression.
+- sqlite: Needs 3.38 or newer.
+see JSON_EXTRACT, JSON_VALUE
+
+# INTEGER | datatype | int, bigint, smallint, number, whole
+Stores whole numbers.
+syntax
+    SMALLINT   -- 2 bytes, to 32767
+    INTEGER    -- 4 bytes, to about 2.1 billion
+    BIGINT     -- 8 bytes, to about 9.2 * 10^18
+syntax sqlite
+    INTEGER    -- up to 8 bytes, to about 9.2 * 10^18
+example
+    CREATE TABLE stock (
+      product_id BIGINT NOT NULL,
+      quantity INTEGER NOT NULL DEFAULT 0
+    );
+- Choose BIGINT for keys of tables that may grow large.
+- mysql: Adding UNSIGNED doubles the upper limit and forbids negative numbers.
+- tsql: The usual name is INT. TINYINT holds 0 to 255.
+see DECIMAL, CREATE TABLE
+
+# DECIMAL | datatype | numeric, money, exact, precision, scale, price
+Stores exact numbers with a fixed number of decimal places.
+syntax
+    DECIMAL(precision, scale)
+example
+    CREATE TABLE prices (
+      product_id INTEGER NOT NULL,
+      amount DECIMAL(12, 2) NOT NULL
+    );
+- DECIMAL(12, 2) has 12 digits in all, 2 of them after the point.
+- Use it for money. FLOAT and REAL round.
+- sqlite: Numbers are stored as floating point anyway. Store money in cents as INTEGER.
+see INTEGER, SUM
+
+# BOOLEAN | datatype | bool, bit, true, false, flag
+Stores true or false.
+syntax
+    BOOLEAN
+syntax sqlite
+    INTEGER CHECK (column IN (0, 1))
+syntax tsql
+    BIT
+example postgres
+    SELECT * FROM customers WHERE is_active;
+example mysql sqlite
+    SELECT * FROM customers WHERE is_active = TRUE;
+example tsql
+    SELECT * FROM customers WHERE is_active = 1;
+- The column can also be NULL unless it is NOT NULL.
+- mysql: BOOLEAN is another name for TINYINT(1), so 2 can be stored too.
+- sqlite: TRUE and FALSE are other names for 1 and 0, from 3.23 on.
+- tsql: BIT holds 1, 0 or NULL and cannot stand alone as a condition.
+see INTEGER, CREATE TABLE
+
+# TIMESTAMP | datatype | datetime, date, time, timezone, timestamptz, datetime2
+Stores a date with a time.
+syntax postgres
+    TIMESTAMP      -- without time zone
+    TIMESTAMPTZ    -- a point in time
+syntax mysql
+    TIMESTAMP(6)   -- kept in UTC, years 1970 to 2038
+    DATETIME(6)    -- without time zone
+syntax sqlite
+    TEXT           -- 2025-01-31 12:00:00
+    INTEGER        -- Unix time
+syntax tsql
+    DATETIME2        -- without time zone
+    DATETIMEOFFSET   -- with offset from UTC
+example postgres
+    CREATE TABLE events (
+      id bigint PRIMARY KEY,
+      happened_at timestamptz NOT NULL DEFAULT now()
+    );
+example mysql
+    CREATE TABLE events (
+      id BIGINT PRIMARY KEY,
+      happened_at DATETIME(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6)
+    );
+example sqlite
+    CREATE TABLE events (
+      id INTEGER PRIMARY KEY,
+      happened_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+    );
+example tsql
+    CREATE TABLE events (
+      id BIGINT PRIMARY KEY,
+      happened_at DATETIME2 NOT NULL DEFAULT SYSUTCDATETIME()
+    );
+- Store times in UTC and convert them for display.
+- tsql: The type called TIMESTAMP is a row version, not a time.
+see CURRENT_TIMESTAMP, DATE_TRUNC
+
+# Upsert | pattern | insert or update, on conflict, merge, on duplicate key, replace
+Inserts a row, or updates it when its key already exists.
+syntax postgres sqlite
+    INSERT INTO table (key, value) VALUES (...)
+    ON CONFLICT (key) DO UPDATE SET value = excluded.value;
+syntax mysql
+    INSERT INTO table (key, value) VALUES (...) AS new
+    ON DUPLICATE KEY UPDATE value = new.value;
+syntax tsql
+    MERGE table WITH (HOLDLOCK) AS t
+    USING (VALUES (...)) AS s (key, value) ON t.key = s.key
+    WHEN MATCHED THEN UPDATE SET value = s.value
+    WHEN NOT MATCHED THEN INSERT (key, value) VALUES (s.key, s.value);
+example postgres sqlite
+    INSERT INTO settings (name, content)
+    VALUES ('theme', 'dark')
+    ON CONFLICT (name) DO UPDATE SET content = excluded.content;
+example mysql
+    INSERT INTO settings (name, content)
+    VALUES ('theme', 'dark') AS new
+    ON DUPLICATE KEY UPDATE content = new.content;
+example tsql
+    MERGE settings WITH (HOLDLOCK) AS t
+    USING (VALUES ('theme', 'dark')) AS s (name, content) ON t.name = s.name
+    WHEN MATCHED THEN UPDATE SET content = s.content
+    WHEN NOT MATCHED THEN INSERT (name, content) VALUES (s.name, s.content);
+- The key needs a primary key or a unique constraint.
+- mysql: The AS new form needs 8.0.19. Older servers use VALUES(content).
+- sqlite: Needs 3.24 or newer.
+- tsql: HOLDLOCK keeps two sessions from inserting the same key. MERGE has to end with a semicolon.
+see TRANSACTIONS
+
+# Pagination | pattern | page, limit offset, next page
+Shows a long result one page at a time.
+syntax
+    ORDER BY sort_column, id
+    LIMIT page_size OFFSET (page - 1) * page_size;
+syntax tsql
+    ORDER BY sort_column, id
+    OFFSET (@page - 1) * @page_size ROWS
+    FETCH NEXT @page_size ROWS ONLY;
+example
+    SELECT id, name FROM products
+    ORDER BY name, id
+    LIMIT 25 OFFSET 50;
+example tsql
+    SELECT id, name FROM products
+    ORDER BY name, id
+    OFFSET 50 ROWS FETCH NEXT 25 ROWS ONLY;
+- End the order with a unique column, or rows may repeat or go missing between pages.
+- mysql: LIMIT and OFFSET take numbers only, so calculate the offset in your program.
+see Keyset Pagination, LIMIT, OFFSET
+
+# Keyset Pagination | pattern | cursor, seek, infinite scroll, fast paging
+Continues after the last row of the page before, which stays fast on every page.
+syntax
+    WHERE (sort_column, id) > (last_value, last_id)
+    ORDER BY sort_column, id
+    LIMIT page_size;
+syntax tsql
+    WHERE sort_column > @last_value
+       OR (sort_column = @last_value AND id > @last_id)
+    ORDER BY sort_column, id
+    OFFSET 0 ROWS FETCH NEXT @page_size ROWS ONLY;
+example
+    SELECT id, created_at FROM orders
+    WHERE (created_at, id) < ('2025-01-31 12:00:00', 812)
+    ORDER BY created_at DESC, id DESC
+    LIMIT 25;
+example tsql
+    SELECT TOP (25) id, created_at FROM orders
+    WHERE created_at < '2025-01-31T12:00:00'
+       OR (created_at = '2025-01-31T12:00:00' AND id < 812)
+    ORDER BY created_at DESC, id DESC;
+- It needs an index on the sorted columns and cannot jump to a page number.
+- sqlite: Comparing rows needs 3.15 or newer.
+see Pagination, ORDER BY
+
+# Top N per Group | pattern | row_number, window, rank, partition by, best per category
+Keeps the first few rows of every group.
+syntax
+    ROW_NUMBER() OVER (PARTITION BY group_column ORDER BY sort_column DESC)
+example
+    SELECT category, name, sales
+    FROM (
+      SELECT category, name, sales,
+             ROW_NUMBER() OVER (PARTITION BY category ORDER BY sales DESC) AS place
+      FROM products
+    ) AS ranked
+    WHERE place <= 3;
+- RANK gives equal rows the same place, so a group may return more rows.
+- mysql: Needs MySQL 8.0 or newer.
+- sqlite: Needs 3.25 or newer.
+see Latest Row per Key, ORDER BY
+
+# Latest Row per Key | pattern | most recent, distinct on, newest, last record
+Finds the newest whole row for every key.
+syntax
+    ROW_NUMBER() OVER (PARTITION BY key ORDER BY time DESC) = 1
+syntax postgres
+    SELECT DISTINCT ON (key) *
+    FROM table
+    ORDER BY key, time DESC;
+example
+    SELECT *
+    FROM (
+      SELECT o.*,
+             ROW_NUMBER() OVER (PARTITION BY customer_id ORDER BY created_at DESC, id DESC) AS place
+      FROM orders AS o
+    ) AS ranked
+    WHERE place = 1;
+example postgres
+    SELECT DISTINCT ON (customer_id) *
+    FROM orders
+    ORDER BY customer_id, created_at DESC, id DESC;
+- An index on the key and the time makes this fast.
+- A window function cannot stand in WHERE, so it needs a subquery.
+see Top N per Group, MAX
+
+# Conditional Aggregation | pattern | case when, filter, count if, sum if
+Counts or adds only the rows that meet a condition, several conditions at once.
+syntax
+    SUM(CASE WHEN condition THEN 1 ELSE 0 END)
+syntax postgres sqlite
+    COUNT(*) FILTER (WHERE condition)
+example
+    SELECT customer_id,
+           SUM(CASE WHEN status = 'paid' THEN 1 ELSE 0 END) AS paid,
+           SUM(CASE WHEN status = 'open' THEN 1 ELSE 0 END) AS still_open
+    FROM orders
+    GROUP BY customer_id;
+example postgres sqlite
+    SELECT customer_id,
+           COUNT(*) FILTER (WHERE status = 'paid') AS paid,
+           COUNT(*) FILTER (WHERE status = 'open') AS still_open
+    FROM orders
+    GROUP BY customer_id;
+- One pass over the table replaces several queries.
+- sqlite: FILTER for ordinary aggregates needs 3.30 or newer.
+see Pivot Emulation, COUNT, SUM
+
+# Delete with Join | pattern | delete using, remove related rows
+Deletes rows that are chosen with the help of another table.
+syntax postgres
+    DELETE FROM a USING b
+    WHERE a.b_id = b.id AND condition;
+syntax mysql
+    DELETE a FROM a
+    JOIN b ON b.id = a.b_id
+    WHERE condition;
+syntax sqlite
+    DELETE FROM a
+    WHERE b_id IN (SELECT id FROM b WHERE condition);
+syntax tsql
+    DELETE a FROM a
+    JOIN b ON b.id = a.b_id
+    WHERE condition;
+example postgres
+    DELETE FROM sessions AS s USING customers AS c
+    WHERE s.customer_id = c.id AND c.closed;
+example mysql
+    DELETE s FROM sessions AS s
+    JOIN customers AS c ON c.id = s.customer_id
+    WHERE c.closed;
+example sqlite
+    DELETE FROM sessions
+    WHERE customer_id IN (SELECT id FROM customers WHERE closed);
+example tsql
+    DELETE s FROM sessions AS s
+    JOIN customers AS c ON c.id = s.customer_id
+    WHERE c.closed = 1;
+- Run it as a SELECT first, and inside a transaction.
+see JOIN, TRANSACTIONS, EXISTS
+
+# Recursive CTE | pattern | tree, hierarchy, parent child, organisation chart
+Walks through a tree, for example all employees below a manager.
+syntax
+    WITH RECURSIVE tree AS (
+      SELECT id, parent_id, 0 AS depth FROM nodes WHERE id = root
+      UNION ALL
+      SELECT n.id, n.parent_id, t.depth + 1
+      FROM nodes AS n JOIN tree AS t ON n.parent_id = t.id
+    )
+    SELECT * FROM tree;
+syntax tsql
+    WITH tree AS (
+      SELECT id, parent_id, 0 AS depth FROM nodes WHERE id = @root
+      UNION ALL
+      SELECT n.id, n.parent_id, t.depth + 1
+      FROM nodes AS n JOIN tree AS t ON n.parent_id = t.id
+    )
+    SELECT * FROM tree;
+example
+    WITH RECURSIVE team AS (
+      SELECT id, name, 0 AS depth FROM employees WHERE id = 1
+      UNION ALL
+      SELECT e.id, e.name, t.depth + 1
+      FROM employees AS e JOIN team AS t ON e.manager_id = t.id
+    )
+    SELECT * FROM team ORDER BY depth;
+example tsql
+    WITH team AS (
+      SELECT id, name, 0 AS depth FROM employees WHERE id = 1
+      UNION ALL
+      SELECT e.id, e.name, t.depth + 1
+      FROM employees AS e JOIN team AS t ON e.manager_id = t.id
+    )
+    SELECT * FROM team ORDER BY depth;
+- A loop in the data never ends. Stop at a depth to be safe.
+see WITH RECURSIVE, WITH
+
+# Pivot Emulation | pattern | crosstab, rows to columns, report, case when
+Turns values of a column into columns of the result.
+syntax
+    SELECT key,
+           SUM(CASE WHEN column = 'a' THEN value END) AS a,
+           SUM(CASE WHEN column = 'b' THEN value END) AS b
+    FROM table
+    GROUP BY key;
+example
+    SELECT product_id,
+           SUM(CASE WHEN quarter = 1 THEN amount ELSE 0 END) AS q1,
+           SUM(CASE WHEN quarter = 2 THEN amount ELSE 0 END) AS q2
+    FROM sales
+    GROUP BY product_id;
+- The columns have to be known when the query is written.
+- postgres: The tablefunc extension offers crosstab().
+- tsql: The PIVOT operator does the same.
+see Conditional Aggregation, GROUP BY
+
+# Top Clause (T-SQL) | clause | top, first rows, with ties, percent, limit
+Returns the first rows of a result in SQL Server.
+only tsql
+syntax
+    SELECT TOP (count) [PERCENT] [WITH TIES] columns
+    FROM table
+    ORDER BY column;
+example
+    SELECT TOP (5) WITH TIES name, score
+    FROM players
+    ORDER BY score DESC;
+- WITH TIES also returns further rows that equal the last one. It needs ORDER BY.
+see LIMIT, ORDER BY

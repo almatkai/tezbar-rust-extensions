@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sendportal",
+  "slug": "sendportal",
+  "name": "SendPortal",
+  "version": "0.1.0",
+  "description": "Manage the subscribers and templates of your SendPortal workspace.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sendportal/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "subscribers",
+      "title": "Subscribers",
+      "description": "See, add and delete subscribers.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.sendportal:subscribers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "templates",
+      "title": "Templates",
+      "description": "Read, add and delete email templates.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.sendportal:templates",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "sendportal_url",
+      "type": "textfield",
+      "required": true,
+      "title": "SendPortal URL",
+      "description": "Address of your SendPortal server.",
+      "placeholder": "https://send.example.com"
+    },
+    {
+      "name": "sendportal_api_key",
+      "type": "password",
+      "required": true,
+      "title": "SendPortal API Key",
+      "description": "API key of the workspace.",
+      "placeholder": "XXXX...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.sendportal",
+    "0ebc6d68-6ed1-407f-bf05-006a98d76858"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

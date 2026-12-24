@@ -1,0 +1,163 @@
+[
+  {
+    "slug": "steamgriddb",
+    "storeId": "ce3cdf39-0669-48ee-8d44-edda49b1a79d",
+    "storeUrl": "https://www.raycast.com/litomore/steamgriddb",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/steamgriddb/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "browse": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "protondb",
+    "storeId": "860662df-6b4d-41d3-9702-db014620f8ea",
+    "storeUrl": "https://www.raycast.com/litomore/protondb",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/protondb/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "browse": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "board-game-geek",
+    "storeId": "2939c433-e047-4c03-98ad-ab9864a6b72c",
+    "storeUrl": "https://www.raycast.com/graham_hall/board-game-geek",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/board-game-geek/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "yu-gi-oh-card-lookup",
+    "storeId": "e39727df-a895-4bd2-8912-8d15df80afb6",
+    "storeUrl": "https://www.raycast.com/ApopeOS/yu-gi-oh-card-lookup",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/yu-gi-oh-card-lookup/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-card": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "modrinth",
+    "storeId": "234d954e-5237-4ed8-825c-1bc6ff1e0496",
+    "storeUrl": "https://www.raycast.com/soradotwav/modrinth",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/modrinth/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lol-esports",
+    "storeId": "8988c75f-6ec2-4b9a-a0af-1c705a0bcb8f",
+    "storeUrl": "https://www.raycast.com/vimtor/lol-esports",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lol-esports/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "show-schedule": "view",
+      "show-standings": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-leagues",
+      "get-schedule",
+      "get-standings"
+    ]
+  },
+  {
+    "slug": "esports-pass",
+    "storeId": "98ca80de-b4f0-498a-8205-33fdfdf08fde",
+    "storeUrl": "https://www.raycast.com/rafaelvicio/esports-pass",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/esports-pass/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "matches": "view",
+      "results": "view",
+      "tournaments": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ligue-1",
+    "storeId": "2f9a392b-3d22-4ea5-8f36-a35ce425eecc",
+    "storeUrl": "https://www.raycast.com/anhthang/ligue-1",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ligue-1/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "table": "view",
+      "result": "view",
+      "club": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "anilist-airing-schedule",
+    "storeId": "f35b732d-2d8f-43cf-8b62-4c3d52b126d7",
+    "storeUrl": "https://www.raycast.com/yeskunall/anilist-airing-schedule",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/anilist-airing-schedule/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "laby-net",
+    "storeId": "2750059b-ec3c-49a7-b84d-74ef929842d9",
+    "storeUrl": "https://www.raycast.com/niklaswa/laby-net",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/laby-net/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "profile-search": "view",
+      "skin-search": "view",
+      "cape-search": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.one-time-secret",
+  "slug": "one-time-secret",
+  "name": "One-Time Secret",
+  "version": "0.1.0",
+  "description": "Send a password or another secret as a link that works only once.",
+  "author": "larsasolidor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/one-time-secret/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Send One-Time Secret",
+      "description": "Turn a secret into a link that works once.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.one-time-secret:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send-from-clipboard",
+      "title": "Send from Clipboard",
+      "description": "Turn the copied text into a secret link, without a passphrase.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "lifetime",
+          "type": "dropdown",
+          "required": false,
+          "default": "3600",
+          "title": "Default Lifetime",
+          "description": "How long the link to a copied secret works.",
+          "data": [
+            {
+              "title": "1 minute",
+              "value": "60"
+            },
+            {
+              "title": "5 minutes",
+              "value": "300"
+            },
+            {
+              "title": "30 minutes",
+              "value": "1800"
+            },
+            {
+              "title": "1 hour",
+              "value": "3600"
+            },
+            {
+              "title": "4 hours",
+              "value": "14400"
+            },
+            {
+              "title": "12 hours",
+              "value": "43200"
+            },
+            {
+              "title": "1 day",
+              "value": "86400"
+            },
+            {
+              "title": "3 days",
+              "value": "259200"
+            },
+            {
+              "title": "7 days",
+              "value": "604800"
+            },
+            {
+              "title": "14 days",
+              "value": "1209600"
+            },
+            {
+              "title": "30 days",
+              "value": "2592000"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.one-time-secret:send-from-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-secrets",
+      "title": "Recent Secrets",
+      "description": "See the state of the secrets of your account and burn them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.one-time-secret:recent-secrets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "region",
+      "type": "dropdown",
+      "required": false,
+      "default": "uk",
+      "title": "Data centre region",
+      "description": "Where secrets are stored. Your account and API token must belong to the same region.",
+      "data": [
+        {
+          "title": "Canada (Toronto)",
+          "value": "ca"
+        },
+        {
+          "title": "European Union (Nuremberg)",
+          "value": "eu"
+        },
+        {
+          "title": "Aotearoa New Zealand (Porirua)",
+          "value": "nz"
+        },
+        {
+          "title": "United Kingdom (London)",
+          "value": "uk"
+        },
+        {
+          "title": "United States (Oregon)",
+          "value": "us"
+        }
+      ]
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": false,
+      "title": "Username",
+      "description": "Your account name in this region. Without it secrets are sent anonymously.",
+      "placeholder": "Account username"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": false,
+      "title": "API token",
+      "description": "An API token of the same account and region. Recent Secrets needs it.",
+      "placeholder": "API token from account settings"
+    }
+  ],
+  "replaces": [
+    "raycast.one-time-secret",
+    "e4c16ae7-cc0a-46d9-bde1-26b1db0e0860"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

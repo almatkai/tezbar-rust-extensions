@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.archisteamfarm",
+  "slug": "archisteamfarm",
+  "name": "ArchiSteamFarm",
+  "version": "0.1.0",
+  "description": "See and control the Steam bots of your ArchiSteamFarm server and copy their 2FA codes.",
+  "author": "nazzy_wazzy_lu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/archisteamfarm/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "dashboard",
+      "title": "Dashboard",
+      "description": "See your bots, pause farming, stop or start them, and update or restart ASF.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.archisteamfarm:dashboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-2fa",
+      "title": "Copy 2FA",
+      "description": "Copy the current Steam Guard code of a bot.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.archisteamfarm:copy-2fa",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "asfUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "http://localhost:1242",
+      "title": "ASF URL",
+      "description": "Address of the ASF server. By default http://localhost:1242."
+    },
+    {
+      "name": "ipcPassword",
+      "type": "password",
+      "required": false,
+      "title": "IPC Password",
+      "description": "The IPCPassword of ASF, if you set one."
+    }
+  ],
+  "replaces": [
+    "raycast.archisteamfarm",
+    "a9e4d7c8-03ec-4610-8734-2b26e7c945c9"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

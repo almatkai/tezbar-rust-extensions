@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kalshi",
+  "slug": "kalshi",
+  "name": "Kalshi",
+  "version": "0.1.0",
+  "description": "Find prediction markets on Kalshi, compare their prices and keep your favorites on top.",
+  "author": "Osprey",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kalshi/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-markets",
+      "title": "Search Markets",
+      "description": "Search Kalshi events, see the price and rules of each option, and mark favorites.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "detailView",
+          "type": "dropdown",
+          "required": true,
+          "title": "Detail View",
+          "description": "Show only figures and rules for an event, or also a chart of the last 90 days.",
+          "data": [
+            {
+              "title": "Simple",
+              "value": "simple"
+            },
+            {
+              "title": "Advanced with Chart",
+              "value": "advanced"
+            }
+          ]
+        },
+        {
+          "name": "favoriteTopics",
+          "type": "textfield",
+          "required": false,
+          "title": "Favorite Topics",
+          "description": "Topics, teams or tickers to list first, separated by commas: Sports, NBA, Lakers."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.kalshi:search-markets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.kalshi",
+    "986deed3-6486-44c0-98e8-a0d83e766cc3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

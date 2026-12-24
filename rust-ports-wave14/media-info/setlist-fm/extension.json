@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.setlist-fm",
+  "slug": "setlist-fm",
+  "name": "setlist.fm",
+  "version": "0.1.0",
+  "description": "See which songs an artist played at each concert, and look those songs up in your music service.",
+  "author": "csigritz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/setlist-fm/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-by-artist",
+      "title": "Search Artist Setlists",
+      "subtitle": "setlist.fm",
+      "description": "Finds an artist and lists their concerts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.setlist-fm:search-by-artist",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "setlist.fm API Key",
+      "description": "Free key from https://www.setlist.fm/settings/apps"
+    }
+  ],
+  "replaces": [
+    "raycast.setlist-fm",
+    "6c0bec68-7f97-4dd6-b376-5d150e434ec9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

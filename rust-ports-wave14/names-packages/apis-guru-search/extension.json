@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.apis-guru-search",
+  "slug": "apis-guru-search",
+  "name": "APIs Guru Search",
+  "version": "0.1.0",
+  "description": "Browse the APIs.guru directory of public APIs, read their details and copy links to OpenAPI specs.",
+  "author": "zebapy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/apis-guru-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-apis",
+      "title": "Search APIs",
+      "subtitle": "APIs Guru",
+      "description": "Search the APIs.guru directory by name, provider or category",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.apis-guru-search:search-apis",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.apis-guru-search",
+    "f3ff8254-5412-4b60-9a96-d6707f911fe9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

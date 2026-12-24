@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.anilist-airing-schedule",
+  "slug": "anilist-airing-schedule",
+  "name": "Anilist Airing Schedule",
+  "version": "0.1.0",
+  "description": "See which anime is airing or announced on AniList, when the next episode comes and where to stream it.",
+  "author": "yeskunall",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/anilist-airing-schedule/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Get Airing Schedule",
+      "description": "See anime that is airing, or search for one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.anilist-airing-schedule:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.anilist-airing-schedule",
+    "f35b732d-2d8f-43cf-8b62-4c3d52b126d7"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

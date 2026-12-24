@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.link-transformer",
+  "slug": "link-transformer",
+  "name": "Link Transformer",
+  "version": "0.1.0",
+  "description": "Keep links under short aliases, and change them with your own JavaScript before they open.",
+  "author": "dangkhoipro",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/link-transformer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-links",
+      "title": "List Links",
+      "description": "Find a saved link, then open it as it is or changed by one of your actions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.link-transformer:list-links",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-actions",
+      "title": "List Actions",
+      "description": "Add, change and delete the JavaScript actions for your links",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.link-transformer:list-actions",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-link",
+      "title": "Add Link",
+      "description": "Save a link with aliases",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.link-transformer:add-link",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.link-transformer",
+    "a4b168d6-9eef-431c-9765-be433846cafe"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

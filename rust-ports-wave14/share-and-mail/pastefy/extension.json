@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pastefy",
+  "slug": "pastefy",
+  "name": "Pastefy",
+  "version": "0.1.0",
+  "description": "Make pastes on Pastefy, encrypted if you like, and manage those of your account.",
+  "author": "julian_gojani",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pastefy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "pastefy",
+      "title": "Paste to Pastefy",
+      "description": "Publish text or code.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "rememberVisibility",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Create",
+          "label": "Remember Visibility",
+          "description": "Offer the visibility of your last paste next time."
+        },
+        {
+          "name": "afterCreate",
+          "type": "dropdown",
+          "required": false,
+          "default": "copyAndOpen",
+          "title": "After Create",
+          "description": "What happens with the link of a new paste.",
+          "data": [
+            {
+              "title": "Copy & Open in Browser",
+              "value": "copyAndOpen"
+            },
+            {
+              "title": "Open in Browser Only",
+              "value": "openOnly"
+            },
+            {
+              "title": "Copy to Clipboard Only",
+              "value": "copyOnly"
+            },
+            {
+              "title": "Do Nothing",
+              "value": "nothing"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.pastefy:pastefy",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pastefy-list",
+      "title": "Show Pastefy List",
+      "description": "Search, copy and delete the pastes of your account.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.pastefy:pastefy-list",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "API Key",
+      "label": "Pastefy API Key",
+      "description": "Needed for private pastes, folders and your list. Get it at pastefy.app/apikeys.",
+      "placeholder": "xx...XX"
+    }
+  ],
+  "replaces": [
+    "raycast.pastefy",
+    "a4699064-acb8-48da-9767-3082a19d1b18"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

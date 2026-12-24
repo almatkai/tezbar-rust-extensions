@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.unirate-currency",
+  "slug": "unirate-currency",
+  "name": "UniRate Currency",
+  "version": "0.1.0",
+  "description": "Convert money between currencies and see exchange rates, current or from any day since 1999.",
+  "author": "rob_brown96cc",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/unirate-currency/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert",
+      "title": "Convert Currency",
+      "subtitle": "UniRate",
+      "description": "Convert an amount between two currencies, at the current rate or the rate of a past day.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.unirate-currency:convert",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "rates",
+      "title": "Latest Rates",
+      "subtitle": "UniRate",
+      "description": "See what one unit of a currency is worth in all others.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.unirate-currency:rates",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "UniRate API Key",
+      "description": "Your UniRate key. A free one from https://unirateapi.com/register covers current rates; past days need a Pro key.",
+      "placeholder": "Your UniRate API key"
+    },
+    {
+      "name": "default_base",
+      "type": "textfield",
+      "required": false,
+      "default": "USD",
+      "title": "Default Base Currency",
+      "description": "Code of the currency to start with, such as USD, EUR or GBP."
+    },
+    {
+      "name": "decimals",
+      "type": "textfield",
+      "required": false,
+      "default": "4",
+      "title": "Decimals",
+      "description": "Digits shown after the decimal point, from 0 to 12."
+    }
+  ],
+  "replaces": [
+    "raycast.unirate-currency",
+    "258eac5e-f39e-4add-9529-b01e3a6c682c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

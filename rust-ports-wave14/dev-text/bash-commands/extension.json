@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bash-commands",
+  "slug": "bash-commands",
+  "name": "Bash Commands",
+  "version": "0.1.0",
+  "description": "Look up shell commands by name or purpose, then copy or paste them. Pin the ones you use most.",
+  "author": "koala1206",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bash-commands/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-bash-commands",
+      "title": "Search Bash Commands",
+      "description": "Find a shell command, read what it does, and copy or paste it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.bash-commands:search-bash-commands",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.bash-commands",
+    "d673c3df-e749-45bd-8481-dfd921913a21"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.esports-pass",
+  "slug": "esports-pass",
+  "name": "Esports Pass",
+  "version": "0.1.0",
+  "description": "Matches, results and tournaments in League of Legends, VALORANT, Counter-Strike and more.",
+  "author": "rafaelvicio",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/esports-pass/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "matches",
+      "title": "Show Matches",
+      "description": "See live and upcoming matches.",
+      "mode": "view",
+      "keywords": [
+        "esports",
+        "lol",
+        "valorant",
+        "cs",
+        "schedule",
+        "matches"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.esports-pass:matches",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "results",
+      "title": "Show Results",
+      "description": "See the latest results.",
+      "mode": "view",
+      "keywords": [
+        "esports",
+        "lol",
+        "valorant",
+        "cs",
+        "schedule",
+        "results"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.esports-pass:results",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tournaments",
+      "title": "Show Tournaments",
+      "description": "See current tournaments.",
+      "mode": "view",
+      "keywords": [
+        "esports",
+        "lol",
+        "valorant",
+        "cs",
+        "leagues",
+        "tournaments"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.esports-pass:tournaments",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.esports-pass",
+    "98ca80de-b4f0-498a-8205-33fdfdf08fde"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

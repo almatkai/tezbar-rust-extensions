@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.series-rating-graphs",
+  "slug": "series-rating-graphs",
+  "name": "Series Rating Graphs",
+  "version": "0.1.0",
+  "description": "See how every episode of a TV show is rated, in one table by season.",
+  "author": "muhammadrizo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/series-rating-graphs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-shows",
+      "title": "Search TV Shows",
+      "subtitle": "Series Rating Graphs",
+      "description": "Finds a TV show and shows its episode ratings",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.series-rating-graphs:search-shows",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "viewMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "grid",
+      "title": "Layout",
+      "description": "How search results are laid out",
+      "data": [
+        {
+          "title": "Grid",
+          "value": "grid"
+        },
+        {
+          "title": "List",
+          "value": "list"
+        }
+      ]
+    },
+    {
+      "name": "preferredWebsite",
+      "type": "dropdown",
+      "required": false,
+      "default": "seriesGraph",
+      "title": "Preferred Website",
+      "description": "The website that is offered first for a show",
+      "data": [
+        {
+          "title": "SeriesGraph",
+          "value": "seriesGraph"
+        },
+        {
+          "title": "IMDb",
+          "value": "imdb"
+        },
+        {
+          "title": "TMDB",
+          "value": "tmdb"
+        }
+      ]
+    },
+    {
+      "name": "apiBaseUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://api.tiffara.com",
+      "title": "IMDxAPI Base URL",
+      "description": "Server that provides titles and ratings. Change it only if you run your own.",
+      "placeholder": "https://api.tiffara.com"
+    },
+    {
+      "name": "tmdbAccessToken",
+      "type": "password",
+      "required": false,
+      "title": "TMDB Read Access Token",
+      "description": "Free token from https://www.themoviedb.org/settings/api. Needed only to open SeriesGraph and TMDB pages."
+    },
+    {
+      "name": "downloadPath",
+      "type": "directory",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Download Path",
+      "description": "Folder for downloaded posters"
+    },
+    {
+      "name": "showInFinderAfterDownload",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show Downloaded Image in Finder/File Explorer",
+      "description": "Shows a poster in its folder once it is saved"
+    }
+  ],
+  "replaces": [
+    "raycast.series-rating-graphs",
+    "eb9c56df-b2b3-4068-b526-54067fa1d0a8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.writeFiles",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

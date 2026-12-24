@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.comma-separator",
+  "slug": "comma-separator",
+  "name": "Comma Separator",
+  "version": "0.1.0",
+  "description": "Join words or lines into a list with commas, another separator and optional quotes.",
+  "author": "siddharth_rastogi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/comma-separator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "comma-separator",
+      "title": "Comma Separator",
+      "subtitle": "Convert Text to Separated Values",
+      "description": "Join words or lines with a separator and copy the result",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.comma-separator:comma-separator",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.comma-separator",
+    "ff462b06-f380-4c04-85b4-b30bc4b1c24a"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.picgo",
+  "slug": "picgo",
+  "name": "PicGo",
+  "version": "0.1.0",
+  "description": "Upload pictures to image hosts with PicGo-Core and manage its configs and plugins.",
+  "author": "rubisco0211",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/picgo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "upload-images",
+      "title": "Upload Images",
+      "description": "Upload picture files or the picture on the clipboard and copy the addresses.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.picgo:upload-images",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "plugin-search",
+      "title": "Search Plugins",
+      "description": "Find PicGo plugins on npm and install them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.picgo:plugin-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "plugin-management",
+      "title": "Manage Plugins",
+      "description": "Update or uninstall PicGo plugins and set them up.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.picgo:plugin-management",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "uploader-management",
+      "title": "Manage Uploader Configs",
+      "description": "Add, change, copy and delete uploader configs.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.picgo:uploader-management",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "uploadTimeout",
+      "type": "textfield",
+      "required": false,
+      "default": "30000",
+      "title": "Upload Timeout (ms)",
+      "description": "How long an upload may take, in milliseconds. From 5000 to 280000.",
+      "placeholder": "Custom timeout for PicGo upload process"
+    },
+    {
+      "name": "uploadResultView",
+      "type": "dropdown",
+      "required": false,
+      "default": "format_list",
+      "title": "Upload Result View",
+      "description": "What to show after an upload.",
+      "data": [
+        {
+          "title": "Format List",
+          "value": "format_list"
+        },
+        {
+          "title": "Image Grid",
+          "value": "image_grid"
+        }
+      ]
+    },
+    {
+      "name": "autoCopyAfterUpload",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Automatically Copy URLs After Upload",
+      "description": "Puts the addresses on the clipboard as soon as the upload is done."
+    },
+    {
+      "name": "customFormat",
+      "type": "textfield",
+      "required": false,
+      "default": "$url",
+      "title": "Custom URL Format",
+      "description": "Your own format. $url is the address, $fileName the name and $extName the ending of the file.",
+      "placeholder": "Ex. [$fileName]($url)"
+    },
+    {
+      "name": "proxy",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Upload Proxy",
+      "description": "Proxy for uploads.",
+      "placeholder": "Ex. https://127.0.0.1:7890"
+    },
+    {
+      "name": "npmPath",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "NPM Path",
+      "description": "Folder with node and npm, if they are not found by themselves.",
+      "placeholder": "Exclude npm itself, e.g. '/usr/local/bin' instead of '/usr/local/bin/npm'"
+    },
+    {
+      "name": "npmProxy",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "NPM Proxy",
+      "description": "Proxy for downloads from npm.",
+      "placeholder": "Ex. https://127.0.0.1:7890"
+    },
+    {
+      "name": "npmMirror",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "NPM Mirror",
+      "description": "Another npm registry to download from.",
+      "placeholder": "Ex. https://registry.npmmirror.com"
+    }
+  ],
+  "replaces": [
+    "raycast.picgo",
+    "4eddec81-fed8-4855-97fc-0d15bcb0b038"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

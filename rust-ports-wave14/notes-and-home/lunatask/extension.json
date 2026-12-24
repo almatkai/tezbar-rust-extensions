@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lunatask",
+  "slug": "lunatask",
+  "name": "Lunatask",
+  "version": "0.1.0",
+  "description": "Add tasks to Lunatask and name the areas they can go to.",
+  "author": "posthardcode",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lunatask/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "new-task",
+      "title": "Add New Task",
+      "subtitle": "Lunatask",
+      "description": "Write a task and send it to an area.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.lunatask:new-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-area",
+      "title": "Add New Area",
+      "subtitle": "Lunatask",
+      "description": "Give an area a name to choose it for new tasks.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.lunatask:add-area",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-areas",
+      "title": "List Areas",
+      "subtitle": "Lunatask",
+      "description": "See and remove the areas saved here.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.lunatask:list-areas",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "Access Token",
+      "description": "Make one in Lunatask under Settings, Access tokens.",
+      "placeholder": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    },
+    {
+      "name": "defaultAreaId",
+      "type": "password",
+      "required": true,
+      "title": "Default Area ID",
+      "description": "In Lunatask, open the settings of an area and choose Copy Area ID.",
+      "placeholder": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.lunatask",
+    "8cb16d42-1b1f-41cf-9e4b-2385f151c399"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

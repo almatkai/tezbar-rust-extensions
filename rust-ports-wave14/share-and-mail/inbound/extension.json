@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.inbound",
+  "slug": "inbound",
+  "name": "Inbound",
+  "version": "0.1.0",
+  "description": "Manage the domains, addresses and endpoints of Inbound, and send email.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/inbound/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "domains-and-addresses",
+      "title": "Domains and Addresses",
+      "description": "Manage domains with their addresses and DNS records.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.inbound:domains-and-addresses",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "endpoints",
+      "title": "Endpoints",
+      "description": "Manage where incoming mail is delivered.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.inbound:endpoints",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send-email",
+      "title": "Send Email",
+      "description": "Write and send an email.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.inbound:send-email",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create one on the Inbound website.",
+      "placeholder": "demo...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.inbound",
+    "1e1bc06f-2638-4ab4-b514-78a5efcdf41d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

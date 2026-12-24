@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.0x0",
+  "slug": "0x0",
+  "name": "0x0",
+  "version": "0.1.0",
+  "description": "Upload a file to 0x0.st or your own server, copy the link, and delete old uploads.",
+  "author": "pseudobun",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/0x0/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Upload File",
+      "subtitle": "0x0",
+      "description": "Choose a file, upload it and get a link.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.0x0:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "Upload History",
+      "subtitle": "0x0",
+      "description": "See, open and delete the files you uploaded.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.0x0:history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "instanceUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://0x0.st",
+      "title": "Instance URL",
+      "description": "The server that gets your files. Change it to use your own, also a local one.",
+      "placeholder": "https://0x0.st"
+    }
+  ],
+  "replaces": [
+    "raycast.0x0",
+    "9bc9e395-2af1-4601-94c7-8310c818327d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

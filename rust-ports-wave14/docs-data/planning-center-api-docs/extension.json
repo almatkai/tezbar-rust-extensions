@@ -1,0 +1,350 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.planning-center-api-docs",
+  "slug": "planning-center-api-docs",
+  "name": "Planning Center API Docs",
+  "version": "0.1.0",
+  "description": "Search the Planning Center API reference and copy it as Markdown.",
+  "author": "thomas.harmond",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/planning-center-api-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-docs",
+      "title": "Search API Docs",
+      "subtitle": "Planning Center (PCO)",
+      "description": "Find resources and guides of all Planning Center apps.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.planning-center-api-docs:search-docs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "open-in-browser",
+      "title": "Default Action",
+      "description": "What Enter does on a resource.",
+      "data": [
+        {
+          "title": "Open in Browser",
+          "value": "open-in-browser"
+        },
+        {
+          "title": "Copy Docs as Markdown",
+          "value": "copy-markdown"
+        }
+      ]
+    },
+    {
+      "name": "apiVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2025-09-30",
+      "title": "API Version",
+      "description": "Version of the API reference to show.",
+      "data": [
+        {
+          "title": "2025-09-30",
+          "value": "2025-09-30"
+        },
+        {
+          "title": "2019-02-13",
+          "value": "2019-02-13"
+        },
+        {
+          "title": "2018-08-01",
+          "value": "2018-08-01"
+        }
+      ]
+    },
+    {
+      "name": "calendarVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2026-06-22",
+      "title": "Calendar Version",
+      "description": "Version of the Calendar reference to show.",
+      "data": [
+        {
+          "title": "2026-06-22",
+          "value": "2026-06-22"
+        },
+        {
+          "title": "2022-07-07",
+          "value": "2022-07-07"
+        },
+        {
+          "title": "2021-07-20",
+          "value": "2021-07-20"
+        },
+        {
+          "title": "2020-04-08",
+          "value": "2020-04-08"
+        },
+        {
+          "title": "2018-08-01",
+          "value": "2018-08-01"
+        }
+      ]
+    },
+    {
+      "name": "checkInsVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2025-05-28",
+      "title": "Check-Ins Version",
+      "description": "Version of the Check-Ins reference to show.",
+      "data": [
+        {
+          "title": "2025-05-28",
+          "value": "2025-05-28"
+        },
+        {
+          "title": "2024-11-07",
+          "value": "2024-11-07"
+        },
+        {
+          "title": "2024-09-03",
+          "value": "2024-09-03"
+        },
+        {
+          "title": "2023-04-05",
+          "value": "2023-04-05"
+        },
+        {
+          "title": "2019-07-17",
+          "value": "2019-07-17"
+        },
+        {
+          "title": "2018-08-01",
+          "value": "2018-08-01"
+        }
+      ]
+    },
+    {
+      "name": "currentVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2018-08-01",
+      "title": "Current Version",
+      "description": "Version of the Current reference to show.",
+      "data": [
+        {
+          "title": "2018-08-01",
+          "value": "2018-08-01"
+        }
+      ]
+    },
+    {
+      "name": "givingVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2019-10-18",
+      "title": "Giving Version",
+      "description": "Version of the Giving reference to show.",
+      "data": [
+        {
+          "title": "2019-10-18",
+          "value": "2019-10-18"
+        },
+        {
+          "title": "2018-08-01",
+          "value": "2018-08-01"
+        }
+      ]
+    },
+    {
+      "name": "groupsVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2023-07-10",
+      "title": "Groups Version",
+      "description": "Version of the Groups reference to show.",
+      "data": [
+        {
+          "title": "2023-07-10",
+          "value": "2023-07-10"
+        },
+        {
+          "title": "2018-08-01",
+          "value": "2018-08-01"
+        }
+      ]
+    },
+    {
+      "name": "peopleVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2026-06-04",
+      "title": "People Version",
+      "description": "Version of the People reference to show.",
+      "data": [
+        {
+          "title": "2026-06-04",
+          "value": "2026-06-04"
+        },
+        {
+          "title": "2025-11-10",
+          "value": "2025-11-10"
+        },
+        {
+          "title": "2025-07-17",
+          "value": "2025-07-17"
+        },
+        {
+          "title": "2025-07-02",
+          "value": "2025-07-02"
+        },
+        {
+          "title": "2025-03-20",
+          "value": "2025-03-20"
+        },
+        {
+          "title": "2024-09-12",
+          "value": "2024-09-12"
+        },
+        {
+          "title": "2023-03-21",
+          "value": "2023-03-21"
+        },
+        {
+          "title": "2023-02-15",
+          "value": "2023-02-15"
+        },
+        {
+          "title": "2022-07-14",
+          "value": "2022-07-14"
+        },
+        {
+          "title": "2022-01-28",
+          "value": "2022-01-28"
+        },
+        {
+          "title": "2022-01-05",
+          "value": "2022-01-05"
+        },
+        {
+          "title": "2021-08-17",
+          "value": "2021-08-17"
+        },
+        {
+          "title": "2020-07-22",
+          "value": "2020-07-22"
+        },
+        {
+          "title": "2020-04-06",
+          "value": "2020-04-06"
+        },
+        {
+          "title": "2019-10-10",
+          "value": "2019-10-10"
+        },
+        {
+          "title": "2019-01-14",
+          "value": "2019-01-14"
+        },
+        {
+          "title": "2018-08-01",
+          "value": "2018-08-01"
+        }
+      ]
+    },
+    {
+      "name": "publishingVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2024-03-25",
+      "title": "Publishing Version",
+      "description": "Version of the Publishing reference to show.",
+      "data": [
+        {
+          "title": "2024-03-25",
+          "value": "2024-03-25"
+        },
+        {
+          "title": "2018-08-01",
+          "value": "2018-08-01"
+        }
+      ]
+    },
+    {
+      "name": "registrationsVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2025-05-01",
+      "title": "Registrations Version",
+      "description": "Version of the Registrations reference to show.",
+      "data": [
+        {
+          "title": "2025-05-01",
+          "value": "2025-05-01"
+        }
+      ]
+    },
+    {
+      "name": "servicesVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2018-11-01",
+      "title": "Services Version",
+      "description": "Version of the Services reference to show.",
+      "data": [
+        {
+          "title": "2018-11-01",
+          "value": "2018-11-01"
+        },
+        {
+          "title": "2018-08-01",
+          "value": "2018-08-01"
+        }
+      ]
+    },
+    {
+      "name": "webhooksVersion",
+      "type": "dropdown",
+      "required": false,
+      "default": "2022-10-20",
+      "title": "Webhooks Version",
+      "description": "Version of the Webhooks reference to show.",
+      "data": [
+        {
+          "title": "2022-10-20",
+          "value": "2022-10-20"
+        },
+        {
+          "title": "2018-08-01",
+          "value": "2018-08-01"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.planning-center-api-docs",
+    "b5681fa1-fae3-4d54-b011-bc3eebe02fb5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

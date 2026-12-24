@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "0x0",
+    "storeId": "9bc9e395-2af1-4601-94c7-8310c818327d",
+    "storeUrl": "https://www.raycast.com/pseudobun/0x0",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/0x0/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "paste-rs",
+    "storeId": "91ec587f-d930-413b-9631-46313932f176",
+    "storeUrl": "https://www.raycast.com/0xdhrv/paste-rs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/paste-rs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-paste": "view",
+      "paste-clipboard": "no-view",
+      "paste-selected-text": "no-view",
+      "recent-pastes": "view"
+    },
+    "aiToolsNotPorted": [
+      "create-paste",
+      "list-pastes",
+      "delete-paste"
+    ]
+  },
+  {
+    "slug": "pastefy",
+    "storeId": "a4699064-acb8-48da-9767-3082a19d1b18",
+    "storeUrl": "https://www.raycast.com/interaapps/pastefy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pastefy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "pastefy": "view",
+      "pastefy-list": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "one-time-secret",
+    "storeId": "e4c16ae7-cc0a-46d9-bde1-26b1db0e0860",
+    "storeUrl": "https://www.raycast.com/larsasolidor/one-time-secret",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/one-time-secret/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "send-from-clipboard": "no-view",
+      "recent-secrets": "view"
+    },
+    "aiToolsNotPorted": [
+      "send-one-time-secret"
+    ]
+  },
+  {
+    "slug": "litterbox",
+    "storeId": "b2e550b3-862b-47ea-9e5c-7066f7683b02",
+    "storeUrl": "https://www.raycast.com/0xdhrv/litterbox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/litterbox/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "upload-to-litterbox": "view",
+      "upload-selected-finder-files": "view",
+      "recent-uploads": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "simple-login",
+    "storeId": "1be0e9ba-b7c1-4bc4-854c-ba60c47a1f9f",
+    "storeUrl": "https://www.raycast.com/ciko/simple-login",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/simple-login/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-random-alias": "no-view",
+      "create-custom-alias": "view",
+      "my-aliases": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "anonaddy",
+    "storeId": "3282ecba-c6a8-4b11-abac-1f8a4159b540",
+    "storeUrl": "https://www.raycast.com/http.james/anonaddy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/anonaddy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-alias": "view",
+      "generate-alias": "no-view",
+      "list-aliases": "view",
+      "create-sender": "view",
+      "create-alias-ai": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "purelymail",
+    "storeId": "ddc46748-ee76-442a-bb09-a07651315dcf",
+    "storeUrl": "https://www.raycast.com/xmok/purelymail",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/purelymail/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-domains": "view",
+      "add-domain": "no-view",
+      "get-ownership-code": "view",
+      "update-domain-settings": "view",
+      "list-users": "view",
+      "create-user": "view",
+      "list-routing-rules": "view",
+      "create-routing-rule": "view",
+      "check-account-credit": "no-view",
+      "create-app-password": "no-view",
+      "delete-app-password": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "inbound",
+    "storeId": "1e1bc06f-2638-4ab4-b514-78a5efcdf41d",
+    "storeUrl": "https://www.raycast.com/xmok/inbound",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/inbound/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "domains-and-addresses": "view",
+      "endpoints": "view",
+      "send-email": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mailersend",
+    "storeId": "79b1483f-8532-4047-a2bc-037a5e9f898c",
+    "storeUrl": "https://www.raycast.com/xmok/mailersend",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mailersend/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "api-quota": "no-view",
+      "domains": "view",
+      "templates": "view",
+      "tokens": "view",
+      "users": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

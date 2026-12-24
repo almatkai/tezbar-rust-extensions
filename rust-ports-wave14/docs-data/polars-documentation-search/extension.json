@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.polars-documentation-search",
+  "slug": "polars-documentation-search",
+  "name": "Polars Documentation Search",
+  "version": "0.1.0",
+  "description": "Search the Polars reference and read it in the app.",
+  "author": "FariaF22",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/polars-documentation-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "polars-docs",
+      "title": "Polars Docs",
+      "subtitle": "Search through Polars documentation",
+      "description": "Find functions, classes and methods with their parameters.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.polars-documentation-search:polars-docs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "documentationSource",
+      "type": "dropdown",
+      "required": false,
+      "default": "online",
+      "title": "Documentation Source",
+      "description": "Read the docs from the Polars site or from a downloaded folder.",
+      "data": [
+        {
+          "title": "Online",
+          "value": "online"
+        },
+        {
+          "title": "Local",
+          "value": "local"
+        }
+      ]
+    },
+    {
+      "name": "localDocsDirectory",
+      "type": "directory",
+      "required": false,
+      "title": "Local Docs Directory",
+      "description": "Folder with downloaded Polars docs. Its \"stable\" subfolder is read."
+    },
+    {
+      "name": "useShortPrefix",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Use Short Prefix",
+      "label": "Use short aliases (pl/df/s/lf)",
+      "description": "Show the usual short names, such as pl for polars, df for DataFrame and lf for LazyFrame."
+    },
+    {
+      "name": "hideApiItems",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Hide API Items",
+      "label": "Hide symbols starting with 'api'",
+      "description": "Leave out names that start with \"api\"."
+    }
+  ],
+  "replaces": [
+    "raycast.polars-documentation-search",
+    "77995e0c-6caf-4bb9-91b8-efa704e578c7"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

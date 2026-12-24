@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.selfh-st-icons",
+  "slug": "selfh-st-icons",
+  "name": "Selfh.st Icons",
+  "version": "0.1.0",
+  "description": "Search icons of self-hosted apps and get them as PNG, WebP or SVG, in light and dark versions.",
+  "author": "greirson",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/selfh-st-icons/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "icons",
+      "title": "Find Selfh.st Icons",
+      "description": "Browse icons of self-hosted software and download them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.selfh-st-icons:icons",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.selfh-st-icons",
+    "afaa10d7-9c6a-4159-863d-d64b16eaa116"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

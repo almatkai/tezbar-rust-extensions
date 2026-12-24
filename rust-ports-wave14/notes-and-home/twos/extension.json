@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.twos",
+  "slug": "twos",
+  "name": "Twos",
+  "version": "0.1.0",
+  "description": "Write things down in Twos, find and complete them, and make new lists.",
+  "author": "parker_klein",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/twos/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "add-thing",
+      "title": "Add Thing",
+      "subtitle": "Twos",
+      "description": "Write a to-do, a note or a link into a list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.twos:add-thing",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-things",
+      "title": "Search Things",
+      "subtitle": "Twos",
+      "description": "Find lists and things, open or complete them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.twos:search-things",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-list",
+      "title": "Create List",
+      "subtitle": "Twos",
+      "description": "Make a new list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.twos:create-list",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Make one in Twos under Settings, Advanced, API Keys."
+    },
+    {
+      "name": "openIn",
+      "type": "dropdown",
+      "required": false,
+      "default": "auto",
+      "title": "Open Results In",
+      "description": "Automatic opens the NewTwos app if it is installed, and the browser otherwise.",
+      "data": [
+        {
+          "title": "Automatic (desktop app if installed)",
+          "value": "auto"
+        },
+        {
+          "title": "NewTwos Desktop App",
+          "value": "app"
+        },
+        {
+          "title": "Browser",
+          "value": "browser"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.twos",
+    "040846f8-c9da-4ad2-a4ae-0e8837933eaf"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "apps.list"
+  ],
+  "artifacts": {},
+  "files": {}
+}

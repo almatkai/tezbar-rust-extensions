@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.trustmrr",
+  "slug": "trustmrr",
+  "name": "TrustMRR",
+  "version": "0.1.0",
+  "description": "Browse startups with verified revenue on TrustMRR, including those for sale.",
+  "author": "alexi.build",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/trustmrr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-startups",
+      "title": "List Startups",
+      "description": "Browse startups by category and sort them by revenue, price, growth and more.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.trustmrr:list-startups",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-startup",
+      "title": "Get Startup",
+      "description": "Open one startup by its name on TrustMRR and see its figures.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.trustmrr:get-startup",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "TrustMRR API Key",
+      "description": "Your key for the TrustMRR API. It starts with tmrr_."
+    }
+  ],
+  "replaces": [
+    "raycast.trustmrr",
+    "99e9aade-3f89-4083-970a-2baf382cf379"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

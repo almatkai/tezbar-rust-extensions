@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.better-json",
+  "slug": "better-json",
+  "name": "Better JSON Inspector",
+  "version": "0.1.0",
+  "description": "Browse JSON level by level, search all of it, decode JSON inside strings and copy any part.",
+  "author": "xiaodaiguaray",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/better-json/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "better-json",
+      "title": "Inspect JSON",
+      "description": "Open the JSON on the clipboard and look through it.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "showMetadata",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Show Detail Metadata",
+          "label": "Show metadata below the formatted JSON preview",
+          "description": "Also show the type, the number of children and the input size next to each value."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.better-json:better-json",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.better-json",
+    "63c502df-6157-4895-a149-527c9108bb09"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

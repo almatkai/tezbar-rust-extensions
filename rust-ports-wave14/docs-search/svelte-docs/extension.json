@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.svelte-docs",
+  "slug": "svelte-docs",
+  "name": "Search Svelte Docs",
+  "version": "0.1.0",
+  "description": "Search the Svelte and SvelteKit documentation and put together sv commands.",
+  "author": "paolo_ricciuti",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/svelte-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Svelte Docs",
+      "description": "Search the Svelte documentation, tutorial and examples",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.svelte-docs:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cli",
+      "title": "Compose CLI Command",
+      "description": "Build an sv create or sv add command from a form",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.svelte-docs:cli",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.svelte-docs",
+    "627d2622-e7cd-413e-8719-2b4072ececc6"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.workflowy-inbox",
+  "slug": "workflowy-inbox",
+  "name": "Workflowy Inbox",
+  "version": "0.1.0",
+  "description": "Send thoughts to your Workflowy inbox and look through your shortcuts and bullets.",
+  "author": "cameron_pak",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/workflowy-inbox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Send to Workflowy Inbox",
+      "description": "Send a bullet with an optional note to your inbox.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy-inbox:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view",
+      "title": "View Workflowy Inbox",
+      "description": "Walk through your shortcuts and bullets.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy-inbox:view",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Workflowy API Key",
+      "label": "API Key",
+      "description": "Get it at https://workflowy.com/api-key/",
+      "placeholder": "Enter your Workflowy API key"
+    },
+    {
+      "name": "saveLocationUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Workflowy Save Location URL",
+      "label": "Save Location URL",
+      "description": "The internal link of the bullet that is your inbox.",
+      "placeholder": "Enter your Workflowy save location URL"
+    }
+  ],
+  "replaces": [
+    "raycast.workflowy-inbox",
+    "0ed2c680-d26b-4185-80ec-0acd13496acb"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

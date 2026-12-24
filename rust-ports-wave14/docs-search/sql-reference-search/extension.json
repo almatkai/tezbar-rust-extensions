@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sql-reference-search",
+  "slug": "sql-reference-search",
+  "name": "SQL Reference Search",
+  "version": "0.1.0",
+  "description": "Look up SQL syntax, functions and patterns for PostgreSQL, MySQL, SQLite and T-SQL. Works offline.",
+  "author": "FariaF22",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sql-reference-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "sql-lookup",
+      "title": "SQL Lookup",
+      "description": "Find SQL syntax, examples and notes for your database",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sql-reference-search:sql-lookup",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "preferredDialect",
+      "type": "dropdown",
+      "required": false,
+      "title": "Preferred SQL Dialect",
+      "description": "The database to start with until you choose one in the list.",
+      "data": [
+        {
+          "title": "PostgreSQL",
+          "value": "postgres"
+        },
+        {
+          "title": "MySQL",
+          "value": "mysql"
+        },
+        {
+          "title": "SQLite",
+          "value": "sqlite"
+        },
+        {
+          "title": "T-SQL",
+          "value": "tsql"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.sql-reference-search",
+    "cddc985f-9e7e-4820-bd53-267025447829"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

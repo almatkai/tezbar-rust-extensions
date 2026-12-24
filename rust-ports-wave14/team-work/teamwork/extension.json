@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.teamwork",
+  "slug": "teamwork",
+  "name": "Teamwork",
+  "version": "0.1.0",
+  "description": "Find the Teamwork.com tasks assigned to you and control your timers.",
+  "author": "defaced",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/teamwork/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-tasks",
+      "title": "Search Teamwork Tasks",
+      "description": "Find your tasks, start timers and star tasks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.teamwork:search-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "timer-menu-bar",
+      "title": "Teamwork Timer Menu Bar",
+      "description": "Show the running timer in the menu bar",
+      "mode": "menu-bar",
+      "interval": "10s",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.teamwork:timer-menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pause-timer",
+      "title": "Pause Active Timer",
+      "description": "Pause the running timer",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.teamwork:pause-timer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "resume-timer",
+      "title": "Resume Timer",
+      "description": "Choose a paused timer to continue",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.teamwork:resume-timer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-timer",
+      "title": "Stop and Log Timer",
+      "description": "Stop a timer and log its time",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.teamwork:stop-timer",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "siteUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Teamwork Site URL",
+      "description": "For example https://yourcompany.teamwork.com",
+      "placeholder": "https://yourcompany.teamwork.com"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "Teamwork API Token",
+      "description": "Shown in Teamwork under Edit My Details, API & Mobile"
+    },
+    {
+      "name": "recentLimit",
+      "type": "textfield",
+      "required": false,
+      "default": "5",
+      "title": "Recent Tasks Limit",
+      "description": "How many recent tasks to show",
+      "placeholder": "5"
+    }
+  ],
+  "replaces": [
+    "raycast.teamwork",
+    "67d9b38c-a901-4487-b647-6a2f37f39379"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

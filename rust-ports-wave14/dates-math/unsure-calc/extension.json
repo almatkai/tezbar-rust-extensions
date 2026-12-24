@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.unsure-calc",
+  "slug": "unsure-calc",
+  "name": "Unsure Calc",
+  "version": "0.1.0",
+  "description": "Calculate with uncertain numbers: write a range such as 7~10.",
+  "author": "PythonicNinja",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/unsure-calc/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "calc",
+      "title": "Calc",
+      "subtitle": "ranges (with `~`) and arithmetic calculation",
+      "description": "Calculate with ranges and see the likely result",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "samples",
+          "type": "textfield",
+          "required": false,
+          "default": "10000",
+          "title": "Number of Samples",
+          "description": "Random values for each range, up to 200000"
+        },
+        {
+          "name": "histogramBins",
+          "type": "textfield",
+          "required": false,
+          "default": "20",
+          "title": "Histogram Bins",
+          "description": "Number of bars, up to 100"
+        },
+        {
+          "name": "histogramWidth",
+          "type": "textfield",
+          "required": false,
+          "default": "40",
+          "title": "Histogram Width",
+          "description": "Length of the longest bar in characters, up to 200"
+        },
+        {
+          "name": "barChar",
+          "type": "textfield",
+          "required": false,
+          "default": "█",
+          "title": "Bar Character",
+          "description": "The character that bars are made of"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.unsure-calc:calc",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.unsure-calc",
+    "2836c712-4823-4d3e-986a-daf61ad4befb"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

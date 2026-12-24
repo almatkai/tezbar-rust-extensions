@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zerossl",
+  "slug": "zerossl",
+  "name": "ZeroSSL",
+  "version": "0.1.0",
+  "description": "See your ZeroSSL certificates and their verification, copy their content, and check a certificate signing request.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zerossl/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-certificates",
+      "title": "Manage Certificates",
+      "description": "Certificates of your account",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.zerossl:manage-certificates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "validate-csr",
+      "title": "Validate CSR",
+      "description": "Check a certificate signing request before you use it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.zerossl:validate-csr",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "access_key",
+      "type": "password",
+      "required": true,
+      "title": "Access Key",
+      "description": "From the developer page of your ZeroSSL account",
+      "placeholder": "xxx...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.zerossl",
+    "55214ae0-a55c-4361-a776-e1a87cbf0695"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

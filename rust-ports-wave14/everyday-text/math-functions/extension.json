@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.math-functions",
+  "slug": "math-functions",
+  "name": "Math Functions",
+  "version": "0.1.0",
+  "description": "Calculate while you type, with functions for sums, statistics, divisors and angles.",
+  "author": "jesper_sjoberg",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/math-functions/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "math-functions",
+      "title": "Math Functions",
+      "description": "Type a calculation and copy its result",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.math-functions:math-functions",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-degree-radian-mode",
+      "title": "Toggle Degree/Radian Mode",
+      "description": "Switch between degrees and radians for sine, cosine and the like",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.math-functions:toggle-degree-radian-mode",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "angleMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "radians",
+      "title": "Angle Mode",
+      "description": "The unit for angles in sine, cosine and the like. Changing it replaces a choice made with the command.",
+      "data": [
+        {
+          "title": "Radians",
+          "value": "radians"
+        },
+        {
+          "title": "Degrees",
+          "value": "degrees"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.math-functions",
+    "35210bb7-5881-4385-8560-7594b822c62e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

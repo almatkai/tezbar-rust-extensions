@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.badges",
+  "slug": "badges",
+  "name": "Badges - Shields.io",
+  "version": "0.1.0",
+  "description": "Build Shields.io badges for a README and copy their address.",
+  "author": "litomore",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/badges/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "createDynamicBadge",
+      "title": "Create Dynamic Badge",
+      "description": "Badge with a value read from a JSON, TOML, XML or YAML file.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.badges:createDynamicBadge",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createEndpointBadge",
+      "title": "Create Endpoint Badge",
+      "description": "Badge that an address of your own describes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.badges:createEndpointBadge",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createSocialBadge",
+      "title": "Create Social Badge",
+      "description": "Badge with a brand logo and its color.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.badges:createSocialBadge",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createStaticBadge",
+      "title": "Create Static Badge",
+      "description": "Badge with fixed text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.badges:createStaticBadge",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "resetOnCopy",
+      "type": "checkbox",
+      "required": false,
+      "label": "Reset on Copy",
+      "description": "Start again with the first badge after its address is copied."
+    }
+  ],
+  "replaces": [
+    "raycast.badges",
+    "263044d3-54fd-4a81-8efc-7e6e5fb72eb3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

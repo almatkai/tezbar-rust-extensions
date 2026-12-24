@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.litterbox",
+  "slug": "litterbox",
+  "name": "Litterbox",
+  "version": "0.1.0",
+  "description": "Share files with a link that expires after 1 to 72 hours.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/litterbox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "upload-to-litterbox",
+      "title": "Upload to Litterbox",
+      "description": "Choose files and how long to keep them, then copy the links.",
+      "mode": "view",
+      "keywords": [
+        "upload",
+        "file",
+        "share",
+        "expiry",
+        "litterbox"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.litterbox:upload-to-litterbox",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upload-selected-finder-files",
+      "title": "Upload Selected Finder Files",
+      "description": "Upload the files selected in Finder or File Explorer.",
+      "mode": "view",
+      "keywords": [
+        "finder",
+        "selected",
+        "upload",
+        "files"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.litterbox:upload-selected-finder-files",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-uploads",
+      "title": "View Recent Uploads",
+      "subtitle": "Litterbox",
+      "description": "Copy or open the links that still work.",
+      "mode": "view",
+      "keywords": [
+        "recent",
+        "history",
+        "links",
+        "litterbox",
+        "uploads"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.litterbox:recent-uploads",
+        "recommendation": 0
+      },
+      "refreshMs": 60000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.litterbox",
+    "b2e550b3-862b-47ea-9e5c-7066f7683b02"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "selection.read",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

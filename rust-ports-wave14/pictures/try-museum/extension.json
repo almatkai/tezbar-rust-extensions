@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.try-museum",
+  "slug": "try-museum",
+  "name": "Museum",
+  "version": "0.1.0",
+  "description": "Find public domain museum art by color, from typed text, the clipboard or the screen, and save or copy it.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/try-museum/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "find-art-by-color",
+      "title": "Search Art by Color",
+      "description": "Find artworks that use a color.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "color",
+          "type": "text",
+          "placeholder": "Color (optional)",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.try-museum:find-art-by-color",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    },
+    {
+      "name": "search-art-from-clipboard",
+      "title": "Search Art from Clipboard or Selection",
+      "description": "Find art for the color in the selected text or on the clipboard.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.try-museum:search-art-from-clipboard",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    },
+    {
+      "name": "pick-color-from-screen",
+      "title": "Pick Color from Screen",
+      "description": "Mark a small screen area and find art in its color.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.try-museum:pick-color-from-screen",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    },
+    {
+      "name": "random-artwork",
+      "title": "Random Artwork",
+      "description": "Show a random artwork and its palette.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.try-museum:random-artwork",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "resultCount",
+      "type": "dropdown",
+      "required": false,
+      "default": "48",
+      "title": "Result Count",
+      "description": "How many artworks a color search shows.",
+      "data": [
+        {
+          "title": "24",
+          "value": "24"
+        },
+        {
+          "title": "48",
+          "value": "48"
+        },
+        {
+          "title": "96",
+          "value": "96"
+        }
+      ]
+    },
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "details",
+      "title": "Default Action",
+      "description": "What Enter does on an artwork.",
+      "data": [
+        {
+          "title": "Show Details",
+          "value": "details"
+        },
+        {
+          "title": "Copy Image",
+          "value": "copy"
+        },
+        {
+          "title": "Open Source Page",
+          "value": "source"
+        }
+      ]
+    },
+    {
+      "name": "wallpaperScreen",
+      "type": "dropdown",
+      "required": false,
+      "default": "all",
+      "title": "Wallpaper Screens",
+      "description": "macOS only: which screens get the wallpaper.",
+      "data": [
+        {
+          "title": "All Screens",
+          "value": "all"
+        },
+        {
+          "title": "Screen with Pointer",
+          "value": "current"
+        }
+      ]
+    },
+    {
+      "name": "refreshInterval",
+      "type": "dropdown",
+      "required": false,
+      "default": "24",
+      "title": "Catalog Refresh Interval",
+      "description": "How often the artwork list is downloaded again.",
+      "data": [
+        {
+          "title": "Every Hour",
+          "value": "1"
+        },
+        {
+          "title": "Daily",
+          "value": "24"
+        },
+        {
+          "title": "Weekly",
+          "value": "168"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.try-museum",
+    "8f170f8a-8a03-4b40-8efa-5125612d8498"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeImage",
+    "clipboard.writeFiles",
+    "clipboard.read",
+    "selection.read",
+    "window.launchCommand",
+    "screen.capture",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

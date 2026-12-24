@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "string-formatter",
+    "storeId": "d3d651b1-6673-4e82-b715-c9405274ad79",
+    "storeUrl": "https://www.raycast.com/fireice009/string-formatter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/string-formatter/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "format-string": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "trimmy",
+    "storeId": "4c9f43d9-f3dc-4238-a016-8c5096d3d998",
+    "storeUrl": "https://www.raycast.com/chrismessina/trimmy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/trimmy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "trim": "no-view",
+      "trim-and-paste": "no-view",
+      "preview-trim": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "clean-agent-text",
+    "storeId": "6249d968-3c09-4463-8a5b-dd06635d40c2",
+    "storeUrl": "https://www.raycast.com/rhuk/clean-agent-text",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/clean-agent-text/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "clean": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bash-commands",
+    "storeId": "d673c3df-e749-45bd-8481-dfd921913a21",
+    "storeUrl": "https://www.raycast.com/koala1206/bash-commands",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bash-commands/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-bash-commands": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "choose-a-license",
+    "storeId": "ca500e50-89c4-4539-bdba-8dd31859380a",
+    "storeUrl": "https://www.raycast.com/sandypockets/choose-a-license",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/choose-a-license/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bit-parser",
+    "storeId": "c980957c-2fce-4187-bdd7-d1d59b1c27d7",
+    "storeUrl": "https://www.raycast.com/twomental/bit-parser",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bit-parser/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "parse-bit": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "easyvariable",
+    "storeId": "5c75261b-1853-4557-8e92-271c0dc6a9b1",
+    "storeUrl": "https://www.raycast.com/keleus/easyvariable",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/easyvariable/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "named": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "better-json",
+    "storeId": "63c502df-6157-4895-a149-527c9108bb09",
+    "storeUrl": "https://www.raycast.com/xiaodaiguaray/better-json",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/better-json/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "better-json": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "url-designer",
+    "storeId": "4e6ac550-963a-48d1-a0ab-8eb4ef26e791",
+    "storeUrl": "https://www.raycast.com/alexi.build/url-designer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/url-designer/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-prompt": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "composerize",
+    "storeId": "22261bfd-647f-45a9-82de-4a38b2e48ed5",
+    "storeUrl": "https://www.raycast.com/j3lte/composerize",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/composerize/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "docker-to-compose": "view",
+      "compose-to-docker": "view"
+    },
+    "aiToolsNotPorted": [
+      "composerize",
+      "decomposerize"
+    ]
+  }
+]

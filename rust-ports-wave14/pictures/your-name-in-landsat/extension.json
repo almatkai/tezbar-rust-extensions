@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.your-name-in-landsat",
+  "slug": "your-name-in-landsat",
+  "name": "Your Name in Landsat",
+  "version": "0.1.0",
+  "description": "Write a name with NASA satellite pictures of places that look like letters, and see where they are.",
+  "author": "clins1994",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/your-name-in-landsat/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-name",
+      "title": "Generate Name",
+      "description": "Spell a name with Landsat pictures.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "name",
+          "placeholder": "Name",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "spacing",
+          "placeholder": "Spacing in pixels (optional)",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.your-name-in-landsat:generate-name",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    },
+    {
+      "name": "show-history",
+      "title": "Show History",
+      "description": "See, save or delete the names you generated.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.your-name-in-landsat:show-history",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.your-name-in-landsat",
+    "0517fa32-0d77-4176-a5f4-3053ae4a4af8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeImage",
+    "clipboard.writeFiles",
+    "clipboard.paste",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

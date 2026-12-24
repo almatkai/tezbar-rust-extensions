@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.clockodo",
+  "slug": "clockodo",
+  "name": "Clockodo",
+  "version": "0.1.0",
+  "description": "Start and stop the Clockodo clock and look at your recent entries and your week.",
+  "author": "leomelzer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/clockodo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "start-clock",
+      "title": "Start Clock",
+      "subtitle": "Clockodo",
+      "description": "Choose a project and a service, then start the clock",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.clockodo:start-clock",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-clock",
+      "title": "Stop Clock",
+      "subtitle": "Clockodo",
+      "description": "Stop the running clock and save the entry",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.clockodo:stop-clock",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-recent-entries",
+      "title": "Get Recent Entries",
+      "subtitle": "Clockodo",
+      "description": "Entries of the last three days, ready to start again",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.clockodo:get-recent-entries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "week-overview",
+      "title": "Week Overview",
+      "subtitle": "Clockodo",
+      "description": "Hours of each day of this week",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.clockodo:week-overview",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-reports",
+      "title": "Open Project Reports",
+      "subtitle": "Clockodo",
+      "description": "Open the project reports in the browser",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.clockodo:open-reports",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-my-timetable",
+      "title": "Open My Timetable",
+      "subtitle": "Clockodo",
+      "description": "Open your entries in the browser",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.clockodo:open-my-timetable",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-my-report",
+      "title": "Open My Report",
+      "subtitle": "Clockodo",
+      "description": "Open your user report in the browser",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.clockodo:open-my-report",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clear-caches",
+      "title": "Clear Caches",
+      "subtitle": "Clockodo",
+      "description": "Forget the saved projects, services and customers",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.clockodo:clear-caches",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accountEmail",
+      "type": "textfield",
+      "required": true,
+      "title": "Account Email",
+      "description": "Email address of your Clockodo account",
+      "placeholder": "Your Clockodo Account Email"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Shown at my.clockodo.com under Personal data",
+      "placeholder": "Your Clockodo API Token"
+    }
+  ],
+  "replaces": [
+    "raycast.clockodo",
+    "808bc5c1-a499-4005-b653-d4aa9e077f46"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

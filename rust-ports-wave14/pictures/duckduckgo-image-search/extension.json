@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.duckduckgo-image-search",
+  "slug": "duckduckgo-image-search",
+  "name": "DuckDuckGo Image Search",
+  "version": "0.1.0",
+  "description": "Search images with DuckDuckGo, then open, copy, paste or save them.",
+  "author": "jag-k",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/duckduckgo-image-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-image",
+      "title": "Search Image",
+      "subtitle": "DuckDuckGo Image",
+      "description": "Find images on the web with DuckDuckGo.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "moderate",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Moderate Search",
+          "label": "Moderate Search",
+          "description": "Leave out explicit results."
+        },
+        {
+          "name": "license",
+          "type": "dropdown",
+          "required": false,
+          "default": "",
+          "title": "License",
+          "description": "Show only images with this license.",
+          "data": [
+            {
+              "title": "All Licenses",
+              "value": ""
+            },
+            {
+              "title": "All Creative Commons",
+              "value": "Any"
+            },
+            {
+              "title": "Public Domain",
+              "value": "Public"
+            },
+            {
+              "title": "Free to Share and Use",
+              "value": "Share"
+            },
+            {
+              "title": "Free to Share and Use Commercially",
+              "value": "ShareCommercially"
+            },
+            {
+              "title": "Free to Modify, Share, and Use",
+              "value": "Modify"
+            },
+            {
+              "title": "Free to Modify, Share, and Use Commercially",
+              "value": "ModifyCommercially"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.duckduckgo-image-search:search-image",
+        "recommendation": 0
+      },
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "locale",
+      "type": "textfield",
+      "required": false,
+      "default": "en-us",
+      "title": "Locale",
+      "description": "Region and language of the results, for example en-us.",
+      "placeholder": "en-us"
+    },
+    {
+      "name": "saveDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Save Directory",
+      "description": "Folder for saved images. The default is your Downloads folder.",
+      "placeholder": "~/Downloads"
+    }
+  ],
+  "replaces": [
+    "raycast.duckduckgo-image-search",
+    "aab68956-9491-4700-bf7c-07e7cd6abcfd"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeImage",
+    "clipboard.writeFiles",
+    "clipboard.paste",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

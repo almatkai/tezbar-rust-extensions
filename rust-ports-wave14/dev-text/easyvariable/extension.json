@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.easyvariable",
+  "slug": "easyvariable",
+  "name": "Easy Variable",
+  "version": "0.1.0",
+  "description": "Describe a variable in any language and get English names in camelCase, PascalCase, snake_case, kebab-case or CONSTANT_CASE.",
+  "author": "keleus",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/easyvariable/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "named",
+      "title": "Named Variable",
+      "subtitle": "Easy Variable",
+      "description": "Translate a phrase and spell it as a variable name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.easyvariable:named",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "enableGoogleTranslate",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Switch Translate",
+      "label": "Google Translate",
+      "description": "Translate with Google. Some networks need a proxy for it."
+    },
+    {
+      "name": "enableRaycastTranslate",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Raycast AI",
+      "description": "Translate with the AI that is set up in Tezbar."
+    },
+    {
+      "name": "enableYoudaoTranslate",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Youdao Translate",
+      "description": "Translate with Youdao. Needs no key."
+    },
+    {
+      "name": "enableGLMTranslate",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "GLM Translate",
+      "description": "Translate with GLM. Needs a GLM API key."
+    },
+    {
+      "name": "enableOpenAITranslate",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "OpenAI Translate",
+      "description": "Translate with OpenAI or a compatible service. Needs its API key."
+    },
+    {
+      "name": "enableDeepseekTranslate",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Deepseek Translate",
+      "description": "Translate with Deepseek. Needs a Deepseek API key."
+    },
+    {
+      "name": "enableTencentTranslate",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Tencent Translate",
+      "description": "Translate with Tencent Cloud. Needs a SecretId and a SecretKey."
+    },
+    {
+      "name": "httpProxy",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Http Proxy",
+      "description": "Address of an HTTP proxy for Google and OpenAI.",
+      "placeholder": "http://127.0.0.1:7890"
+    },
+    {
+      "name": "glmApiKey",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "GLM API Key",
+      "description": "Key from the GLM (Zhipu AI) platform."
+    },
+    {
+      "name": "openaiApiKey",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "OpenAI API Key",
+      "description": "Key for OpenAI or the service at the base URL."
+    },
+    {
+      "name": "openaiModel",
+      "type": "textfield",
+      "required": false,
+      "default": "gpt-3.5-turbo",
+      "title": "OpenAI Model",
+      "description": "Name of the model to ask."
+    },
+    {
+      "name": "openaiBaseUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://api.openai.com/v1",
+      "title": "OpenAI Base URL",
+      "description": "Address of OpenAI or a compatible service."
+    },
+    {
+      "name": "deepseekApiKey",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "Deepseek API Key",
+      "description": "Key from the Deepseek platform."
+    },
+    {
+      "name": "tencentSecretId",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "Tencent SecretId",
+      "description": "SecretId of a Tencent Cloud API key."
+    },
+    {
+      "name": "tencentSecretKey",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "Tencent SecretKey",
+      "description": "SecretKey of the same Tencent Cloud API key."
+    }
+  ],
+  "replaces": [
+    "raycast.easyvariable",
+    "5c75261b-1853-4557-8e92-271c0dc6a9b1"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

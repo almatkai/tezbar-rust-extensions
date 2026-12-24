@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.timely",
+  "slug": "timely",
+  "name": "Timely",
+  "version": "0.1.0",
+  "description": "List your Timely projects and create new ones.",
+  "author": "Dohm",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/timely/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "timely",
+      "title": "Search Projects",
+      "description": "Find a project, open it or copy its name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.timely:timely",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-project",
+      "title": "Create Project",
+      "description": "Create a project for one of your clients",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.timely:create-project",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": true,
+      "title": "Client ID",
+      "description": "Application ID from Timely: Settings, OAuth Applications",
+      "placeholder": "Application ID"
+    },
+    {
+      "name": "clientSecret",
+      "type": "password",
+      "required": true,
+      "title": "Client Secret",
+      "description": "Secret of the same application",
+      "placeholder": "Secret"
+    }
+  ],
+  "replaces": [
+    "raycast.timely",
+    "199a55ed-2634-4c4a-94fa-371e789a0b35"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

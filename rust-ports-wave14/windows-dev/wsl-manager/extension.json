@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wsl-manager",
+  "slug": "wsl-manager",
+  "name": "WSL Manager",
+  "version": "0.1.0",
+  "description": "Start, stop, install and remove Linux distributions, and open the projects inside them.",
+  "author": "luke_esterhuizen",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wsl-manager/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-distros",
+      "title": "Manage WSL Distros",
+      "subtitle": "WSL Manager",
+      "description": "See your Linux distributions and start, stop, install or remove them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.wsl-manager:list-distros",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-project",
+      "title": "Open WSL Project",
+      "subtitle": "WSL Manager",
+      "description": "Open a project folder of a running distribution in an editor, terminal or Explorer",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "projectRoots",
+          "type": "textfield",
+          "required": false,
+          "default": "~",
+          "title": "Project Directories",
+          "description": "Linux folders whose subfolders are your projects, with commas between them, such as ~, ~/code"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.wsl-manager:open-project",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.wsl-manager",
+    "7b74052b-b0a9-49ae-9679-5aeba24dd35f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.have-i-been-pwned",
+  "slug": "have-i-been-pwned",
+  "name": "Have I Been Pwned",
+  "version": "0.1.0",
+  "description": "See whether an email address or a password appeared in a known data breach. Passwords never leave your computer.",
+  "author": "narghev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/have-i-been-pwned/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "breached-account",
+      "title": "Breached Account",
+      "subtitle": "Have I Been Pwned",
+      "description": "Find the data breaches of an email address",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "email",
+          "placeholder": "Email Address",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.have-i-been-pwned:breached-account",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pwned-password",
+      "title": "Pwned Password",
+      "subtitle": "Have I Been Pwned",
+      "description": "Check a password without sending it",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "password",
+          "placeholder": "Password",
+          "type": "password",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.have-i-been-pwned:pwned-password",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "HIBP History",
+      "subtitle": "Have I Been Pwned",
+      "description": "See your earlier lookups",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.have-i-been-pwned:history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "HIBP API Key",
+      "description": "Needed only to look up email addresses. You can buy one at haveibeenpwned.com/API/Key",
+      "placeholder": "Enter your HIBP API key"
+    },
+    {
+      "name": "paddingEnabled",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Pwned Passwords",
+      "label": "Request response padding",
+      "description": "Asks for answers of similar length, so that nobody can guess the request from its size."
+    }
+  ],
+  "replaces": [
+    "raycast.have-i-been-pwned",
+    "8f644b57-e7c7-4ba6-a615-d6d132f1ce00"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

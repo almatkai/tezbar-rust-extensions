@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.freedns",
+  "slug": "freedns",
+  "name": "FreeDNS",
+  "version": "0.1.0",
+  "description": "List the dynamic DNS records of a FreeDNS account and point them to another address.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/freedns/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "dns-records",
+      "title": "DNS Records",
+      "subtitle": "Free DNS",
+      "description": "Dynamic records and their addresses",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.freedns:dns-records",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "Your user name at freedns.afraid.org",
+      "placeholder": "username"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "Your password at freedns.afraid.org",
+      "placeholder": "password"
+    }
+  ],
+  "replaces": [
+    "raycast.freedns",
+    "659170f6-89da-4673-a3f1-1660e818e3e3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

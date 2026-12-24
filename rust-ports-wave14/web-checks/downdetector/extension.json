@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.downdetector",
+  "slug": "downdetector",
+  "name": "Downdetector",
+  "version": "0.1.0",
+  "description": "Check whether a service has problems on Downdetector, see the reports of the last day and report a problem.",
+  "author": "camille_maurel",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/downdetector/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-service",
+      "title": "Check Service Status",
+      "subtitle": "Downdetector",
+      "description": "Search a service, see its status and reports, or report a problem.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.downdetector:search-service",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "locale",
+      "type": "dropdown",
+      "required": false,
+      "default": "com",
+      "title": "Region",
+      "description": "Which Downdetector website to ask",
+      "data": [
+        {
+          "title": "Global (downdetector.com)",
+          "value": "com"
+        },
+        {
+          "title": "France (downdetector.fr)",
+          "value": "fr"
+        },
+        {
+          "title": "UK (downdetector.co.uk)",
+          "value": "co.uk"
+        },
+        {
+          "title": "Germany (downdetector.de)",
+          "value": "de"
+        },
+        {
+          "title": "Spain (downdetector.es)",
+          "value": "es"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.downdetector",
+    "efb56dee-7000-4da2-809d-2040dd223e12"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

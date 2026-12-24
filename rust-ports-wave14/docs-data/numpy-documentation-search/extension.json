@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.numpy-documentation-search",
+  "slug": "numpy-documentation-search",
+  "name": "Numpy Documentation Search",
+  "version": "0.1.0",
+  "description": "Search the NumPy reference and read it in the app.",
+  "author": "FariaF22",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/numpy-documentation-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "numpy-docs",
+      "title": "Numpy Docs",
+      "subtitle": "Search through Numpy documentation",
+      "description": "Find functions, classes and methods with their parameters.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.numpy-documentation-search:numpy-docs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "documentationSourceMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "online",
+      "title": "Documentation Source",
+      "description": "Read the docs from numpy.org or from a downloaded folder.",
+      "data": [
+        {
+          "title": "Online",
+          "value": "online"
+        },
+        {
+          "title": "Local Docs Directory",
+          "value": "local"
+        }
+      ]
+    },
+    {
+      "name": "localDocsDirectory",
+      "type": "directory",
+      "required": false,
+      "title": "Local Docs Directory",
+      "description": "Folder with downloaded NumPy docs. Its \"stable\" subfolder is read."
+    },
+    {
+      "name": "useShortPrefix",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Use Short Prefix",
+      "label": "Display 'np.' instead of 'numpy.'",
+      "description": "Show np.array instead of numpy.array."
+    }
+  ],
+  "replaces": [
+    "raycast.numpy-documentation-search",
+    "be5eeea1-55a2-4fef-a6f8-10a883fde3bf"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

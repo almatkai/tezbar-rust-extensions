@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tududi",
+  "slug": "tududi",
+  "name": "Tududi",
+  "version": "0.1.0",
+  "description": "Work with the tasks and notes of your Tududi server.",
+  "author": "david_leibovych",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tududi/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "all-tasks",
+      "title": "All Tasks",
+      "subtitle": "View all tududi tasks",
+      "description": "See and change all tasks.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tududi:all-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "subtitle": "Create Tududi Task",
+      "description": "Add a task.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tududi:create-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-note",
+      "title": "Create Note",
+      "subtitle": "Creates new tududi note",
+      "description": "Add a note.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tududi:create-note",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "all-notes",
+      "title": "All Notes",
+      "subtitle": "Shows all tududi notes",
+      "description": "Read your notes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tududi:all-notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "today-tasks",
+      "title": "Today Tasks",
+      "subtitle": "Tasks in today's plan",
+      "description": "See and change the tasks planned for today.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tududi:today-tasks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Tududi URL",
+      "description": "Address of your Tududi server.",
+      "placeholder": "https://tududi.example.com"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "API token from your profile settings. It starts with tt_.",
+      "placeholder": "tt_xxxxxxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.tududi",
+    "e7cc1187-13bf-4437-bd41-321b42bc7d50"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

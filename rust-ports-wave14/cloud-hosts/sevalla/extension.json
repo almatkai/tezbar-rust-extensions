@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sevalla",
+  "slug": "sevalla",
+  "name": "Sevalla",
+  "version": "0.1.0",
+  "description": "Look up databases and static sites on Sevalla, read connection details and deployments, and create or delete databases.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sevalla/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-databases",
+      "title": "Search Databases",
+      "description": "Databases with their connection details",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.sevalla:search-databases",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-static-sites",
+      "title": "Search Static Sites",
+      "description": "Static sites with their deployments",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.sevalla:search-static-sites",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Made in the Sevalla dashboard under API keys",
+      "placeholder": "62d95fa846aacfeb65d2c114a816f542e69408c46ebd1f29f960a2f7d5b15cf2"
+    },
+    {
+      "name": "company_id",
+      "type": "textfield",
+      "required": true,
+      "title": "Company ID",
+      "description": "The ID of your company, shown in the dashboard address",
+      "placeholder": "4775e4a2-xxxx-xxxx-xxxx-dd1bbecd25ea"
+    }
+  ],
+  "replaces": [
+    "raycast.sevalla",
+    "42dc8038-5c39-4f85-8e09-5ea6067d4873"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

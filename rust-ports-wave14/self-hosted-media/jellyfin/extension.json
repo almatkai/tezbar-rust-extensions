@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jellyfin",
+  "slug": "jellyfin",
+  "name": "Jellyfin",
+  "version": "0.1.0",
+  "description": "Find movies, shows and collections on your Jellyfin server, run its tasks and see who is watching.",
+  "author": "d2a",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/jellyfin/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-movies-series",
+      "title": "Search Movies and Shows",
+      "description": "Find movies and shows, mark them as watched or as favorites.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jellyfin:list-movies-series",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-collections",
+      "title": "Search Collections",
+      "description": "Find collections and see what is in them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jellyfin:list-collections",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "scheduled-tasks",
+      "title": "Search Scheduled Tasks",
+      "description": "See the server's tasks, start one or stop it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jellyfin:scheduled-tasks",
+        "recommendation": 0
+      },
+      "refreshMs": 3000
+    },
+    {
+      "name": "recent-sessions",
+      "title": "Search Recent Sessions",
+      "description": "See who uses the server now and send commands to a device.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jellyfin:recent-sessions",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "jellyfinBase",
+      "type": "textfield",
+      "required": true,
+      "title": "Jellyfin Base URL",
+      "description": "Address of your Jellyfin server.",
+      "placeholder": "e. g. https://jellyfin.example"
+    },
+    {
+      "name": "jellyfinUserID",
+      "type": "textfield",
+      "required": true,
+      "title": "Jellyfin User ID",
+      "description": "The long code in the address of your user's page in the dashboard, under Users.",
+      "placeholder": "e. g. 6ca1985577a843fd9949d811f6af9248"
+    },
+    {
+      "name": "jellyfinApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Jellyfin API Key",
+      "description": "Create one in the Jellyfin dashboard under API Keys.",
+      "placeholder": "e. g. 215fbg31ca154524aa5746430f1da1b0"
+    },
+    {
+      "name": "columns",
+      "type": "textfield",
+      "required": false,
+      "default": "6",
+      "title": "Grid Columns",
+      "description": "How many posters fit in a row, from 1 to 7.",
+      "placeholder": "6"
+    },
+    {
+      "name": "showWatchedStatus",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show Watched Status",
+      "label": "Mark what I have watched",
+      "description": "Puts a check mark before the title of what you have seen."
+    },
+    {
+      "name": "showFavoriteStatus",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show Favorite Status",
+      "label": "Mark my favorites",
+      "description": "Puts a heart before the title of your favorites."
+    }
+  ],
+  "replaces": [
+    "raycast.jellyfin",
+    "750d904e-be22-4a43-9ceb-10b7f16a9954"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

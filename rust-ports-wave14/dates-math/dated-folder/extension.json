@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dated-folder",
+  "slug": "dated-folder",
+  "name": "Dated Folder",
+  "version": "0.1.0",
+  "description": "Create a folder named after today and open it in your terminal.",
+  "author": "fhf1121",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dated-folder/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-dated-folder",
+      "title": "Create Dated Folder",
+      "subtitle": "Dated Folder",
+      "description": "Create today's folder and open it in the terminal",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.dated-folder:create-dated-folder",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "parentDir",
+      "type": "directory",
+      "required": false,
+      "title": "Parent Folder",
+      "description": "Where new folders are created. Empty means the folder temp on your Desktop"
+    },
+    {
+      "name": "terminal",
+      "type": "appPicker",
+      "required": false,
+      "title": "Terminal",
+      "description": "The app that opens the folder. Empty means the default terminal of your system"
+    },
+    {
+      "name": "dateFormat",
+      "type": "textfield",
+      "required": false,
+      "default": "yyyy-MM-dd",
+      "title": "Folder Name Format",
+      "description": "Uses yyyy, MM, dd, HH, mm and ss. Put words in single quotes. A / makes a folder inside a folder",
+      "placeholder": "yyyy-MM-dd"
+    },
+    {
+      "name": "revealInFinder",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Reveal",
+      "label": "Reveal the folder in Finder / File Explorer",
+      "description": "Also show the folder in Finder or File Explorer"
+    }
+  ],
+  "replaces": [
+    "raycast.dated-folder",
+    "83d9c8ad-10af-45ba-a56e-7f3633ebbca3"
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.openWithApp",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

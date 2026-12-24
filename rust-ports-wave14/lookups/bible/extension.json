@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bible",
+  "slug": "bible",
+  "name": "Bible",
+  "version": "0.1.0",
+  "description": "Read Bible passages from BibleGateway by their reference, in the translation you choose.",
+  "author": "josmithua",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bible/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "bibleSearch",
+      "title": "Bible Search",
+      "description": "Find a passage by its reference, for example John 3:16",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "ref",
+          "placeholder": "Reference(s)",
+          "required": false,
+          "type": "text"
+        },
+        {
+          "name": "version",
+          "placeholder": "Version",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "separatePassages",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show passages as separate list items",
+          "description": "Give every passage its own row. When off, all passages share one row."
+        },
+        {
+          "name": "includeVerseNumbers",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Formatting Options",
+          "label": "Include verse numbers",
+          "description": "Put the number before each verse."
+        },
+        {
+          "name": "includeCopyright",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show copyright",
+          "description": "Show the publisher's copyright line under the text. It is never copied."
+        },
+        {
+          "name": "includeReferences",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Include references",
+          "description": "Add the reference and the translation after the text."
+        },
+        {
+          "name": "oneVersePerLine",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show one verse per line",
+          "description": "Start a new line for each verse."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.bible:bibleSearch",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.bible",
+    "abb80a83-dc93-43b8-92fd-13096550dcc0"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open",
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

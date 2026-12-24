@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.anonaddy",
+  "slug": "anonaddy",
+  "name": "Addy",
+  "version": "0.1.0",
+  "description": "Create and manage Addy email aliases, and send mail from them.",
+  "author": "http.james",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/anonaddy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-alias",
+      "title": "Create Alias",
+      "description": "Choose the domain, format and recipients of a new alias.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.anonaddy:create-alias",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-alias",
+      "title": "Generate Alias",
+      "description": "Make an alias with your default settings and copy it.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.anonaddy:generate-alias",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-aliases",
+      "title": "My Aliases",
+      "description": "Search, copy, edit and delete your aliases.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.anonaddy:list-aliases",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-sender",
+      "title": "Send an Email from an Alias",
+      "description": "Get the address that sends a message from one of your aliases.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.anonaddy:create-sender",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-alias-ai",
+      "title": "Create Alias with AI",
+      "description": "Say what an alias is for and let AI name it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.anonaddy:create-alias-ai",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Addy API Key",
+      "description": "Create one on the Addy website under Settings, API Keys.",
+      "placeholder": "ak_xxxxxxxxxxxxxxxx"
+    },
+    {
+      "name": "endpoint",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom URL",
+      "description": "The address of your own Addy server. Leave empty for addy.io.",
+      "placeholder": "https://app.addy.io/"
+    },
+    {
+      "name": "closeAfterCopy",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Close Window After Copying",
+      "label": "Hide Tezbar after copying an alias",
+      "description": "Hide Tezbar after an alias is copied, so you can paste it right away."
+    }
+  ],
+  "replaces": [
+    "raycast.anonaddy",
+    "3282ecba-c6a8-4b11-abac-1f8a4159b540"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "dialog.confirm",
+    "window.visibility",
+    "ai.ask",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

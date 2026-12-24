@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.search-domain",
+  "slug": "search-domain",
+  "name": "Search Domain",
+  "version": "0.1.0",
+  "description": "Check whether a domain is registered, see its registration details and keep a history of your searches.",
+  "author": "hasanakay",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/search-domain/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-domain",
+      "title": "Search Domain",
+      "subtitle": "Domain Checker",
+      "description": "Check whether a domain is free",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.search-domain:search-domain",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "Domain Search History",
+      "subtitle": "History",
+      "description": "Browse the domains you searched for",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.search-domain:history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.search-domain",
+    "4bf93b68-c7ad-42cf-9481-1377ab2cc01f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}
