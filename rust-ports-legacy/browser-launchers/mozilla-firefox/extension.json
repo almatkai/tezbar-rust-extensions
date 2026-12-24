@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mozilla-firefox",
+  "slug": "mozilla-firefox",
+  "name": "Mozilla Firefox",
+  "description": "Search Mozilla Firefox bookmarks and history, and open new tabs with Google, DuckDuckGo, Bing or other search engines.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/icon.png",
+  "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/mozilla-firefox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.mozilla-firefox"
+  ],
+  "commands": [
+    {
+      "name": "new-tab",
+      "title": "New Tab",
+      "description": "Open a new Mozilla Firefox tab.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "search-history",
+      "title": "Search History",
+      "description": "Search browser history.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "search-bookmarks",
+      "title": "Search Bookmarks",
+      "description": "Search browser bookmarks.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "browserApp",
+      "title": "Firefox Application",
+      "default": "Firefox",
+      "description": "Which Firefox application to use",
+      "type": "dropdown",
+      "required": false,
+      "data": [
+        {
+          "title": "Firefox",
+          "value": "Firefox"
+        },
+        {
+          "title": "Firefox Nightly",
+          "value": "Firefox Nightly"
+        },
+        {
+          "title": "Firefox ESR",
+          "value": "Firefox ESR"
+        },
+        {
+          "title": "Firefox Developer Edition",
+          "value": "Firefox Developer Edition"
+        }
+      ]
+    },
+    {
+      "name": "profileDirectorySuffix",
+      "title": "Profile Directory Suffix",
+      "default": "default-release",
+      "description": "The Firefox profile directory suffix, the portion after the . in about://profiles",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "searchEngine",
+      "type": "dropdown",
+      "required": false,
+      "title": "Search Engine",
+      "description": "Search Engine for query (default: Google).",
+      "default": "Google",
+      "data": [
+        {
+          "title": "Google",
+          "value": "Google"
+        },
+        {
+          "title": "DuckDuckGo",
+          "value": "DuckDuckGo"
+        },
+        {
+          "title": "Bing",
+          "value": "Bing"
+        },
+        {
+          "title": "Baidu",
+          "value": "Baidu"
+        },
+        {
+          "title": "Brave",
+          "value": "Brave"
+        }
+      ]
+    },
+    {
+      "name": "profileDirectory",
+      "title": "Firefox Profile Directory",
+      "type": "textfield",
+      "required": false,
+      "description": "Optional absolute path to the Firefox profile directory containing places.sqlite."
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.openWithApp",
+    "clipboard.write",
+    "settings.open",
+    "window.visibility",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "crisboarna"
+}

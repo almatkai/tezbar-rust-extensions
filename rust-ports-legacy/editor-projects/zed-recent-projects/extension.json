@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zed-recent-projects",
+  "slug": "zed-recent-projects",
+  "name": "Zed",
+  "author": "ewgenius",
+  "description": "Search and open recent projects in the Zed editor, open Finder items in Zed, or open a new Zed window.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/icon.png",
+  "repository": "https://github.com/raycast/extensions/tree/4737bdda374d8272a31a286a1f56eef14779fef2/extensions/zed-recent-projects/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.zed-recent-projects"
+  ],
+  "commands": [
+    {
+      "name": "open",
+      "title": "Open with Zed",
+      "subtitle": "Zed",
+      "description": "Opens the currently selected Finder item with Zed",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "openInNewWindow",
+          "type": "checkbox",
+          "title": "Window",
+          "required": false,
+          "label": "Open in New Window",
+          "default": false,
+          "description": "Open selected items in a new Zed window"
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "search",
+      "title": "Search Recent Projects",
+      "subtitle": "Zed",
+      "description": "Search and open recent projects with Zed",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "openInNewWindow",
+          "type": "checkbox",
+          "title": "Window",
+          "required": false,
+          "label": "Open in New Window",
+          "default": false,
+          "description": "Open projects in a new Zed window"
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "open-new-window",
+      "title": "Open New Window",
+      "subtitle": "Zed",
+      "description": "Opens a new Zed window.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "build",
+      "type": "dropdown",
+      "required": false,
+      "title": "Build",
+      "default": "Zed",
+      "description": "Select which build of Zed to use",
+      "data": [
+        {
+          "value": "Zed",
+          "title": "Zed"
+        },
+        {
+          "value": "Zed Preview",
+          "title": "Zed Preview"
+        },
+        {
+          "value": "Zed Dev",
+          "title": "Zed Dev"
+        }
+      ]
+    },
+    {
+      "name": "showGitBranch",
+      "type": "checkbox",
+      "title": "Git Integration",
+      "required": false,
+      "label": "Show Git Branch",
+      "default": true,
+      "description": "Display the current Git branch for files and folders in Git repositories"
+    },
+    {
+      "name": "projectIconStyle",
+      "type": "dropdown",
+      "title": "Visual Customization",
+      "required": false,
+      "default": "icon",
+      "description": "Choose how project icons are displayed",
+      "data": [
+        {
+          "value": "icon",
+          "title": "Icons"
+        },
+        {
+          "value": "colored-dot",
+          "title": "Colored Dots"
+        }
+      ]
+    },
+    {
+      "name": "showOpenStatus",
+      "type": "checkbox",
+      "required": false,
+      "label": "Show Open Status",
+      "default": false,
+      "description": "Display an 'Open' tag for projects currently open in Zed"
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "selection.read",
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,11 @@
+{
+  "storeId": "d97dfa9d-7646-4c6d-bbca-209335af5c6d",
+  "storeUrl": "https://www.raycast.com/GastroGeek/google-fonts",
+  "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+  "sourcePath": "extensions/google-fonts/",
+  "extensionId": "com.tezbar.native.google-fonts",
+  "manifestSha256": "4caa3203c73c0566e08fb60b7a152e862652df515fa5fa8a642e8dd05e0e3865",
+  "catalogSource": "src/fonts.tsx",
+  "catalogSourceSha256": "229373dc3e261d19b9366f521be4d944e4a5dd689316cad42b4d5a3b0e16b12a",
+  "catalogFamilies": 1428
+}

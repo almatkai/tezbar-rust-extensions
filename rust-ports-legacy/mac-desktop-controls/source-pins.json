@@ -1,0 +1,121 @@
+{
+  "sources": {
+    "hide-all-apps": {
+      "queueRow": 290,
+      "storeId": "18687821-3caa-4651-a7e2-22577e01f5e6",
+      "storeUrl": "https://www.raycast.com/peduarte/hide-all-apps",
+      "commit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+      "path": "extensions/hide-all-apps/",
+      "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/hide-all-apps/",
+      "nativeId": "com.tezbar.native.hide-all-apps",
+      "commands": {
+        "index": "no-view"
+      },
+      "inspectedFiles": {
+        "assets/hide-icon.png": "659aa072b1e7b907ecba9d3b3966dac5c17c1b76b536ddf2c7aac6b21a0707dc",
+        "CHANGELOG.md": "e2c1a823f7c9fb2589184edcb68a2dd8784921d79453f93512310b993310fd34",
+        "package.json": "b7ce62f594edea618c0d3ec728f076b7ce285bfb4c928190f043066a87d1d470",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "bc854d5e1f9ee73157590f8dc2d41464b284abd53dda5920533165b1a7a9b9e2",
+        "src/index.tsx": "2c8b8178be94ce9f06102b046ae72e86bdb98380f43ae02aa78aec503468e284"
+      },
+      "icons": {
+        "resources/hide-icon.png": "659aa072b1e7b907ecba9d3b3966dac5c17c1b76b536ddf2c7aac6b21a0707dc"
+      }
+    },
+    "display-modes": {
+      "queueRow": 312,
+      "storeId": "58ffe8b0-3147-4f40-9964-1ddcc8151f0b",
+      "storeUrl": "https://www.raycast.com/agustin.prats/display-modes",
+      "commit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+      "path": "extensions/display-modes/",
+      "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/display-modes/",
+      "nativeId": "com.tezbar.native.display-modes",
+      "commands": {
+        "index": "view",
+        "quick-display-mode": "no-view",
+        "display-modes-status-menu-bar": "menu-bar"
+      },
+      "inspectedFiles": {
+        "assets/command-icon.png": "8ee963493a06efb7520f444ad92db87404cd94c7b4899f98166d4543c9bdbad4",
+        "assets/display-icon.png": "ab304d2b0aca243214d6395831268251b768a7408f82a83adad0732f934a38ce",
+        "assets/display-modes": "cf0a2b5ff7853839b9a9f5425821ccfbac742814da3f645286403a006dc204a7",
+        "assets/mode-icon.png": "ee09acb06d22fea2861b68a0584ada981308a42d268bae5aacc278a0db15001f",
+        "assets/selected-mode-icon.png": "fff34d44cf17477ebdf3181c89ae8b0105f9be31e297481d01e01f29fae75b4c",
+        "CHANGELOG.md": "568c150b13e718e63694e7f34882b84b23c7ec05159c40794390c252647b5b63",
+        "package.json": "04830f0af8bf56bd63bf99f8871c5739343b49b916e7675679cb4ab58b6555c6",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "30e58be4410800ff4e85d1ffda5e845e7f7efc8c9209eafd5968ce7d4e8d7b97",
+        "src/display-modes-status-menu-bar.tsx": "336a9b272752cb61529cf4851a25eb7b8877a74e5cb30a2a957ef1836f8a5cf2",
+        "src/index.tsx": "695d800c901c7b7f0b237ad5963159b04c1f66030e8a22ad045be96da296c3c8",
+        "src/quick-display-mode.ts": "05319ec8c0548ef0c051c81ea8daba55aee4063dea783835e06f40516425f0f3",
+        "src/types.ts": "5c9387c06281ab5dd47a4b632598181fc7dcbed1c64669f8513cf0492bcd7446",
+        "src/utils.ts": "3a8c28edbddea1b67d6488dff40d58872e3fc861860f7630ae261fb35982681d"
+      },
+      "icons": {
+        "resources/command-icon.png": "8ee963493a06efb7520f444ad92db87404cd94c7b4899f98166d4543c9bdbad4",
+        "resources/display-icon.png": "ab304d2b0aca243214d6395831268251b768a7408f82a83adad0732f934a38ce",
+        "resources/mode-icon.png": "ee09acb06d22fea2861b68a0584ada981308a42d268bae5aacc278a0db15001f",
+        "resources/selected-mode-icon.png": "fff34d44cf17477ebdf3181c89ae8b0105f9be31e297481d01e01f29fae75b4c"
+      }
+    },
+    "betterdisplay": {
+      "queueRow": 340,
+      "storeId": "8bfd6257-6991-4209-a1d9-da1c9e6cfadb",
+      "storeUrl": "https://www.raycast.com/pascal_burkhard/betterdisplay",
+      "commit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+      "path": "extensions/betterdisplay/",
+      "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/betterdisplay/",
+      "nativeId": "com.tezbar.native.betterdisplay",
+      "commands": {
+        "manage-displays": "view"
+      },
+      "inspectedFiles": {
+        "assets/extension-icon.png": "bcbd44ee861da278a9a715425c93319c56c6a2f3b35bb3621c1c0bad7fe19ede",
+        "CHANGELOG.md": "c7c4c1f2cf5b5131eef095a472268a58344ee3d5f82a037dad5e9f4d5080800b",
+        "package.json": "4498ae3b7a6f55c0c678342c40da911c447640977cd311277d8b15a519928889",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "37aa48f60bcde6ec130236f5462f7001cb269747ba44aec931bfd30770374190",
+        "src/commands.ts": "50b89f3c0e0ce419b2a3137ec3a9616b5434080582b385329b1bcf3230892a69",
+        "src/events.ts": "6c0e79e01a838a742bcae000d55d9c56b27937121dce5ee546da0fe0f7f65613",
+        "src/list-input-sources.tsx": "583c0c023ceaa9b5bccb532c1e2631aeb4dc47bb15d67382689bc0d09d081d50",
+        "src/list-resolutions.tsx": "ca854b72ed40795e7c6d250b520b9d7f3c015ed2774eede8510999ac94e03a35",
+        "src/manage-displays.tsx": "aea445686adfad3bd9d3d87ddfd16b53a97fcad5f1ee45d5289e15fe9ec03456",
+        "src/utils.ts": "a9c89a94c60290feed40e6005062c17faec53d93a09ba93d395ab22f9e94eb16"
+      },
+      "icons": {
+        "resources/extension-icon.png": "bcbd44ee861da278a9a715425c93319c56c6a2f3b35bb3621c1c0bad7fe19ede"
+      }
+    },
+    "input-switcher": {
+      "queueRow": 376,
+      "storeId": "ad44610c-bf78-45e2-82a4-4426c1e11690",
+      "storeUrl": "https://www.raycast.com/lucaschultz/input-switcher",
+      "commit": "7c6d8d7cbe432cc0203f3ff1fbbac0e92a6f8e1a",
+      "path": "extensions/input-switcher/",
+      "repository": "https://github.com/raycast/extensions/tree/7c6d8d7cbe432cc0203f3ff1fbbac0e92a6f8e1a/extensions/input-switcher/",
+      "nativeId": "com.tezbar.native.input-switcher",
+      "commands": {
+        "switch": "view",
+        "toggle": "no-view"
+      },
+      "inspectedFiles": {
+        "assets/command-icon.png": "a7e4d78b8cc6281a9d216e7c2d83deed49a0a28915a84e40df7c1ff802d3d9ba",
+        "assets/keyboardSwitcher": "bf5a51029d15a2a360832efc407e48043fdf1bb4ea4d7ba6283abeae962914b4",
+        "CHANGELOG.md": "faf8631b8e776ecdcf540da99233d538f6df8f7b982d6eeb22814d3a1cf87db9",
+        "package.json": "d2f7dec12fe70d18e25ad643aed4407d92ccc0d354d608c875759e66fd144d0e",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "c85567fc8338aa0d5d9654a47449e50c4a6b080b44a7f9418c55f83f012e6baf",
+        "src/Help.tsx": "dcc34d8c71f17dd88eefdd4a635146e8c7a38869813c957f37a412c714b4b36b",
+        "src/model/interfaces.ts": "9ff62551d6ed81f7b310d833e5d4f5332dd5a352f7fb7f9295eefc208f0f5612",
+        "src/model/LayoutManager.ts": "d09f2aba070af117ebbd4ad191b32ebcb3dfa8fa750fe1d6ceebca8751dd8017",
+        "src/model/win32.ts": "40bfd7d94e6490a563cae72957c16e094a29d2dc7f0fdc98342f622175a71811",
+        "src/switch.tsx": "481834e787ecf5fb09fdb9a7f84b8db55d6155664c2398374dcadc295e07fd30",
+        "src/toggle.ts": "62d97a3eb2c6b87b9fa9a951c0df779dc63fcbc7c92880c2335503a8b70b612c"
+      },
+      "icons": {
+        "resources/command-icon.png": "a7e4d78b8cc6281a9d216e7c2d83deed49a0a28915a84e40df7c1ff802d3d9ba"
+      }
+    }
+  }
+}

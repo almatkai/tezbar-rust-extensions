@@ -1,0 +1,74 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sources": {
+    "reddit-search": {
+      "title": "Reddit Search",
+      "storeId": "3f5dfab1-9474-4fb1-aa2d-f6e681334244",
+      "storeUrl": "https://www.raycast.com/ewlcheng/reddit-search",
+      "position": 161,
+      "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+      "sourcePath": "extensions/reddit-search/",
+      "sourceManifestSha256": "7ced6a4846f1e25ae8b80f8245bd1b0280b5844096bdaa7ab387e0d9b619cb26",
+      "nativeId": "com.tezbar.native.reddit-search",
+      "commands": {
+        "index": "view",
+        "search-subreddits": "view",
+        "quick-search-subreddit": "no-view"
+      }
+    },
+    "imdb": {
+      "title": "IMDb Search",
+      "storeId": "4e0481e6-211a-4186-be29-6acb6464aed5",
+      "storeUrl": "https://www.raycast.com/ryan/imdb",
+      "position": 205,
+      "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+      "sourcePath": "extensions/imdb/",
+      "sourceManifestSha256": "bd2ab76aad8629c528c398289d58fba5d7359ef683b1095442966f4d77f908f8",
+      "nativeId": "com.tezbar.native.imdb",
+      "commands": {
+        "combined": "view",
+        "movies": "view",
+        "series": "view",
+        "games": "view"
+      }
+    },
+    "vercast": {
+      "title": "Vercel",
+      "storeId": "9bf95375-0729-4ce3-9fdc-dd8556453c0b",
+      "storeUrl": "https://www.raycast.com/vercel/vercast",
+      "position": 215,
+      "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+      "sourcePath": "extensions/vercast/",
+      "sourceManifestSha256": "669ffca7a8166b82507c766a401944278a190bb9f5f365e0e649dd5c225247bd",
+      "nativeId": "com.tezbar.native.vercast",
+      "commands": {
+        "search-projects": "view",
+        "search-deployments": "view",
+        "menu-bar-deployments": "menu-bar",
+        "search-components": "view",
+        "search-domains": "view",
+        "check-domain-availability": "view",
+        "open-latest-deployment": "no-view",
+        "search-ai-gateway-models": "view",
+        "search-ai-gateway-logs": "view",
+        "ai-gateway-leaderboard": "view",
+        "ai-gateway-playground": "view",
+        "service-status": "view"
+      }
+    },
+    "temporary-email": {
+      "title": "Temporary Email",
+      "storeId": "621f9398-ddd4-41de-95d4-1348a795b78f",
+      "storeUrl": "https://www.raycast.com/natterstefan/temporary-email",
+      "position": 227,
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "sourcePath": "extensions/temporary-email/",
+      "sourceManifestSha256": "096ea66bac71df7ae0376235d721e3e1e3146462b0b0e2d6e2d8ce30ac8a7a10",
+      "nativeId": "com.tezbar.native.temporary-email",
+      "commands": {
+        "index": "no-view"
+      }
+    }
+  }
+}

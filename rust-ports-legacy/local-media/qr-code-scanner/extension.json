@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.qr-code-scanner",
+  "slug": "qr-code-scanner",
+  "name": "QR Code Scanner",
+  "description": "Scan a QR code on screen and copy its contents on macOS or Windows.",
+  "version": "0.1.0",
+  "author": "StevenRCE0",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/qr-code-scanner/",
+  "replaces": [
+    "raycast.qr-code-scanner"
+  ],
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "screen",
+    "window"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "captureMode",
+      "title": "Capture Mode",
+      "description": "Choose between a screen region and all displays.",
+      "type": "dropdown",
+      "required": false,
+      "default": "area",
+      "data": [
+        {
+          "title": "Selection",
+          "value": "area"
+        },
+        {
+          "title": "Entire Screen",
+          "value": "fullscreen"
+        }
+      ]
+    },
+    {
+      "name": "silence",
+      "title": "Silence Mode",
+      "label": "Do Not Play Sound (macOS)",
+      "description": "Do not play sound when capturing screen.",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "openUrlAfterScan",
+      "title": "Open URL After Scan",
+      "label": "Open URL Automatically",
+      "description": "Open decoded URLs automatically after scanning. Disable to copy or inspect links first.",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Scan QR Code",
+      "description": "Scans QR code on screen.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 120000
+    }
+  ]
+}

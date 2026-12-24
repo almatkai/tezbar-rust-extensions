@@ -1,0 +1,59 @@
+{
+  "hostCommit": "03cc540",
+  "hostVersion": "0.3.0-beta.24",
+  "sdkCommit": "aaec571673ab64a85a136cf6bd054ef660c4d93c",
+  "ports": {
+    "modify-hash": {
+      "queueRank": 76,
+      "storeId": "fbf4f2c1-7bd8-4cf8-8a1d-3a80ef8c0e57",
+      "storeUrl": "https://www.raycast.com/isfeng/modify-hash",
+      "upstreamCommit": "459326f4f557692a79246dba2d013746f56d724b",
+      "sourcePath": "extensions/modify-hash",
+      "nativeId": "com.tezbar.native.modify-hash",
+      "commands": {
+        "modifyHash": "view",
+        "restoreHash": "view",
+        "zipCompress": "view",
+        "zipExtract": "view"
+      },
+      "upstreamManifestSha256": "3ae26474c5c3057774eade3a0e2394c4e5f63857f2584f2f97ff4b33345fced7"
+    },
+    "myip": {
+      "queueRank": 116,
+      "storeId": "6a921dd0-e3da-4c31-81dc-437d0eaac5e0",
+      "storeUrl": "https://www.raycast.com/Kang/myip",
+      "upstreamCommit": "459326f4f557692a79246dba2d013746f56d724b",
+      "sourcePath": "extensions/myip",
+      "nativeId": "com.tezbar.native.myip",
+      "commands": {
+        "index": "view",
+        "menubar": "menu-bar"
+      },
+      "upstreamManifestSha256": "7d8e8681f45deb527d91f690d98c592d955f4ac360c24b10d056633d2e5d5ba7"
+    },
+    "installed-extensions": {
+      "queueRank": 117,
+      "storeId": "0ad217cb-0811-4047-a586-dcd345128e83",
+      "storeUrl": "https://www.raycast.com/pernielsentikaer/installed-extensions",
+      "upstreamCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+      "sourcePath": "extensions/installed-extensions",
+      "nativeId": "com.tezbar.native.installed-extensions",
+      "commands": {
+        "index": "view"
+      },
+      "upstreamManifestSha256": "98822a7ac9ffa765b18fce636f27027628dbac02ca5d15ee67e5f46508bd4b32"
+    },
+    "quit-applications": {
+      "queueRank": 113,
+      "storeId": "edd3221b-c4f3-4240-b8ee-cc20603816b4",
+      "storeUrl": "https://www.raycast.com/mackopes/quit-applications",
+      "upstreamCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+      "sourcePath": "extensions/quit-applications",
+      "nativeId": "com.tezbar.native.quit-applications",
+      "commands": {
+        "index": "view"
+      },
+      "upstreamManifestSha256": "d1b86c3a6c4f49a321c76325367c4fe43da2042bb28030fa9be61ca53a072c1f"
+    }
+  }
+}

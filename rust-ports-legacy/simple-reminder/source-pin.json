@@ -1,0 +1,60 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "queueRow": 336,
+  "title": "Simple Reminder",
+  "storeId": "32870ac8-9e4e-4a64-8a37-71c7d21a7895",
+  "storeUrl": "https://www.raycast.com/comoser/simple-reminder",
+  "storeInventoryRank": 305,
+  "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+  "sourcePath": "extensions/simple-reminder/",
+  "sourceManifestSha256": "bb811c30b0d235799ff5d16953ccf399cefa201272cb1b779657a14930aa65fa",
+  "upstreamPlatforms": [
+    "macOS"
+  ],
+  "portPlatforms": [
+    "macOS"
+  ],
+  "nativeId": "com.tezbar.native.simple-reminder",
+  "commands": {
+    "index": "view",
+    "reminderNotifications": "no-view",
+    "reminderMenuBar": "menu-bar"
+  },
+  "commandPlatforms": {
+    "index": [
+      "macOS"
+    ],
+    "reminderNotifications": [
+      "macOS"
+    ],
+    "reminderMenuBar": [
+      "macOS"
+    ]
+  },
+  "inspectedFiles": {
+    "src/components/listActionPanel.tsx": "6c8f0bf76c6947ec3d7535e5f76d7727fd86668af4691adcd36904ede57df025",
+    "src/handlers/copyExistingReminder.ts": "8e1ccd6482a27b358a10e7f693030f5ae5c42dab8554b1b8bd3cc01a47c57d57",
+    "src/handlers/createNewReminder.ts": "ba53ae828ea07d5e9206b370dd123e8f4cd0813f656bd51c70bb0c172eacf37c",
+    "src/handlers/deleteExistingReminder.ts": "8cdfa405a73914524fa364eaf301d3f896e664facbfc47f33956d28b5cf18cf3",
+    "src/handlers/setRecurrenceForReminder.ts": "d47e982e90e7bd3103c5918b73b42e98b46266b8fed352485d743b38088a9ed6",
+    "src/hooks/useFetchStoredReminders.ts": "260b3c9b74af2965eca4b5bf8b9b18fb4450b2febbaba625c04873c64b36f03c",
+    "src/index.tsx": "94bcaa667453f2fb366e63f8baf217bdf5978905a145c2f7709d3e7a6bf00fd0",
+    "src/reminderMenuBar.tsx": "e9ce893068ed47209fb9155ecbc37fc2259045cd565991fdeeb23309ec3969dc",
+    "src/reminderNotifications.ts": "221993108c9f8be400afff511281eb354eea02e520cf3d876e45d9262114f163",
+    "src/types/frequency.ts": "4cd4a0d87a1a3c6c00840a92ffb459d883bc10ae40ce311982fe82a44c7f86df",
+    "src/types/preferences.ts": "f4e98a26426001030c6df7d7f13ef370207274c27b8bb223668c58d9f8d0a4fc",
+    "src/types/reminder.ts": "5aa4851b3d7737e9c342cd9a0a774d83c92ff302dba4f2b950a3c81975f85d60",
+    "src/utils/arrayPredicates.ts": "20c4b4ad02f7396dcc315ac6e24b8cddbcf02bb4985c1d1ae68f58871df7323b",
+    "src/utils/buildException.ts": "f076025c5db7d324666161ea194cf9e91f6bc0ee3905e43077b2a1c68e1f9ea3",
+    "src/utils/dateSortPredicate.ts": "d04636ebde3be94dcc0152c1e0febd63d3c0021699f6ca75bb154377b5a4eeb4",
+    "src/utils/extractTopicAndDateFromInputText.ts": "084e8e90c881fd19c0a254dbc42fb57496ea58be588b8b720db9c26dc5bec6be",
+    "src/utils/getNextReminder.ts": "c76254c9e97974b2fca6cb966d83bda6db1d15b433e26e42b9377d7fb95f82ab",
+    "src/utils/removeWhiteSpacesFromQuotedWords.ts": "fda670f714758d99b3de6675697092cc62183f7ad45cc00b1bb7ce5a6e38cc4d",
+    "src/utils/sanitizeTopicForNotification.ts": "48b0afb84f2b1bafbb9303b6c2b30e3f13850ec1a8b2cf1204e31efc8608ff02",
+    "src/utils/sendPushNotificationWithNtfy.ts": "6f4f3531e3fe7450aa6167cb58542899274a2ba9141a9c9ff4950090cb098291",
+    "src/utils/showError.ts": "8e33bcdcf947349e06b4e431f7bb28070a66661b06c691b2086985e5c0cd6ea6",
+    "src/utils/updateMenubar.ts": "780863600f9cb2449d1007b8354ef128e30e5fe5a716ea95f7640b90e41a1330"
+  }
+}

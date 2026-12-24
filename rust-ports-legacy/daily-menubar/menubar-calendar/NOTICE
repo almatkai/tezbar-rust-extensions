@@ -1,0 +1,5 @@
+Native Rust port of Menubar Calendar by koinzhang.
+Pinned source and original extension icon: https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/menubar-calendar
+Original copyright and license: licenses/RAYCAST-LICENSE.
+The menu uses the calendar and day-number icons from the same pinned upstream assets.
+The calendar tray icon and day 4 icon are scaled to beta.24's 512-pixel limit.

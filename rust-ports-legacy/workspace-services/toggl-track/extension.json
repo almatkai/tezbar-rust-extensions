@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.toggl-track",
+  "slug": "toggl-track",
+  "name": "Toggl Track",
+  "description": "Start and stop Toggl Track time entries, update recent entries, manage projects, clients and tags, and control timers from the menu bar.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/command-icon.png",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.toggl-track",
+    "com.tezbar.toggl-track"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Start/Stop Time Entry",
+      "description": "Start a new time entry or end the running time entry.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "createTimeEntry",
+      "title": "Quickstart New Timer",
+      "description": "Start a new time entry from a global hotkey.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "stopTimeEntry",
+      "title": "Quickstop Timer",
+      "description": "Stop the running time entry without opening a window.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "updateTimeEntry",
+      "title": "Update Time Entry",
+      "description": "Update the description, project, tags of recent time entries.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "manageWorkspaces",
+      "title": "View Workspaces",
+      "description": "A list of all the workspace you have access to.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "manageTags",
+      "title": "Manage Tags",
+      "description": "A list of all the tags you have access to.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "manageClients",
+      "title": "Manage Clients",
+      "description": "A list of all the clients you have access to.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "menuBar",
+      "title": "Toggl Menu Bar",
+      "description": "View, start, or stop existing time entries from the Menu Bar.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 30000
+    },
+    {
+      "name": "manageProjects",
+      "title": "Manage Projects",
+      "description": "A list of all the projects you have access to.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "background.retain",
+    "background.release",
+    "tray.set",
+    "tray.remove"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/toggl-track/",
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "description": "The API token for your Toggl account.",
+      "name": "togglApiToken",
+      "placeholder": "Can be found at https://track.toggl.com/profile#api-token-label",
+      "required": true,
+      "title": "Toggl API Token",
+      "type": "password"
+    },
+    {
+      "name": "showProjectsInForm",
+      "type": "checkbox",
+      "required": false,
+      "title": "Show Projects in Form",
+      "description": "Whether or not to show the project field in the create and update time entry forms.",
+      "label": "Show projects",
+      "default": true
+    },
+    {
+      "name": "showTagsInForm",
+      "type": "checkbox",
+      "required": false,
+      "title": "Show Tags in Form",
+      "description": "Whether or not to show the tags field in the create and update time entry forms.",
+      "label": "Show tags",
+      "default": true
+    },
+    {
+      "name": "timeEntriesLookbackDays",
+      "type": "textfield",
+      "required": false,
+      "title": "Time Entries Lookback Days",
+      "description": "Number of days to look back when fetching time entries (default: 14, max: 60)",
+      "placeholder": "Enter a number between 1-60",
+      "default": "14"
+    }
+  ],
+  "author": "franzwilhelm"
+}

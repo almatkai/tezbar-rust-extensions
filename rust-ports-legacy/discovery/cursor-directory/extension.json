@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cursor-directory",
+  "slug": "cursor-directory",
+  "name": "Cursor Directory",
+  "description": "Search cursor.directory for Cursor rules and curated YouTube videos, and open projects in Cursor with a .cursorrules file added.",
+  "version": "0.1.0",
+  "author": "escwxyz",
+  "icon": "resources/extension-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/cursor-directory/",
+  "platforms": [
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.cursor-directory",
+    "8eea1fd5-f12b-424d-bf7e-03aed827876d"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Cursor Rules",
+      "description": "Search cursor rules from cursor.directory for usage inside Cursor Code Editor",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.cursor-directory:index"
+      }
+    },
+    {
+      "name": "youtube",
+      "title": "Search Cursor Videos",
+      "description": "Search cursor Youtube videos curated by cursor.directory",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.cursor-directory:youtube"
+      }
+    },
+    {
+      "name": "projects",
+      "title": "Search Cursor Projects",
+      "description": "Search projects to open with Cursor, creating .cursorrules file if necessary",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.cursor-directory:projects"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultCursorRulesList",
+      "title": "Default Cursor Rules List",
+      "type": "dropdown",
+      "required": false,
+      "default": "popular",
+      "description": "If show all cursor rules or only popular ones in cursor rules list",
+      "data": [
+        {
+          "title": "Popular",
+          "value": "popular"
+        },
+        {
+          "title": "All",
+          "value": "all"
+        }
+      ]
+    },
+    {
+      "name": "projectsDirectory",
+      "title": "Projects Directory",
+      "type": "directory",
+      "required": false,
+      "description": "The path to the directory to store your projects"
+    },
+    {
+      "name": "exportDirectory",
+      "title": "Exported Cursor Rules Directory",
+      "type": "directory",
+      "required": false,
+      "description": "The path to the directory to export cursor rules"
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

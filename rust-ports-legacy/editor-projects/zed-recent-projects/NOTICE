@@ -1,0 +1,5 @@
+Zed for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/4737bdda374d8272a31a286a1f56eef14779fef2/extensions/zed-recent-projects/
+by ewgenius. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

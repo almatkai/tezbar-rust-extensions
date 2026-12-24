@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.http-status-codes",
+  "slug": "http-status-codes",
+  "name": "HTTP Status Codes",
+  "description": "Look up HTTP status codes, open their documentation, and view optional illustrations.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/http-status-codes/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.http-status-codes"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search HTTP Status Codes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "typeOfPerson",
+      "type": "dropdown",
+      "title": "Are you a cat or a dog person?",
+      "description": "Choose which illustrations to show next to status codes.",
+      "required": false,
+      "default": "none",
+      "data": [
+        {
+          "title": "None",
+          "value": "none"
+        },
+        {
+          "title": "🐈 Cat",
+          "value": "cat"
+        },
+        {
+          "title": "🐕 Dog",
+          "value": "dog"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeFiles"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "Alex_"
+}

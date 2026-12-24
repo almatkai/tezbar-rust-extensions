@@ -1,0 +1,255 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.things",
+  "slug": "things",
+  "name": "Things",
+  "version": "0.1.0",
+  "description": "Search, add and manage Things 3 to-dos and projects on your Mac, with Today, Inbox and Upcoming lists, a menu bar Today list and AI tools.",
+  "author": "Tezbar",
+  "repository": "https://github.com/raycast/extensions/tree/f8e165c85832e16d9c24152bbb98b4871b954fc8/extensions/things/",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "minHostVersion": "0.3.0-beta.24",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.things",
+    "com.tezbar.things"
+  ],
+  "capabilities": [
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "authToken",
+      "type": "password",
+      "title": "Authentication Token",
+      "required": false,
+      "description": "Your own Things URL token. Required to edit schedules and other fields on existing items via the Things URL scheme. Find it in Things Settings, General, Enable Things URLs, Manage."
+    },
+    {
+      "name": "thingsAppIdentifier",
+      "type": "dropdown",
+      "required": false,
+      "title": "Things version switcher",
+      "description": "Switch between Things or Things Beta",
+      "default": "com.culturedcode.ThingsMac",
+      "data": [
+        {
+          "value": "com.culturedcode.ThingsMac",
+          "title": "Things"
+        },
+        {
+          "value": "com.culturedcode.ThingsMac.beta",
+          "title": "Things Beta"
+        }
+      ]
+    },
+    {
+      "name": "groupByProjectOrArea",
+      "type": "checkbox",
+      "title": "Display",
+      "label": "Group by Project or Area",
+      "description": "Group to-dos in lists by their project or area",
+      "default": true,
+      "required": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "show-today-list",
+      "title": "Show Today List",
+      "subtitle": "Things",
+      "description": "Search and manage your today to-dos",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS"
+      ]
+    },
+    {
+      "name": "show-inbox-list",
+      "title": "Show Inbox List",
+      "subtitle": "Things",
+      "description": "Search and manage your inbox to-dos",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS"
+      ]
+    },
+    {
+      "name": "show-anytime-list",
+      "title": "Show Anytime List",
+      "subtitle": "Things",
+      "description": "Search and manage your anytime to-dos",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS"
+      ]
+    },
+    {
+      "name": "show-upcoming-list",
+      "title": "Show Upcoming List",
+      "subtitle": "Things",
+      "description": "Search and manage your upcoming to-dos",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS"
+      ]
+    },
+    {
+      "name": "show-someday-list",
+      "title": "Show Someday List",
+      "subtitle": "Things",
+      "description": "Search and manage your someday to-dos",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS"
+      ]
+    },
+    {
+      "name": "add-new-todo",
+      "title": "Add New To-Do",
+      "subtitle": "Things",
+      "description": "Create to-dos in any list",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS"
+      ]
+    },
+    {
+      "name": "add-new-project",
+      "title": "Add New Project",
+      "subtitle": "Things",
+      "description": "Create a new project",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS"
+      ]
+    },
+    {
+      "name": "quick-find",
+      "title": "Quick Find",
+      "subtitle": "Things",
+      "description": "Search across all areas, projects, and to-dos.",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS"
+      ]
+    },
+    {
+      "name": "show-today-in-menu-bar",
+      "title": "Show Today in Menu Bar",
+      "subtitle": "Things",
+      "description": "See your Today list in MacOS menu-bar",
+      "mode": "menu-bar",
+      "preferences": [
+        {
+          "name": "displayTodo",
+          "type": "checkbox",
+          "title": "Count",
+          "label": "Display To-Do",
+          "description": "When enabled, the first incomplete Things to-do will be displayed in the menu bar.",
+          "default": true,
+          "required": false
+        },
+        {
+          "name": "shouldShowShortcuts",
+          "type": "checkbox",
+          "label": "Show Lists Shortcuts",
+          "description": "When enabled, lists shortcuts (e.g today, upcoming, projects, areas, etc.) will be included in the menu bar.",
+          "default": true,
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": 300000,
+      "platforms": [
+        "macOS"
+      ]
+    },
+    {
+      "name": "quick-add-todo",
+      "title": "Quick Add To-Do",
+      "subtitle": "Things",
+      "description": "Quickly add a new to-do in Things.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "shouldCloseMainWindow",
+          "type": "checkbox",
+          "title": "Advanced",
+          "label": "Close window immediately",
+          "description": "When enabled, the Raycast window is closed immediately, allowing you to carry on with other work.",
+          "default": true,
+          "required": false
+        }
+      ],
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "To-do",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "notes",
+          "placeholder": "Notes",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "checklist",
+          "placeholder": "Checklist items",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS"
+      ]
+    }
+  ]
+}

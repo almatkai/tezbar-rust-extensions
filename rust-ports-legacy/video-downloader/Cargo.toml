@@ -1,0 +1,34 @@
+[package]
+name = "tezbar-video-downloader"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[[bin]]
+name = "tezbar-video-downloader"
+path = "src/main.rs"
+
+[dependencies]
+tezbar-visible-replies = { path = "../common" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "io-util", "io-std", "sync", "time", "process"] }
+tempfile = "3"
+tezbar-extension-sdk = { git = "https://github.com/almatkai/tezbar-extension-sdk-rust.git", rev = "413d0cc6923023d14188315ba405b40b49f68fd1" }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[dev-dependencies]
+tempfile = "3"
+tokio = { version = "1", features = ["process", "io-util", "macros", "rt-multi-thread", "time", "net"] }
+
+[[test]]
+name = "loopback"
+path = "tests/loopback.rs"
+harness = false
+
+[[test]]
+name = "process"
+path = "tests/process.rs"

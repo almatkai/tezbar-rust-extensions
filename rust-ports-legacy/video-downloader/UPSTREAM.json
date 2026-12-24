@@ -1,0 +1,175 @@
+{
+  "repository": "https://github.com/raycast/extensions",
+  "storeId": "30370bf8-bb2c-41ad-844b-ff661ae4337a",
+  "storeUrl": "https://www.raycast.com/vimtor/video-downloader",
+  "storeSnapshotObservedAt": "2026-11-20T16:53:50.286399+00:00",
+  "commit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+  "path": "extensions/video-downloader",
+  "gitTree": "c0a493e3d5d0b3cba29360cc4fd3f5d4e31582ea",
+  "files": [
+    {
+      "path": ".gitignore",
+      "mode": "100644",
+      "gitBlob": "3cbe93b27c214134ba0806429107a36fe5bcfa1b",
+      "bytes": 514,
+      "sha256": "750705d28546d2f1501b447b35b1e756e749d111a494fa5b6492b79c021a2ebd"
+    },
+    {
+      "path": ".prettierrc",
+      "mode": "100644",
+      "gitBlob": "fc0f5030683fa6196d08943646300755fce2f207",
+      "bytes": 48,
+      "sha256": "af858765de11954366be23467b95bae5e1a86818411c6723df7542cea9ffd521"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "mode": "100644",
+      "gitBlob": "163172f438d3764df014bee074c7d82ce8749710",
+      "bytes": 11834,
+      "sha256": "8ba92dc710e6392cebf48c63091ddb300d686249a214bccee5f415ea9f1e3fdc"
+    },
+    {
+      "path": "README.md",
+      "mode": "100644",
+      "gitBlob": "dd148f0f6a2a10c7e8a88b450192565dc05d88cb",
+      "bytes": 3823,
+      "sha256": "0a21f340e8854db57703063353e0d667f400098c0469658ee6aa334268a15716"
+    },
+    {
+      "path": "assets/extension-icon.png",
+      "mode": "100644",
+      "gitBlob": "ce38a98c4780b7b800d9937ffa9ec6510e07c7e0",
+      "bytes": 4839,
+      "sha256": "4a544816340e881bea7fb38b84a1a5b8d1d7b251692226d9c2221993597c8b2c"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "mode": "100644",
+      "gitBlob": "a17709640a97849f1daffa9723e06c7ce3bb3fee",
+      "bytes": 148,
+      "sha256": "be2989fe08a37b6e3b848f07b42ee15d92f3b8b812355bc0a28b2f0765884a99"
+    },
+    {
+      "path": "media/video-downloader.png",
+      "mode": "100644",
+      "gitBlob": "27c87b0a14608401bd23bf4f98bfd47e3f01f141",
+      "bytes": 359286,
+      "sha256": "f1354070b45710a9ace5ac444ec7a0854b7dd86320029d6fffbaca72bd21379c"
+    },
+    {
+      "path": "metadata/video-downloader-1.png",
+      "mode": "100644",
+      "gitBlob": "27c87b0a14608401bd23bf4f98bfd47e3f01f141",
+      "bytes": 359286,
+      "sha256": "f1354070b45710a9ace5ac444ec7a0854b7dd86320029d6fffbaca72bd21379c"
+    },
+    {
+      "path": "metadata/video-downloader-2.png",
+      "mode": "100644",
+      "gitBlob": "98d18656f6c5db17ff26b1a2a8930ef992022f9a",
+      "bytes": 427960,
+      "sha256": "e6ef6db6776271fb90fa78c71c5e030be2d545863cb4e7c7bf56f7589085374d"
+    },
+    {
+      "path": "metadata/video-downloader-3.png",
+      "mode": "100644",
+      "gitBlob": "8f8a3eda7f0d26d1d6054ce83aff95ba04d20118",
+      "bytes": 355622,
+      "sha256": "4de86018e76313aa5ae8821403ae04865f79ad47657995b1b324d59d8bec6383"
+    },
+    {
+      "path": "metadata/video-downloader-4.png",
+      "mode": "100644",
+      "gitBlob": "ca4296f45cb51a5e584b94ae7703a2890eda7b75",
+      "bytes": 334335,
+      "sha256": "2d71a307dbf3a3127536df5a64910922c22b72276662676a9d32c846705ee159"
+    },
+    {
+      "path": "package-lock.json",
+      "mode": "100644",
+      "gitBlob": "2f635f4e0e58ed5c3539d35a148f3985186a2d32",
+      "bytes": 129798,
+      "sha256": "0bc8b7eeb94d55a6b8c95457d773523a5e6f515668c2a1729014438cfb007b15"
+    },
+    {
+      "path": "package.json",
+      "mode": "100644",
+      "gitBlob": "7a341ccff5b95055aeb0498911c20225399176bb",
+      "bytes": 8215,
+      "sha256": "9a7b1d86bf4d14176dcaa7a0b049bed16488bb147b4760a28db685fe9b4fb820"
+    },
+    {
+      "path": "src/index.tsx",
+      "mode": "100644",
+      "gitBlob": "26dde1a5e82830cb3cb86712d49768f90785d58b",
+      "bytes": 21561,
+      "sha256": "a1009e9275a1f914a70fbf83de2f9df6d11a6440ff2bef34db27c17ffec61a9a"
+    },
+    {
+      "path": "src/tools/download-video.ts",
+      "mode": "100644",
+      "gitBlob": "acf36ad86cc6402fd20a06f2100c63b80762a6fd",
+      "bytes": 3440,
+      "sha256": "f0caa3faa9a33bc03826de1e13fd9dbae86e65c767f3683e088fe15411d5b085"
+    },
+    {
+      "path": "src/tools/extract-transcript.ts",
+      "mode": "100644",
+      "gitBlob": "b0c456a9adf6e5f94be78089414110510d0dd3e2",
+      "bytes": 571,
+      "sha256": "8b51a8c7690a0e25e9cb4530a061cc8eb062e45c4d35e31a2b94065e04d89498"
+    },
+    {
+      "path": "src/transcript.ts",
+      "mode": "100644",
+      "gitBlob": "60e66f5d162206cb0ec941ef4dbc8ebf72002d66",
+      "bytes": 4949,
+      "sha256": "c42f5b450a39ccfca5d59cd053593082bd61be10af0f65a9cd0427144f725af6"
+    },
+    {
+      "path": "src/types.ts",
+      "mode": "100644",
+      "gitBlob": "8b5ef634c9adf113186d6a26b36d81df38437403",
+      "bytes": 454,
+      "sha256": "cc2057930232ec9ae7115c9e18d529ab69836806c4ccbba34ae00e14ea7632ac"
+    },
+    {
+      "path": "src/utils.ts",
+      "mode": "100644",
+      "gitBlob": "0696d25eac3750ca9a884a36d755a3a7ba302c22",
+      "bytes": 23579,
+      "sha256": "137a21987cb78443d9a41aaae6efc2a0511b1da540dac573fba710df8104a3ab"
+    },
+    {
+      "path": "src/views/installer.tsx",
+      "mode": "100644",
+      "gitBlob": "6d992ccc26e66ca62af7b94c44e84068ecf8a687",
+      "bytes": 6992,
+      "sha256": "755d7c994de94887676c0c796bdab67177cf6027d1e6781c2d7d77b3e1efe828"
+    },
+    {
+      "path": "src/views/updater.tsx",
+      "mode": "100644",
+      "gitBlob": "930768c75e35d4d66fb2f8672bf8c61a1e470ae5",
+      "bytes": 8265,
+      "sha256": "6ecec149c0a554496dce6138ee14e0f2f47beba52e34628062013c50d71cfaaf"
+    },
+    {
+      "path": "tsconfig.json",
+      "mode": "100644",
+      "gitBlob": "5386ecaa7881a1856bdddeb0787e8fa20e980107",
+      "bytes": 445,
+      "sha256": "9cc995324af0c447f90b078b8ee8e46d58d3dc2cd18db1b22a86e907ab34426b"
+    }
+  ],
+  "rootLicense": {
+    "path": "LICENSE",
+    "gitBlob": "be595ac54db717d018cee4500381d46b0e0d085b",
+    "sha256": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755"
+  },
+  "archive": "upstream-reference.zip",
+  "archiveSha256": "afceeeab31f5ef7eb9e06ce67c61e257c27d086467847467b105b22ec1ec747e",
+  "gitTreeReconstruction": "passed",
+  "archiveByteAndModeVerification": "passed",
+  "scope": "upstream source only; no Rust implementation or acceptance claim"
+}

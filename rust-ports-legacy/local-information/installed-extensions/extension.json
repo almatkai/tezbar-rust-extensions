@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.installed-extensions",
+  "slug": "installed-extensions",
+  "name": "Installed Extensions",
+  "description": "Filter and export installed extensions from the current Tezbar profile.",
+  "author": "pernielsentikaer",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/installed-extensions/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.installed-extensions"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "List Installed Extensions",
+      "description": "List extensions installed in Tezbar",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "sortBy",
+          "description": "Choose how the list is sorted",
+          "type": "dropdown",
+          "required": false,
+          "default": "title",
+          "title": "Sort By",
+          "data": [
+            {
+              "title": "Title (A–Z)",
+              "value": "title"
+            },
+            {
+              "title": "Recently Updated",
+              "value": "updated"
+            }
+          ]
+        },
+        {
+          "name": "separator",
+          "description": "Select output format",
+          "type": "dropdown",
+          "required": false,
+          "default": "newline",
+          "title": "Select Output Format",
+          "data": [
+            {
+              "title": "Comma-separated list",
+              "value": "comma"
+            },
+            {
+              "title": "New line separated list",
+              "value": "newline"
+            }
+          ]
+        },
+        {
+          "name": "format",
+          "description": "Item format, supports {title} {link} {author}",
+          "type": "textfield",
+          "required": false,
+          "title": "Item Format",
+          "placeholder": "{title} ({link})",
+          "default": "{title} ({link})"
+        },
+        {
+          "name": "prepend",
+          "description": "The prepended text, supports {count}",
+          "type": "textfield",
+          "required": false,
+          "title": "The Prepended Text When Copying All Items",
+          "default": "{count} installed extensions"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "timeoutMs": 60000
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [],
+  "icon": "resources/icon.png"
+}

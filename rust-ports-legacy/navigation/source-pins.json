@@ -1,0 +1,73 @@
+{
+  "tezbar": "03cc540",
+  "ports": [
+    {
+      "queueRow": 72,
+      "storeId": "6c354b29-de7c-4e1a-b589-2e1b39a9f7a4",
+      "storeUrl": "https://www.raycast.com/nahuel_andreoli/find-website",
+      "upstreamCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+      "upstreamPath": "extensions/find-website",
+      "nativeId": "com.tezbar.native.find-website",
+      "commands": [
+        "find"
+      ],
+      "manifestSha256": "e5612a289615e06f9d0c68202e4f10255b80b18f86a148d3a3f4518b8837beb4",
+      "iconSha256": "bf56b45cfb4fc71591cbcb0a5b468a8962a0c4207fce149d813a02e49ff2a812",
+      "priorRustCheckout": "2a900409516f2b8230c5b166f7626fa56f4dd7af",
+      "priorRaycastReference": "6734d85992290066fd31a7f5bee3cca3d3545a1a",
+      "equalUpstreamEntries": [
+        "src",
+        "assets"
+      ]
+    },
+    {
+      "queueRow": 73,
+      "storeId": "25b45b11-dce7-4c75-8544-828413b2026a",
+      "storeUrl": "https://www.raycast.com/daveverwer/mastodon-search",
+      "upstreamCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+      "upstreamPath": "extensions/mastodon-search",
+      "nativeId": "com.tezbar.native.mastodon-search",
+      "commands": [
+        "search"
+      ],
+      "manifestSha256": "e7ab03833d144023a7c79c8d419f1833b2c5d7709d44db9b35ec2f35b305f820",
+      "iconSha256": "cf8072956e54114ab4044849f5e5441577ec56676a942c9d8aced00648169c09",
+      "priorRustCheckout": "11de2f3dae4773357964d4144d17d635e0846c01",
+      "priorRaycastReference": "6734d85992290066fd31a7f5bee3cca3d3545a1a",
+      "equalUpstreamEntries": [
+        "src",
+        "assets"
+      ]
+    },
+    {
+      "queueRow": 127,
+      "storeId": "7fc4d09a-29ee-49b2-85f4-952972f3db26",
+      "storeUrl": "https://www.raycast.com/mblode/quick-event",
+      "upstreamCommit": "eb711e05870440e012d06bfeb43fea8c0319b9c4",
+      "upstreamPath": "extensions/quick-event",
+      "nativeId": "com.tezbar.native.quick-event",
+      "commands": [
+        "index"
+      ],
+      "manifestSha256": "faa96e0ac01519108f3b10e07893c5172fa937abcbb8f9d94cd3209d5a7058bf",
+      "iconSha256": "770c392dc96568afd4b1660d10eb794bb47957e7a51092ba481d052f78b6c27d"
+    },
+    {
+      "queueRow": 133,
+      "storeId": "b965da17-f7de-4af3-81a9-e2280316dbe3",
+      "storeUrl": "https://www.raycast.com/lardissone/raindrop-io",
+      "upstreamCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+      "upstreamPath": "extensions/raindrop-io",
+      "nativeId": "com.tezbar.native.raindrop-io",
+      "commands": [
+        "latest_bookmarks",
+        "search",
+        "add",
+        "save_browser_tab",
+        "quick_add"
+      ],
+      "manifestSha256": "63e3b77e72ca1f726ccbeee3a7bc243c287c45c2b9cc2f5c94de7ac6e4ba392f",
+      "iconSha256": "67a1b75d6976e4c4d8e5dc6ec69d5e37579835be7d8565da245bf2e83d4a8ed3"
+    }
+  ]
+}

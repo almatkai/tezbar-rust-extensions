@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.year-in-progress",
+  "slug": "year-in-progress",
+  "name": "Year in Progress",
+  "description": "Track how much of the year, quarter, month, week, day or a custom date range has passed, shown in the menu bar and command subtitle.",
+  "version": "0.1.0",
+  "author": "thomas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/year-in-progress/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.year-in-progress",
+    "54ef2a05-45c7-40fb-b459-9d82c96bbd7a"
+  ],
+  "commands": [
+    {
+      "name": "show-year-progress",
+      "title": "Year in Progress",
+      "description": "Display the current year's progress in the command subtitle. Add to Favorites to keep it visible in Raycast.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 14400000,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.year-in-progress:show-year-progress"
+      }
+    },
+    {
+      "name": "year-in-progress",
+      "title": "Progress",
+      "description": "Display the selected calendar or custom progress in the command subtitle.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 14400000,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.year-in-progress:year-in-progress"
+      }
+    },
+    {
+      "name": "index",
+      "title": "Show X in Progress in Menu Bar",
+      "description": "Display X In Progress In Menu Bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 120000,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.year-in-progress:index"
+      }
+    },
+    {
+      "name": "x-in-progress",
+      "title": "X in Progress",
+      "description": "Display and manage X In Progress In Command",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.year-in-progress:x-in-progress"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "weekStartsOn",
+      "description": "Week starts date",
+      "type": "dropdown",
+      "required": true,
+      "title": "Week Starts On",
+      "placeholder": "Monday",
+      "data": [
+        {
+          "title": "Sunday",
+          "value": "0"
+        },
+        {
+          "title": "Monday",
+          "value": "1"
+        },
+        {
+          "title": "Tuesday",
+          "value": "2"
+        },
+        {
+          "title": "Wednesday",
+          "value": "3"
+        },
+        {
+          "title": "Thursday",
+          "value": "4"
+        },
+        {
+          "title": "Friday",
+          "value": "5"
+        },
+        {
+          "title": "Saturday",
+          "value": "6"
+        }
+      ],
+      "default": "1"
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "background.retain",
+    "background.release",
+    "tray.set",
+    "tray.remove"
+  ],
+  "artifacts": {},
+  "files": {}
+}

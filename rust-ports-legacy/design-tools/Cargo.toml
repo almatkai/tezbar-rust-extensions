@@ -1,0 +1,36 @@
+[package]
+name = "tezbar-design-tool-ports"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.release]
+debug = 0
+incremental = false
+
+[dependencies]
+tezbar-visible-replies = { path = "../common" }
+tezbar-extension-sdk = { git = "https://github.com/almatkai/tezbar-extension-sdk-rust", rev = "413d0cc6923023d14188315ba405b40b49f68fd1" }
+serde = { version = "1", features = ["derive"] }
+serde_json = { version = "=1.0.145", features = ["preserve_order"] }
+tokio = { version = "=1.48.0", features = ["rt-multi-thread", "macros", "process", "time"] }
+reqwest = { version = "=0.12.28", default-features = false, features = ["rustls-tls", "json"] }
+url = "=2.5.8"
+base64 = "=0.22.1"
+flate2 = "1"
+regex = "=1.12.2"
+tempfile = "=3.23.0"
+unicode-normalization = "=0.1.25"
+
+[target.'cfg(windows)'.dependencies]
+windows = { version = "=0.62.2", features = [
+    "Win32_Foundation", "Win32_Graphics_Gdi", "Win32_Graphics_GdiPlus",
+    "Win32_System_LibraryLoader", "Win32_UI_HiDpi",
+    "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging",
+] }

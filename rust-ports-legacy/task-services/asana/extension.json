@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.asana",
+  "slug": "asana",
+  "name": "Asana",
+  "description": "Create Asana tasks and subtasks, browse My Tasks, and change assignees, due dates, projects, sections and tags.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/asana.png",
+  "platforms": [
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.asana"
+  ],
+  "commands": [
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "description": "Create and assign new tasks.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "subtitle": "Asana",
+      "preferences": [
+        {
+          "name": "showStartDate",
+          "type": "checkbox",
+          "label": "Show the \"Start Date\" field",
+          "description": "When enabled, the \"Start Date\" field will be shown in the \"Create Task\" command.",
+          "required": false,
+          "default": true
+        }
+      ]
+    },
+    {
+      "name": "my-tasks",
+      "title": "My Tasks",
+      "description": "List of your tasks.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "subtitle": "Asana",
+      "preferences": [
+        {
+          "name": "showCompletedTasks",
+          "type": "checkbox",
+          "label": "Show completed tasks",
+          "description": "When enabled, the completed tasks will show up in the task list",
+          "required": false,
+          "default": false
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/asana/",
+  "artifacts": {},
+  "files": {},
+  "author": "thomaslombart"
+}

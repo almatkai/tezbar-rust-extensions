@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.iconify",
+  "slug": "iconify",
+  "name": "Iconify — Search Icons",
+  "description": "Search open source icon sets on Iconify and copy or paste icons as SVG code, SVG files, data URIs or icon names.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/iconify/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.iconify"
+  ],
+  "commands": [
+    {
+      "name": "view-icons",
+      "title": "View Icons",
+      "subtitle": "Iconify",
+      "description": "View available icons",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "search-icons",
+      "title": "Search All Icons",
+      "subtitle": "Iconify",
+      "description": "Search through all available icons",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": false,
+      "title": "Primary action",
+      "description": "Primary action to use",
+      "default": "paste",
+      "data": [
+        {
+          "title": "Paste <svg> to Active App",
+          "value": "paste"
+        },
+        {
+          "title": "Copy <svg> to Clipboard",
+          "value": "copy"
+        },
+        {
+          "title": "Paste Svg File to Active App",
+          "value": "pasteFile"
+        },
+        {
+          "title": "Copy Svg File to Clipboard",
+          "value": "copyFile"
+        },
+        {
+          "title": "Paste <name> to Active App",
+          "value": "pasteName"
+        },
+        {
+          "title": "Copy <name> to Clipboard",
+          "value": "copyName"
+        },
+        {
+          "title": "Copy Svg URL to Clipboard",
+          "value": "copyURL"
+        },
+        {
+          "title": "Copy Data URI to Clipboard",
+          "value": "copyDataURI"
+        }
+      ]
+    },
+    {
+      "name": "iconColor",
+      "type": "dropdown",
+      "required": false,
+      "title": "Monochromatic Icon Color",
+      "description": "Icon color to use in monochromatic icons",
+      "default": "currentColor",
+      "data": [
+        {
+          "title": "Default",
+          "value": "currentColor"
+        },
+        {
+          "title": "Custom",
+          "value": "customColor"
+        }
+      ]
+    },
+    {
+      "name": "customColor",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom Icon Color",
+      "description": "Custom icon color to use in icons",
+      "default": "#ffffff"
+    },
+    {
+      "name": "iconNameFormat",
+      "type": "dropdown",
+      "required": false,
+      "title": "Icon Name Format",
+      "description": "Choose how icon names should be formatted when copying or pasting",
+      "default": "set-name:icon-name",
+      "data": [
+        {
+          "title": "IconName",
+          "value": "IconName"
+        },
+        {
+          "title": "icon-name",
+          "value": "icon-name"
+        },
+        {
+          "title": "set-name:icon-name",
+          "value": "set-name:icon-name"
+        },
+        {
+          "title": "set-name-icon-name",
+          "value": "set-name-icon-name"
+        },
+        {
+          "title": "set-name/icon-name",
+          "value": "set-name/icon-name"
+        },
+        {
+          "title": "set-name--icon-name",
+          "value": "set-name--icon-name"
+        },
+        {
+          "title": "setNameIconName",
+          "value": "setNameIconName"
+        },
+        {
+          "title": "SetNameIconName",
+          "value": "SetNameIconName"
+        },
+        {
+          "title": "<SetNameIconName />",
+          "value": "<SetNameIconName />"
+        },
+        {
+          "title": "<set-name-icon-name />",
+          "value": "<set-name-icon-name />"
+        },
+        {
+          "title": "i-set-name:icon-name",
+          "value": "i-set-name:icon-name"
+        },
+        {
+          "title": "i-set-name-icon-name",
+          "value": "i-set-name-icon-name"
+        },
+        {
+          "title": "icon-[set-name--icon-name]",
+          "value": "icon-[set-name--icon-name]"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "clipboard"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "destiner"
+}

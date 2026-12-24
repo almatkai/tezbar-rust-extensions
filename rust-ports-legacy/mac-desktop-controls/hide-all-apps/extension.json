@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hide-all-apps",
+  "slug": "hide-all-apps",
+  "name": "Hide All Apps",
+  "description": "Hide all open apps on your Mac, including Finder, to show a clean desktop.",
+  "version": "0.1.0",
+  "author": "peduarte",
+  "icon": "resources/hide-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/hide-all-apps/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.hide-all-apps",
+    "18687821-3caa-4651-a7e2-22577e01f5e6"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Hide All Apps",
+      "description": "Hides All Applications",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.hide-all-apps:index"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "alsoHideRaycast",
+      "type": "checkbox",
+      "required": false,
+      "title": "Also hide Raycast",
+      "description": "Whether to close Raycast when hiding all apps or not",
+      "label": "Also hide Raycast",
+      "default": true
+    }
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

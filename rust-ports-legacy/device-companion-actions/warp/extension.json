@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.warp",
+  "slug": "warp",
+  "name": "Warp",
+  "description": "Open Warp terminal tabs and windows, open folders or selected Finder items in Warp, and launch Warp Tab Configs and Launch Configurations.",
+  "version": "0.1.0",
+  "author": "joetannenbaum",
+  "icon": "assets/warp-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/warp",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.warp",
+    "6caa8a8c-97f5-4538-ad53-f8da9d21775c"
+  ],
+  "commands": [
+    {
+      "name": "launch-config",
+      "title": "Open Tab Config",
+      "description": "Open a Warp Tab Config or legacy Launch Configuration.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.warp:launch-config",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-directory",
+      "title": "Open Directory",
+      "description": "Open a directory in Warp.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.warp:open-directory",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "new-tab",
+      "title": "New Tab",
+      "description": "Open a tab in Warp.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.warp:new-tab",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "new-window",
+      "title": "New Window",
+      "description": "Open a window in Warp.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.warp:new-window",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-selected-finder-item",
+      "title": "Open in Warp",
+      "description": "Open selected Finder items in Warp.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.warp:open-selected-finder-item",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "warpApp",
+      "default": "stable",
+      "required": false,
+      "title": "Warp Release",
+      "description": "Select which Warp release to use when opening a directory or launch configuration.",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "Warp",
+          "value": "stable"
+        },
+        {
+          "title": "Warp Preview",
+          "value": "preview"
+        }
+      ],
+      "label": "Warp Release"
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "selection",
+    "shell"
+  ],
+  "artifacts": {},
+  "files": {}
+}

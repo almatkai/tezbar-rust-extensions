@@ -1,0 +1,9 @@
+{
+  "pinnedSources": [
+    "quick-notes"
+  ],
+  "fixtureDesktop": false,
+  "platform": "Darwin",
+  "quick-notes": "create, edit/rename commit-before-dispose, tags create/edit, info panel, search, non-overwriting single-use export and fresh action after failure, bounded import counters + symlink rejection, safe readonly sync, no bulk disposal, cancel/confirm single delete, restart persistence",
+  "largeNotes": "Large UTF-8 previews, grouped row and action budgets, full-copy and tail search"
+}

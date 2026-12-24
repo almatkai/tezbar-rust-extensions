@@ -1,0 +1,383 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.drafts",
+  "slug": "drafts",
+  "name": "Drafts",
+  "description": "Create, find and open drafts in the Drafts app, append or prepend text, run Drafts actions and open workspaces, with Raycast AI support.",
+  "version": "0.1.0",
+  "author": "FlohGro",
+  "icon": "resources/drafts-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/drafts/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.drafts",
+    "80ad0a61-f8b0-4933-9d97-f9f7e500f4f5"
+  ],
+  "commands": [
+    {
+      "name": "create-draft-and-open",
+      "title": "Create and Open Draft",
+      "description": "creates and opens a new draft in Drafts with the provided content",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:create-draft-and-open"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "create-draft-background",
+      "title": "Create Draft in Background",
+      "description": "creates a new draft in Drafts with the provided content in the background",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:create-draft-background"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "open-new-draft",
+      "title": "Create Blank Draft",
+      "description": "opens a new empty draft in Drafts app",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:open-new-draft"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "create-draft-from-clipboard-and-open",
+      "title": "Create and Open Draft from Clipboard",
+      "description": "creates and opens a new draft with the clipboard as content",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:create-draft-from-clipboard-and-open"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "create-draft-from-clipboard-background",
+      "title": "Create Draft from Clipboard in Background",
+      "description": "creates a new draft with the clipboard as content in the background",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:create-draft-from-clipboard-background"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "create-draft-from-selection-and-open",
+      "title": "Create and Open Draft from Selection",
+      "description": "creates and opens a new draft with the selected text as content",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:create-draft-from-selection-and-open"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "create-draft-from-selection-background",
+      "title": "Create Draft from Selection in Background",
+      "description": "creates a new draft with the selected text as content in the background",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:create-draft-from-selection-background"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "open-drafts-dictate",
+      "title": "Dictate Draft",
+      "description": "open the dictation interface of Drafts",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:open-drafts-dictate"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "workspace-list",
+      "title": "Open Drafts Workspace",
+      "description": "open stored quick access workspaces",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:workspace-list"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "action-runner-list",
+      "title": "Run Draft Action",
+      "description": "run stored quick access actions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:action-runner-list"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "drafts-list-options",
+      "title": "Append/Prepend to Draft",
+      "description": "append or prepend text to Drafts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:drafts-list-options"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "quicklink-helper",
+      "title": "Create Drafts Quicklink",
+      "description": "easily create Raycast Quicklinks for Drafts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:quicklink-helper"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "quicklink-open-draft-creator",
+      "title": "Create Open Draft Quicklink",
+      "description": "create a Raycast Quicklinks to open a Draft",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:quicklink-open-draft-creator"
+      },
+      "subtitle": "Drafts",
+      "arguments": [
+        {
+          "name": "title",
+          "placeholder": "Open Draft Title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "uuid",
+          "placeholder": "UUID",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "capture",
+      "title": "Capture Draft",
+      "description": "create a new draft quickly in the background using the command argument",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:capture"
+      },
+      "subtitle": "Drafts",
+      "arguments": [
+        {
+          "name": "content",
+          "placeholder": "Draft Content",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "find-drafts",
+      "title": "Find Draft",
+      "description": "search for drafts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:find-drafts"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "find-actions",
+      "title": "Find Action",
+      "description": "search for actions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:find-actions"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "find-latest-actions",
+      "title": "Find Latest Action",
+      "description": "search for actions in last used",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:find-latest-actions"
+      },
+      "subtitle": "Drafts"
+    },
+    {
+      "name": "find-workspace",
+      "title": "Find Workspace",
+      "description": "find and open workspace in Drafts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.drafts:find-workspace"
+      },
+      "subtitle": "Drafts"
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "apps.list",
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "shell.open",
+    "dialog.confirm",
+    "window.visibility",
+    "host.navigation.popToRoot",
+    "host.quicklinks.create"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.url-tools",
+  "slug": "url-tools",
+  "name": "URL Tools",
+  "description": "URL encode or decode the text on your clipboard in one step.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/icon.png",
+  "repository": "https://github.com/raycast/extensions/tree/eb711e05870440e012d06bfeb43fea8c0319b9c4/extensions/url-tools/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.url-tools"
+  ],
+  "commands": [
+    {
+      "name": "encode",
+      "title": "URL Encode",
+      "mode": "no-view",
+      "description": "Overwrite the clipboard contents with an URL encoded string",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "decode",
+      "title": "URL Decode",
+      "mode": "no-view",
+      "description": "Overwrite the clipboard contents with a URL decoded string",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "huzef44"
+}

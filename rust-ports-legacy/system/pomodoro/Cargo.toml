@@ -1,0 +1,11 @@
+[package]
+name = "tezbar-pomodoro"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde_json.workspace = true
+tezbar-extension-sdk.workspace = true
+tezbar-system-port-support = { path = "../support" }
+serde.workspace = true

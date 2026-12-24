@@ -1,0 +1,14 @@
+[package]
+name = "tezbar-system-monitor"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+serde_json.workspace = true
+tezbar-extension-sdk.workspace = true
+tezbar-system-port-support = { path = "../support" }
+sysinfo = "=0.36.1"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_System_Power"] }

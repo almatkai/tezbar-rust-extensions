@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.search-notion",
+  "slug": "search-notion",
+  "name": "Notion Page Search",
+  "description": "Search Notion pages and reopen recently visited ones, without needing admin access or a Notion API integration.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/command-icon.png",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.search-notion",
+    "com.tezbar.search-notion"
+  ],
+  "commands": [
+    {
+      "name": "commandSearchNotion",
+      "title": "Search Pages",
+      "subtitle": "Notion",
+      "description": "Search Notion Pages",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/eb711e05870440e012d06bfeb43fea8c0319b9c4/extensions/search-notion/",
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "notionToken",
+      "title": "Notion Integration Token",
+      "description": "Internal integration secret for a Notion workspace. Share the pages that should appear in search with the integration.",
+      "type": "password",
+      "required": true
+    }
+  ],
+  "author": "reckoning-dev"
+}

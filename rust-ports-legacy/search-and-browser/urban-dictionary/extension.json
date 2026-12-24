@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.urban-dictionary",
+  "slug": "urban-dictionary",
+  "name": "Urban Dictionary Search",
+  "description": "Look up slang words and phrases on Urban Dictionary and read their definitions.",
+  "author": "pernielsentikaer",
+  "version": "0.1.0",
+  "icon": "resources/urban.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/urban-dictionary/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.urban-dictionary",
+    "b56d908a-d878-44b9-93c3-b8fd8ffce572"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Urban Dictionary",
+      "description": "Lookup terms on Urban Dictionary",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "required": false,
+          "placeholder": "Query"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.urban-dictionary:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "artifacts": {},
+  "files": {}
+}

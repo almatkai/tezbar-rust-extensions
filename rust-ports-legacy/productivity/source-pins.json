@@ -1,0 +1,81 @@
+{
+  "hostCommit": "03cc540",
+  "sources": {
+    "sips": {
+      "title": "Image Modification",
+      "storeId": "7c158f0e-b70b-4922-8a1b-5c8a9ccb55d6",
+      "storeUrl": "https://www.raycast.com/HelloImSteven/sips",
+      "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+      "sourcePath": "extensions/sips",
+      "nativeId": "com.tezbar.native.sips",
+      "commands": {
+        "flip-horizontally": "no-view",
+        "flip-vertically": "no-view",
+        "rotate": "no-view",
+        "convert": "view",
+        "resize": "no-view",
+        "scale": "no-view",
+        "pad": "no-view",
+        "apply-filter": "view",
+        "optimize": "no-view",
+        "create-image": "view",
+        "strip-exif": "no-view",
+        "remove-bg": "no-view"
+      }
+    },
+    "toothpick": {
+      "title": "Toothpick",
+      "storeId": "1d7e24ea-6166-41b0-a549-fe87467c0900",
+      "storeUrl": "https://www.raycast.com/VladCuciureanu/toothpick",
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "sourcePath": "extensions/toothpick",
+      "nativeId": "com.tezbar.native.toothpick",
+      "commands": {
+        "manage-bluetooth-connections": "view",
+        "connect-device": "no-view",
+        "disconnect-device": "no-view",
+        "toggle-device": "no-view",
+        "refresh-device": "no-view",
+        "refresh-all": "no-view",
+        "connect-favorite-device-1": "no-view",
+        "connect-favorite-device-2": "no-view",
+        "connect-favorite-device-3": "no-view",
+        "disconnect-favorite-device-1": "no-view",
+        "disconnect-favorite-device-2": "no-view",
+        "disconnect-favorite-device-3": "no-view",
+        "toggle-favorite-device-1": "no-view",
+        "toggle-favorite-device-2": "no-view",
+        "toggle-favorite-device-3": "no-view",
+        "refresh-favorite-device-1": "no-view",
+        "refresh-favorite-device-2": "no-view",
+        "refresh-favorite-device-3": "no-view",
+        "view-mapped-devices": "view"
+      }
+    },
+    "browser-bookmarks": {
+      "title": "Browser Bookmarks",
+      "storeId": "254a620a-7fba-450b-bc17-c2e1ce6809d8",
+      "storeUrl": "https://www.raycast.com/raycast/browser-bookmarks",
+      "sourceCommit": "5406694a270d116ea254f3676b49c2a4be500161",
+      "sourcePath": "extensions/browser-bookmarks",
+      "nativeId": "com.tezbar.native.browser-bookmarks",
+      "commands": {
+        "index": "view"
+      }
+    },
+    "convert-3d-models": {
+      "title": "Convert 3D Models",
+      "storeId": "f97ccef7-ceeb-4378-a27f-234b755935d8",
+      "storeUrl": "https://www.raycast.com/mrnoisytiger/convert-3d-models",
+      "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "sourcePath": "extensions/convert-3d-models",
+      "nativeId": "com.tezbar.native.convert-3d-models",
+      "commands": {
+        "convert": "view",
+        "quickConvertSTL": "no-view",
+        "quickConvertOBJ": "no-view",
+        "quickConvertSTP": "no-view"
+      }
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.flush-dns",
+  "slug": "flush-dns",
+  "name": "Flush DNS",
+  "description": "Flush the DNS cache on Mac or Windows to clear stale DNS records.",
+  "version": "0.1.0",
+  "author": "rasmusbe",
+  "icon": "resources/extension_icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/flush-dns/",
+  "replaces": [
+    "raycast.flush-dns"
+  ],
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "capabilities": [
+    "dialog"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Flush DNS",
+      "description": "Flush the DNS cache",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    }
+  ]
+}

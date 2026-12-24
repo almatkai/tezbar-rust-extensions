@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.stackoverflow",
+  "slug": "stackoverflow",
+  "name": "Search Stack Exchange Sites",
+  "description": "Search public Stack Exchange sites, filter by tags, and read questions and answers.",
+  "version": "0.1.0",
+  "author": "reckoning-dev",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/stackoverflow",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.stackoverflow",
+    "0cd446d7-5a99-4510-81dd-ddf72296859d"
+  ],
+  "commands": [
+    {
+      "name": "commandSearchStackOverflow",
+      "title": "Search Question",
+      "subtitle": "Stack Exchange",
+      "description": "Search Stack Exchange sites.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.stackoverflow:commandSearchStackOverflow"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

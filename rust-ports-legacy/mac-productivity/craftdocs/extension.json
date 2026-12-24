@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.craftdocs",
+  "slug": "craftdocs",
+  "name": "Craft",
+  "description": "Search Craft documents and blocks, open and add to Daily Notes, manage Spaces, and use AI tools to read and write Craft documents.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/craftdocs/",
+  "icon": "resources/command-icon.png",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.craftdocs",
+    "8f3afa09-d8a4-4752-b63d-1fa8b90e5aab"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Blocks",
+      "subtitle": "Craft",
+      "description": "Search Craft Blocks and Documents",
+      "mode": "view",
+      "preferences": [
+        {
+          "title": "Detailed View",
+          "name": "useDetailedView",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Use detailed view",
+          "description": "Switch the view to display Document content. It is messy!"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "dailyNotes",
+      "title": "Daily Notes",
+      "subtitle": "Craft",
+      "description": "Navigate to your Daily Notes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "addToDailyNote",
+      "title": "Add to Daily Note",
+      "subtitle": "Craft",
+      "description": "Add content to your Daily Note",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "manageSpaces",
+      "title": "Manage Spaces",
+      "subtitle": "Craft",
+      "description": "Manage your Craft Spaces: rename, enable/disable",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "application",
+      "type": "dropdown",
+      "title": "Craft Installation",
+      "required": false,
+      "default": "",
+      "description": "Choose which synced macOS Craft container to use.",
+      "data": [
+        {
+          "title": "Auto Detect",
+          "value": ""
+        },
+        {
+          "title": "Craft",
+          "value": "com.lukilabs.lukiapp"
+        },
+        {
+          "title": "Craft (Setapp)",
+          "value": "com.lukilabs.lukiapp-setapp"
+        }
+      ]
+    },
+    {
+      "title": "Append Position",
+      "name": "appendPosition",
+      "type": "dropdown",
+      "required": false,
+      "default": "end",
+      "data": [
+        {
+          "title": "Add at End",
+          "value": "end"
+        },
+        {
+          "title": "Add at Beginning",
+          "value": "beginning"
+        }
+      ],
+      "description": "Choose whether to add content at the beginning or end of the Daily Note"
+    },
+    {
+      "title": "Add Timestamp",
+      "name": "addTimestamp",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Add timestamp to content",
+      "description": "Automatically add current time before your content"
+    },
+    {
+      "title": "Time Format",
+      "name": "timeFormat",
+      "type": "textfield",
+      "required": false,
+      "default": "HH:mm",
+      "placeholder": "HH:mm",
+      "description": "Custom time format pattern. Examples: HH:mm (14:30), h:mm A (2:30 PM), HH:mm:ss (14:30:45). Patterns: H/HH=24h, h/hh=12h, mm=minutes, ss=seconds, A/a=AM/PM"
+    },
+    {
+      "title": "Prefix",
+      "name": "contentPrefix",
+      "type": "textfield",
+      "required": false,
+      "default": ": ",
+      "placeholder": "Enter prefix text",
+      "description": "Text to add after timestamp (if enabled) and before your content"
+    },
+    {
+      "title": "Suffix",
+      "name": "contentSuffix",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "placeholder": "Enter suffix text",
+      "description": "Text to add after your content"
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "sfkmk"
+}

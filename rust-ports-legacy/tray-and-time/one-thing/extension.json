@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.one-thing",
+  "slug": "one-thing",
+  "name": "One Thing",
+  "description": "Put a single task or goal in your Mac menu bar to stay focused on one thing.",
+  "version": "0.1.0",
+  "author": "pernielsentikaer",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/one-thing/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.one-thing",
+    "4d6bcb1c-7fd1-4dc1-83fd-e143165313fd"
+  ],
+  "commands": [
+    {
+      "name": "show-one-thing",
+      "title": "One Thing",
+      "description": "Put a thing in your Menu Bar.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": 60000,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.one-thing:show-one-thing"
+      }
+    },
+    {
+      "name": "set-one-thing",
+      "title": "Set One Thing",
+      "description": "Set a thing to display in your Menu Bar.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.one-thing:set-one-thing"
+      },
+      "arguments": [
+        {
+          "name": "oneThing",
+          "placeholder": "Title",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "remove-one-thing",
+      "title": "Remove One Thing",
+      "description": "Remove the thing displayed in your Menu Bar.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.one-thing:remove-one-thing"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "window.visibility",
+    "host.navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

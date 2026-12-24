@@ -1,0 +1,38 @@
+[package]
+name = "tezbar-local-information-ports"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[profile.dev]
+debug = 0
+incremental = false
+strip = "symbols"
+
+[profile.dev.package."*"]
+strip = "none"
+
+[dependencies]
+tezbar-visible-replies = { path = "../common" }
+tezbar-extension-sdk = { git = "https://github.com/almatkai/tezbar-extension-sdk-rust.git", rev = "413d0cc6923023d14188315ba405b40b49f68fd1" }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "sync", "time", "process"] }
+cap-std = "=3.4.5"
+cap-fs-ext = "=3.4.5"
+md5 = "=0.7.0"
+flate2 = "1"
+crc32fast = "1"
+zip = { version = "=2.4.2", default-features = false, features = ["deflate-flate2", "flate2"] }
+uuid = { version = "=1.23.3", features = ["v4"] }
+if-addrs = "=0.14.0"
+reqwest = { version = "=0.12.28", default-features = false, features = ["rustls-tls"] }
+
+[target.'cfg(unix)'.dependencies]
+rustix = { version = "1", features = ["fs"] }
+
+[target.'cfg(windows)'.dependencies]
+cap-primitives = "=3.4.6"
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_Storage_FileSystem"] }

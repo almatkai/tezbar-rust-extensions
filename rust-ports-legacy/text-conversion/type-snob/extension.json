@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.type-snob",
+  "slug": "type-snob",
+  "name": "Type Snob",
+  "description": "Find and copy correct typographic characters like curly quotes, en and em dashes and math symbols, or their HTML entities.",
+  "version": "0.1.0",
+  "author": "sawyerh",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/type-snob/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.type-snob",
+    "8ba9b3f0-a8ad-4821-9d42-70056ca80802"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Copy Character",
+      "description": "Copy correct typographic characters, like dashes, quote marks, and other special characters.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.type-snob:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

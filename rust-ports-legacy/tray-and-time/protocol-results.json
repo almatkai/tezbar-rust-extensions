@@ -1,0 +1,9 @@
+{
+  "pinnedSources": [
+    "one-thing",
+    "time-tracking"
+  ],
+  "platform": "Darwin",
+  "one-thing": "argument & form set, competing sessions, serialized tray updates, durable restore, show/remove, clean restart",
+  "time-tracking": "start/stop post-write results, competing view/long-session stale-action rejection, long-keep/long-submit-edit, day-grouped view, edit validation, delete, CSV export & bounded synthetic CSV import, summary + search + custom range, restart persistence"
+}

@@ -1,0 +1,22 @@
+{
+  "ray-so": {
+    "commit": "eb711e05870440e012d06bfeb43fea8c0319b9c4",
+    "storeId": "30667be5-d294-4921-a450-034ce776cbc0",
+    "storeUrl": "https://www.raycast.com/garrett/ray-so"
+  },
+  "svgl": {
+    "commit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+    "storeId": "8dfe8703-e47d-45b4-bc86-605b1fd89401",
+    "storeUrl": "https://www.raycast.com/1weiho/svgl"
+  },
+  "tailwindcss": {
+    "commit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+    "storeId": "80b2f7bf-85ba-4946-8b87-c0f015284bf5",
+    "storeUrl": "https://www.raycast.com/vimtor/tailwindcss"
+  },
+  "ruler": {
+    "commit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+    "storeId": "6f069b3a-edda-47a9-a54a-4364599125e0",
+    "storeUrl": "https://www.raycast.com/anwarulislam/ruler"
+  }
+}

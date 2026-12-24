@@ -1,0 +1,58 @@
+{
+  "hostCommit": "03cc540",
+  "hostRelease": "0.3.0-beta.24",
+  "sources": [
+    {
+      "waveRow": 326,
+      "storeId": "92a16358-2946-48d7-8a01-86d58a879d86",
+      "storeUrl": "https://www.raycast.com/ChrisChinchilla/trello",
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "sourcePath": "extensions/trello/",
+      "sourceManifestSha256": "c4ade43ab4270ceec540a40ba55a3d33dbf73b39bf979348af545cf9f7800e30",
+      "ordinaryModes": {
+        "searchTodos": "view",
+        "searchBoards": "view",
+        "createTodo": "view",
+        "index": "view",
+        "listCards": "view",
+        "moveCard": "view",
+        "deleteCard": "view"
+      },
+      "slug": "trello",
+      "referenceRedactions": "Removed credential defaults and placeholders from the retained upstream manifest.",
+      "nativeId": "com.tezbar.native.trello"
+    },
+    {
+      "waveRow": 252,
+      "storeId": "81097046-4987-4d19-9303-dfba9c807c53",
+      "storeUrl": "https://www.raycast.com/raycast/asana",
+      "sourceCommit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+      "sourcePath": "extensions/asana/",
+      "sourceManifestSha256": "8adefe17481043d184b26d17313bb6a3fd056eedbc4848f44fc86b54179ca1c1",
+      "ordinaryModes": {
+        "create-task": "view",
+        "my-tasks": "view"
+      },
+      "slug": "asana",
+      "nativeId": "com.tezbar.native.asana"
+    },
+    {
+      "waveRow": 271,
+      "storeId": "103cfa90-637f-4c3e-b293-f7d45d173806",
+      "storeUrl": "https://www.raycast.com/aparandeh/manage-clickup-tasks",
+      "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "sourcePath": "extensions/clickup/",
+      "sourceManifestSha256": "0936615a50152fb379f8220dd80b57b76a1235109e0343913638371c9d2bbd5b",
+      "ordinaryModes": {
+        "explore": "view",
+        "capture": "view",
+        "view-default-list": "view",
+        "explore-docs": "view",
+        "my-tasks": "view",
+        "lists": "view"
+      },
+      "slug": "manage-clickup-tasks",
+      "nativeId": "com.tezbar.native.manage-clickup-tasks"
+    }
+  ]
+}

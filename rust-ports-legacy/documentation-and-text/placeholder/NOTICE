@@ -1,0 +1,5 @@
+Placeholder for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/placeholder/
+by koinzhang. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

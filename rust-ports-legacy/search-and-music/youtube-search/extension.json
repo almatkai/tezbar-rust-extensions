@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.youtube-search",
+  "slug": "youtube-search",
+  "version": "0.1.0",
+  "name": "YouTube Search",
+  "description": "Search YouTube with autocomplete suggestions and search history, or search YouTube for the selected text.",
+  "author": "muhammetakay",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/youtube-search",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.youtube-search",
+    "07008e92-3034-4970-abf5-58dcfeccc559"
+  ],
+  "capabilities": [
+    "shell.open",
+    "window.visibility",
+    "clipboard.read",
+    "clipboard.write",
+    "selection",
+    "dialog.confirm"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "YouTube Search",
+      "description": "YouTube search with autosuggestions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube-search:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchSelectText",
+      "title": "YouTube Search Selected Text",
+      "description": "YouTube search with selected text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube-search:searchSelectText",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "rememberSearchHistory",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Remember Search History",
+      "description": "Enable this checkbox to locally store YouTube search history."
+    },
+    {
+      "name": "useClipboardFallback",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Use Clipboard Fallback",
+      "description": "When no text is selected, fall back to using clipboard content for search."
+    }
+  ],
+  "artifacts": {},
+  "files": {}
+}

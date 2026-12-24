@@ -1,0 +1,49 @@
+{
+  "podcasts": {
+    "waveRow": 339,
+    "storeId": "c323c111-1830-4bbe-a818-e1e69cd34dba",
+    "storeUrl": "https://www.raycast.com/ron-myers/podcasts",
+    "sourceCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+    "nativeId": "com.tezbar.native.podcasts",
+    "sourceManifestSha256": "438ed41fb6961cdca0681f350ba47e0a22d4b2dea81dca64a45e1b0af36b1658",
+    "iconSha256": "c3fb75ef2bf36c9a74d55d1549fb94997239e035c172dcc88456f35c75b63cf3",
+    "ordinaryModes": {
+      "play": "no-view",
+      "pause": "no-view",
+      "togglePlayPause": "no-view",
+      "rewind": "no-view",
+      "skipThirtySeconds": "no-view"
+    }
+  },
+  "granola": {
+    "waveRow": 293,
+    "storeId": "9bc7e304-9102-40c5-8eb9-4fde9018739e",
+    "storeUrl": "https://www.raycast.com/Rob/granola",
+    "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+    "nativeId": "com.tezbar.native.granola",
+    "sourceManifestSha256": "3efa22b02d718ab0ce029e7f7423f1f85056c722344f28038052bec703051540",
+    "iconSha256": "68879431ef53f4a487de685403278e77a6f67bd27c056b4a123a1afb770ab5b0",
+    "ordinaryModes": {
+      "search-notes": "view",
+      "create-note": "no-view",
+      "export-transcripts": "view",
+      "export-notes": "view",
+      "create-note-from-transcript": "view",
+      "search-people": "view",
+      "search-companies": "view"
+    }
+  },
+  "1-click-confetti": {
+    "waveRow": 350,
+    "storeId": "37700da2-562a-4f3b-8c1c-d7de9835bdd3",
+    "storeUrl": "https://www.raycast.com/peduarte/1-click-confetti",
+    "sourceCommit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+    "nativeId": "com.tezbar.native.1-click-confetti",
+    "sourceManifestSha256": "a9906fe6ca255c526aae2404e01b8e83d5d2e1a6d3cf2209a76dfb95bdff526c",
+    "iconSha256": "c83b5bef0d8d3974dfd78fea8c42ce58d7b06256530d6245798663ae14a12334",
+    "ordinaryModes": {
+      "confetti-menu": "menu-bar",
+      "confetti-no-view": "no-view"
+    }
+  }
+}

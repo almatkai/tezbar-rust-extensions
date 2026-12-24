@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.any-website-search",
+  "slug": "any-website-search",
+  "name": "Universal Website Search",
+  "description": "Search any website from one place with Google search suggestions, and save your own list of sites to search.",
+  "author": "pernielsentikaer",
+  "version": "0.1.0",
+  "icon": "resources/search-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/any-website-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "preferences": [
+    {
+      "name": "searchSuggestionsProvider",
+      "label": "Search Suggestions",
+      "title": "Search Suggestions",
+      "type": "dropdown",
+      "default": "ddg",
+      "required": false,
+      "description": "The search engine to fetch search suggestions from, or none if you don't want search suggestions",
+      "data": [
+        {
+          "title": "None (no suggestions)",
+          "value": "__NONE__"
+        },
+        {
+          "title": "DuckDuckGo",
+          "value": "ddg"
+        },
+        {
+          "title": "Google",
+          "value": "google"
+        }
+      ]
+    },
+    {
+      "name": "prefillFromClipboard",
+      "title": "Other Settings",
+      "label": "Prefill search from clipboard",
+      "type": "checkbox",
+      "default": false,
+      "required": false,
+      "description": "Whether to pre-fill the search field with the text on the clipboard, if any"
+    },
+    {
+      "name": "interpretDdgBangs",
+      "label": "Strip DuckDuckGo's \"bangs\" for search suggestions",
+      "type": "checkbox",
+      "default": false,
+      "required": false,
+      "description": "If enabled, if the selected search site's URL looks like it's DuckDuckGo and the query starts with a \"bang\" (https://duckduckgo.com/bang), then the bang will be removed when fetching search suggestions. Tl;dr you probably want this disabled if getting search suggestions from DuckDuckGo and enabled otherwise. See the README for more info."
+    }
+  ],
+  "replaces": [
+    "raycast.any-website-search",
+    "388d995e-81f7-4958-9def-26a2b8b389d1"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "dialog.confirm"
+  ],
+  "commands": [
+    {
+      "name": "search-any-site",
+      "title": "Search Websites",
+      "description": "Select the site-to-search from the dropdown, enter your search term, and choose from the list of search suggestions. Use the \"Manage sites\" action to add, edit, or delete saved sites.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.any-website-search:search-any-site",
+        "recommendation": 0
+      }
+    }
+  ],
+  "artifacts": {},
+  "files": {}
+}

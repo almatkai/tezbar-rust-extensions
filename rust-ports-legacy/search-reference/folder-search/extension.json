@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.folder-search",
+  "slug": "folder-search",
+  "name": "Folder Search",
+  "description": "Find, pin, and browse directories and move selected files into them.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/folder-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.folder-search",
+    "com.tezbar.folder-search"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Folders",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "move",
+      "title": "Move to a Folder",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "searchRoot",
+      "title": "Search Root",
+      "type": "textfield",
+      "required": false,
+      "description": "Absolute path. Defaults to your home folder."
+    },
+    {
+      "name": "maxResults",
+      "title": "Maximum Results",
+      "type": "textfield",
+      "required": false,
+      "default": "250"
+    },
+    {
+      "name": "filterLibraryFolders",
+      "title": "Search Behavior",
+      "label": "Filter Library folders on macOS",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    },
+    {
+      "name": "openFolderAfterMove",
+      "title": "Move Behavior",
+      "label": "Open destination after moving",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "selection.read",
+    "host.quicklinks.create"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "GastroGeek",
+  "icon": "resources/icon.png"
+}

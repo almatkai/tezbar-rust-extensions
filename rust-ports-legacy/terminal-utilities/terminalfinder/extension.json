@@ -1,0 +1,475 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.terminalfinder",
+  "slug": "terminalfinder",
+  "name": "Terminal Finder",
+  "description": "Open the current Finder folder in Terminal, iTerm, Warp, Ghostty, kitty, WezTerm and more, or open a terminal's directory in Finder.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/terminalfinder/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.terminalfinder"
+  ],
+  "commands": [
+    {
+      "name": "clipboardToITerm",
+      "title": "Clipboard → iTerm",
+      "description": "Open current Clipboard directory in iTerm",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "clipboardToTerminal",
+      "title": "Clipboard → Terminal",
+      "description": "Open current Clipboard directory in Terminal",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "clipboardToWarp",
+      "title": "Clipboard → Warp",
+      "description": "Open current Clipboard directory in Warp",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "clipboardToWez",
+      "title": "Clipboard → WezTerm",
+      "description": "Open current Clipboard directory in WezTerm",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "clipboardToGhostty",
+      "title": "Clipboard → Ghostty",
+      "description": "Open current Clipboard directory in Ghostty",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "clipboardToKitty",
+      "title": "Clipboard → Kitty",
+      "description": "Open current Clipboard directory in Kitty",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "clipboardToCmux",
+      "title": "Clipboard → Cmux",
+      "description": "Open current Clipboard directory in cmux",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "clipboardToTern",
+      "title": "Clipboard → Tern",
+      "description": "Open current Clipboard directory in Tern",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "finderToITerm",
+      "title": "Finder → iTerm",
+      "description": "Open current Finder directory in iTerm",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "finderToGhostty",
+      "title": "Finder → Ghostty",
+      "description": "Open current Finder directory in Ghostty",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "finderToTerminal",
+      "title": "Finder → Terminal",
+      "description": "Open current Finder directory in Terminal",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "finderToWarp",
+      "title": "Finder → Warp",
+      "description": "Open current Finder directory in Warp",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "finderToWez",
+      "title": "Finder → WezTerm",
+      "description": "Open current Finder directory in WezTerm",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "finderToKitty",
+      "title": "Finder → Kitty",
+      "description": "Open current Finder directory in Kitty",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "finderToCmux",
+      "title": "Finder → Cmux",
+      "description": "Open current Finder directory in cmux",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "finderToTern",
+      "title": "Finder → Tern",
+      "description": "Open current Finder directory in Tern",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "iTermToFinder",
+      "title": "iTerm → Finder",
+      "description": "Open current iTerm directory in Finder",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "terminalToFinder",
+      "title": "Terminal → Finder",
+      "description": "Open current Terminal directory in Finder",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "warpToFinder",
+      "title": "Warp → Finder",
+      "description": "Open current Warp directory in Finder",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "wezToFinder",
+      "title": "WezTerm → Finder",
+      "description": "Open current WezTerm directory in Finder",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "ghosttyToFinder",
+      "title": "Ghostty → Finder",
+      "description": "Open current Ghostty directory in Finder",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "kittyToFinder",
+      "title": "Kitty → Finder",
+      "description": "Open current Kitty directory in Finder",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "cmuxToFinder",
+      "title": "Cmux → Finder",
+      "description": "Open current cmux directory in Finder",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "ternToFinder",
+      "title": "Tern → Finder",
+      "description": "Open current Tern directory in Finder",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "index",
+      "title": "X → Y",
+      "description": "Open current X in Y",
+      "subtitle": "Open Path",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "from",
+          "placeholder": "FROM",
+          "type": "dropdown",
+          "required": true,
+          "data": [
+            {
+              "title": "Clipboard",
+              "value": "Clipboard"
+            },
+            {
+              "title": "Finder",
+              "value": "Finder"
+            },
+            {
+              "title": "Cmux",
+              "value": "cmux"
+            },
+            {
+              "title": "Ghostty",
+              "value": "Ghostty"
+            },
+            {
+              "title": "iTerm",
+              "value": "iTerm"
+            },
+            {
+              "title": "kitty",
+              "value": "kitty"
+            },
+            {
+              "title": "Terminal",
+              "value": "Terminal"
+            },
+            {
+              "title": "Tern",
+              "value": "Tern"
+            },
+            {
+              "title": "Warp",
+              "value": "Warp"
+            },
+            {
+              "title": "WezTerm",
+              "value": "WezTerm"
+            }
+          ]
+        },
+        {
+          "name": "to",
+          "placeholder": "TO",
+          "type": "dropdown",
+          "required": true,
+          "data": [
+            {
+              "title": "Finder",
+              "value": "Finder"
+            },
+            {
+              "title": "Cmux",
+              "value": "cmux"
+            },
+            {
+              "title": "Ghostty",
+              "value": "Ghostty"
+            },
+            {
+              "title": "iTerm",
+              "value": "iTerm"
+            },
+            {
+              "title": "kitty",
+              "value": "kitty"
+            },
+            {
+              "title": "Terminal",
+              "value": "Terminal"
+            },
+            {
+              "title": "Tern",
+              "value": "Tern"
+            },
+            {
+              "title": "Warp",
+              "value": "Warp"
+            },
+            {
+              "title": "WezTerm",
+              "value": "WezTerm"
+            }
+          ]
+        }
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "clipboard.read",
+    "apps.list",
+    "shell.openWithApp",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "yedongze"
+}

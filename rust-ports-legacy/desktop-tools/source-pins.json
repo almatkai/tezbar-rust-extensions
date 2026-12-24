@@ -1,0 +1,218 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "sources": {
+    "file-manager": {
+      "title": "File Manager",
+      "storeId": "e2462187-1c59-4ad9-aa03-e6a9ebb1ab30",
+      "storeUrl": "https://www.raycast.com/erics118/file-manager",
+      "inventoryPosition": 100,
+      "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+      "sourcePath": "extensions/file-manager/",
+      "sourceManifestSha256": "0a3cd6363c41b304d4ee2572b5670f023d658b22f6f7f136d5824ec2c9300feb",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.file-manager",
+      "commands": {
+        "manage-files": "view"
+      },
+      "inspectedFiles": {
+        "src/components/directory-item.tsx": "94a44ad1952ce948c028d5d3b4f832d1753f164df3b11073d3220b53bd64178a",
+        "src/components/directory.tsx": "2bf80419256237d4b3afd5268786fdc3f1da5c83de7eb6af136d930892810a37",
+        "src/components/file-item.tsx": "f92315c40cf37996ce32abaec88370c80b4ce842801cf2b6e8eee7c56f982eb3",
+        "src/components/symlink-item.tsx": "5236723b689892cd308a55dc7b1a731e5c641d79c5b48c1c1324302a58895c31",
+        "src/gitignore-parser.d.ts": "5330794d03d65e379feca32ae1e8b730ca83e4bcfcaaa9534c7b979f35c988c6",
+        "src/manage-files.tsx": "3ccbecc2b388a71dfe2d9baba3183aee55f5156ae39aa8a9067eec9e23efd9c8",
+        "src/types.tsx": "c02678915b504bd0ec9e89bf6917177dc4eec62a3d1146052bdaa50327c7f52b",
+        "src/utils.tsx": "6f18e223f8641ba90a9b17e07263858566ce8a17897a5bc63852774eaa80eaa2"
+      }
+    },
+    "devutils": {
+      "title": "DevUtils",
+      "storeId": "951560e5-15cb-4c8d-9bfd-8c8d4008c461",
+      "storeUrl": "https://www.raycast.com/devutils/devutils",
+      "inventoryPosition": 113,
+      "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+      "sourcePath": "extensions/devutils/",
+      "sourceManifestSha256": "fcf471e53f756856a14eb6d650064f46a84533745529d6c8c20316275ba877bb",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.devutils",
+      "commands": {
+        "auto": "no-view",
+        "backslash": "no-view",
+        "base64encode": "no-view",
+        "base64image": "no-view",
+        "colortools": "no-view",
+        "cronparser": "no-view",
+        "cssformatter": "no-view",
+        "csv2json": "no-view",
+        "erbformatter": "no-view",
+        "hashing": "no-view",
+        "html2jsx": "no-view",
+        "htmlencode": "no-view",
+        "htmlformatter": "no-view",
+        "htmlpreview": "no-view",
+        "jsformatter": "no-view",
+        "json2csv": "no-view",
+        "json2php": "no-view",
+        "json2yaml": "no-view",
+        "jsonformatter": "no-view",
+        "jwt": "no-view",
+        "lessformatter": "no-view",
+        "loremipsum": "no-view",
+        "markdownpreview": "no-view",
+        "numberbase": "no-view",
+        "php2json": "no-view",
+        "phpserializer": "no-view",
+        "phpunserializer": "no-view",
+        "qrcode": "no-view",
+        "querystringparser": "no-view",
+        "randomstringgenerator": "no-view",
+        "regextester": "no-view",
+        "scssformatter": "no-view",
+        "sqlformatter": "no-view",
+        "stringcaseconverter": "no-view",
+        "stringinspect": "no-view",
+        "textdiff": "no-view",
+        "unixtime": "no-view",
+        "urlencode": "no-view",
+        "uuidtool": "no-view",
+        "xmlformatter": "no-view",
+        "yaml2json": "no-view"
+      },
+      "inspectedFiles": {
+        "src/auto.tsx": "aa82b48686a58226fc6ff44a924fbfbdf667d62570e61f0549e665b1768488e2",
+        "src/backslash.tsx": "805c698d2232a6004a0a3a099474c5b56eba710d9f9930aef7ed0fef4fb95277",
+        "src/base64encode.tsx": "5b1b5dd556d954df3816c7a83b50c00417e2b7f6a09a738a05a71bd2afd5ee5d",
+        "src/base64image.tsx": "5d66d67cc8e434fd0baff15ceef9487d6a75da10a69185326f2a447ffde6afbe",
+        "src/colortools.tsx": "e0c22307ae040e6fbbd7c9e895dc9e5ee56cbaeb8b7da8ab69a1b06498136145",
+        "src/cronparser.tsx": "04e189329381084c3e618a52d40dcb42b39e43413cdaca9e261943ffce22b0c5",
+        "src/cssformatter.tsx": "a6f530811acf3bc3119797937155c0d6acbdd62fce178b9b1e0e5dce45ef6365",
+        "src/csv2json.tsx": "aac1f90baef4afb6daf7b4fb9424ae102b92b41fcab5b7ed67e488bd825e7686",
+        "src/erbformatter.tsx": "e91f52183a4a1b0e8cfa2c3e7c036ba460dec046962709eb1eb8818db7fb80f2",
+        "src/hashing.tsx": "60d4bb775ad348563e4655502b22705332d9e934d86702129533b128abbbed86",
+        "src/html2jsx.tsx": "52197a0a2e6e216b16ca1a47b46d37950be9e83f2542120e8157205e48dd1f57",
+        "src/htmlencode.tsx": "580910d960559348a6f67ac01730948c553d3e8c66869893cb96e0426ca608d2",
+        "src/htmlformatter.tsx": "890cbd6c7184b1a523555761b422999f0a7533309cc6655d548c0c0b4b2e311e",
+        "src/htmlpreview.tsx": "7a8f6a8d716cb3e4773c0b6e3bbf240c45b7eaab1fb08db4798d58004207327b",
+        "src/jsformatter.tsx": "956f2a58e464fb42162a788264ffe1ece5cc3d745cd4117807a3b8eb36468ec7",
+        "src/json2csv.tsx": "e3447b344aef977cdc7337ecaf02e2ce686082159d732910140415c1a89fa568",
+        "src/json2php.tsx": "f8970a878d0cdcaffb0fdd405ccd72f379be882d49b84cb652ccbb3e4387c2bf",
+        "src/json2yaml.tsx": "a8c1aba8a69a2aa0b05898984e299048f07b7ee7aed2b7ca67258d46acfde177",
+        "src/jsonformatter.tsx": "b0bc63191072ff86836f978ce46691eac548c1218d81e7bc5f34fbd01924fa9e",
+        "src/jwt.tsx": "b2840940029fc8064e01260c8033863f9f7d62f67d6bb3afcc8d69ce51f15ef6",
+        "src/lessformatter.tsx": "23e53e327e833b5069eba441c5bcdb5974f4440d3fd62487f3a3472ef0a68029",
+        "src/loremipsum.tsx": "70f07aa2f836cc196935a22c0a30a3fb73629ea50fdba109f163cf2d0da0258a",
+        "src/markdownpreview.tsx": "f2e870357daf9e009e4a215fc49745fe42bef58376d072c34cbc6236529bb1f0",
+        "src/numberbase.tsx": "7e208a2de1de9b730246be21f4d9086cc771085d22089ded1b4dbee81ecff65d",
+        "src/open-devutils.ts": "1becfa4cea8455533c8038a14591286e985060cb680b882db32a007438117f79",
+        "src/php2json.tsx": "b57e2ee205777c52e1a3717f1de156e9f192839f3ee2e5313ac405304d3d2949",
+        "src/phpserializer.tsx": "a24766d4ecb61c496008c079138cbef41273646bc56b84b8734620dd50fcfbcd",
+        "src/phpunserializer.tsx": "fce7f2cd303d614db6b4006da05c8967da7554d7beb829dd89d044e5c74966c8",
+        "src/qrcode.tsx": "e29fdc3a3a7f4bf5a7ee2b3ac820edf6fb587f663e08b61b83a17a6251d0eb0a",
+        "src/querystringparser.tsx": "6dd08a7bed49fe57c9e650c1383a0469ccfe111c82cc697f036ce5d6e0f6d6c8",
+        "src/randomstringgenerator.tsx": "395d707dad4e7c6fda34067d9a50d1fad84f36ea96da670762502e4275c1d56e",
+        "src/regextester.tsx": "63c6ad39192700730d58da52e776d66a1a2a60b13267f886285f642da12c31fa",
+        "src/scssformatter.tsx": "edc95e457fff33791b8f93f9876a9123e3627a88b64368b949f08be4708d6e5c",
+        "src/sqlformatter.tsx": "bf1cc08a58f554772c813d997bf8f699b7eff5e086a3c69ce1844d93ebfc2ab2",
+        "src/stringcaseconverter.tsx": "8c33a64b408a22756bb768e1dcd62d10090aedbcd0b2fbc8efad9eda886dbff6",
+        "src/stringinspect.tsx": "5f08122277116392d50c648678ef749df5412c48dda9e8295c2ad8ad83173be0",
+        "src/textdiff.tsx": "35ac87413b007f32eac8ca45679a9cc058d98f31d046cfaf3e4f09d540ef5bb3",
+        "src/unixtime.tsx": "a11b4e8c2d1fca2e03771452d8a6125c10a312927165d777f6496af4ce3140da",
+        "src/urlencode.tsx": "b002855552e87bdc037df36efaa1aa89d406aa19fb339ab6d7adec35fbf2875d",
+        "src/uuidtool.tsx": "e6a32c1f7e4acab2ad050a0d8a9ed98a781f78b61789183d3f8b6303c53d5a2b",
+        "src/xmlformatter.tsx": "2eb06b2f192594f84af99b17df0e59e748099ac1889dd80582692461d0d7d327",
+        "src/yaml2json.tsx": "c6cd8b59c9b6cf2e13f7c6025d9341ef18726942437e5def0f911ac2db17c87b"
+      }
+    },
+    "shottr": {
+      "title": "Shottr",
+      "storeId": "34f0894a-e1e8-4373-8162-95cf92e05cf6",
+      "storeUrl": "https://www.raycast.com/fernando_barrios/shottr",
+      "inventoryPosition": 170,
+      "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+      "sourcePath": "extensions/shottr/",
+      "sourceManifestSha256": "66c639a9d8588cd0d2959a89a71953dc91ac818b6aa91229097c20e65a341587",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "nativeId": "com.tezbar.native.shottr",
+      "commands": {
+        "sstr": "no-view",
+        "ssst": "no-view",
+        "ssfs": "no-view",
+        "ssa": "no-view",
+        "ssw": "no-view",
+        "ssrg": "no-view",
+        "sss": "no-view",
+        "sssr": "no-view",
+        "ssds": "no-view",
+        "ssap": "no-view",
+        "sso": "no-view",
+        "ssc": "no-view",
+        "ssf": "no-view",
+        "ssu": "no-view"
+      },
+      "inspectedFiles": {
+        "src/ssa.tsx": "f67926ae9bc7a9a7f9d8293230ba954b06d7931f530abafd88ecf61b96d27cfb",
+        "src/ssap.tsx": "00fcf96b3de42fb9a86e910f03c50dea49a67916fb76eaddc24597f8e8b7d28f",
+        "src/ssc.tsx": "6997c6d2e0316eeb0d5b51c33d2fb1a8136555bec9f43ab46b11cd8eafa41c69",
+        "src/ssds.tsx": "05fe35112386752f9bdefad873264b19b7b2eb88cde59392d631a75b7dc82079",
+        "src/ssf.tsx": "79fd970a37c052bc5e3e002a8c4d3dbf7e2dc97fbd1513bb212819f1abfc98e8",
+        "src/ssfs.tsx": "2b9d5f49ead1ef65e642f38815a1472da66145804719f457af4e98b188e0b8d4",
+        "src/sso.tsx": "1d3709e4a1889a78ac8be4ce4f3587ea83a8be2cbc1c6d78aea8aeb8e18ecc3d",
+        "src/ssrg.tsx": "c341d43cf26cb80770f8626448e35ad8d653f6795d570febe679d305a1da4975",
+        "src/sss.tsx": "3ccddf87d90c90e5b8985c9bbd75ccad92d5b7419372220b9d9432a43c041b80",
+        "src/sssr.tsx": "a26c37095aca60aaffe2818392da8e4283344679466d52c829f6f108e5855903",
+        "src/ssst.tsx": "a113f9fd8892f72e14bd88adb65a7e7775c16f7ed56c9b086818ff7d2989fe67",
+        "src/sstr.tsx": "435269b8ba9da44c397f2b9266188a20a611b8320999ddada7196dced3dec963",
+        "src/ssu.tsx": "e992156a624bb5884be6d9f59f578d7f917b8db4f8c171f31b0231b21ac24ce3",
+        "src/ssw.tsx": "f7d65dca35068168d90f995ea6afe839032b9113524c310c6a50b2b31feee3e0",
+        "src/utils/checkInstall.ts": "ef450a74d942d295cf63b71410d3ee24156d094bd94017dac38564b28ff9513c",
+        "src/utils/withCloseMainWindow.ts": "287680d3ed15e8d14646fc0d466c658727cd23a6a42392528d7d03169544755a"
+      }
+    },
+    "toggle-menu-bar": {
+      "title": "Toggle Menu Bar",
+      "storeId": "c105b441-2e51-4d7c-b2cd-3a1609909866",
+      "storeUrl": "https://www.raycast.com/iamyeizi/toggle-menu-bar",
+      "inventoryPosition": 190,
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "sourcePath": "extensions/toggle-menu-bar/",
+      "sourceManifestSha256": "90f33688e781823cd93325f0090fd727eab3516113fc30fd7084e771208063e6",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "nativeId": "com.tezbar.native.toggle-menu-bar",
+      "commands": {
+        "toggle": "no-view",
+        "select-menu-bar-mode": "view"
+      },
+      "inspectedFiles": {
+        "MenuBarHelper.swift": "03c36c8dcd149fdde97cc54f77d5cca10010b14a0db3fb148ba04a29ed7f240c",
+        "src/menu-bar.ts": "d8ea512d0c2e62bb66a6ceab04341fd95c59f39ee5946811125d4c776373a30d",
+        "src/preferences.ts": "bd21a021f25e3da73f4d1a9abed5928c224c4da0bbb8f224feb2afc4e3bd35e4",
+        "src/select-menu-bar-mode.tsx": "681a82052ffb72af80b58034c72a3ea692e4fdf95e4ca5028f76424b682af4f3",
+        "src/toggle.ts": "b9ebdd0c5292f25e727d3a09352eb7e6d80c00a71c79d46352c0b1a9275cd2ec"
+      }
+    }
+  }
+}

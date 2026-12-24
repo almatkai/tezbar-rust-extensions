@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.duck-duck-go-search",
+  "slug": "duck-duck-go-search",
+  "name": "DuckDuckGo Search",
+  "description": "Search DuckDuckGo with live search suggestions and open results in your browser.",
+  "author": "tegola",
+  "version": "0.1.0",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/duck-duck-go-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "preferences": [
+    {
+      "name": "rememberSearchHistory",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Remember Search History",
+      "description": "Enable to locally store DuckDuckGo search history."
+    }
+  ],
+  "replaces": [
+    "raycast.duck-duck-go-search",
+    "cfe40371-da41-45ff-81df-424fac41a2fe"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "window.visibility"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "DuckDuckGo Search",
+      "description": "Search DuckDuckGo with suggestions.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.duck-duck-go-search:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "artifacts": {},
+  "files": {}
+}

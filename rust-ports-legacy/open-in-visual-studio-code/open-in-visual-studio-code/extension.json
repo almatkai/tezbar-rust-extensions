@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.open-in-visual-studio-code",
+  "slug": "open-in-visual-studio-code",
+  "name": "Open in Visual Studio Code",
+  "description": "Open the current Finder folder or the selected file or folder in Visual Studio Code (VS Code).",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/icon.png",
+  "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/open-in-visual-studio-code/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.open-in-visual-studio-code"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open in Visual Studio Code",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "title": "Code Editor Variant",
+      "description": "Code editor to open the selected File Manager item into.",
+      "name": "VSCodeVariant",
+      "type": "dropdown",
+      "required": false,
+      "default": "com.microsoft.VSCode",
+      "data": [
+        {
+          "title": "Visual Studio Code",
+          "value": "com.microsoft.VSCode"
+        },
+        {
+          "title": "Visual Studio Code - Insiders",
+          "value": "com.microsoft.VSCodeInsiders"
+        },
+        {
+          "title": "VSCodium",
+          "value": "com.vscodium"
+        },
+        {
+          "title": "Cursor",
+          "value": "com.todesktop.230313mzl4w4u92"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "selection.read",
+    "shell.openWithApp"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "shubzkothekar"
+}

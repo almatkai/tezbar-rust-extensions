@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.calendar",
+  "slug": "calendar",
+  "name": "Quick Calendar",
+  "description": "View a calendar for any month and year, and step between months and years.",
+  "version": "0.1.0",
+  "author": "fuksman",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/calendar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "weekStart",
+      "type": "dropdown",
+      "required": true,
+      "title": "First Day of Week",
+      "data": [
+        {
+          "title": "Monday",
+          "value": "1"
+        },
+        {
+          "title": "Sunday",
+          "value": "0"
+        }
+      ],
+      "description": "First Day of Week",
+      "default": "1"
+    },
+    {
+      "name": "showWeeks",
+      "type": "checkbox",
+      "required": true,
+      "label": "Show week numbers",
+      "title": "Week numbers",
+      "description": "Indicated if it is necessary to show week numbers",
+      "default": true
+    },
+    {
+      "name": "viewMode",
+      "type": "dropdown",
+      "required": false,
+      "title": "View Mode",
+      "data": [
+        {
+          "title": "Compact",
+          "value": "0"
+        },
+        {
+          "title": "Wide",
+          "value": "1"
+        }
+      ],
+      "description": "View Mode",
+      "default": "1"
+    }
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Quick Calendar",
+      "description": "Shows calendar for a month",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "replaces": [
+    "raycast.calendar"
+  ]
+}

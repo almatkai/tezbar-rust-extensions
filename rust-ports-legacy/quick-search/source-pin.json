@@ -1,0 +1,19 @@
+{
+  "storeId": "0e2881cb-6d95-45e6-8316-03caf03fd7a6",
+  "storeUrl": "https://www.raycast.com/iwfan/quick-search",
+  "sourceCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+  "sourcePath": "extensions/quick-search/",
+  "nativeId": "com.tezbar.native.quick-search",
+  "slug": "quick-search",
+  "sourceManifestSha256": "91113d9c2695d5d00b76b41425d1ca02d37521b02038a586830ce038c23e1b23",
+  "files": {
+    "package.json": "91113d9c2695d5d00b76b41425d1ca02d37521b02038a586830ce038c23e1b23",
+    "assets/icon.png": "6b1f26748d5bfd2465ebe8730d4510f50f86d06694b2c626fe498e900d799066",
+    "src/google-search.ts": "1a118da3b96d67c03e2f3d8da99154b7019b8aa782ebc3ce45e26fa27e9c3272",
+    "src/github-search.ts": "5a2e45b6b2b8b558e4a21287eb8e7ff9700485748ab52d8aca078e7d2bc919a1",
+    "src/github-repo.ts": "e0890dd3e339f77c1a7efbeb49c02c028c663aaac9be3d10b51a42c25fbe48a7",
+    "src/deepl-trans.ts": "77a7fa0bc2803186bbeee2ab97d284986b844a36c02e5e9920a4821e42ce640b",
+    "src/utils/opener.ts": "1051543e6782120af94f30446502e568a50e1cc4c9c0284e6daae9e51f0ff665",
+    "src/utils/readtxt.ts": "fd607a640eec3f3b029a757f6f61471c3ff73e42a65738d652f60ebcc4fef191"
+  }
+}

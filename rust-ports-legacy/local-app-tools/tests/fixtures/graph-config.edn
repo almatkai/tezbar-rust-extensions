@@ -1,0 +1,9 @@
+{
+  ;; :preferred-workflow :now
+  :nested {:journals-directory "outside"}
+  #_ :preferred-workflow #_ :now
+  :preferred-format :org
+  :preferred-workflow :todo
+  :journals-directory "daily logs"
+  :journal/file-name-format "yyyy-MM-dd"
+}

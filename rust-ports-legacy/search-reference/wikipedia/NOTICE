@@ -1,0 +1,5 @@
+Wikipedia for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/wikipedia/
+by vimtor. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

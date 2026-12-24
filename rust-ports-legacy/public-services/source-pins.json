@@ -1,0 +1,100 @@
+{
+  "currency-exchange": {
+    "title": "Currency Exchange",
+    "storeId": "5183dff1-cdad-4724-afb9-9835e315ba92",
+    "storeUrl": "https://www.raycast.com/xeric/currency-exchange",
+    "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+    "extensionId": "com.tezbar.native.currency-exchange",
+    "commands": [
+      "index"
+    ],
+    "priorRustCommit": "0e963d036e6ecc18e8442acb94b05c221289cc92",
+    "referenceSha256": {
+      "reference/LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+      "reference/package.json": "dea0d7ef65dd9968201398155c436a4aa42a7566ef86efe5a86709e26ed8cc12",
+      "reference/src/currency.tsx": "f1adcfe6c0840a4285be75b337c84dc3cb727b9953c849bb04f1ed904c0561e9",
+      "reference/src/index.tsx": "135383101df687fa4fc79da3ffa2b5fda3205987d380eb773e5ec115085850e2",
+      "resources/extension-icon.png": "22ab40e9602516b68f1dd8807330cc687e3ecd7e8ed25041464a3bddc6d1d5ea"
+    }
+  },
+  "bitly-url-shortener": {
+    "title": "Bitly URL Shortener",
+    "storeId": "4aacdf8b-c76c-4f45-9b8a-915c3c9339c0",
+    "storeUrl": "https://www.raycast.com/blessanm86/bitly-url-shortener",
+    "sourceCommit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+    "extensionId": "com.tezbar.native.bitly-url-shortener",
+    "commands": [
+      "index",
+      "list-links"
+    ],
+    "priorRustCommit": "e837bf0a440284a3bc2a039524abf973008e08e2",
+    "referenceSha256": {
+      "reference/LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+      "reference/package.json": "8c19ef55eb4d8c0c5858ffd1a685b4bd0d3815fb167277057d94c7845b139c7a",
+      "reference/src/config.ts": "2888cf113c1be3812f5d67ecc0311b364f79d627e83278e5dd7dfe0dc6ea0ce6",
+      "reference/src/index.tsx": "cdc42a630e749e93800f4bfa0ee9168bd6f20ead3333b3670c3c37baeea628a4",
+      "reference/src/list-links.tsx": "51678f4d94d54e03f95a6271faef69bb38d5f1d4aa913ddcf35a39f2a72c210b",
+      "reference/src/types.ts": "76a52d2ca8bb0300788cd8e7fff81b8796912d1268750e0c42c58541f03c2c57",
+      "reference/src/utils.ts": "6b4139ef295a2e672c77b5cc459a13e55b417d28902efcc0a66582c2bc748471",
+      "resources/extension-icon.png": "5d2e2c18827fc67fa583feddde2b057bb9b3c4e6c52ad916a3fc5fdfa3c5967f"
+    }
+  },
+  "crypto-price": {
+    "title": "Crypto Price",
+    "storeId": "8acda87d-b745-4753-ba14-6622ebc61f56",
+    "storeUrl": "https://www.raycast.com/gutenye/crypto-price",
+    "sourceCommit": "86a5e3dc08b9e9c30a9ef9c78228701ef375f3d6",
+    "extensionId": "com.tezbar.native.crypto-price",
+    "commands": [
+      "menu-bar"
+    ],
+    "priorRustCommit": null,
+    "referenceSha256": {
+      "reference/LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+      "reference/package.json": "a53641cfbedfe4ef51b2a3458d6598bad494743d65473617b50eba3178250053",
+      "reference/src/menu-bar.tsx": "8f030f9e8e89a83062077a60a79acca6a176896282c23c142e57950d9429b09e",
+      "reference/src/sources/binance.ts": "98658cc16d2f113ac69753024fe77d655f282ee3fdbaf81e9d626762883d782a",
+      "reference/src/sources/coin.ts": "2dfb62a5b9620acbe6fdea041526e1affc858d80e468930568256f2c895f904b",
+      "reference/src/sources/coinbase.ts": "cc9bcb4e25c08eec19ad60fcd6bb56fb7034a7c844640969542936bc48c6bff2",
+      "reference/src/sources/coingecko.ts": "ea3067267a15a6d1a530f5248be0c77a5c26acb623e9c8540d4333274df59b60",
+      "reference/src/sources/cryptocompare.ts": "c3af61d759492778132049aae5ab4ede9d8e4cb60efcc6a918da7c61ce6d1875",
+      "reference/src/sources/index.ts": "c5289d3e9c6e9a798372785f93342143a7b72b7af212a82bc107d0aa04d1d2dc",
+      "reference/src/sources/kraken.ts": "13afbbf6dfc9a80c927b29613409c01984de4ccd6aeabaffc9ddb22fb062b414",
+      "reference/src/sources/okx.ts": "16832afdaeea2cd7e88c0a7ffb39dc1bab83d68c36447c36965dcff8cc1427d7",
+      "reference/src/sources/registry.ts": "0547cfe7141894de7c78b1b88d45a933eb67627ae0ebd78069e24893ed672acd",
+      "reference/src/types.ts": "9ed3ccec0abbb59ad83c3f728fac0c36fd41710f89128411c8577b314e7ac2ab",
+      "reference/src/useMenuBar.ts": "343ca8cee11d5f710b4910e3baf8250460151a06ed6e3ca19dbd4a1de41b5b5e",
+      "reference/src/utils/format.ts": "cb3f50c722532f5fe77124a919f44d8172e268ca93f6981185dbc6b1e18b8a98",
+      "reference/src/utils/http.ts": "f21550bf4c62339d46385e4c6871289259c2f108866bac85496d09ca8b8202b2",
+      "reference/src/utils/index.ts": "e8fcd9fa8d53aee7cc1465d4e75a3ae136693b474d840d316daee8923aeb985d",
+      "reference/src/utils/processCoinsText.ts": "ba0545fc20a682079200892611c32e99de772872c185bc4111efd2e8a606193c",
+      "resources/extension-icon.png": "1e6db601b43e7c6a558caf2df15aea5194b19cff0c284aab5d07895fc89b79b0"
+    }
+  },
+  "weather": {
+    "title": "Weather",
+    "storeId": "c460fc92-202d-49bf-b9c4-e486b58a0189",
+    "storeUrl": "https://www.raycast.com/tonka3000/weather",
+    "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+    "extensionId": "com.tezbar.native.weather",
+    "commands": [
+      "index",
+      "menubar"
+    ],
+    "priorRustCommit": null,
+    "referenceSha256": {
+      "reference/LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+      "reference/package.json": "a98cb05fb7af4f84203022a5d9b0d2f733b8650911d134b3c6638e077d8878cf",
+      "reference/src/components/day.tsx": "5f70cd45ba7fc30a4771a40018fbbca561226606ea994a6e739c4d25cc110e6d",
+      "reference/src/components/hooks.tsx": "be2e384742b8bc9ae3c5799e603c0172fc9bda8bfd6c9a8e7fde4732a4407e69",
+      "reference/src/components/weather.tsx": "9b9b986612040002756c96a52a4c39178ccb0650f6203451f4ed8998e9a5fa15",
+      "reference/src/icons.ts": "e51118892a8be5b815a7ba0788435ada5658b17e9a1c5b2d31de1b744efd3b39",
+      "reference/src/index.tsx": "1bb2545bc67f92f031e6bbe27c69d44e6e05f0b26fe8afb6391dae70e5c1bf02",
+      "reference/src/menubar.tsx": "5ed6f5e47c66598f425197a1fe1a110c96cb99a8830572e23d5a9143afa04997",
+      "reference/src/unit.ts": "ff22ccb71a15ddecb7258f9a1485098818b95bc20a65528e359358f078c19e7b",
+      "reference/src/utils.ts": "d4ad1586cd9b60be7ec22a3c8030a9bf5c7ce0ebe2a157c94a51b412fbba35b5",
+      "reference/src/wttr.ts": "c8eb86678f27c2aef21fb9cc7585a9cc2c49dd3a27ab9ea742a179112a571282",
+      "resources/extension-icon.png": "0e6f8fa40b002989304bf525a4b67f5ef7f710073744c9e7efa43632f68c3778"
+    }
+  }
+}

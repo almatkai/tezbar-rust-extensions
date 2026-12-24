@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mac-app-store-search",
+  "slug": "mac-app-store-search",
+  "name": "Mac App Store Search",
+  "description": "Search apps in the Mac App Store and open them in the App Store app.",
+  "version": "0.1.0",
+  "author": "say4n",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/mac-app-store-search/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.mac-app-store-search",
+    "04e9753e-fb7a-4750-8b4a-81e748f2c33a"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search App Store",
+      "description": "Search for Apps on the Mac App Store",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.mac-app-store-search:index"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

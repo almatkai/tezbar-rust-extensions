@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.manage-clickup-tasks",
+  "slug": "manage-clickup-tasks",
+  "name": "ClickUp - Tasks & Docs Explorer",
+  "description": "Browse ClickUp tasks, lists and docs, see tasks assigned to you and quickly capture new tasks to your default list.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/clickup-icon.png",
+  "platforms": [
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.manage-clickup-tasks"
+  ],
+  "commands": [
+    {
+      "name": "explore",
+      "title": "Tasks Explorer",
+      "subtitle": "ClickUp",
+      "description": "Browse ClickUp tasks from Raycast",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "capture",
+      "title": "Quick Capture",
+      "subtitle": "ClickUp",
+      "description": "Quickly capture tasks to your default ClickUp list",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "view-default-list",
+      "title": "View Default List",
+      "subtitle": "ClickUp",
+      "description": "View your default ClickUp list",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "explore-docs",
+      "title": "Docs Explorer",
+      "subtitle": "ClickUp",
+      "description": "Browse ClickUp docs from Raycast",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "my-tasks",
+      "title": "My Tasks",
+      "subtitle": "ClickUp",
+      "description": "View tasks assigned to you",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "lists",
+      "title": "Browse Lists",
+      "subtitle": "ClickUp",
+      "description": "Browse all ClickUp lists",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/clickup/",
+  "artifacts": {},
+  "files": {},
+  "author": "aparandeh"
+}

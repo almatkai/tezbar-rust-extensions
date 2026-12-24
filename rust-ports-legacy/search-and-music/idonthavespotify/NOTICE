@@ -1,0 +1,5 @@
+Native Rust port of I Don't Have Spotify by sjdonado.
+Contributors: ridemountainpig, 0xdhrv.
+Pinned source and original icon: https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/idonthavespotify
+The original upstream copyright and license are in licenses/RAYCAST-LICENSE.
+Uses the Tezbar Rust SDK and shared search workflow patterns from Wave 9.

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.unix-timestamp",
+  "slug": "unix-timestamp",
+  "name": "Unix Timestamp",
+  "description": "Convert Unix timestamps to human-readable dates and dates to Unix timestamps, or copy the current timestamp.",
+  "version": "0.1.0",
+  "author": "destiner",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/unix-timestamp/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "format",
+      "type": "dropdown",
+      "required": false,
+      "title": "Format",
+      "description": "Format of the timestamp",
+      "default": "seconds",
+      "data": [
+        {
+          "title": "Seconds",
+          "value": "seconds"
+        },
+        {
+          "title": "Milliseconds",
+          "value": "milliseconds"
+        }
+      ]
+    },
+    {
+      "name": "isUTC",
+      "type": "checkbox",
+      "required": false,
+      "title": "Timezone",
+      "description": "If checked, UTC timezone will be used. Otherwise, local timezone will be used.",
+      "default": true,
+      "label": "Use UTC"
+    }
+  ],
+  "commands": [
+    {
+      "name": "current-timestamp",
+      "title": "Get Current Timestamp",
+      "description": "Saves current timestamp to the clipboard",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "timestamp-to-date",
+      "title": "Convert Timestamp to Date",
+      "description": "Converts unix timestamp to date",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "date-to-timestamp",
+      "title": "Convert Date to Timestamp",
+      "description": "Converts date to unix timestamp",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "replaces": [
+    "raycast.unix-timestamp"
+  ]
+}

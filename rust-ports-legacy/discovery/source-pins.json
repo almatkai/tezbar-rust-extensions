@@ -1,0 +1,47 @@
+[
+  {
+    "queueRow": 305,
+    "slug": "producthunt",
+    "storeId": "b05cb39e-81ac-4974-b5c7-9584413996af",
+    "storeUrl": "https://www.raycast.com/ragnor/producthunt",
+    "sourceCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+    "sourcePath": "extensions/producthunt/",
+    "sourceManifestSha256": "c674e0cab099298b80dfb56e46a34b74c3550deb648da0d3d3c5ee2cc23e6b4d",
+    "nativeId": "com.tezbar.native.producthunt",
+    "commands": {
+      "frontpage": "view"
+    }
+  },
+  {
+    "queueRow": 330,
+    "slug": "dockerhub",
+    "storeId": "38883ff2-0059-4e4b-8209-0ed4345918c8",
+    "storeUrl": "https://www.raycast.com/k8scat/dockerhub",
+    "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+    "sourcePath": "extensions/dockerhub/",
+    "sourceManifestSha256": "217a063e90bbf7a77ebdd6af03a63f1afcdfa7c6e1cc5282f210f06cc29085b2",
+    "nativeId": "com.tezbar.native.dockerhub",
+    "commands": {
+      "search-image": "view",
+      "search-repository": "view",
+      "search-extension": "view",
+      "search-plugin": "view",
+      "manage-access-token": "view"
+    }
+  },
+  {
+    "queueRow": 259,
+    "slug": "cursor-directory",
+    "storeId": "8eea1fd5-f12b-424d-bf7e-03aed827876d",
+    "storeUrl": "https://www.raycast.com/escwxyz/cursor-directory",
+    "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+    "sourcePath": "extensions/cursor-directory/",
+    "sourceManifestSha256": "d4d5a7df4b9b30a9085009332ab0495f2e919a4b4af594288fc14189379225f0",
+    "nativeId": "com.tezbar.native.cursor-directory",
+    "commands": {
+      "index": "view",
+      "youtube": "view",
+      "projects": "view"
+    }
+  }
+]

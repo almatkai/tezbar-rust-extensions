@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.anki",
+  "slug": "anki",
+  "version": "0.1.0",
+  "name": "Anki",
+  "description": "Browse, study, add and edit Anki cards and view collection stats through AnkiConnect.",
+  "author": "anton-suprun",
+  "icon": "resources/extension-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/anki",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.anki",
+    "8fb73ce6-b87b-4088-a9af-71e5b44e36c2"
+  ],
+  "commands": [
+    {
+      "name": "decks",
+      "title": "Decks",
+      "subtitle": "Anki",
+      "description": "Lists all Anki decks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.anki:decks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browseCards",
+      "title": "Browse Cards",
+      "subtitle": "Anki",
+      "description": "Browse all cards in Anki",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.anki:browseCards",
+        "recommendation": 1
+      }
+    },
+    {
+      "name": "addCard",
+      "title": "Add Card",
+      "subtitle": "Anki",
+      "description": "Add a card to a deck in Anki",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "allow_empty_card_fields",
+          "type": "checkbox",
+          "label": "Allow Empty First Field",
+          "required": false,
+          "description": "Skip the local first-field check in Add Card. Other fields are optional. Anki may still reject an empty note."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.anki:addCard",
+        "recommendation": 2
+      }
+    },
+    {
+      "name": "viewStats",
+      "title": "View Stats",
+      "subtitle": "Anki",
+      "description": "View Anki collection statistics",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.anki:viewStats",
+        "recommendation": 3
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "port",
+      "type": "textfield",
+      "required": false,
+      "title": "anki-connect port",
+      "description": "Port that anki-connect uses. (Default: 8765)"
+    },
+    {
+      "name": "allow_dup_cards",
+      "type": "checkbox",
+      "label": "Allow Duplicate Cards",
+      "required": false,
+      "description": "If selected, duplicate cards can be created"
+    },
+    {
+      "name": "dup_scope",
+      "type": "dropdown",
+      "title": "Duplicate Scope",
+      "data": [
+        {
+          "title": "Deck",
+          "value": "deck"
+        },
+        {
+          "title": "Entire Collection",
+          "value": "collection"
+        }
+      ],
+      "default": "deck",
+      "required": false,
+      "description": "Can be used to specify the scope for which duplicates are checked"
+    },
+    {
+      "name": "profile",
+      "type": "textfield",
+      "title": "Anki Profile",
+      "required": false,
+      "description": "Name of the active Anki profile to use. Leave blank to bind each view to the profile active when it opened."
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "title": "AnkiConnect API Key",
+      "required": false,
+      "description": "Set only if your local AnkiConnect installation requires a key."
+    }
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

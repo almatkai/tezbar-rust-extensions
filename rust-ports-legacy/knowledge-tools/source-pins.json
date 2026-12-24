@@ -1,0 +1,105 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sources": {
+    "raycast-explorer": {
+      "title": "Raycast Explorer",
+      "storeId": "a02e27d2-e48e-4960-81a6-f78b3e921ac7",
+      "storeUrl": "https://www.raycast.com/raycast/raycast-explorer",
+      "position": 67,
+      "sourceCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+      "sourcePath": "extensions/raycast-explorer/",
+      "sourceManifestSha256": "4b0ebb1b00e72414582aa66156bb3ce9d292ed5541990db1293b3cefc443a56f",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.raycast-explorer",
+      "commands": {
+        "explore-prompts": "view",
+        "explore-presets": "view",
+        "explore-quicklinks": "view",
+        "explore-themes": "view",
+        "explore-snippets": "view"
+      }
+    },
+    "git-repos": {
+      "title": "Git Repos",
+      "storeId": "e0a4c081-81fa-44ca-a689-08e4920ee819",
+      "storeUrl": "https://www.raycast.com/moored/git-repos",
+      "position": 105,
+      "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+      "sourcePath": "extensions/git-repos/",
+      "sourceManifestSha256": "30cc0cfab5b4636a60de4a21c1fff581605a3057b3d4aa7f72343b49bd22cb9f",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.git-repos",
+      "commands": {
+        "list": "view",
+        "remove-repo": "view",
+        "clone-repo": "view"
+      }
+    },
+    "obsidian-smart-capture": {
+      "title": "Obsidian Smart Capture",
+      "storeId": "36bf10e7-082e-465c-9983-2708e46f3b09",
+      "storeUrl": "https://www.raycast.com/millin_gabani/obsidian-smart-capture",
+      "position": 157,
+      "sourceCommit": "459326f4f557692a79246dba2d013746f56d724b",
+      "sourcePath": "extensions/obsidian-smart-capture/",
+      "sourceManifestSha256": "1957b1912659a372687dd85465aaf62891bffb45011de386d30ed1aea384088a",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.obsidian-smart-capture",
+      "commands": {
+        "capture": "view"
+      }
+    },
+    "twitter": {
+      "title": "X.com",
+      "storeId": "6d76e474-4398-451f-aa26-c28318493111",
+      "storeUrl": "https://www.raycast.com/tonka3000/twitter",
+      "position": 193,
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "sourcePath": "extensions/twitter/",
+      "sourceManifestSha256": "007de24d58af27f26cf0bd478b58ae735a1a46a1766852d62649252fdc574998",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.twitter",
+      "commands": {
+        "timeline": "view",
+        "mytweets": "view",
+        "send": "view",
+        "user_search": "view",
+        "search-posts": "view",
+        "bookmarks": "view",
+        "bookmark-folders": "view",
+        "mentions": "view",
+        "send-dm": "view",
+        "user-profile": "view",
+        "post-selected-text": "no-view"
+      }
+    }
+  }
+}

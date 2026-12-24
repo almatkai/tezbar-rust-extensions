@@ -1,0 +1,1 @@
+Compress PDF native port. The Store icon is from raycast/extensions at 8d846393b506d23c5d9ebae29bb35e3dc7653829, extensions/compress-pdf/assets/command-icon.png. Upstream author: felixhaeberle. The PDF engine is lopdf 0.47.0. See licenses/.

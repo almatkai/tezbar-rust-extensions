@@ -1,0 +1,23 @@
+{
+  "waveRow": 319,
+  "storeId": "9dba4508-51ad-4aa9-a38d-b786dac8d445",
+  "storeUrl": "https://www.raycast.com/theo_daguier/renaming",
+  "sourceCommit": "eb711e05870440e012d06bfeb43fea8c0319b9c4",
+  "sourcePath": "extensions/renaming/",
+  "sourceManifestSha256": "4612e35170996aced3c749aa1dc024b3ecd95ca838b589dfc22fa7d4e2948dd0",
+  "nativeId": "com.tezbar.native.renaming",
+  "ordinaryModes": {
+    "index": "view",
+    "replace": "view",
+    "advanced-rename": "view",
+    "history": "view",
+    "rename-folders": "view",
+    "replace-folders": "view"
+  },
+  "sourceFiles": {
+    "reference/package.json": "4612e35170996aced3c749aa1dc024b3ecd95ca838b589dfc22fa7d4e2948dd0",
+    "reference/README.md": "62e2fad5f700ef86d2b251a0dcf3b4f5b57e9350ac84ec2ac98071ac5a2e476f",
+    "resources/renaming-icon.png": "8fdb8175f12aee7b445a6a50f31b0900f6b2c28f7ea449459e2269aa33d278d4",
+    "licenses/RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755"
+  }
+}

@@ -1,0 +1,5 @@
+BetterDisplay for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/betterdisplay/
+by pascal_burkhard. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

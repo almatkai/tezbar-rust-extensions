@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.readwise",
+  "slug": "readwise",
+  "version": "0.1.0",
+  "name": "Readwise",
+  "description": "Browse and search your Readwise highlights, library and highlight tags, open Daily Review, and ask Raycast AI about your highlights and notes.",
+  "author": "natterstefan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/readwise",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.readwise",
+    "a877dd29-7ff9-43ca-9f02-7378660025c7"
+  ],
+  "commands": [
+    {
+      "name": "dailyreview",
+      "title": "Open Daily Review",
+      "description": "Opens your Daily Review on Readwise with your default browser.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise:dailyreview",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "library",
+      "title": "Open Library",
+      "description": "Opens your Library on Readwise with your default browser.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise:library",
+        "recommendation": 1
+      }
+    },
+    {
+      "name": "highlights",
+      "title": "Browse Highlights",
+      "description": "Browse highlights on Readwise",
+      "mode": "view",
+      "keywords": [
+        "highlight",
+        "highlights"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise:highlights",
+        "recommendation": 2
+      }
+    },
+    {
+      "name": "books",
+      "title": "Browse Library",
+      "description": "Browse your Readwise Library",
+      "mode": "view",
+      "keywords": [
+        "book",
+        "books",
+        "article",
+        "articles",
+        "podcast",
+        "podcasts"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise:books",
+        "recommendation": 3
+      }
+    },
+    {
+      "name": "tags",
+      "title": "Browse Highlight Tags",
+      "description": "Browse your Readwise Highlight Tags",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise:tags",
+        "recommendation": 4
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Readwise API Token",
+      "description": "Your Readwise API access token",
+      "link": "https://readwise.io/access_token",
+      "placeholder": "Enter your API access token"
+    },
+    {
+      "name": "pageSize",
+      "type": "textfield",
+      "required": false,
+      "title": "Page Size",
+      "description": "Define how many results you want to get per default (default is 500, max is 1000)",
+      "link": "https://readwise.io/api_deets",
+      "placeholder": "Enter the page size value",
+      "default": "500"
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

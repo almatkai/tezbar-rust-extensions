@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fancy-text",
+  "slug": "fancy-text",
+  "name": "Fancy Text",
+  "description": "Turn normal text into fancy Unicode fonts like bold, italic, script, gothic and strikethrough, and copy it for social media.",
+  "version": "0.1.0",
+  "author": "peduarte",
+  "icon": "resources/extension-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/fancy-text/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.fancy-text",
+    "a7d27b6c-265d-4529-9199-73365aabe227"
+  ],
+  "commands": [
+    {
+      "name": "generate-fancy-text",
+      "title": "Fancy Text",
+      "description": "Convert your normal text to fancy text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.fancy-text:generate-fancy-text"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultAction",
+      "description": "Default Action",
+      "type": "dropdown",
+      "required": false,
+      "title": "Default Action",
+      "default": "copy",
+      "placeholder": "Default Action",
+      "data": [
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        },
+        {
+          "title": "Paste",
+          "value": "paste"
+        }
+      ]
+    },
+    {
+      "name": "decorationText",
+      "description": "Text Decoration",
+      "type": "textfield",
+      "required": false,
+      "title": "Text Decoration",
+      "default": "",
+      "placeholder": "Text to surround fancy text with (e.g., ✨, **, etc.)"
+    },
+    {
+      "name": "defaultDecorationStyle",
+      "description": "Default Decoration Style",
+      "type": "dropdown",
+      "required": false,
+      "title": "Default Decoration Style",
+      "default": "clean",
+      "placeholder": "Default Decoration Style",
+      "data": [
+        {
+          "title": "Clean (No Decoration)",
+          "value": "clean"
+        },
+        {
+          "title": "Surrounded",
+          "value": "surrounded"
+        }
+      ]
+    },
+    {
+      "name": "autoGetSelectedText",
+      "description": "Automatically use the currently selected text when the command is opened",
+      "type": "checkbox",
+      "required": false,
+      "title": "Auto Get Selected Text",
+      "label": "Automatically get the selected text",
+      "default": true
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

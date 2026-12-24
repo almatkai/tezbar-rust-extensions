@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.numi",
+  "slug": "numi",
+  "name": "Numi",
+  "description": "Calculate with the Numi app on your Mac: math, unit and currency conversion, percentages and dates in natural language, with query history.",
+  "version": "0.1.0",
+  "author": "andresmorelos",
+  "icon": "resources/numi-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/numi/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.numi",
+    "ec574df6-c052-4c49-8a8e-3268eef7f6cc"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Query Numi",
+      "description": "Query Numi right from Raycast",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "queryArgument",
+          "placeholder": "15+1",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.numi:index"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "max_history_elemets",
+      "type": "textfield",
+      "required": false,
+      "title": "Maximum Number of History Elements",
+      "placeholder": "10",
+      "description": "The number of elements to keep in the history",
+      "default": "10"
+    },
+    {
+      "name": "use_numi_cli",
+      "type": "checkbox",
+      "required": false,
+      "label": "Use numi-cli",
+      "placeholder": "Use numi-cli",
+      "description": "Query numi-cli instead of the Numi app API. Keep this on: the app API is deprecated and does not work on Numi 3.34. Uncheck it only if you run an older Numi build where Alfred Integration still responds.",
+      "default": true
+    },
+    {
+      "name": "numi_cli_binary_path",
+      "type": "textfield",
+      "required": false,
+      "title": "Numi CLI Bin Path",
+      "placeholder": "/opt/homebrew/bin/numi-cli",
+      "description": "Optional override for the numi-cli binary. Leave empty to auto-detect it from Homebrew or your PATH.",
+      "default": ""
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

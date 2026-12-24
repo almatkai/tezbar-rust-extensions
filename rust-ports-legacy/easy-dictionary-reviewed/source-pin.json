@@ -1,0 +1,18 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "storeId": "44949313-8a50-437e-9a9d-32134222efb3",
+  "storeUrl": "https://www.raycast.com/isfeng/easydict",
+  "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+  "sourcePath": "extensions/easydict/",
+  "extensionId": "com.tezbar.native.easydict",
+  "manifestSha256": "eda0a933ca82fe18bab90b4da58bdc3e5f1853f563c03b1345c84136d552d9cb",
+  "commands": {
+    "easydict": "view",
+    "manage-providers": "view",
+    "ocr": "no-view",
+    "ocr-language": "view",
+    "favorites": "view"
+  }
+}

@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pomodoro",
+  "slug": "pomodoro",
+  "name": "Pomodoro",
+  "version": "0.1.0",
+  "description": "Focus and break intervals with persistent timer state and statistics.",
+  "author": "asubbotin",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/pomodoro/",
+  "replaces": [
+    "raycast.pomodoro"
+  ],
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "preferences": [
+    {
+      "name": "focusIntervalDuration",
+      "title": "Focus Duration (Minutes)",
+      "type": "dropdown",
+      "required": false,
+      "default": "25",
+      "data": [
+        {
+          "value": "1",
+          "title": "1"
+        },
+        {
+          "value": "3",
+          "title": "3"
+        },
+        {
+          "value": "5",
+          "title": "5"
+        },
+        {
+          "value": "10",
+          "title": "10"
+        },
+        {
+          "value": "15",
+          "title": "15"
+        },
+        {
+          "value": "20",
+          "title": "20"
+        },
+        {
+          "value": "25",
+          "title": "25"
+        },
+        {
+          "value": "30",
+          "title": "30"
+        },
+        {
+          "value": "45",
+          "title": "45"
+        },
+        {
+          "value": "60",
+          "title": "60"
+        },
+        {
+          "value": "90",
+          "title": "90"
+        }
+      ]
+    },
+    {
+      "name": "shortBreakIntervalDuration",
+      "title": "Short Break (Minutes)",
+      "type": "dropdown",
+      "required": false,
+      "default": "5",
+      "data": [
+        {
+          "value": "1",
+          "title": "1"
+        },
+        {
+          "value": "3",
+          "title": "3"
+        },
+        {
+          "value": "5",
+          "title": "5"
+        },
+        {
+          "value": "10",
+          "title": "10"
+        },
+        {
+          "value": "15",
+          "title": "15"
+        }
+      ]
+    },
+    {
+      "name": "longBreakIntervalDuration",
+      "title": "Long Break (Minutes)",
+      "type": "dropdown",
+      "required": false,
+      "default": "20",
+      "data": [
+        {
+          "value": "5",
+          "title": "5"
+        },
+        {
+          "value": "10",
+          "title": "10"
+        },
+        {
+          "value": "15",
+          "title": "15"
+        },
+        {
+          "value": "20",
+          "title": "20"
+        },
+        {
+          "value": "25",
+          "title": "25"
+        },
+        {
+          "value": "30",
+          "title": "30"
+        }
+      ]
+    },
+    {
+      "name": "longBreakStartThreshold",
+      "title": "Focus Sessions Before Long Break",
+      "type": "dropdown",
+      "required": false,
+      "default": "4",
+      "data": [
+        {
+          "value": "1",
+          "title": "1"
+        },
+        {
+          "value": "2",
+          "title": "2"
+        },
+        {
+          "value": "3",
+          "title": "3"
+        },
+        {
+          "value": "4",
+          "title": "4"
+        },
+        {
+          "value": "5",
+          "title": "5"
+        },
+        {
+          "value": "6",
+          "title": "6"
+        },
+        {
+          "value": "8",
+          "title": "8"
+        }
+      ]
+    },
+    {
+      "name": "showDailyStats",
+      "title": "Show Daily Stats",
+      "label": "Show Daily Stats",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "enableTimeOnMenuBar",
+      "title": "Show Time in Menu Bar",
+      "label": "Show Time in Menu Bar",
+      "type": "checkbox",
+      "required": false,
+      "default": true
+    },
+    {
+      "name": "hideTimeWhenStopped",
+      "title": "Hide Time When Stopped",
+      "label": "Hide Time When Stopped",
+      "type": "checkbox",
+      "required": false,
+      "default": true
+    },
+    {
+      "name": "hideMenuBarWhenStopped",
+      "title": "Hide Menu Bar Item When Stopped",
+      "label": "Hide Menu Bar Item When Stopped",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "showWeeklyStats",
+      "title": "Show Weekly Stats",
+      "label": "Show Weekly Stats",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "pomodoro-control-timer",
+      "title": "Control Pomodoro Timer",
+      "mode": "view",
+      "refreshMs": 1000,
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize"
+    },
+    {
+      "name": "stats-pomodoro-timer",
+      "title": "View Pomodoro Stats",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize"
+    },
+    {
+      "name": "pomodoro-menu-bar",
+      "title": "Show Pomodoro in Menu Bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize"
+    }
+  ],
+  "capabilities": [
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {},
+  "icon": "resources/icon.png"
+}

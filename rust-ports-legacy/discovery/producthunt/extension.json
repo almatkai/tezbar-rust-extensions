@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.producthunt",
+  "slug": "producthunt",
+  "name": "Product Hunt",
+  "description": "Browse recent Product Hunt launches or view today's featured products with a developer token.",
+  "version": "0.1.0",
+  "author": "ragnor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/producthunt/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.producthunt",
+    "b05cb39e-81ac-4974-b5c7-9584413996af"
+  ],
+  "commands": [
+    {
+      "name": "frontpage",
+      "title": "View Today's Featured Products",
+      "subtitle": "Product Hunt",
+      "description": "View today's featured products on Product Hunt.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.producthunt:frontpage"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "verboseLogging",
+      "title": "Debug Logging",
+      "type": "checkbox",
+      "required": false,
+      "description": "Show detailed logs in the console for debugging.",
+      "label": "Enable extra diagnostics in the console",
+      "default": false
+    },
+    {
+      "name": "developerToken",
+      "title": "Product Hunt Developer Token",
+      "description": "Optional personal API developer token. Enables the Pacific-today featured list and full product details.",
+      "type": "password",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

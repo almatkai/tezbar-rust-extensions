@@ -1,0 +1,28 @@
+[package]
+name = "webpage-to-markdown"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+publish = false
+
+[workspace]
+
+[features]
+fixture-network = []
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false
+
+[dependencies]
+tezbar-visible-replies = { path = "../common" }
+chrono = { version = "=0.4.42", default-features = false, features = ["clock"] }
+reqwest = { version = "=0.12.28", default-features = false, features = ["rustls-tls"] }
+serde_json = "=1.0.145"
+tezbar-extension-sdk = { git = "https://github.com/almatkai/tezbar-extension-sdk-rust", rev = "413d0cc6923023d14188315ba405b40b49f68fd1" }
+tokio = { version = "=1.48.0", features = ["rt", "macros"] }
+url = "=2.5.8"

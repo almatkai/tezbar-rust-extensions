@@ -1,0 +1,14 @@
+{
+  "waveRow": 322,
+  "storeId": "7f31a907-4bbc-4cc0-b01e-155e526b03c8",
+  "storeUrl": "https://www.raycast.com/dru89/obsidian-bookmarks",
+  "sourceCommit": "459326f4f557692a79246dba2d013746f56d724b",
+  "sourcePath": "extensions/obsidian-bookmarks/",
+  "sourceManifestSha256": "a8429b95e41a7f4227e186c20bf1412079e35c51b1874c822d2bd71fc17ef458",
+  "nativeId": "com.tezbar.native.obsidian-bookmarks",
+  "ordinaryModes": {
+    "save-bookmark": "view",
+    "search-bookmarks": "view",
+    "clear-cache": "no-view"
+  }
+}

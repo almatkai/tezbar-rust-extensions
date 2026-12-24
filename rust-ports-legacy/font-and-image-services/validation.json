@@ -1,0 +1,77 @@
+{
+  "target": "x86_64-pc-windows-msvc",
+  "hostContract": "Tezbar 0.3.0-beta.24 protocol 1",
+  "build": {
+    "jobs": 1,
+    "cargoIncremental": false,
+    "offline": true,
+    "shippingFixtureFeature": false
+  },
+  "repositoryChecks": {
+    "pnpm typecheck": "passed",
+    "pnpm test": {
+      "passed": 750,
+      "skipped": 3
+    },
+    "cargo fmt --check": "passed"
+  },
+  "scope": "Standalone process binaries, synthetic images and credentials, isolated temporary directories, and loopback provider endpoints.",
+  "outsideValidation": [
+    "Tezbar package import",
+    "live provider accounts",
+    "OS wallpaper changes",
+    "macOS packages"
+  ],
+  "extensions": {
+    "google-fonts": {
+      "extensionId": "com.tezbar.native.google-fonts",
+      "windowsExecutable": "target/windows-x64/google-fonts.exe",
+      "executableSha256": "56c929354cdb11d4794dd4ae36ab0444371ad53c8ba8acd7db4116087dce989d",
+      "commands": {
+        "search-fonts": "view"
+      },
+      "pinnedManifestAndStoreIdentity": "verified",
+      "loopbackExecutableProtocol": "passed",
+      "productionExecutableSmoke": "passed"
+    },
+    "iconify": {
+      "extensionId": "com.tezbar.native.iconify",
+      "windowsExecutable": "target/windows-x64/iconify.exe",
+      "executableSha256": "5727b800c6cc7a7d3d8d2498916bde1b007208ad78a9c5fb8da9a74c2112299b",
+      "commands": {
+        "view-icons": "view",
+        "search-icons": "view"
+      },
+      "pinnedManifestAndStoreIdentity": "verified",
+      "loopbackExecutableProtocol": "passed",
+      "productionExecutableSmoke": "passed"
+    },
+    "tinypng": {
+      "extensionId": "com.tezbar.native.tinypng",
+      "windowsExecutable": "target/windows-x64/tinypng.exe",
+      "executableSha256": "c70168582fcf28bdae0d306196a36ba0fe1a224ba8308eb6f5a71c8c9bfcd6b4",
+      "commands": {
+        "compressImages": "no-view",
+        "compressImagesMultipleTimes": "no-view",
+        "resizingImages": "no-view"
+      },
+      "pinnedManifestAndStoreIdentity": "verified",
+      "loopbackExecutableProtocol": "passed",
+      "productionExecutableSmoke": "passed"
+    },
+    "unsplash": {
+      "extensionId": "com.tezbar.native.unsplash",
+      "windowsExecutable": "target/windows-x64/unsplash.exe",
+      "executableSha256": "c52101880cc9c50f8a6749bb43668fb380fd8fdd679484ce7b50a5296652a9f3",
+      "commands": {
+        "images": "view",
+        "collections": "view",
+        "likes": "view",
+        "random": "no-view"
+      },
+      "pinnedManifestAndStoreIdentity": "verified",
+      "loopbackExecutableProtocol": "passed",
+      "productionExecutableSmoke": "passed"
+    }
+  }
+}

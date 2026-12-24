@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ticktick",
+  "slug": "ticktick",
+  "name": "TickTick",
+  "version": "0.1.0",
+  "description": "See TickTick tasks for today, the next 7 days and your inbox, search tasks and quickly add new ones in the TickTick Mac app, with AI tools.",
+  "author": "Tezbar",
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/ticktick/",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "minHostVersion": "0.3.0-beta.24",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.ticktick",
+    "com.tezbar.ticktick"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "accessToken",
+      "title": "TickTick API Token",
+      "description": "Use your personal token from TickTick web Settings, Account, API Token, or an OAuth access token with tasks:read and tasks:write.",
+      "type": "password",
+      "required": false
+    },
+    {
+      "name": "inboxProjectId",
+      "title": "Inbox Project ID",
+      "description": "Optional override when your account needs an explicit Inbox project ID.",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "defaultDate",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "None",
+          "value": "none"
+        },
+        {
+          "title": "Today",
+          "value": "today"
+        },
+        {
+          "title": "Tomorrow",
+          "value": "tomorrow"
+        },
+        {
+          "title": "Day after Tomorrow",
+          "value": "dayAfterTomorrow"
+        },
+        {
+          "title": "Next Week",
+          "value": "nextWeek"
+        }
+      ],
+      "default": "none",
+      "required": false,
+      "title": "Default Date",
+      "description": "Default date for new task."
+    }
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Today",
+      "subtitle": "TickTick",
+      "description": "Show today to-do tasks.",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 180000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "next7Days",
+      "title": "Next 7 Days",
+      "subtitle": "TickTick",
+      "description": "Show next 7 days to-do tasks.",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 180000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "inbox",
+      "title": "Inbox",
+      "subtitle": "TickTick",
+      "description": "Show Inbox to-do tasks.",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 180000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "search",
+      "title": "Search Tasks",
+      "subtitle": "TickTick",
+      "description": "Search tasks.",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 180000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "create",
+      "title": "Add Task",
+      "subtitle": "TickTick",
+      "description": "Add task in TickTick.",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 180000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "quickAdd",
+      "title": "Quick Add Task",
+      "subtitle": "TickTick",
+      "description": "Quick way to add task in TickTick.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "Title",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "description",
+          "placeholder": "Description",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "timeoutMs": 180000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    }
+  ]
+}

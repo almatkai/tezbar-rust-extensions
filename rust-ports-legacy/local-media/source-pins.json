@@ -1,0 +1,148 @@
+[
+  {
+    "storeId": "b01b30a1-2a44-4aed-af1f-fe8056e20cd6",
+    "slug": "qr-code-scanner",
+    "sourceCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+    "sourcePath": "extensions/qr-code-scanner/",
+    "storeUrl": "https://www.raycast.com/StevenRCE0/qr-code-scanner",
+    "storePlatforms": [
+      "macOS"
+    ],
+    "portPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryCommands": [
+      {
+        "id": "index",
+        "mode": "view"
+      }
+    ],
+    "sourceSha256": {
+      "src/index.tsx": "604c05c4ccd2244563d1b93215ab29ae2ffdd7b6859f84e1e19097958aa3ebee",
+      "package.json": "21d60e4cb71e3704eba3ee768ac758fe924bf07f6bc15749a92691372569dc7a",
+      "assets/command-icon.png": "f3b0ed19575d80bcbdeea2871130eedb9be39261d5c20830a842ad84251ac1ea"
+    }
+  },
+  {
+    "storeId": "6ebbb04b-2417-46e1-9e02-a6ad4f1038c4",
+    "slug": "flush-dns",
+    "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+    "sourcePath": "extensions/flush-dns/",
+    "storeUrl": "https://www.raycast.com/rasmusbe/flush-dns",
+    "storePlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "portPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryCommands": [
+      {
+        "id": "index",
+        "mode": "no-view"
+      }
+    ],
+    "sourceSha256": {
+      "src/index.ts": "19a5d68eea31bb589ae9ed320ac67402e1fe7de25aa32916ddb5936eeb07af93",
+      "src/macOSCommands.ts": "e2b209358382289c35929d3d31795509b8ff14d063183b6a6ad6546c8b2dac65",
+      "package.json": "3ecb8480ac5851bb87d10a961c56ce8b9aee1cff5c41a791e01b4b8d17e21d77",
+      "README.md": "4707760dc38ee5531f3db62fdf588bfab7672f077cc038c8fa66b7ed1351a527",
+      "src/sudoSupport.ts": "ce45527a89b95efe90f8d9796fb7b734ace10c503844b68f98abc04d61d33f7a",
+      "assets/extension_icon.png": "0d3c855b019b61156ecf224040b1e54e10976921817b0d50853e026823b736d2"
+    }
+  },
+  {
+    "storeId": "11551131-0cdc-4d17-8a6f-fe456838c6cb",
+    "slug": "battery-health",
+    "sourceCommit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+    "sourcePath": "extensions/battery-health/",
+    "storeUrl": "https://www.raycast.com/o1y/battery-health",
+    "storePlatforms": [
+      "macOS"
+    ],
+    "portPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryCommands": [
+      {
+        "id": "index",
+        "mode": "view"
+      }
+    ],
+    "sourceSha256": {
+      "src/components/ChargeItem.tsx": "d34426aac976b40db8e87797b7afe774762aa74e87bab5d8baef3d0fbb2e4748",
+      "src/components/ConditionItem.tsx": "67707f6dd5a90c483286f4358c34943333da66e94cccda87eb72f27d96031b6c",
+      "src/components/CycleCountItem.tsx": "ae0a0c34ba1d71338fd04a545b1437f7c8c6ba32e4973eea33973a851f6de109",
+      "src/index.tsx": "d5ba6ce0975ffe3ab329dfab03eef4c35852b36e9b53a3619f7f642a11783822",
+      "src/components/MaxCapacityItem.tsx": "d02872df1df8d6c248f476f88527cc7f0277fb81fc80341304ca617c5ac24d98",
+      "package.json": "ca4384d636fc0bf27361a77a15a01239046a0454f962ff26915318cb1262bdc4",
+      "src/components/PercentageItem.tsx": "6eb11f29c1d2864339e24f7fd251379bca84045ead074bf30611ed3e0c378764",
+      "src/components/PowerSourceItem.tsx": "6f34d4e257f82c2b3a257b5241b9b7bb0b2d6c1f9d594b10a2e050ce5a67cec9",
+      "src/components/PowerUsageItem.tsx": "ea6439dd94621d2694111e7cf13cd8a84c882e4a9c1c806bb5aff850e0d82431",
+      "README.md": "8cf53bf131c80a7cbc2463040caca2c88b591f782f27643160d137e0e6dfe566",
+      "src/components/TemperatureItem.tsx": "6d7b84793848a4f69e75a712d1d1d7fa67837df277d527cece04294af61632e7",
+      "src/components/TimeRemainingItem.tsx": "99de6059a952a7a6f883db3dfbc85ddb8dfc9cf2192d93e5ef4035bb514b3837",
+      "assets/battery-icon.png": "bec39b2697c84a9a58a479f80dff57d4ed220445dc704440751971a02eda719a"
+    }
+  },
+  {
+    "storeId": "dbec16d9-89d5-4255-a360-e9cd150076f4",
+    "slug": "media-converter",
+    "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+    "sourcePath": "extensions/media-converter/",
+    "storeUrl": "https://www.raycast.com/leandro.maia/media-converter",
+    "storePlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "portPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryCommands": [
+      {
+        "id": "convert",
+        "mode": "view"
+      },
+      {
+        "id": "merge",
+        "mode": "view"
+      },
+      {
+        "id": "history",
+        "mode": "view"
+      },
+      {
+        "id": "presets",
+        "mode": "view"
+      },
+      {
+        "id": "inspect",
+        "mode": "view"
+      },
+      {
+        "id": "queue",
+        "mode": "view"
+      },
+      {
+        "id": "edit",
+        "mode": "view"
+      }
+    ],
+    "sourceSha256": {
+      "src/convert.tsx": "8231bdce53e73107b598910bca1b0c93e025a5355685c355ed5348b2079cebbc",
+      "src/edit.tsx": "d1c016f723084bca70f9f332f7c78eca0d87520150124640c99aad3f5e02cd95",
+      "src/history.tsx": "2c10735124e1e516ccd52558c73bb57cdd8011ff610f741fa3a629eafdc1971a",
+      "src/inspect.tsx": "f65ed73469049344a084ebe2addf986f0f5226d74d4de751a812827f58b9c0bb",
+      "src/merge.tsx": "6802feeb34fdd408b979fd81bb90a06ea119f856982370abb357fd1efecf1c3b",
+      "package.json": "7719df06425660bdccaaf9848948ce5c4bee4d39b01f9858db4a277fe8970ef0",
+      "src/presets.tsx": "32b3a818c536abc4a9554b6610c4927dbd96de9af0496c70e5c0dac8ca49ccc7",
+      "src/queue.tsx": "6a5bf62162ed9f84fcb5defa965ada83bfcddc9846a64549861ab5e49b9934eb",
+      "README.md": "c24553fb948dac82379044ff12f2c0b99a9de8a9394387a277dd58eb0d9007fc",
+      "assets/extension-icon.png": "20c309a77e2a798275ac37e6d9ae49fc9baaf25adceaa56d9e8a928692a5aada"
+    }
+  }
+]

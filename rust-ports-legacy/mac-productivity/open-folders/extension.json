@@ -1,0 +1,461 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.open-folders",
+  "slug": "open-folders",
+  "name": "Open Folders",
+  "description": "Open common Mac folders like Downloads, Documents and Desktop, your latest download, the Trash, and speed dial lists of favorite files and folders.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5c3147d3386f53820226bd31c91b3de62db99030/extensions/open-folders/",
+  "icon": "resources/extension-icon.png",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.open-folders",
+    "594302a2-3f4a-4dbd-8fa7-cc2d2e8ceabc"
+  ],
+  "commands": [
+    {
+      "name": "listFolders",
+      "title": "List User Folders",
+      "description": "List of folders in the user home directory, excluding dot folders.",
+      "mode": "view",
+      "preferences": [
+        {
+          "required": false,
+          "name": "homedir",
+          "title": "User Directory",
+          "type": "directory",
+          "description": "Sets directory for viewing sub folders of.",
+          "default": "~/"
+        },
+        {
+          "required": false,
+          "name": "layout",
+          "title": "User Folders Layout",
+          "type": "dropdown",
+          "description": "Select the layout of the List User Folders screen.",
+          "data": [
+            {
+              "title": "Grid 3",
+              "value": "3"
+            },
+            {
+              "title": "Grid 4",
+              "value": "4"
+            },
+            {
+              "title": "Grid 5",
+              "value": "5"
+            },
+            {
+              "title": "Grid 6",
+              "value": "6"
+            },
+            {
+              "title": "Grid 7",
+              "value": "7"
+            },
+            {
+              "title": "Grid 8",
+              "value": "8"
+            },
+            {
+              "title": "List",
+              "value": "List"
+            }
+          ],
+          "default": "5"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "listDownloads",
+      "title": "List Downloads",
+      "description": "List files in downloads folder by creation date.",
+      "mode": "view",
+      "preferences": [
+        {
+          "required": false,
+          "name": "downloadedFilesdir",
+          "title": "Downloads Directory",
+          "type": "directory",
+          "description": "Sets directory to view contained files of.",
+          "default": "~/Downloads"
+        },
+        {
+          "required": false,
+          "name": "layout",
+          "title": "Downloaded Files Layout",
+          "type": "dropdown",
+          "description": "Select the layout of the List Downloads screen.",
+          "data": [
+            {
+              "title": "Grid 3",
+              "value": "3"
+            },
+            {
+              "title": "Grid 4",
+              "value": "4"
+            },
+            {
+              "title": "Grid 5",
+              "value": "5"
+            },
+            {
+              "title": "Grid 6",
+              "value": "6"
+            },
+            {
+              "title": "Grid 7",
+              "value": "7"
+            },
+            {
+              "title": "Grid 8",
+              "value": "8"
+            },
+            {
+              "title": "List",
+              "value": "List"
+            }
+          ],
+          "default": "5"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "fileSpeedDial",
+      "title": "Open File Speed Dial",
+      "description": "Speed Dial of user selected files to open.",
+      "mode": "view",
+      "preferences": [
+        {
+          "required": true,
+          "name": "fileOne",
+          "title": "File 1",
+          "type": "file",
+          "description": "Sets file for speed dial 1."
+        },
+        {
+          "required": false,
+          "name": "fileTwo",
+          "title": "File 2",
+          "type": "file",
+          "description": "Sets file for speed dial 2."
+        },
+        {
+          "required": false,
+          "name": "fileThree",
+          "title": "File 3",
+          "type": "file",
+          "description": "Sets file for speed dial 3."
+        },
+        {
+          "required": false,
+          "name": "fileFour",
+          "title": "File 4",
+          "type": "file",
+          "description": "Sets file for speed dial 4."
+        },
+        {
+          "required": false,
+          "name": "fileFive",
+          "title": "File 5",
+          "type": "file",
+          "description": "Sets file for speed dial 5."
+        },
+        {
+          "required": false,
+          "name": "fileSix",
+          "title": "File 6",
+          "type": "file",
+          "description": "Sets file for speed dial 6."
+        },
+        {
+          "required": false,
+          "name": "fileSeven",
+          "title": "File 7",
+          "type": "file",
+          "description": "Sets file for speed dial 7."
+        },
+        {
+          "required": false,
+          "name": "fileEight",
+          "title": "File 8",
+          "type": "file",
+          "description": "Sets file for speed dial 8."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "folderSpeedDial",
+      "title": "Open Folder Speed Dial",
+      "description": "Speed Dial of user selected folders to open.",
+      "mode": "view",
+      "preferences": [
+        {
+          "required": true,
+          "name": "dirOne",
+          "title": "Folder 1",
+          "type": "directory",
+          "description": "Sets directory for speed dial 1."
+        },
+        {
+          "required": false,
+          "name": "dirTwo",
+          "title": "Folder 2",
+          "type": "directory",
+          "description": "Sets directory for speed dial 2."
+        },
+        {
+          "required": false,
+          "name": "dirThree",
+          "title": "Folder 3",
+          "type": "directory",
+          "description": "Sets directory for speed dial 3."
+        },
+        {
+          "required": false,
+          "name": "dirFour",
+          "title": "Folder 4",
+          "type": "directory",
+          "description": "Sets directory for speed dial 4."
+        },
+        {
+          "required": false,
+          "name": "dirFive",
+          "title": "Folder 5",
+          "type": "directory",
+          "description": "Sets directory for speed dial 5."
+        },
+        {
+          "required": false,
+          "name": "dirSix",
+          "title": "Folder 6",
+          "type": "directory",
+          "description": "Sets directory for speed dial 6."
+        },
+        {
+          "required": false,
+          "name": "dirSeven",
+          "title": "Folder 7",
+          "type": "directory",
+          "description": "Sets directory for speed dial 7."
+        },
+        {
+          "required": false,
+          "name": "dirEight",
+          "title": "Folder 8",
+          "type": "directory",
+          "description": "Sets directory for speed dial 8."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "mostRecent",
+      "title": "Open Most Recent Download",
+      "subtitle": "Finder",
+      "description": "Open most recently created file in Downloads directory.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "required": false,
+          "name": "downloadsdir",
+          "title": "Downloads Directory",
+          "type": "directory",
+          "description": "Sets the directory to open the most recent file from.",
+          "default": "~/Downloads"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "downloads",
+      "title": "Open Downloads Folder",
+      "description": "Open Downloads folder.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "required": false,
+          "name": "downloadsdir",
+          "title": "Downloads Directory",
+          "type": "directory",
+          "description": "Sets the directory to open.",
+          "default": "~/Downloads"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "documents",
+      "title": "Open Documents Folder",
+      "description": "Open Documents folder.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "required": false,
+          "name": "documentsdir",
+          "title": "Documents Directory",
+          "type": "directory",
+          "description": "Sets the directory to open.",
+          "default": "~/Documents"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "desktop",
+      "title": "Open Desktop Folder",
+      "description": "Open Desktop folder.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "required": false,
+          "name": "desktopdir",
+          "title": "Desktop Directory",
+          "type": "directory",
+          "description": "Sets the directory to open.",
+          "default": "~/Desktop"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "projects",
+      "title": "Open Projects Folder",
+      "description": "Open Projects folder.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "required": true,
+          "name": "projectsdir",
+          "title": "Projects Directory",
+          "type": "directory",
+          "description": "Sets the directory to open."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "trash",
+      "title": "Open Trash",
+      "description": "Open the Trash folder in Finder.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "recentFolders",
+      "title": "Recent Folders",
+      "description": "List of recently opened folders from this extension.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "required": false,
+      "name": "openFoldersIn",
+      "title": "Open Folders In",
+      "type": "dropdown",
+      "description": "Where Finder shows a folder you open. New Tab requires Accessibility permission for Raycast.",
+      "default": "newWindow",
+      "data": [
+        {
+          "title": "New Finder Window",
+          "value": "newWindow"
+        },
+        {
+          "title": "New Tab in Front Finder Window",
+          "value": "newTab"
+        },
+        {
+          "title": "Current Finder Tab",
+          "value": "currentTab"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "window.visibility",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "timothy_boye"
+}

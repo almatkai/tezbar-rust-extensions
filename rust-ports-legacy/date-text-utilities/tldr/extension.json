@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tldr",
+  "slug": "tldr",
+  "name": "TLDR Pages",
+  "description": "Search TLDR pages, simplified community command-line cheat sheets, and view examples filtered by platform.",
+  "version": "0.1.0",
+  "author": "pomdtr",
+  "icon": "resources/tldr.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/tldr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.tldr",
+    "4f67fbb7-cabf-4dc3-bb20-42a9d5eb1cfa"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search TLDR Pages",
+      "subtitle": "TLDR",
+      "description": "Search and view TLDR pages with platform filtering",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.tldr:search"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": false,
+      "title": "Language",
+      "description": "Choose the language for TLDR pages",
+      "default": "en",
+      "data": [
+        { "title": "English", "value": "en" },
+        { "title": "Spanish", "value": "es" },
+        { "title": "Portuguese", "value": "pt" },
+        { "title": "French", "value": "fr" },
+        { "title": "German", "value": "de" },
+        { "title": "Italian", "value": "it" },
+        { "title": "Japanese", "value": "ja" },
+        { "title": "Korean", "value": "ko" },
+        { "title": "Chinese", "value": "zh" },
+        { "title": "Hindi", "value": "hi" },
+        { "title": "Indonesian", "value": "id" },
+        { "title": "Polish", "value": "pl" },
+        { "title": "Turkish", "value": "tr" }
+      ]
+    },
+    {
+      "name": "platform",
+      "type": "dropdown",
+      "required": false,
+      "title": "Preferred Platform",
+      "description": "Choose your preferred platform when multiple versions exist",
+      "default": "osx",
+      "data": [
+        { "title": "macOS", "value": "osx" },
+        { "title": "Linux", "value": "linux" },
+        { "title": "Windows", "value": "windows" },
+        { "title": "Common", "value": "common" },
+        { "title": "Android", "value": "android" },
+        { "title": "FreeBSD", "value": "freebsd" },
+        { "title": "NetBSD", "value": "netbsd" },
+        { "title": "OpenBSD", "value": "openbsd" },
+        { "title": "SunOS", "value": "sunos" }
+      ]
+    }
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

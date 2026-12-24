@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.github-repository-search",
+  "slug": "github-repository-search",
+  "name": "GitHub Repository Search",
+  "description": "Search GitHub repositories, reopen recently visited ones, open issues, pull requests and releases, and copy clone commands.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/github-repository-search/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.github-repository-search"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Repositories",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": false,
+      "title": "Personal Access Token",
+      "description": "Optional for public GitHub. Use a personal access token for private repositories or GitHub Enterprise."
+    },
+    {
+      "name": "baseUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "GitHub Base URL",
+      "description": "Optional Base URL for GitHub Enterprise (e.g. https://github.acme-inc.com/api/v3). Defaults to the public GitHub."
+    },
+    {
+      "name": "users",
+      "type": "textfield",
+      "required": false,
+      "title": "Users / Organizations to search in",
+      "description": "Limit the search to a comma-separated list of users or organizations, e.g. 'mheidinger, raycast'. Tip: Use '@me' to search only your own repositories."
+    },
+    {
+      "name": "includeForks",
+      "type": "checkbox",
+      "required": false,
+      "label": "Include Forks",
+      "description": "Include forked repositories in search results."
+    },
+    {
+      "name": "additionalFilters",
+      "type": "textfield",
+      "required": false,
+      "title": "Additional Filters",
+      "description": "Additional filters to limit the repositories search, e.g. 'language:typescript'. See https://ray.so/0XgqB6q for all filters."
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "thomas"
+}

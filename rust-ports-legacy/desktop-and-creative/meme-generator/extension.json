@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.meme-generator",
+  "slug": "meme-generator",
+  "name": "Meme Generator",
+  "description": "Find and caption Imgflip or Memegen meme templates, preview the result, and copy the image.",
+  "author": "timoransky",
+  "version": "0.1.0",
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/meme-generator/",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.meme-generator"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "clipboard.writeImage"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "username",
+      "type": "password",
+      "required": false,
+      "title": "Imgflip Username",
+      "description": "Enter your own Imgflip account credentials for caption generation. Memegen needs no account."
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": false,
+      "title": "Imgflip Password",
+      "description": "Enter your own Imgflip account credentials for caption generation. Memegen needs no account."
+    }
+  ],
+  "commands": [
+    {
+      "name": "generateMeme",
+      "title": "Generate Meme",
+      "subtitle": "imgflip.com",
+      "description": "Generate meme with the help of Imgflip API",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "concurrency": "serialize"
+    },
+    {
+      "name": "generateMemeMemegen",
+      "title": "Generate Meme",
+      "subtitle": "memegen.link",
+      "description": "Generate meme with the help of Memegen API",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "concurrency": "serialize"
+    }
+  ]
+}

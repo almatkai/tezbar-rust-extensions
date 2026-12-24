@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.renaming",
+  "slug": "renaming",
+  "name": "Renaming",
+  "description": "Batch rename files and folders selected in Finder, find and replace in names, use rule-based renaming and undo recent renames.",
+  "version": "0.1.0",
+  "author": "theo_daguier",
+  "icon": "resources/renaming-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/eb711e05870440e012d06bfeb43fea8c0319b9c4/extensions/renaming/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.renaming",
+    "9dba4508-51ad-4aa9-a38d-b786dac8d445"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Rename File(s)",
+      "description": "Rename file(s) in a batch.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "launcher": {
+        "id": "extcmd:raycast.renaming:index",
+        "recommendation": 0
+      },
+      "timeoutMs": 180000
+    },
+    {
+      "name": "replace",
+      "title": "Replace in File Names",
+      "description": "Replace characters in file(s) names.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "launcher": {
+        "id": "extcmd:raycast.renaming:replace",
+        "recommendation": 0
+      },
+      "timeoutMs": 180000
+    },
+    {
+      "name": "advanced-rename",
+      "title": "Advanced Batch Rename",
+      "description": "Rename files and folders using a powerful rule-based engine.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "launcher": {
+        "id": "extcmd:raycast.renaming:advanced-rename",
+        "recommendation": 0
+      },
+      "timeoutMs": 180000
+    },
+    {
+      "name": "history",
+      "title": "Rename History",
+      "description": "View and undo recent rename operations.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "launcher": {
+        "id": "extcmd:raycast.renaming:history",
+        "recommendation": 0
+      },
+      "timeoutMs": 180000
+    },
+    {
+      "name": "rename-folders",
+      "title": "Rename Folder(s)",
+      "description": "Rename the folders selected in Finder in a batch.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "launcher": {
+        "id": "extcmd:raycast.renaming:rename-folders",
+        "recommendation": 0
+      },
+      "timeoutMs": 180000
+    },
+    {
+      "name": "replace-folders",
+      "title": "Replace in Folder Names",
+      "description": "Replace characters in the names of the selected folders.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "launcher": {
+        "id": "extcmd:raycast.renaming:replace-folders",
+        "recommendation": 0
+      },
+      "timeoutMs": 180000
+    }
+  ],
+  "capabilities": [
+    "selection.read",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,55 @@
+{
+  "browser-history": {
+    "waveRow": 245,
+    "title": "Browser History",
+    "storeId": "efd37bf6-5682-4037-b32b-eef31c38a247",
+    "storeUrl": "https://www.raycast.com/crisboarna/browser-history",
+    "sourceCommit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+    "sourcePath": "extensions/browser-history",
+    "sourceManifestSha256": "90a727f340709ae10b223bd33c231a268c0f0baa3281dd2c659aa9ca2ef7624e",
+    "nativeId": "com.tezbar.native.browser-history",
+    "platforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-history": "view"
+    }
+  },
+  "browser-tabs": {
+    "waveRow": 254,
+    "title": "Browser Tabs",
+    "storeId": "e83eb1b1-9653-4a01-9568-15ccad4bd0b2",
+    "storeUrl": "https://www.raycast.com/koinzhang/browser-tabs",
+    "sourceCommit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+    "sourcePath": "extensions/browser-tabs",
+    "sourceManifestSha256": "36566f27807df23cd732b7f05864c92a9e23cd1e13c8c5c84ba53b415fc6f28f",
+    "nativeId": "com.tezbar.native.browser-tabs",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    }
+  },
+  "vivaldi": {
+    "waveRow": 366,
+    "title": "Vivaldi",
+    "storeId": "cc4b2f8f-6017-4327-9563-d2677ee9b576",
+    "storeUrl": "https://www.raycast.com/crisboarna/vivaldi",
+    "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+    "sourcePath": "extensions/vivaldi",
+    "sourceManifestSha256": "3b024b36bb05b2b433e4b620a4884f9788108ac5ffce2733172886333d23318a",
+    "nativeId": "com.tezbar.native.vivaldi",
+    "platforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "new-tab": "view",
+      "new-window": "no-view",
+      "search-tab": "view",
+      "search-history": "view",
+      "search-bookmarks": "view"
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "hostTarget": "beta.24 03cc540",
+  "platform": "aarch64-apple-darwin",
+  "packages": [
+    {
+      "slug": "ray-so",
+      "commands": [
+        "create-a-snippet",
+        "generate-image"
+      ],
+      "executableSha256": "e47d4fff547838aff611398ff9ae899782e408e08079769bc367fc011b65792b",
+      "successfulReplies": 6,
+      "hostCalls": 6
+    },
+    {
+      "slug": "svgl",
+      "commands": [
+        "index",
+        "request",
+        "setup-shadcn-registry"
+      ],
+      "executableSha256": "d12b63b0ed4870cda25fec7b93bfb025d24486acf89ebfc7bc4af7c9069f4aaf",
+      "successfulReplies": 30,
+      "hostCalls": 14
+    },
+    {
+      "slug": "tailwindcss",
+      "commands": [
+        "search-documentation",
+        "search-classes",
+        "search-colors",
+        "search-components"
+      ],
+      "executableSha256": "007fc4e8cd0cbad9d3462e1eefb43a9021279722c9f2c87bb18bb1d1be73b0fd",
+      "successfulReplies": 34,
+      "hostCalls": 19
+    },
+    {
+      "slug": "ruler",
+      "commands": [
+        "ruler"
+      ],
+      "executableSha256": "3703eeda7bafb3337e3c4bbedeaf33a222aa0e4686f87ce1ed060505e6773f45",
+      "successfulReplies": 4,
+      "hostCalls": 4
+    }
+  ]
+}

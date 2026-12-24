@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.amazon-search",
+  "slug": "amazon-search",
+  "name": "Amazon Search",
+  "description": "Search Amazon with autosuggestions and choose your Amazon marketplace, with recent searches saved.",
+  "version": "0.1.0",
+  "author": "xilopaint",
+  "icon": "resources/amazon-logo.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/amazon-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.amazon-search",
+    "85d80e3a-e4a0-4b40-89e5-aa570d549060"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Amazon",
+      "description": "Amazon search with autosuggestions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.amazon-search:index"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "top_level_domain",
+      "description": "Select the Amazon marketplace for your searches",
+      "type": "dropdown",
+      "required": true,
+      "title": "Marketplace",
+      "default": "com",
+      "data": [
+        {
+          "title": "Australia",
+          "value": "com.au"
+        },
+        {
+          "title": "Belgium",
+          "value": "com.be"
+        },
+        {
+          "title": "Brazil",
+          "value": "com.br"
+        },
+        {
+          "title": "Canada",
+          "value": "ca"
+        },
+        {
+          "title": "China",
+          "value": "cn"
+        },
+        {
+          "title": "Egypt",
+          "value": "eg"
+        },
+        {
+          "title": "France",
+          "value": "fr"
+        },
+        {
+          "title": "Germany",
+          "value": "de"
+        },
+        {
+          "title": "India",
+          "value": "in"
+        },
+        {
+          "title": "Ireland",
+          "value": "ie"
+        },
+        {
+          "title": "Italy",
+          "value": "it"
+        },
+        {
+          "title": "Japan",
+          "value": "co.jp"
+        },
+        {
+          "title": "Mexico",
+          "value": "com.mx"
+        },
+        {
+          "title": "Netherlands",
+          "value": "nl"
+        },
+        {
+          "title": "Poland",
+          "value": "pl"
+        },
+        {
+          "title": "Saudi Arabia",
+          "value": "sa"
+        },
+        {
+          "title": "Singapore",
+          "value": "sg"
+        },
+        {
+          "title": "South Africa",
+          "value": "co.za"
+        },
+        {
+          "title": "Spain",
+          "value": "es"
+        },
+        {
+          "title": "Sweden",
+          "value": "se"
+        },
+        {
+          "title": "Turkey",
+          "value": "com.tr"
+        },
+        {
+          "title": "United Arab Emirates",
+          "value": "ae"
+        },
+        {
+          "title": "United Kingdom",
+          "value": "co.uk"
+        },
+        {
+          "title": "United States",
+          "value": "com"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

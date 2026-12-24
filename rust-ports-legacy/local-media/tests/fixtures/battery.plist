@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><array><dict>
+<key>TimeRemaining</key><integer>95</integer>
+<key>CurrentCapacity</key><integer>50</integer>
+<key>MaxCapacity</key><integer>100</integer>
+<key>AppleRawCurrentCapacity</key><integer>2400</integer>
+<key>AppleRawMaxCapacity</key><integer>4800</integer>
+<key>DesignCapacity</key><integer>5400</integer>
+<key>Voltage</key><integer>12000</integer>
+<key>Amperage</key><integer>4294966796</integer>
+<key>PermanentFailureStatus</key><integer>0</integer>
+<key>CycleCount</key><integer>117</integer>
+<key>ExternalConnected</key><false/>
+<key>Temperature</key><integer>2900</integer>
+</dict></array></plist>

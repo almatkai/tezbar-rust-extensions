@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.snippetslab",
+  "slug": "snippetslab",
+  "name": "SnippetsLab",
+  "description": "Search your SnippetsLab code snippet library on Mac, view snippet contents, and copy or paste them into the active app.",
+  "version": "0.1.0",
+  "author": "renfei_song",
+  "icon": "resources/extension-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/snippetslab/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.snippetslab",
+    "4fee279f-3a55-4f51-9e87-c75eafd3d625"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search SnippetsLab Library",
+      "description": "Search and view contents in your SnippetsLab library.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.snippetslab:index"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "persistSearchFilter",
+      "title": "General",
+      "label": "Save Last Search Filter",
+      "description": "Automatically apply the last used search filter when reopening the extension.",
+      "type": "checkbox",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "showSearchContext",
+      "title": "Search Result",
+      "label": "Search Context",
+      "description": "Show a preview of the matching contents around the search keyword.",
+      "type": "checkbox",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "showFolder",
+      "label": "Folder",
+      "description": "Show folders in snippets list.",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    },
+    {
+      "name": "showTags",
+      "label": "Tags",
+      "description": "Show tags in snippets list.",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    },
+    {
+      "name": "showLanguages",
+      "label": "Languages",
+      "description": "Show languages in snippets list.",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    },
+    {
+      "type": "dropdown",
+      "name": "primaryAction",
+      "title": "Snippet Action: Primary",
+      "description": "The first Snippet action shown in the action menu.",
+      "data": [
+        {
+          "title": "Show Snippet Details",
+          "value": "push"
+        },
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        },
+        {
+          "title": "Open in SnippetsLab",
+          "value": "open"
+        },
+        {
+          "title": "Paste to Active App",
+          "value": "paste"
+        }
+      ],
+      "default": "push",
+      "required": false
+    },
+    {
+      "type": "dropdown",
+      "name": "secondaryAction",
+      "title": "Snippet Action: Secondary",
+      "description": "The second Snippet action shown in the action menu.",
+      "data": [
+        {
+          "title": "Show Snippet Details",
+          "value": "push"
+        },
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        },
+        {
+          "title": "Open in SnippetsLab",
+          "value": "open"
+        },
+        {
+          "title": "Paste to Active App",
+          "value": "paste"
+        }
+      ],
+      "default": "copy",
+      "required": false
+    },
+    {
+      "name": "cliPath",
+      "title": "CLI Path",
+      "description": "Absolute path for the `lab` command-line utility used to communicates with SnippetsLab.app. The extension should be able to locate it automatically, but you can provide an override as needed.",
+      "placeholder": "Detect automatically",
+      "type": "textfield",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

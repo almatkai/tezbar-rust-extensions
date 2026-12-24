@@ -1,0 +1,34 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "queueRow": 145,
+  "title": "File Manager",
+  "storeId": "e2462187-1c59-4ad9-aa03-e6a9ebb1ab30",
+  "storeUrl": "https://www.raycast.com/erics118/file-manager",
+  "inventoryPosition": 100,
+  "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+  "sourcePath": "extensions/file-manager/",
+  "sourceManifestSha256": "0a3cd6363c41b304d4ee2572b5670f023d658b22f6f7f136d5824ec2c9300feb",
+  "upstreamPlatforms": [
+    "macOS"
+  ],
+  "portPlatforms": [
+    "macOS",
+    "Windows"
+  ],
+  "nativeId": "com.tezbar.native.file-manager",
+  "commands": {
+    "manage-files": "view"
+  },
+  "inspectedFiles": {
+    "src/components/directory-item.tsx": "94a44ad1952ce948c028d5d3b4f832d1753f164df3b11073d3220b53bd64178a",
+    "src/components/directory.tsx": "2bf80419256237d4b3afd5268786fdc3f1da5c83de7eb6af136d930892810a37",
+    "src/components/file-item.tsx": "f92315c40cf37996ce32abaec88370c80b4ce842801cf2b6e8eee7c56f982eb3",
+    "src/components/symlink-item.tsx": "5236723b689892cd308a55dc7b1a731e5c641d79c5b48c1c1324302a58895c31",
+    "src/gitignore-parser.d.ts": "5330794d03d65e379feca32ae1e8b730ca83e4bcfcaaa9534c7b979f35c988c6",
+    "src/manage-files.tsx": "3ccbecc2b388a71dfe2d9baba3183aee55f5156ae39aa8a9067eec9e23efd9c8",
+    "src/types.tsx": "c02678915b504bd0ec9e89bf6917177dc4eec62a3d1146052bdaa50327c7f52b",
+    "src/utils.tsx": "6f18e223f8641ba90a9b17e07263858566ce8a17897a5bc63852774eaa80eaa2"
+  }
+}

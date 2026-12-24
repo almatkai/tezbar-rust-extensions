@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quit-applications",
+  "slug": "quit-applications",
+  "name": "Quit Applications",
+  "description": "Gracefully quit or restart running macOS applications after confirmation.",
+  "author": "mackopes",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/quit-applications/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.quit-applications"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Quit Applications",
+      "description": "Quit or restart running applications",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "showQuitAllApplications",
+          "title": "Show Quit All Applications Option",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show Quit All Applications Option",
+          "description": "Show the option to quit all applications"
+        },
+        {
+          "name": "excludeApplications",
+          "title": "Exclude applications from Quit All Applications",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "label": "Exclude Applications",
+          "description": "Comma-separated list of applications to exclude from the list. For example: \"Safari,Finder\""
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "timeoutMs": 180000
+    }
+  ],
+  "capabilities": [
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [],
+  "icon": "resources/icon.png"
+}

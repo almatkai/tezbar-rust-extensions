@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.link-cleaner",
+  "slug": "link-cleaner",
+  "name": "Link Cleaner",
+  "description": "Remove tracking parameters from URLs in selected text or the clipboard, for Google, Bing, YouTube, Spotify, Instagram and more.",
+  "version": "0.1.0",
+  "author": "MisakiCoca",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/link-cleaner/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.link-cleaner",
+    "6a94d01f-963c-4241-a141-8ae4e974b267"
+  ],
+  "commands": [
+    {
+      "name": "clean-selected-text",
+      "title": "Clean Link from Selected Text",
+      "description": "Remove tracking parameters from the selected URL link.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.link-cleaner:clean-selected-text"
+      }
+    },
+    {
+      "name": "clean-clipboard-text",
+      "title": "Clean Link from Clipboard",
+      "description": "Remove tracking parameters from the URL link in clipboard.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.link-cleaner:clean-clipboard-text"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "description": "Whether to exit Tezbar after cleaning the link",
+      "name": "exitAfterCleaning",
+      "label": "Exit After Cleaning"
+    }
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

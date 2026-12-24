@@ -1,0 +1,9 @@
+{
+  "position": 337,
+  "storeId": "b28f51e1-4329-4a61-b7eb-5b8af4e894d2",
+  "storeUrl": "https://www.raycast.com/indykoning/laravel-docs",
+  "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/laravel-docs",
+  "license": "MIT",
+  "licensePath": "licenses/RAYCAST-LICENSE"
+}

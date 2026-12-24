@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tailwindcss",
+  "slug": "tailwindcss",
+  "name": "Tailwind CSS",
+  "description": "Search Tailwind CSS docs (v0 to v4), utility classes, the default color palette and Tailwind UI components, and copy classes and colors.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/tailwindcss/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.tailwindcss",
+    "com.tezbar.tailwindcss"
+  ],
+  "commands": [
+    {
+      "name": "search-documentation",
+      "title": "Search Documentation",
+      "description": "Search documentation and open it in the browser",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "search-classes",
+      "title": "Search Classes",
+      "description": "Search Tailwind CSS utility classes",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "preferences": [
+        {
+          "name": "measuringUnit",
+          "title": "Measuring Unit",
+          "description": "Measuring unit to use for spacing-related properties",
+          "type": "dropdown",
+          "required": true,
+          "default": "rem",
+          "data": [
+            {
+              "title": "REM",
+              "value": "rem"
+            },
+            {
+              "title": "Pixels",
+              "value": "px"
+            }
+          ]
+        },
+        {
+          "name": "defaultAction",
+          "title": "Default Action",
+          "description": "Action to perform when pressing enter",
+          "type": "dropdown",
+          "required": false,
+          "default": "selector",
+          "data": [
+            {
+              "title": "Copy Selector",
+              "value": "selector"
+            },
+            {
+              "title": "Copy CSS",
+              "value": "css"
+            },
+            {
+              "title": "Copy Class Name",
+              "value": "class"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "search-colors",
+      "title": "Search Colors",
+      "description": "Search Tailwind CSS default color palette",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "preferences": [
+        {
+          "name": "defaultAction",
+          "title": "Default Action",
+          "description": "Action to perform when pressing enter",
+          "type": "dropdown",
+          "required": false,
+          "default": "color-name",
+          "data": [
+            {
+              "title": "Copy Color Name",
+              "value": "color-name"
+            },
+            {
+              "title": "Copy HEX",
+              "value": "value-hex"
+            },
+            {
+              "title": "Copy RGB",
+              "value": "value-rgb"
+            },
+            {
+              "title": "Copy HSL",
+              "value": "value-hsl"
+            },
+            {
+              "title": "Copy OKLCH",
+              "value": "value-oklch"
+            },
+            {
+              "title": "Copy Background Class",
+              "value": "bg-class"
+            },
+            {
+              "title": "Copy Text Class",
+              "value": "text-class"
+            },
+            {
+              "title": "Copy Border Class",
+              "value": "border-class"
+            },
+            {
+              "title": "Copy Shadow Class",
+              "value": "shadow-class"
+            },
+            {
+              "title": "Copy Ring Class",
+              "value": "ring-class"
+            },
+            {
+              "title": "Copy Outline Class",
+              "value": "outline-class"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "search-components",
+      "title": "Search Components",
+      "description": "Search Tailwind UI components",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "vimtor",
+  "icon": "resources/icon.png"
+}

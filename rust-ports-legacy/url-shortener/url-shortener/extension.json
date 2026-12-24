@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.url-shortener",
+  "slug": "url-shortener",
+  "name": "URL Shortener",
+  "description": "Shorten a URL with TinyURL or v.gd for free, no API key needed, from selected text or an argument, then paste or copy it.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/icon.png",
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/url-shortener/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.url-shortener"
+  ],
+  "commands": [
+    {
+      "name": "shorten-url",
+      "title": "Shorten URL Using Selected Text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "shorten-url-withargs",
+      "title": "Shorten URL Using Argument",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "URL",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "domain",
+      "title": "Domain",
+      "description": "This is what will be used in your shortened links.",
+      "type": "dropdown",
+      "required": true,
+      "data": [
+        {
+          "title": "tinyurl.com",
+          "value": "4"
+        },
+        {
+          "title": "v.gd",
+          "value": "5"
+        }
+      ],
+      "default": "4"
+    },
+    {
+      "name": "clipboard",
+      "title": "Clipboard",
+      "description": "For the command that converts selected text into a shortened link, choose between copying the shortened link to the clipboard or pasting it to the active window.",
+      "type": "dropdown",
+      "required": true,
+      "data": [
+        {
+          "title": "Paste to Active Window",
+          "value": "1"
+        },
+        {
+          "title": "Copy to Clipboard",
+          "value": "2"
+        }
+      ],
+      "default": "1"
+    }
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "Visual-Studio-Coder"
+}

@@ -1,0 +1,13 @@
+[package]
+name = "tezbar-system-port-support"
+version.workspace = true
+edition.workspace = true
+publish.workspace = true
+
+[dependencies]
+tezbar-visible-replies = { path = "../../common" }
+serde.workspace = true
+serde_json.workspace = true
+tezbar-extension-sdk.workspace = true
+tokio.workspace = true
+tempfile.workspace = true

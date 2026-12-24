@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shell-history",
+  "slug": "shell-history",
+  "name": "Shell History",
+  "description": "Search zsh, bash and fish history and copy commands.",
+  "version": "0.1.0",
+  "author": "koinzhang",
+  "icon": "resources/shell-history-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/shell-history/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.shell-history",
+    "b8f9244d-d026-4d00-ba55-a787a052407c"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Shell History",
+      "description": "Search shell command history.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "launcher": {
+        "id": "extcmd:raycast.shell-history:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

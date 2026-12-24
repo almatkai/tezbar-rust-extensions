@@ -1,0 +1,16 @@
+{
+  "snippets": [
+    {
+      "uuid": "snippet-1",
+      "title": "Parser & codec",
+      "folder": "Development",
+      "tags": ["rust"],
+      "suggestedIndex": 1,
+      "context": "matching fixture context",
+      "fragments": [
+        {"uuid":"example","title":"Example","note":"First example","content":"print(42)","languageName":"Python"},
+        {"uuid":"rust","title":"Implementation","note":"Literal code","content":"fn main() {}","languageName":"Rust"}
+      ]
+    }
+  ]
+}

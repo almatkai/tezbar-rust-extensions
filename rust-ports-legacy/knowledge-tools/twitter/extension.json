@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.twitter",
+  "slug": "twitter",
+  "name": "X.com",
+  "description": "Open X timeline, search, analytics, bookmarks and messaging in the browser, or review prefilled drafts on X.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/twitter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.twitter",
+    "6d76e474-4398-451f-aa26-c28318493111"
+  ],
+  "commands": [
+    {
+      "name": "timeline",
+      "title": "Recent Posts",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "mytweets",
+      "title": "My Posts & Analytics",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "send",
+      "title": "Send Post",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "user_search",
+      "title": "Search User",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "search-posts",
+      "title": "Search Posts",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search Query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "bookmarks",
+      "title": "Bookmarks",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "bookmark-folders",
+      "title": "Bookmark Folders",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "mentions",
+      "title": "Mentions",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "send-dm",
+      "title": "Send Direct Message",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "user-profile",
+      "title": "User Profile",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "username",
+          "placeholder": "Username",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "post-selected-text",
+      "title": "Post Selected Text",
+      "subtitle": "X (Twitter)",
+      "description": "Continue on X in your web browser. Review the selected text in a prefilled post draft.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "shell.open",
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "tonka3000",
+  "icon": "resources/icon.png"
+}

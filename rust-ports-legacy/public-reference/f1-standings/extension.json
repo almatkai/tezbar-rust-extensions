@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.f1-standings",
+  "slug": "f1-standings",
+  "name": "Formula 1",
+  "version": "0.1.0",
+  "description": "See Formula 1 driver and constructor standings, the F1 race schedule and race and qualifying results, including past seasons.",
+  "author": "csigritz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/f1-standings/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "driver",
+      "title": "Driver Standings",
+      "subtitle": "F1",
+      "description": "Current F1 Driver's Championship Standings",
+      "mode": "view",
+      "keywords": [
+        "formula"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.f1-standings:driver",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "constructor",
+      "title": "Constructor Standings",
+      "subtitle": "F1",
+      "description": "Current F1 Constructor's Championship Standings",
+      "mode": "view",
+      "keywords": [
+        "formula"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.f1-standings:constructor",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "schedule",
+      "title": "Race Schedule",
+      "subtitle": "F1",
+      "description": "Current F1 Race Schedule",
+      "mode": "view",
+      "keywords": [
+        "formula"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.f1-standings:schedule",
+        "recommendation": 0
+      },
+      "preferences": [
+        {
+          "required": false,
+          "description": "Choose date format",
+          "type": "dropdown",
+          "title": "Date Format",
+          "name": "dateFormat",
+          "data": [
+            {
+              "title": "MM/DD/YYYY",
+              "value": "MM/dd/yyyy"
+            },
+            {
+              "title": "MM.DD.YYYY",
+              "value": "MM.dd.yyyy"
+            },
+            {
+              "title": "DD/MM/YYYY",
+              "value": "dd/MM/yyyy"
+            },
+            {
+              "title": "DD.MM.YYYY",
+              "value": "dd.MM.yyyy"
+            }
+          ],
+          "default": "MM/dd/yyyy"
+        },
+        {
+          "required": false,
+          "description": "Choose time format",
+          "type": "dropdown",
+          "title": "Time Format",
+          "name": "timeFormat",
+          "data": [
+            {
+              "title": "24-Hour Time (eg 16:00)",
+              "value": "HH:mm"
+            },
+            {
+              "title": "12-Hour Time (eg 4:00 PM)",
+              "value": "h:mm a"
+            }
+          ],
+          "default": "HH:mm"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.f1-standings",
+    "24011643-ba33-4622-b53e-580b310e2ea9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

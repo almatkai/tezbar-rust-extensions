@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.menubar-weather",
+  "slug": "menubar-weather",
+  "name": "Menubar Weather",
+  "description": "Show the current weather and temperature in your Mac menu bar, updated every 30 minutes with data from Open-Meteo.",
+  "version": "0.1.0",
+  "author": "koinzhang",
+  "icon": "resources/extension-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/menubar-weather",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.menubar-weather",
+    "1d6e36e3-157e-400e-8a56-536cf58bd9bd"
+  ],
+  "commands": [
+    {
+      "name": "menubar-weather",
+      "title": "Menubar Weather",
+      "description": "Show current weather on the menu bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": 1800000,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.menubar-weather:menubar-weather"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "iconStyle",
+      "type": "dropdown",
+      "title": "Icon Style",
+      "description": "Choose the style of the menu bar weather icon",
+      "required": false,
+      "default": "raycast",
+      "data": [
+        {
+          "title": "Raycast",
+          "value": "raycast"
+        },
+        {
+          "title": "SF Symbols",
+          "value": "sf-symbols"
+        }
+      ]
+    },
+    {
+      "name": "cityName",
+      "type": "textfield",
+      "title": "Address",
+      "description": "Address. If you need more precise weather data, you can fill in the latitude and longitude in the Preferences Page of the command",
+      "required": true,
+      "placeholder": "Pennsylvania Avenue NW, Washington, DC"
+    },
+    {
+      "name": "latitude",
+      "type": "textfield",
+      "title": "Latitude",
+      "description": "Latitude. If you need more precise weather data, please fill in the latitude and longitude",
+      "required": false,
+      "default": "",
+      "placeholder": "0.00"
+    },
+    {
+      "name": "longitude",
+      "type": "textfield",
+      "title": "Longitude",
+      "description": "Longitude. If you need more precise weather data, please fill in the latitude and longitude",
+      "required": false,
+      "default": "",
+      "placeholder": "0.00"
+    },
+    {
+      "name": "tempUnits",
+      "type": "dropdown",
+      "title": "Temperature Unit",
+      "description": "Units of temperature",
+      "required": false,
+      "default": "celsius",
+      "data": [
+        {
+          "title": "Celsius",
+          "value": "celsius"
+        },
+        {
+          "title": "Fahrenheit",
+          "value": "fahrenheit"
+        }
+      ]
+    },
+    {
+      "name": "windSpeedUnits",
+      "type": "dropdown",
+      "title": "Wind Speed Unit",
+      "description": "Units of wind speed",
+      "required": false,
+      "default": "ms",
+      "data": [
+        {
+          "title": "Km/h",
+          "value": "kmh"
+        },
+        {
+          "title": "m/s",
+          "value": "ms"
+        },
+        {
+          "title": "Mph",
+          "value": "mph"
+        },
+        {
+          "title": "Knots",
+          "value": "kn"
+        }
+      ]
+    },
+    {
+      "name": "precipitationUnits",
+      "type": "dropdown",
+      "title": "Precipitation Unit",
+      "description": "Units of precipitation",
+      "required": false,
+      "default": "mm",
+      "data": [
+        {
+          "title": "Millimeter",
+          "value": "mm"
+        },
+        {
+          "title": "Inch",
+          "value": "inch"
+        }
+      ]
+    },
+    {
+      "name": "tempType",
+      "type": "dropdown",
+      "title": "Show in Menubar",
+      "description": "Temperature type",
+      "required": false,
+      "default": "temperature",
+      "data": [
+        {
+          "title": "Forecast",
+          "value": "temperature"
+        },
+        {
+          "title": "Feels Like",
+          "value": "apparent_temperature"
+        }
+      ]
+    },
+    {
+      "name": "menuUVI",
+      "type": "checkbox",
+      "label": "UV Index",
+      "description": "Show UV index in menu",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "menuPressure",
+      "type": "checkbox",
+      "label": "Pressure",
+      "description": "Show pressure in menu",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "menuHumidity",
+      "type": "checkbox",
+      "label": "Humidity",
+      "description": "Show humidity in menu",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "menuWind",
+      "type": "checkbox",
+      "label": "Wind",
+      "description": "Show wind in menu",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "showSun",
+      "type": "checkbox",
+      "label": "Sunrise and Sunset",
+      "title": "Show in Details",
+      "description": "Show sunrise and sunset in details",
+      "required": false,
+      "default": true
+    },
+    {
+      "name": "showUVI",
+      "type": "checkbox",
+      "label": "UV Index",
+      "description": "Show UV Index in details",
+      "required": false,
+      "default": true
+    },
+    {
+      "name": "showLocation",
+      "type": "checkbox",
+      "label": "Geolocation Information",
+      "description": "Show geolocation information in details",
+      "required": false,
+      "default": true
+    },
+    {
+      "name": "showForecast",
+      "type": "checkbox",
+      "label": "7-day Weather Forecast",
+      "description": "Show 7-day weather forecast in details",
+      "required": false,
+      "default": true
+    }
+  ],
+  "capabilities": [
+    "host.tray.set",
+    "host.tray.remove",
+    "host.background.retain",
+    "host.background.release",
+    "host.shell.open",
+    "host.clipboard.write",
+    "host.settings.open"
+  ],
+  "files": {},
+  "artifacts": {}
+}

@@ -1,0 +1,226 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.colorslurp",
+  "slug": "colorslurp",
+  "name": "ColorSlurp",
+  "description": "Pick colors with the ColorSlurp magnifier, convert colors between HEX, RGB and other formats, view recent colors and check contrast.",
+  "version": "0.1.0",
+  "author": "Jordan-Ellis",
+  "icon": "resources/colorslurp-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/colorslurp/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.colorslurp",
+    "e78de50b-216a-47aa-a5d9-f517f6aec4fa"
+  ],
+  "commands": [
+    {
+      "name": "show-magnifier",
+      "title": "Pick Color",
+      "description": "Pick colors with the magnifier.",
+      "mode": "no-view",
+      "keywords": [
+        "dropper",
+        "magnifier"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.colorslurp:show-magnifier"
+      }
+    },
+    {
+      "name": "recent-colors",
+      "title": "Recent Colors",
+      "description": "View recent colors",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "primaryAction",
+          "type": "dropdown",
+          "description": "The primary action for the selected color.",
+          "required": false,
+          "title": "Primary Action",
+          "default": "copy",
+          "data": [
+            {
+              "title": "Copy to Clipboard",
+              "value": "copy"
+            },
+            {
+              "title": "Paste to Active App",
+              "value": "paste"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.colorslurp:recent-colors"
+      }
+    },
+    {
+      "name": "convert-color",
+      "title": "Convert Color",
+      "description": "Convert a color to a different format",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "color",
+          "placeholder": "Color",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preferences": [
+        {
+          "name": "primaryAction",
+          "type": "dropdown",
+          "description": "The primary action for the selected color.",
+          "required": false,
+          "title": "Primary Action",
+          "default": "copy",
+          "data": [
+            {
+              "title": "Copy to Clipboard",
+              "value": "copy"
+            },
+            {
+              "title": "Paste to Active App",
+              "value": "paste"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.colorslurp:convert-color"
+      }
+    },
+    {
+      "name": "edit-color",
+      "title": "Edit Color",
+      "description": "Shows the specified color in ColorSlurp.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "color",
+          "placeholder": "Color",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.colorslurp:edit-color"
+      }
+    },
+    {
+      "name": "show-palettes",
+      "title": "Show Palettes",
+      "description": "Shows the palettes tab in ColorSlurp.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.colorslurp:show-palettes"
+      }
+    },
+    {
+      "name": "check-contrast",
+      "title": "Check Contrast",
+      "description": "Check the contrast of two different colors with ColorSlurp's contrast checker.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "foreground",
+          "placeholder": "Foreground",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "background",
+          "placeholder": "Background",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.colorslurp:check-contrast"
+      }
+    },
+    {
+      "name": "show-settings",
+      "title": "Show Settings",
+      "description": "Shows ColorSlurp's settings.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.colorslurp:show-settings"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "apps.list",
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

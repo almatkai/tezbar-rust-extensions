@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "duck-duck-go-search",
+    "storeId": "cfe40371-da41-45ff-81df-424fac41a2fe",
+    "title": "DuckDuckGo Search",
+    "storeUrl": "https://www.raycast.com/tegola/duck-duck-go-search",
+    "sourcePath": "extensions/duck-duck-go-search/",
+    "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+    "observedPopularityRank": 320,
+    "ordinaryCommandIds": [
+      "index"
+    ],
+    "waveRow": 351,
+    "sourceUrl": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/duck-duck-go-search/",
+    "ordinaryModes": {
+      "index": "view"
+    }
+  },
+  {
+    "slug": "urban-dictionary",
+    "storeId": "b56d908a-d878-44b9-93c3-b8fd8ffce572",
+    "title": "Urban Dictionary Search",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/urban-dictionary",
+    "sourcePath": "extensions/urban-dictionary/",
+    "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+    "observedPopularityRank": 324,
+    "ordinaryCommandIds": [
+      "index"
+    ],
+    "waveRow": 355,
+    "sourceUrl": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/urban-dictionary/",
+    "ordinaryModes": {
+      "index": "view"
+    }
+  },
+  {
+    "slug": "any-website-search",
+    "storeId": "388d995e-81f7-4958-9def-26a2b8b389d1",
+    "title": "Universal Website Search",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/any-website-search",
+    "sourcePath": "extensions/any-website-search/",
+    "sourceCommit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+    "observedPopularityRank": 337,
+    "ordinaryCommandIds": [
+      "search-any-site"
+    ],
+    "waveRow": 368,
+    "sourceUrl": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/any-website-search/",
+    "ordinaryModes": {
+      "search-any-site": "view"
+    }
+  },
+  {
+    "slug": "open-link-in-specific-browser",
+    "storeId": "90c3cdef-4fd5-473b-8d62-07cc6bc605ab",
+    "title": "Open Link in Specific Browser",
+    "storeUrl": "https://www.raycast.com/koinzhang/open-link-in-specific-browser",
+    "sourcePath": "extensions/open-link-in-specific-browser/",
+    "sourceCommit": "459326f4f557692a79246dba2d013746f56d724b",
+    "observedPopularityRank": 330,
+    "ordinaryCommandIds": [
+      "open-link-from-menubar",
+      "open-link-in-specific-browser",
+      "open-selected-link"
+    ],
+    "waveRow": 361,
+    "sourceUrl": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/open-link-in-specific-browser/",
+    "ordinaryModes": {
+      "open-link-in-specific-browser": "view",
+      "open-link-from-menubar": "menu-bar",
+      "open-selected-link": "no-view"
+    }
+  }
+]

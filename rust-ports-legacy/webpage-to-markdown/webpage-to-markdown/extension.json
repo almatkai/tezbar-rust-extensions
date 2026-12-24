@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.webpage-to-markdown",
+  "slug": "webpage-to-markdown",
+  "name": "Webpage to Markdown",
+  "description": "Convert a public webpage to Markdown with Jina Reader and copy the result.",
+  "author": "treyg",
+  "version": "0.1.0",
+  "icon": "resources/extension-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.webpage-to-markdown",
+    "3eccbcfe-00a7-40cf-b34a-2a72eacdf9ae"
+  ],
+  "commands": [
+    {
+      "name": "webpage-to-markdown",
+      "title": "Webpage to Markdown",
+      "subtitle": "Convert a webpage to markdown format",
+      "description": "Converts webpage to markdown format using Jina AI",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "Enter URL to convert",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.webpage-to-markdown:webpage-to-markdown",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "label": "Include Metadata",
+      "name": "includeMetadata",
+      "title": "Include Metadata",
+      "description": "Show metadata like reading time and word count in sidebar",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    },
+    {
+      "label": "Add Front Matter",
+      "name": "prependFrontMatter",
+      "title": "Add Front Matter",
+      "description": "Add YAML front matter with metadata to the markdown",
+      "type": "checkbox",
+      "default": false,
+      "required": false
+    },
+    {
+      "label": "Include Links Summary",
+      "name": "includeLinksSummary",
+      "title": "Include Links Summary",
+      "description": "Add a 'Links' section at the end with all article links",
+      "type": "checkbox",
+      "default": false,
+      "required": false
+    },
+    {
+      "label": "Jina.ai API Key",
+      "name": "jinaApiKey",
+      "title": "Jina.ai API Key",
+      "description": "Optional: Add your Jina.ai API key to avoid rate limiting",
+      "type": "password",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/webpage-to-markdown/"
+}

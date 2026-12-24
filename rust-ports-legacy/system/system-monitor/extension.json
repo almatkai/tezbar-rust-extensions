@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-system-monitor",
+  "slug": "raycast-system-monitor",
+  "name": "System Monitor",
+  "version": "0.1.0",
+  "description": "Inspect live local CPU, memory, disk, network, battery and temperature readings.",
+  "author": "hossammourad",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/86a5e3dc08b9e9c30a9ef9c78228701ef375f3d6/extensions/system-monitor/",
+  "replaces": [
+    "raycast.raycast-system-monitor"
+  ],
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "preferences": [
+    {
+      "name": "displayModeCpu",
+      "title": "CPU Display",
+      "type": "dropdown",
+      "required": false,
+      "default": "used",
+      "data": [
+        {
+          "value": "used",
+          "title": "Used"
+        },
+        {
+          "value": "free",
+          "title": "Free"
+        }
+      ]
+    },
+    {
+      "name": "displayModeMemory",
+      "title": "Memory Display",
+      "type": "dropdown",
+      "required": false,
+      "default": "used",
+      "data": [
+        {
+          "value": "used",
+          "title": "Used"
+        },
+        {
+          "value": "free",
+          "title": "Free"
+        }
+      ]
+    },
+    {
+      "name": "displayModeDisk",
+      "title": "Disk Display",
+      "type": "dropdown",
+      "required": false,
+      "default": "free",
+      "data": [
+        {
+          "value": "used",
+          "title": "Used"
+        },
+        {
+          "value": "free",
+          "title": "Free"
+        }
+      ]
+    },
+    {
+      "name": "displayModeBattery",
+      "title": "Battery Display",
+      "type": "dropdown",
+      "required": false,
+      "default": "free",
+      "data": [
+        {
+          "value": "used",
+          "title": "Used"
+        },
+        {
+          "value": "free",
+          "title": "Free"
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "name": "system-monitor",
+      "title": "System Monitor",
+      "mode": "view",
+      "refreshMs": 3000,
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize"
+    },
+    {
+      "name": "menubar-system-monitor",
+      "title": "Show System Monitor in Menu Bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize"
+    }
+  ],
+  "capabilities": [
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {},
+  "icon": "resources/icon.png"
+}

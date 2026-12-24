@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.trello",
+  "slug": "trello",
+  "name": "Trello",
+  "description": "Search Trello boards and cards, see your assigned cards, create cards in any list, and move or delete cards.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/command-icon.png",
+  "platforms": [
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.trello"
+  ],
+  "commands": [
+    {
+      "name": "searchTodos",
+      "title": "Search Cards",
+      "subtitle": "Trello",
+      "description": "Search all cards across all your boards",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "searchBoards",
+      "title": "Search Boards",
+      "subtitle": "Trello",
+      "description": "Search all your open boards",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "createTodo",
+      "title": "Create a Card",
+      "subtitle": "Trello",
+      "description": "Create a card on a selected board/list",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "index",
+      "title": "Fetch all Cards",
+      "subtitle": "Trello",
+      "description": "Fetch all assigned cards",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "listCards",
+      "title": "Fetch Cards in a List",
+      "subtitle": "Trello",
+      "description": "View all cards in a list",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "moveCard",
+      "title": "Move Card",
+      "subtitle": "Trello",
+      "description": "Move a card to another list",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "deleteCard",
+      "title": "Delete Card",
+      "subtitle": "Trello",
+      "description": "Delete a card after confirmation",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/trello/",
+  "artifacts": {},
+  "files": {},
+  "author": "ChrisChinchilla"
+}

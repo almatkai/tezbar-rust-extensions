@@ -1,0 +1,12 @@
+[package]
+name = "tezbar-visible-replies"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+
+[workspace]
+
+[dependencies]
+serde_json = "1"
+tezbar-extension-sdk = { git = "https://github.com/almatkai/tezbar-extension-sdk-rust", rev = "413d0cc6923023d14188315ba405b40b49f68fd1" }

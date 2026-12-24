@@ -1,0 +1,17 @@
+Dates and Paths ports for Tezbar beta.24
+
+Upstream extension manifests and icon/map assets follow the Raycast extensions
+repository MIT license. See source-pins.json and asset-pins.json for the exact
+per-extension sources. The macOS Open-panel and QSpace Pro scripts adapt
+the pinned Copy Path implementation by koinzhang and its contributors.
+
+Timezone comparison, session adapter, assets and tests reuse work from the
+MIT-licensed Tezbar timezone-converter port at f48cf2ba27ed6e5c9bc94c694d8880861921b66d.
+See licenses/TIMEZONE-PORT-LICENSE, licenses/OWN-V1-LICENSE, and
+licenses/raycast-root-LICENSE.
+The English metazone data derives from Unicode CLDR 48 commit
+acd6d88ae493633240e19a87a721076a8a75c310. The IANA 2026a rules are supplied
+by tz-rs and tzdb. See licenses/CLDR-LICENSE and licenses/IANA-LICENSE.
+
+The SDK is pinned to 413d0cc6923023d14188315ba405b40b49f68fd1.
+See licenses/SDK-LICENSE and licenses/SDK-NOTICE.

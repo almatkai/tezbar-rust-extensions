@@ -1,0 +1,61 @@
+{
+  "hostCommit": "03cc540",
+  "sources": {
+    "jira": {
+      "observedPopularityRank": 99,
+      "title": "Jira",
+      "storeId": "9f656d62-a7b1-4bc6-bfa8-a67cbb427dcb",
+      "storeUrl": "https://www.raycast.com/raycast/jira",
+      "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+      "sourcePath": "extensions/jira/",
+      "sourceManifestSha256": "0e4d5555b57e2cef99e4a26563724e50e57acf194fc34e46de28d6cd4694bc99",
+      "nativeId": "com.tezbar.native.jira",
+      "commands": {
+        "create-issue": "view",
+        "open-issues": "view",
+        "reported-issues": "view",
+        "watched-issues": "view",
+        "active-sprints": "view",
+        "my-filters": "view",
+        "recently-updated-issues": "view",
+        "search-issues": "view",
+        "open-from-clipboard": "view"
+      }
+    },
+    "gitlab": {
+      "observedPopularityRank": 168,
+      "title": "GitLab",
+      "storeId": "46fa7071-8491-4a13-99f1-25dae0015432",
+      "storeUrl": "https://www.raycast.com/tonka3000/gitlab",
+      "sourceCommit": "54045ef35aeeb957dda9538371c022b78e42377c",
+      "sourcePath": "extensions/gitlab/",
+      "sourceManifestSha256": "ca56463c3a5790f11183ff93434582380a28be66c253c6a3f59ebd66648e932d",
+      "nativeId": "com.tezbar.native.gitlab",
+      "commands": {
+        "issue_my": "view",
+        "issue_search": "view",
+        "issue_create": "view",
+        "mr_my": "view",
+        "mr_search": "view",
+        "mr_create": "view",
+        "user_search": "view",
+        "todos": "view",
+        "reviews": "view",
+        "group_search": "view",
+        "project_search": "view",
+        "project_starred": "view",
+        "project_view": "view",
+        "pipeline_my": "view",
+        "group_my": "view",
+        "epics": "view",
+        "epic_search": "view",
+        "event_my": "view",
+        "status": "view",
+        "commits_my": "view",
+        "todomenubar": "menu-bar",
+        "mrmenu": "menu-bar",
+        "issuemenu": "menu-bar"
+      }
+    }
+  }
+}

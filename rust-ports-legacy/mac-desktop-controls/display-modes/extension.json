@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.display-modes",
+  "slug": "display-modes",
+  "name": "Display Modes",
+  "description": "Change Mac display resolution and refresh rate for each monitor, quickly by height and Hz, or from the menu bar.",
+  "version": "0.1.0",
+  "author": "agustin.prats",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/display-modes/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.display-modes",
+    "58ffe8b0-3147-4f40-9964-1ddcc8151f0b"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Change Display Mode",
+      "description": "Change the display mode (resolution, refresh rate...) of your monitors.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.display-modes:index"
+      }
+    },
+    {
+      "name": "quick-display-mode",
+      "title": "Quickly Change Display Mode",
+      "description": "Quickly change your monitor's display mode by specifying the desired height and refresh rate; the closest available mode will be selected.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "display",
+          "placeholder": "Display number",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "height",
+          "placeholder": "Height",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "refreshRate",
+          "placeholder": "Refresh Rate",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.display-modes:quick-display-mode"
+      }
+    },
+    {
+      "name": "display-modes-status-menu-bar",
+      "title": "Display Modes Status Menu Bar",
+      "description": "Change the display mode of your monitors from the status menu bar.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 300000,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.display-modes:display-modes-status-menu-bar"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "dialog.confirm",
+    "host.background.retain",
+    "host.background.release",
+    "host.tray.set",
+    "host.tray.remove"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,17 @@
+{
+  "storeId": "3eccbcfe-00a7-40cf-b34a-2a72eacdf9ae",
+  "storeUrl": "https://www.raycast.com/treyg/webpage-to-markdown",
+  "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+  "sourcePath": "extensions/webpage-to-markdown/",
+  "nativeId": "com.tezbar.native.webpage-to-markdown",
+  "slug": "webpage-to-markdown",
+  "sourceManifestSha256": "8207eea94a5db42eb94568a608184bd45441d314fae8ebf9748e01e79ccea1ff",
+  "files": {
+    "package.json": "8207eea94a5db42eb94568a608184bd45441d314fae8ebf9748e01e79ccea1ff",
+    "assets/extension-icon.png": "1d57c5a60b333db82937598dd9cf7802bc4e1e6332f3a1fe2b6fc0b0571b7c2a",
+    "src/webpage-to-markdown.tsx": "ad3c8752128cdddc4dadd319c6aac07552f01e5866c25526d46573916984ae33",
+    "src/services/jina-service.ts": "ac32e0c454dded58a119d2ff376ced8dcbd2759ce50d558257bc8f70f5ec7934",
+    "src/utils/markdown-utils.ts": "1c1ddc4a13da1e716c5f07f5ed0f68d30abd3bbc0bc510aa97b2b2fb4269574d",
+    "src/utils/get-prefs.ts": "3a71d491d921a4e966ebdf0b72c9ca681c21128660666a860ac272c2de4ac30d"
+  }
+}

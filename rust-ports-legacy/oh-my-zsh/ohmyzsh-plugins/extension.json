@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ohmyzsh-plugins",
+  "slug": "ohmyzsh-plugins",
+  "name": "Oh My Zsh Plugins",
+  "description": "Search Oh My Zsh plugins and read their documentation.",
+  "version": "0.1.0",
+  "author": "k8scat",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/ohmyzsh-plugins",
+  "platforms": ["macOS"],
+  "replaces": ["raycast.ohmyzsh-plugins", "7b2bc8e2-d18e-478d-ab6d-c2a360536ac3"],
+  "commands": [{
+    "name": "index",
+    "title": "Search Plugins",
+    "subtitle": "Oh My Zsh",
+    "description": "Search Plugins",
+    "mode": "view",
+    "runtime": "rust",
+    "platforms": ["macOS"],
+    "concurrency": "serialize",
+    "launcher": {"id": "extcmd:raycast.ohmyzsh-plugins:index", "recommendation": 0}
+  }],
+  "capabilities": ["clipboard.write", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

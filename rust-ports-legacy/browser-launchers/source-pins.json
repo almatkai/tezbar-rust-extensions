@@ -1,0 +1,52 @@
+{
+  "hostCommit": "03cc540",
+  "sources": {
+    "mozilla-firefox": {
+      "title": "Mozilla Firefox",
+      "storeId": "4f2f1045-8725-4c82-a486-6e6b587dd101",
+      "storeUrl": "https://www.raycast.com/crisboarna/mozilla-firefox",
+      "sourceCommit": "459326f4f557692a79246dba2d013746f56d724b",
+      "sourcePath": "extensions/mozilla-firefox",
+      "nativeId": "com.tezbar.native.mozilla-firefox",
+      "commands": {
+        "new-tab": "view",
+        "search-history": "view",
+        "search-bookmarks": "view"
+      }
+    },
+    "microsoft-edge": {
+      "title": "Microsoft Edge",
+      "storeId": "f4a2a361-3cf9-45a2-96ee-bb986952da4c",
+      "storeUrl": "https://www.raycast.com/KartikKumarSahoo/microsoft-edge",
+      "sourceCommit": "459326f4f557692a79246dba2d013746f56d724b",
+      "sourcePath": "extensions/microsoft-edge",
+      "nativeId": "com.tezbar.native.microsoft-edge",
+      "commands": {
+        "search-bookmarks": "view",
+        "search-tab": "view",
+        "search-history": "view",
+        "search-collections": "view",
+        "new-tab": "view",
+        "copy-active-tab-url": "no-view",
+        "search-workspace": "view"
+      }
+    },
+    "brave": {
+      "title": "Brave",
+      "storeId": "bfe58443-e0a1-4b2e-b612-cb61fa31444f",
+      "storeUrl": "https://www.raycast.com/ron-myers/brave",
+      "sourceCommit": "4ecf3f9ebaf1a33d9ca727d3535d6effe7f4e328",
+      "sourcePath": "extensions/brave",
+      "nativeId": "com.tezbar.native.brave",
+      "commands": {
+        "new-tab": "no-view",
+        "open-new-window": "no-view",
+        "open-new-incognito-window": "no-view",
+        "search-tab": "view",
+        "search-history": "view",
+        "search-bookmarks": "view",
+        "search-bookmark-folders": "view"
+      }
+    }
+  }
+}

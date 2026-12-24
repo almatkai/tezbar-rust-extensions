@@ -1,0 +1,18 @@
+{
+  "waveRow": 333,
+  "storeId": "42e01722-c96b-4440-8b10-994090b6c13e",
+  "storeUrl": "https://www.raycast.com/felixhaeberle/compress-pdf",
+  "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+  "sourcePath": "extensions/compress-pdf/",
+  "sourceManifestSha256": "34056b4db42f3842222311bc3333301a6571812b1bcbc62d7ca2268559b74929",
+  "nativeId": "com.tezbar.native.compress-pdf",
+  "ordinaryModes": {
+    "index": "view"
+  },
+  "sourceFiles": {
+    "reference/package.json": "34056b4db42f3842222311bc3333301a6571812b1bcbc62d7ca2268559b74929",
+    "reference/README.md": "82eb449bbe6a7506ab28e78efc377aac21e7de0da90b07911ca93a22552aa4cb",
+    "resources/command-icon.png": "1d9c5ad595516e60d6187fe3ca092fa3c69c65572f3e171288d2d9666689307c",
+    "licenses/RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755"
+  }
+}

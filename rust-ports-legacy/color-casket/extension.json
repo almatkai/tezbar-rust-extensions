@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.color-casket",
+  "slug": "color-casket",
+  "version": "0.1.0",
+  "name": "Color Casket",
+  "description": "Pick colors and convert between HEX, RGB, HSL, and CSS color names.",
+  "author": "slavarazum",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/color-casket",
+  "platforms": ["macOS"],
+  "replaces": ["raycast.color-casket", "2e2cc974-8a9b-42b1-9426-33135f71e14b"],
+  "commands": [
+    {
+      "name": "index", "title": "Render Color", "description": "Render color by string representation",
+      "mode": "view", "runtime": "rust", "platforms": ["macOS"], "concurrency": "serialize", "timeoutMs": 180000,
+      "launcher": {"id": "extcmd:raycast.color-casket:index", "recommendation": 0}
+    },
+    {
+      "name": "picker", "title": "Pick Color", "description": "Pick color from everywhere",
+      "mode": "no-view", "runtime": "rust", "platforms": ["macOS"], "concurrency": "serialize", "timeoutMs": 180000,
+      "icon": "resources/picker-icon.png", "launcher": {"id": "extcmd:raycast.color-casket:picker", "recommendation": 1}
+    }
+  ],
+  "preferences": [
+    {
+      "data": [
+        {"title": "HEX", "value": "HEX"}, {"title": "RGB", "value": "RGB"},
+        {"title": "HSL", "value": "HSL"}, {"title": "Keyword", "value": "Keyword"}
+      ],
+      "default": "HEX", "description": "Default format for color picker", "name": "format",
+      "required": false, "title": "Default Format", "type": "dropdown"
+    }
+  ],
+  "capabilities": ["clipboard.write", "window.visibility", "window.launchCommand", "selection.read"],
+  "artifacts": {},
+  "files": {}
+}

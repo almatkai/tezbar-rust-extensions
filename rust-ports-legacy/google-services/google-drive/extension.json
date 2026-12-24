@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-drive",
+  "slug": "google-drive",
+  "name": "Google Drive",
+  "description": "Fuzzy-search your mounted or mirrored Google Drive files.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.google-drive",
+    "com.tezbar.google-drive"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "File Search",
+      "subtitle": "Google Drive",
+      "description": "Fuzzy-search your mounted or mirrored Google Drive folder.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "googleDriveRootPath",
+      "title": "Google Drive root path",
+      "description": "Absolute path to the Google Drive mount or mirrored folder.",
+      "type": "textfield",
+      "default": "~/Google Drive",
+      "required": false
+    },
+    {
+      "name": "shouldShowHiddenFiles",
+      "title": "Show hidden files",
+      "type": "checkbox",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "shouldShowDirectories",
+      "title": "Show directories",
+      "type": "checkbox",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "excludePaths",
+      "title": "Exclude Paths",
+      "description": "Comma-separated absolute folder or file paths to exclude.",
+      "type": "textfield",
+      "default": "",
+      "required": false
+    },
+    {
+      "name": "autoReindexingInterval",
+      "title": "Auto Reindexing Interval",
+      "description": "Reindex on the next search or launch once this interval expires.",
+      "type": "dropdown",
+      "default": "604800000",
+      "required": false,
+      "data": [
+        {
+          "title": "Every hour",
+          "value": "3600000"
+        },
+        {
+          "title": "Every 2 hours",
+          "value": "7200000"
+        },
+        {
+          "title": "Every 3 hours",
+          "value": "10800000"
+        },
+        {
+          "title": "Every 6 hours",
+          "value": "21600000"
+        },
+        {
+          "title": "Every 12 hours",
+          "value": "43200000"
+        },
+        {
+          "title": "Every day",
+          "value": "86400000"
+        },
+        {
+          "title": "Every 2 days",
+          "value": "172800000"
+        },
+        {
+          "title": "Twice a week",
+          "value": "302400000"
+        },
+        {
+          "title": "Every week",
+          "value": "604800000"
+        },
+        {
+          "title": "Every 15 days",
+          "value": "1296000000"
+        },
+        {
+          "title": "Every month",
+          "value": "2592000000"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/google-drive/",
+  "artifacts": {},
+  "files": {},
+  "author": "vishaltelangre",
+  "icon": "resources/icon.png"
+}

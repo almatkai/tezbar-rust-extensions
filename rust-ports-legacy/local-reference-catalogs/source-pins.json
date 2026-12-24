@@ -1,0 +1,53 @@
+{
+  "ports": [
+    {
+      "storeId": "03d280d0-1d38-4f77-ba37-963dcb8d1aac",
+      "storeUrl": "https://www.raycast.com/manumorante/git-commands",
+      "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+      "sourcePath": "extensions/git-commands/",
+      "nativeId": "com.tezbar.native.git-commands",
+      "slug": "git-commands",
+      "sourceManifestSha256": "a2a28fe7cdda243f5a3b4540d8e76f9b02e85c1e70e0ee3e49ece8bb8a7d71af",
+      "files": {
+        "package.json": "a2a28fe7cdda243f5a3b4540d8e76f9b02e85c1e70e0ee3e49ece8bb8a7d71af",
+        "assets/icon.png": "9b661e2650087fbe421dc1233e11e6a2276b1ed338cf6c36d7f1524571f1cf18",
+        "src/alias.json": "cac7aa5260185b6edcf52b015e23c24180a52a152c9cd63b31d967a5faa48de3",
+        "src/search-commands.tsx": "bd83d24d9dc4b2ea3213dfbf30e91660f13352f3191f8a615930808075c91ff4",
+        "src/types.d.ts": "54fe220c3e1e23319ccdbce87853c4ddb197a3a8dd278b1deebcb81d6d625454"
+      }
+    },
+    {
+      "storeId": "02dea62d-2bce-433f-9d03-d557f689029d",
+      "storeUrl": "https://www.raycast.com/harumeri/claude-code-cheatsheet",
+      "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "sourcePath": "extensions/claude-code-cheatsheet/",
+      "nativeId": "com.tezbar.native.claude-code-cheatsheet",
+      "slug": "claude-code-cheatsheet",
+      "sourceManifestSha256": "066a92799377df6db1ff8163456e764b88c839ec1b9bc32fe246f18a97e54454",
+      "files": {
+        "package.json": "066a92799377df6db1ff8163456e764b88c839ec1b9bc32fe246f18a97e54454",
+        "assets/extension_icon.png": "5e433bb16db8ba0a93e3ad3131b34a55bb942ca8f2a020b5ddb50d97d889fdab",
+        "src/index.tsx": "8d9205803d6a3fd5676be0aaa1c9e0609dfc5e8499554575fd1f14d8a8d0c4bc",
+        "src/components/CommandList.tsx": "fe0b5fde0588b702bf77c8269bb03375e0e8a8beb2b47ec64becb04410991c9b",
+        "src/hooks/useCopyToClipboard.ts": "ce37347f4889c0b460f2401404267eebdd5330044d4df71fe22ebab33e12d5a2",
+        "src/constants/ui.ts": "b3df1c54f8f99acd3d8993e04830f72420a1ffaf6c45810035520f58b1850a3e",
+        "src/constants/strings.ts": "8e8f557bb889c472e2a4b902e926da585d46d2590b74f8ca80e37816cd7e0afa",
+        "src/data/index.ts": "dfa20dafb9982cc19b5fe14cb026391032d60441ae0819b7e1f3fe0a1f003bf4",
+        "src/utils/filterUtils.ts": "50b717e1ad95837fc799d1143cfecb1f61e84ca58dfaed67af7de9b1d375bbb7",
+        "src/utils/markdownUtils.ts": "f0bdda30f28aa4f8e7d05e2648050d3eade5555c85a3e052790e271bd08cb70b",
+        "src/types/index.ts": "19effd7f4063fd74e55e3ed5e2868c2f2455c31ac866fd4a45b646a8b7898d47",
+        "src/data/basic-commands.json": "32e467655ddd4a50b242d56f9ba84a409dcf2aeb4804cc3303e206cbb53394ae",
+        "src/data/cli-flags.json": "4c87afceb21c83523aec0f619dca34db331bd789d09625d93f588aa1bbd8ac81",
+        "src/data/environment.json": "c72b4066089f1e76e45ca0ff6f86cb0d8376fcba97fc1904b36d7284764ef5db",
+        "src/data/settings.json": "426d6ba2a24722524ce9386c9b351ef959e6f561ef53f85833aaddf6b213bc7a",
+        "src/data/slash-commands.json": "c114de8d84720952ac7a8cb9903a37a00044787e3e962760923b7a66f4adaaff",
+        "src/data/thinking-keywords.json": "7fdfb95a91820f3ee59530168817b3a04464c791f83ca33f42094963a110d8f2",
+        "src/components/ListItem/CommandItem.tsx": "0bb433d516c089177d4db212e72a689e55094d88a0df42835f625f884bb42415",
+        "src/components/ListItem/ThinkingKeywordItem.tsx": "7cd78ed2a66e7e499e49de926d82fc3cccd5c1765f4892319ef902036013ca8f",
+        "src/utils/constants.ts": "b1b279ef5ea08eb02ad54c22a42d1aba4108aaf755c67342492eb4bc5af4299b",
+        "src/components/Detail/DetailActions.tsx": "102a60d5c7eb8e8c53fdf23d76b2136f30b4d153676d498f2414f4b56b37ce06",
+        "src/components/ListItem/shared/ActionPanels.tsx": "a063b697e0e900738f3990d19620416174798df1c15cadb3d529cef732d8b782"
+      }
+    }
+  ]
+}

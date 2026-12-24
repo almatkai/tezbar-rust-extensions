@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "meme-generator",
+    "storeId": "556537dc-1faa-4906-a1b7-d1288efafb56",
+    "storeUrl": "https://www.raycast.com/timoransky/meme-generator",
+    "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+    "sourcePath": "extensions/meme-generator/",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "commands": [
+      {
+        "name": "generateMeme",
+        "mode": "view"
+      },
+      {
+        "name": "generateMemeMemegen",
+        "mode": "view"
+      }
+    ],
+    "sourceSha256": {
+      "README.md": "22555c90c952e71b2c491da064d7d598adf40f3a7e3d781aa97d27c0ea0bcbc1",
+      "assets/command-icon.png": "e171ad6814f4a189d91a713b1866f5730c967ccea8ca7ccde21d340ec4d8aae1",
+      "package.json": "4a47371e58461447312b1afa20b8ec24cbbc374ba9b560384ee448632de57e9e",
+      "src/api/imgflip/index.ts": "64113552008dbdd5b3ef5548419d28fe74d4d4251d7d23dfed5ac3130e3cc8ed",
+      "src/api/imgflip/types.ts": "2805b4f8bc987267003e80483b343c3d18f7e965371d4aa0641bf7c676785e71",
+      "src/api/index.ts": "5f1ef2471b92b918f5bb61ba0ad9af5b5301337aeac6eae53feca1bbe91fffd5",
+      "src/api/memegen/index.ts": "2c82d146d251555fae1ecd31c2e1b71235f39b8e869493cef29bcfb118740c3d",
+      "src/api/memegen/types.ts": "d29c43b4bb93a3c615576782fe9cddbcab95d6d9e408c990f5d964819c6fd546",
+      "src/api/types.ts": "aca31d2707dd781ebda8037457f2b535a49b6c1b3523ed51174b0f7b7295b102",
+      "src/components/MemeEditor.tsx": "ae8026736f3402f37d043b895249eda103e410d455caf4a1c99247dcb3fc21a3",
+      "src/components/MemeForm.tsx": "628d5437e9c7db22dd3d11a71632c630300719a71109e8a2f06148dc8e425590",
+      "src/components/MemeGrid.tsx": "cc3bfc3f9550511a1195fa7ce14e5142d830160fc941e1c4b931e55a3ad35a26",
+      "src/components/MemePreview.tsx": "89ed268062d5135bd1bf7b90215d1f8967028936cc5af9dd98951d9ae403d8c2",
+      "src/generateMeme.tsx": "e084b39d7524db620e9dae4b7dcd7faf0e87cffabf143c69945b7384e551293e",
+      "src/generateMemeMemegen.tsx": "dd725ab34b801b56fcfc15d491bacf43840d488c2626e9aa4a387c445a02af57",
+      "src/hooks/useDebouncedValue.ts": "35f87eb2cbd727460eb6c8d8eec8e2b1e0eeb1161e41149dc4a5ade6d6da68e4",
+      "src/lib/buildMemegenImageUrl.ts": "6b969959315af0c3ec875de51bda357eea3d769f649d4be9985506017d73785c",
+      "src/lib/copyFileToClipboard.ts": "0d43b462fea54dd269495b94a60b9ecedc827d2d95b34da18db2343fd202d031",
+      "src/tools/find-meme-template.ts": "bc0c885feec5bc5dd3012d6a2f2a37af35d6b4eea3de379337824025cce8301f",
+      "src/tools/generate-meme-from-template.ts": "07729474512dcec419daa211edd2ce6232c880b0f2f5714f02c31fc086f52630",
+      "src/tools/search-meme-templates.ts": "61385ea72c1bb6f2593e85f29a9d217cdb5e1d3bac054e046f61bdae0bb5e503"
+    }
+  },
+  {
+    "slug": "crypto-portfolio-tracker",
+    "storeId": "f6ed52b4-e79e-42a8-9c22-f539dc252816",
+    "storeUrl": "https://www.raycast.com/narghev/crypto-portfolio-tracker",
+    "sourceCommit": "e38232e713cc42a58cac81b8d3af9261fd1624e5",
+    "sourcePath": "extensions/crypto-portfolio-tracker/",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "commands": [
+      {
+        "name": "add-ethereum-address",
+        "mode": "no-view"
+      },
+      {
+        "name": "portfolio",
+        "mode": "view"
+      }
+    ],
+    "sourceSha256": {
+      "README.md": "cd72f820e592af604f2b30877412b6e0c25a7d7b53edd08ab3c044ab2f655cf3",
+      "assets/extension-icon.png": "386fa9c23175d9b2c0daedabd56a7be1002585152319b3629d0f556fe5de0dc4",
+      "package.json": "d114b58dbd82bbf7f6b93d6714f7a44f00965605a41f1135c70a478674e67ede",
+      "src/add-ethereum-address.ts": "09a0b2e164922d38f2f09d986b0ff16e765d2275d569fb9630f2640ce7f6f4bd",
+      "src/api/ethereum.ts": "ea8fd1fdef5a6d0bd25fbbbf8b13588025bb70b7ae655fe38a50b8c2de3fb68b",
+      "src/components/EthAddressDetail.tsx": "9226d6fa4c7e29f7cfb678832a703fea357eebe53b75a36fa5fd72f25d3268ff",
+      "src/hooks/usePortfolio.ts": "f4c5e9ce20c5c317dfc84dfd97967340e08c7c6abd6d8115b51aab28e031f2ef",
+      "src/portfolio.tsx": "5606326458cf8db67f0bb9539c133745f12175900b9acafcf3ae958e62e98298",
+      "src/util/address-name.ts": "077abef8d74c21d56261a0b5e7b93ea9177b78bce8d63774593076f9bbc72df1",
+      "src/util/portfolio.ts": "dc011f0aeeb677547817e98454d30cd1c5cff26d853ad0ff9bb868d8a8c01ebf",
+      "src/util/tokens.ts": "4d5e63b51937a0d815555b51aad30c7fe751da8a6b282780e25a971411650e14",
+      "src/util/validation.ts": "d29df6ea9c4dd1ae5579d4217760c22c008042b3b7373865eeeb5038d345902c"
+    }
+  },
+  {
+    "slug": "recents",
+    "storeId": "3973f5a6-79f0-4f65-a15b-211216310ee5",
+    "storeUrl": "https://www.raycast.com/GastroGeek/recents",
+    "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+    "sourcePath": "extensions/recents/",
+    "platforms": [
+      "macOS"
+    ],
+    "commands": [
+      {
+        "name": "recents",
+        "mode": "view"
+      },
+      {
+        "name": "recentApplications",
+        "mode": "view"
+      },
+      {
+        "name": "recentDocuments",
+        "mode": "view"
+      },
+      {
+        "name": "recentDownloads",
+        "mode": "view"
+      },
+      {
+        "name": "recentFolders",
+        "mode": "view"
+      }
+    ],
+    "sourceSha256": {
+      "README.md": "ac2a3d5432ee61af5e9d5c97e10e9768f15c30b3a5b6f815825601100cd28ad9",
+      "assets/recents.png": "e001b80ba9c9beb141d1fe844bf5b0d8dbee231d4af279cc9aba373392828d4a",
+      "package.json": "72e02c2ba2a0973bcba15ff5fbc090d0c4b845520e460cb29133d98fbc52fbfc",
+      "src/global.d.ts": "291a490be0a4845b756d4bf70baf497518013f65630fca0ac93d011685ea4c07",
+      "src/recentApplications.tsx": "d7c7684accc6e3a18d3fa7a6c1c12fa576d9fad0df44b4057822245f3c53200d",
+      "src/recentDocuments.tsx": "3d6656bebb6e0616a886a08289ff2a968a18d5f49372bd0dcf81bd3a526a655b",
+      "src/recentDownloads.tsx": "532b3d37a6ba004d5709921763a4798ec3152da659e4ec40e89fd8fdff93e126",
+      "src/recentFolders.tsx": "4982129b3c20fc3ea575858f346aa3655916ee0a90fbdd9b59f255811a6b12ba",
+      "src/recents.tsx": "687023a8a240de10d420bea2b92d8e9de932d2e3db1e69d903e758bf3cca3a8a",
+      "src/types.tsx": "a0a9983ae87694502c9d5384f5df867ab0eb84a5e8037c55ce92648aa38152c8",
+      "src/utils.tsx": "dcdc3f76dbb8afb90e833d1e76169fec9b47a72524e2909f2f7e48166e5e820f"
+    }
+  },
+  {
+    "slug": "google-chrome-profiles",
+    "storeId": "59250a66-a660-485a-8ebc-dba24ddbece4",
+    "storeUrl": "https://www.raycast.com/frouo/google-chrome-profiles",
+    "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+    "sourcePath": "extensions/google-chrome-profiles/",
+    "platforms": [
+      "macOS"
+    ],
+    "commands": [
+      {
+        "name": "index",
+        "mode": "view"
+      },
+      {
+        "name": "move-current-tab",
+        "mode": "view"
+      },
+      {
+        "name": "open-profile",
+        "mode": "no-view"
+      }
+    ],
+    "sourceSha256": {
+      "README.md": "5cf0398cedd86ec92a830e65346c576942617f923423a44616335010583fb915",
+      "assets/command-icon.png": "054c8fa9be54d6d6a205d2c9306ac4c824f611da1d86f3565bb14a5b3d18c892",
+      "package.json": "9c178de0a64061249661c0d452884887732798c16dc32b20cb3aa4b0630c9411",
+      "src/index.tsx": "061466e1d1ec350fecee28c92462e9c92ec9eff77ee446b08f785b2691ab7707",
+      "src/move-current-tab.tsx": "6b1e6460bf50815db423c5673198f508b5d2b8ca80c77e68ba73d68e56b7e633",
+      "src/open-profile.tsx": "2b7a198ec7cd04461cc357f7940cdf2383df53dd28488d3c623de15d6e5f65a2",
+      "src/util/chrome.ts": "82c3b4ad29db1751892f8580d7b8669cac5bc560a35aac50039397ec715c1498",
+      "src/util/profiles.ts": "2ac75004982afeadca627978e76b884c9ffac24055aff722db0163e6da38d4d2",
+      "src/util/types.ts": "8a082ba88c395571b74f3888047dc614cf497d268af2f22576e7f43d87781fae",
+      "src/util/util.ts": "cdaa53cb9de0924fda72230de159e1455f9cb8f3c367788deddc366462791a61"
+    }
+  }
+]

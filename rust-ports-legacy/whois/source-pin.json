@@ -1,0 +1,16 @@
+{
+  "storeId": "d8efbf96-fc88-4c9b-b282-539f63f18e2d",
+  "storeUrl": "https://www.raycast.com/zavbala/whois",
+  "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+  "sourcePath": "extensions/whois/",
+  "nativeId": "com.tezbar.native.whois",
+  "slug": "whois",
+  "sourceManifestSha256": "f168b7680516f76a7918528bdaa3f540bcabfa2e22fe6085219cfc80aafb97f8",
+  "files": {
+    "package.json": "f168b7680516f76a7918528bdaa3f540bcabfa2e22fe6085219cfc80aafb97f8",
+    "assets/extension_icon.png": "993f365868b783b2260fcb1d8cfd68ad69f8016906b7ada4e3b7379cc0addca8",
+    "src/whois.tsx": "dba2782d3d5fbd5084c2eaac2722783ffb4a8d5d97dfafae050bb1952b86cc2b",
+    "src/utils/index.ts": "4020a2451a6f09fbdc67e3a05f06205f9b48247a154281f46256c7873c16cd51",
+    "src/utils/ccslds.ts": "8682a2c202e4997bead792054a8e546f29ebbc71df115c706bd2a4f801e3f33b"
+  }
+}

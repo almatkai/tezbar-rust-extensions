@@ -1,0 +1,207 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.superwhisper",
+  "slug": "superwhisper",
+  "name": "Superwhisper - Offline Voice to Text",
+  "description": "Start superwhisper voice-to-text recordings, switch modes, search transcription history and copy or paste your last transcript on Mac.",
+  "version": "0.1.0",
+  "author": "nchudleigh",
+  "icon": "resources/superwhisper-light-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/superwhisper/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.superwhisper",
+    "a15c1c86-ec1d-4e0f-a41c-63113b812883"
+  ],
+  "commands": [
+    {
+      "name": "toggle-record",
+      "title": "Start Recording",
+      "subtitle": "superwhisper",
+      "description": "Start Recording",
+      "mode": "no-view",
+      "icon": "resources/superwhisper-light-icon.png",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.superwhisper:toggle-record"
+      }
+    },
+    {
+      "name": "search-history",
+      "title": "Search History",
+      "subtitle": "superwhisper",
+      "description": "Search through your recording history",
+      "mode": "view",
+      "icon": "resources/superwhisper-light-icon.png",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.superwhisper:search-history"
+      }
+    },
+    {
+      "name": "copy-last-history",
+      "title": "Copy Last History",
+      "subtitle": "superwhisper",
+      "description": "Copy the most recent Superwhisper transcript to clipboard",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "transcriptVariant",
+          "title": "Transcript Variant",
+          "description": "Transcript variant to copy",
+          "type": "dropdown",
+          "required": true,
+          "default": "processed",
+          "data": [
+            {
+              "title": "AI Processed",
+              "value": "processed"
+            },
+            {
+              "title": "Unprocessed",
+              "value": "unprocessed"
+            }
+          ]
+        }
+      ],
+      "icon": "resources/superwhisper-light-icon.png",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.superwhisper:copy-last-history"
+      }
+    },
+    {
+      "name": "paste-last-history",
+      "title": "Paste Last History",
+      "subtitle": "superwhisper",
+      "description": "Paste the most recent Superwhisper transcript into the active app",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "transcriptVariant",
+          "title": "Transcript Variant",
+          "description": "Transcript variant to paste",
+          "type": "dropdown",
+          "required": true,
+          "default": "processed",
+          "data": [
+            {
+              "title": "AI Processed",
+              "value": "processed"
+            },
+            {
+              "title": "Unprocessed",
+              "value": "unprocessed"
+            }
+          ]
+        }
+      ],
+      "icon": "resources/superwhisper-light-icon.png",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.superwhisper:paste-last-history"
+      }
+    },
+    {
+      "name": "select-mode",
+      "title": "Select Mode",
+      "subtitle": "superwhisper",
+      "description": "Change the mode you are using",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "modeDir",
+          "title": "Mode Directory",
+          "description": "Directory configured to store mode files",
+          "type": "directory",
+          "required": false,
+          "default": "~/Documents/superwhisper/modes"
+        }
+      ],
+      "icon": "resources/superwhisper-light-icon.png",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.superwhisper:select-mode"
+      }
+    },
+    {
+      "name": "open-settings",
+      "title": "Open Settings",
+      "subtitle": "superwhisper",
+      "description": "Open the superwhisper settings page",
+      "mode": "no-view",
+      "icon": "resources/superwhisper-light-icon.png",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.superwhisper:open-settings"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "recordingDir",
+      "title": "Recording Directory",
+      "description": "Directory configured to store recording files",
+      "type": "directory",
+      "required": false,
+      "default": "~/Documents/superwhisper/recordings"
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

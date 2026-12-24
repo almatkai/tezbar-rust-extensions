@@ -1,0 +1,5 @@
+Hacker News for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/f8e165c85832e16d9c24152bbb98b4871b954fc8/extensions/hacker-news/
+by thomas. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

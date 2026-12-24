@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-meet",
+  "slug": "google-meet",
+  "name": "Google Meet",
+  "description": "Create a Google Meet room, copy its link, and optionally open it.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.google-meet",
+    "com.tezbar.google-meet"
+  ],
+  "commands": [
+    {
+      "name": "default-profile",
+      "title": "Create Meet",
+      "subtitle": "Google Meet",
+      "description": "Create and open a meeting using your default Google account.",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "default-profile-and-refocus",
+      "title": "Create Meet and Refocus",
+      "subtitle": "Google Meet",
+      "description": "Create a meeting, copy its link, and return to your previous app.",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "manual-profile",
+      "title": "Create Meet with Specified Profile",
+      "subtitle": "Google Meet",
+      "description": "Choose a connected Google account, then create and open a meeting.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "manual-profile-and-refocus",
+      "title": "Create Meet and Refocus with Specified Profile",
+      "subtitle": "Google Meet",
+      "description": "Choose a connected Google account, copy a new meeting link, and return to your previous app.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "preferredBrowser",
+      "title": "Preferred Browser",
+      "description": "Optional browser to open after creating a Meet room.",
+      "type": "appPicker",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "shell.openWithApp",
+    "window.visibility",
+    "window.suppressBlur"
+  ],
+  "repository": "https://github.com/raycast/extensions",
+  "artifacts": {},
+  "files": {}
+}

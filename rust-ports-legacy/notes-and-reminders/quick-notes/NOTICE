@@ -1,0 +1,1 @@
+Quick Notes Rust port for Tezbar: upstream raycast/extensions commit 480c8790efdca370fda96f8f95bc914604e362d5 path extensions/quick-notes/ (Store UUID c678e5e0-0b84-4985-af11-a72871163b50, MIT, author biknandy). Upstream package.json SHA-256: d04e3451086043d50b8dc93483b09c21556326e1cf398b499f9daf8f150e2d01. See licenses/UPSTREAM-LICENSE and licenses/RAYCAST-LICENSE.

@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.git-repos",
+  "slug": "git-repos",
+  "name": "Git Repos",
+  "description": "Find local Git repositories and worktrees, open them, clone over HTTPS, or move checked repositories to the Trash.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/git-repos/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.git-repos",
+    "e0a4c081-81fa-44ca-a689-08e4920ee819"
+  ],
+  "commands": [
+    {
+      "name": "list",
+      "title": "List Repos",
+      "description": "Quickly access your local git repositories and open them in your favorite editor or any app",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "remove-repo",
+      "title": "Remove Repo",
+      "description": "Safely remove a local git repository from your filesystem",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "clone-repo",
+      "title": "Clone Repo",
+      "description": "Clone a git repository into one of your configured scan directories",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "repoScanPath",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Path to scan for Git Repos",
+      "description": "Path to scan for Git Repos. ~/ is expanded. Use : to separate multiple paths (macOS) or ; (Windows)"
+    },
+    {
+      "name": "repoScanDepth",
+      "type": "dropdown",
+      "required": false,
+      "title": "Max scan depth",
+      "data": [
+        {
+          "title": "2",
+          "value": "2"
+        },
+        {
+          "title": "3",
+          "value": "3"
+        },
+        {
+          "title": "4",
+          "value": "4"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "6",
+          "value": "6"
+        }
+      ],
+      "description": "Maximum depth to scan for repos",
+      "default": "3"
+    },
+    {
+      "name": "includeSubmodules",
+      "type": "checkbox",
+      "required": false,
+      "title": "Scan options",
+      "label": "Include submodules",
+      "default": false,
+      "description": "Include submodules in scan"
+    },
+    {
+      "name": "searchKeys",
+      "type": "dropdown",
+      "required": false,
+      "title": "Search by",
+      "data": [
+        {
+          "title": "Name",
+          "value": "name"
+        },
+        {
+          "title": "Path",
+          "value": "fullPath"
+        }
+      ],
+      "default": "name",
+      "description": "What to match against when searching"
+    },
+    {
+      "name": "openWith1",
+      "type": "textfield",
+      "required": false,
+      "title": "Open With 1",
+      "description": "Optional absolute path to an application or executable.",
+      "default": ""
+    },
+    {
+      "name": "openWith2",
+      "type": "textfield",
+      "required": false,
+      "title": "Open With 2",
+      "description": "Optional absolute path to an application or executable.",
+      "default": ""
+    },
+    {
+      "name": "openWith3",
+      "type": "textfield",
+      "required": false,
+      "title": "Open With 3",
+      "description": "Optional absolute path to an application or executable.",
+      "default": ""
+    },
+    {
+      "name": "openWith4",
+      "type": "textfield",
+      "required": false,
+      "title": "Open With 4",
+      "description": "Optional absolute path to an application or executable.",
+      "default": ""
+    },
+    {
+      "name": "openWith5",
+      "type": "textfield",
+      "required": false,
+      "title": "Open With 5",
+      "description": "Optional absolute path to an application or executable.",
+      "default": ""
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.openWithApp",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "moored",
+  "icon": "resources/icon.png"
+}

@@ -1,0 +1,14 @@
+{
+  "storeId": "c908deb4-665f-48ca-aa5a-ad6423388a1b",
+  "storeUrl": "https://www.raycast.com/mathieudutour/wolfram-alpha",
+  "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+  "waveRow": 265,
+  "nativeId": "com.tezbar.native.wolfram-alpha",
+  "sourcePath": "extensions/wolfram-alpha",
+  "sourceManifestSha256": "1500fe258e776659abec99224fe8c5e88193a7015a2747312ce28e9ebb979930",
+  "iconSha256": "ca66aa1c408d98c81acb9ea2461ac1bad8b39a1555977fbe7d19d28e63bdf9b2",
+  "licenseSha256": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+  "ordinaryModes": {
+    "index": "view"
+  }
+}

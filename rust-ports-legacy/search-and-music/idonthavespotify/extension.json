@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.idonthavespotify",
+  "slug": "idonthavespotify",
+  "version": "0.1.0",
+  "name": "I Don't Have Spotify",
+  "description": "Convert music links between Spotify, Apple Music, YouTube Music, Deezer, SoundCloud, Tidal, Qobuz, Bandcamp and Pandora and copy them.",
+  "author": "sjdonado",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/idonthavespotify",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.idonthavespotify",
+    "57f6ef92-565c-4af1-96ca-161780092ea5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Convert Link to All Platforms",
+      "subtitle": "I Don't Have Spotify",
+      "description": "Effortlessly convert music links between streaming services.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.idonthavespotify:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toSpotify",
+      "title": "Convert Link to Spotify",
+      "subtitle": "I Don't Have Spotify",
+      "description": "Convert a music link to Spotify and copy it to the clipboard.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.idonthavespotify:toSpotify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toYouTube",
+      "title": "Convert Link to YouTube Music",
+      "subtitle": "I Don't Have Spotify",
+      "description": "Convert a music link to YouTube Music and copy it to the clipboard.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.idonthavespotify:toYouTube",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toAppleMusic",
+      "title": "Convert Link to Apple Music",
+      "subtitle": "I Don't Have Spotify",
+      "description": "Convert a music link to Apple Music and copy it to the clipboard.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.idonthavespotify:toAppleMusic",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toDeezer",
+      "title": "Convert Link to Deezer",
+      "subtitle": "I Don't Have Spotify",
+      "description": "Convert a music link to Deezer and copy it to the clipboard.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.idonthavespotify:toDeezer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toSoundCloud",
+      "title": "Convert Link to SoundCloud",
+      "subtitle": "I Don't Have Spotify",
+      "description": "Convert a music link to SoundCloud and copy it to the clipboard.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.idonthavespotify:toSoundCloud",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toTidal",
+      "title": "Convert Link to Tidal",
+      "subtitle": "I Don't Have Spotify",
+      "description": "Convert a music link to Tidal and copy it to the clipboard.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.idonthavespotify:toTidal",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toQobuz",
+      "title": "Convert Link to Qobuz",
+      "subtitle": "I Don't Have Spotify",
+      "description": "Convert a music link to Qobuz and copy it to the clipboard.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.idonthavespotify:toQobuz",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toBandcamp",
+      "title": "Convert Link to Bandcamp",
+      "subtitle": "I Don't Have Spotify",
+      "description": "Convert a music link to Bandcamp and copy it to the clipboard.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.idonthavespotify:toBandcamp",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toPandora",
+      "title": "Convert Link to Pandora",
+      "subtitle": "I Don't Have Spotify",
+      "description": "Convert a music link to Pandora and copy it to the clipboard.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.idonthavespotify:toPandora",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "instanceUrl",
+      "title": "Self-Hosted Instance URL",
+      "description": "Set a self-hosted I Don't Have Spotify instance with API search enabled. Use HTTPS for remote instances or HTTP for a local loopback address.",
+      "type": "textfield",
+      "placeholder": "http://127.0.0.1:3000",
+      "required": false
+    }
+  ],
+  "artifacts": {},
+  "files": {}
+}

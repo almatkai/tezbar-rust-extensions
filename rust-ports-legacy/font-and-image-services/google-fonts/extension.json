@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-fonts",
+  "slug": "google-fonts",
+  "name": "Google Fonts",
+  "description": "Search Google Fonts with previews and copy the HTML link or CSS @import code to use a font on your website.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/google-fonts/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.google-fonts"
+  ],
+  "commands": [
+    {
+      "name": "search-fonts",
+      "title": "Search Fonts",
+      "description": "Search and use fonts from Google Fonts",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "GastroGeek"
+}

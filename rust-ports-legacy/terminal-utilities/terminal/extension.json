@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.terminal",
+  "slug": "terminal",
+  "name": "Terminal",
+  "description": "Open a new window or new tab in the macOS Terminal app with a hotkey.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/terminal/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.terminal"
+  ],
+  "commands": [
+    {
+      "name": "new-termninal-window",
+      "title": "New Terminal Window",
+      "description": "Launch a new window in Terminal",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "new-terminal-tab",
+      "title": "New Terminal Tab",
+      "description": "Launch a new tab in Terminal",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "ron-myers"
+}

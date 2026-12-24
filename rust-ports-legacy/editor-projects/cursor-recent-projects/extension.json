@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cursor-recent-projects",
+  "slug": "cursor-recent-projects",
+  "name": "Cursor",
+  "author": "degouville",
+  "description": "Search and open recent projects in the Cursor AI code editor, open Finder items in Cursor and install or manage Cursor extensions.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/cursor-icon.png",
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/cursor-recent-projects/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.cursor-recent-projects"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Recent Projects",
+      "subtitle": "Cursor",
+      "description": "Search and open recent projects from Cursor.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "open-with-cursor",
+      "title": "Open with Cursor",
+      "subtitle": "Cursor",
+      "description": "Opens the currently selected Finder item with Cursor.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "open-new-window",
+      "title": "Open New Window",
+      "subtitle": "Cursor",
+      "description": "Opens a new Cursor window.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "extensions",
+      "title": "Show Installed Extensions",
+      "description": "Manage Installed Extensions",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "install-extension",
+      "title": "Install Extension",
+      "description": "Install Extensions from the Cursor Marketplace",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    },
+    {
+      "name": "active-workspaces",
+      "title": "Show Active Workspaces",
+      "subtitle": "Cursor",
+      "description": "Show currently active Cursor windows and workspaces",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "layout",
+      "title": "View Layout",
+      "type": "dropdown",
+      "required": false,
+      "default": "list",
+      "description": "Select the layout of the view",
+      "data": [
+        {
+          "value": "list",
+          "title": "List"
+        },
+        {
+          "value": "grid",
+          "title": "Grid"
+        }
+      ]
+    },
+    {
+      "name": "keepSectionOrder",
+      "type": "checkbox",
+      "title": "Advanced",
+      "required": false,
+      "label": "Keep Section Order",
+      "default": false,
+      "description": "Keep the order of the sections while searching folders, files, etc."
+    },
+    {
+      "name": "closeOtherWindows",
+      "type": "checkbox",
+      "title": "Usability",
+      "required": false,
+      "label": "Close Other Cursor Windows",
+      "default": false,
+      "description": "Close other Cursor windows when opening a project"
+    },
+    {
+      "name": "terminalApp",
+      "type": "appPicker",
+      "default": "com.apple.Terminal",
+      "required": false,
+      "title": "Terminal App",
+      "description": "Select which Terminal App to use when opening with a terminal"
+    },
+    {
+      "name": "showGitBranch",
+      "type": "checkbox",
+      "title": "Git Integration",
+      "required": false,
+      "label": "Show Git Branch",
+      "default": true,
+      "description": "Display the current Git branch for files and folders in Git repositories"
+    },
+    {
+      "name": "gitBranchColor",
+      "type": "textfield",
+      "title": "Git Integration Color",
+      "required": false,
+      "label": "Git Branch Color",
+      "default": "",
+      "description": "Hexadecimal color code for Git branch tag (e.g., #00FF00). Leave empty to use default green"
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "selection.read",
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

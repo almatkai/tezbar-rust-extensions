@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quick-call",
+  "slug": "quick-call",
+  "name": "Quick Phone Call",
+  "description": "Open the default macOS phone app for a typed, selected, or copied number.",
+  "author": "karbassi",
+  "version": "0.1.0",
+  "icon": "resources/phone-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.quick-call",
+    "688897de-62df-48a4-8fb8-58149d057389"
+  ],
+  "capabilities": [
+    "window.visibility",
+    "selection.read",
+    "clipboard.read",
+    "shell.open"
+  ],
+  "commands": [
+    {
+      "name": "quick-call",
+      "title": "Phone Call",
+      "description": "Make a quick phone call",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "number",
+          "placeholder": "phone number",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-call:quick-call",
+        "recommendation": 0
+      }
+    }
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/quick-call/"
+}

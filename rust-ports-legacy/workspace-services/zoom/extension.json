@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zoom",
+  "slug": "zoom",
+  "name": "Zoom",
+  "description": "Start, schedule, join, edit and delete Zoom meetings and list upcoming ones on Mac and Windows, and see this week's meetings in the Mac menu bar.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/zoom.png",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.zoom",
+    "com.tezbar.zoom"
+  ],
+  "commands": [
+    {
+      "name": "schedule-meeting",
+      "title": "Schedule Meeting",
+      "description": "Schedule a new Zoom meeting.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "start-meeting",
+      "title": "Start Meeting",
+      "description": "Start a new Zoom meeting.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "upcoming-meetings",
+      "title": "Upcoming Meetings",
+      "description": "List of your upcoming Zoom meetings.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "join-meeting",
+      "title": "Join Meeting",
+      "description": "Join a Zoom meeting.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "meetingId",
+          "placeholder": "Meeting ID",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "this-week-meetings",
+      "title": "This Week's Meetings",
+      "description": "See your Zoom meetings for this week in the Menu Bar.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 900000
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "background.retain",
+    "background.release",
+    "tray.set",
+    "tray.remove"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/zoom/",
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "zoomAccountId",
+      "title": "Zoom Account ID",
+      "description": "Account ID from an activated Server-to-Server OAuth app.",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "zoomClientId",
+      "title": "Zoom Client ID",
+      "description": "Client ID from the same Zoom app.",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "zoomClientSecret",
+      "title": "Zoom Client Secret",
+      "description": "Client secret from the same Zoom app.",
+      "type": "password",
+      "required": false
+    },
+    {
+      "name": "zoomUserId",
+      "title": "Zoom Meeting Host",
+      "description": "Zoom user ID or email of the meeting host in this account.",
+      "type": "textfield",
+      "required": false
+    }
+  ],
+  "author": "thomaslombart"
+}

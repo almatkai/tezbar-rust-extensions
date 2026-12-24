@@ -1,0 +1,18 @@
+{
+  "storeId": "b581025f-c2ca-4b05-861e-be84a6e59c9a",
+  "storeUrl": "https://www.raycast.com/cal/cal-com-share-meeting-links",
+  "sourceCommit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+  "waveRow": 374,
+  "nativeId": "com.tezbar.native.cal-com-share-meeting-links",
+  "sourcePath": "extensions/cal-com-share-meeting-links",
+  "sourceManifestSha256": "0f02550a5c8ba3b812b8d04c7f012339211e832494639e4afd886210f9bf28cc",
+  "iconSha256": "8b6fea45f2770a47ecf51b6a96e038065123b6c721624ee961a2df9628d6864b",
+  "licenseSha256": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+  "ordinaryModes": {
+    "index": "view",
+    "view-bookings": "view",
+    "view-availability": "view",
+    "out-of-office": "view",
+    "create-out-of-office": "view"
+  }
+}

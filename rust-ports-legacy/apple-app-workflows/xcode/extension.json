@@ -1,0 +1,538 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.xcode",
+  "slug": "xcode",
+  "name": "Xcode",
+  "description": "Open recent Xcode projects, manage simulators and runtimes, search Xcode releases, create Swift packages and playgrounds, and clear DerivedData.",
+  "version": "0.1.0",
+  "author": "SvenTiigi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/xcode",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.xcode",
+    "d86c2120-7853-49f1-874d-87ccac1299a1"
+  ],
+  "commands": [
+    {
+      "name": "show-recent-projects-in-menu-bar.command",
+      "title": "Show Recent Projects in Menu Bar",
+      "subtitle": "Xcode",
+      "description": "View and open your recent Xcode Projects from the menu bar.",
+      "mode": "menu-bar",
+      "preferences": [
+        {
+          "name": "showRecentProjectsInMenuBar_projectsLimit",
+          "type": "dropdown",
+          "required": false,
+          "title": "Number of visible recent projects",
+          "description": "Select the amount of recent projects that should be shown in the menu bar.",
+          "default": "10",
+          "data": [
+            {
+              "title": "10",
+              "value": "10"
+            },
+            {
+              "title": "15",
+              "value": "15"
+            },
+            {
+              "title": "20",
+              "value": "20"
+            },
+            {
+              "title": "25",
+              "value": "25"
+            },
+            {
+              "title": "30",
+              "value": "30"
+            },
+            {
+              "title": "All",
+              "value": "-1"
+            }
+          ]
+        },
+        {
+          "name": "showRecentProjectsInMenuBar_showFavorites",
+          "type": "checkbox",
+          "required": false,
+          "title": "Filter",
+          "description": "Show Favorites.",
+          "default": true,
+          "label": "Show Favorites"
+        },
+        {
+          "name": "showRecentProjectsInMenuBar_showXcodeProjects",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "description": "Show Xcode Projects.",
+          "default": true,
+          "label": "Show Xcode Projects"
+        },
+        {
+          "name": "showRecentProjectsInMenuBar_showXcodeWorkspaces",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "description": "Show Xcode Workspaces.",
+          "default": true,
+          "label": "Show Xcode Workspaces"
+        },
+        {
+          "name": "showRecentProjectsInMenuBar_showSwiftPackages",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "description": "Show Swift Packages.",
+          "default": true,
+          "label": "Show Swift Package"
+        },
+        {
+          "name": "showRecentProjectsInMenuBar_showSwiftPlaygrounds",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "description": "Show Swift Playgrounds",
+          "default": true,
+          "label": "Show Swift Playgrounds."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:show-recent-projects-in-menu-bar.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-recent-projects.command",
+      "title": "Search Recent Projects",
+      "subtitle": "Xcode",
+      "description": "Search and open your recent Xcode Projects.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "excludedXcodeProjectPaths",
+          "type": "textfield",
+          "required": false,
+          "title": "Excluded Xcode Project paths (comma separated)",
+          "description": "A comma separated list of directory paths that should be excluded when searching for recent Xcode Projects.",
+          "placeholder": "~/Backup,~/Archive/Xcode"
+        },
+        {
+          "name": "showDirectoryTag",
+          "type": "checkbox",
+          "required": false,
+          "description": "Show a tag with the git root directory, or the parent directory, instead of the project path. Hover over the tag to see the full path.",
+          "default": false,
+          "label": "Show directory tag instead of path"
+        },
+        {
+          "name": "terminalApp",
+          "type": "appPicker",
+          "required": false,
+          "title": "Terminal App",
+          "description": "Select which Terminal App to use when opening with a terminal",
+          "default": "com.apple.Terminal"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:search-recent-projects.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-swift-package-dependencies.command",
+      "title": "Show Swift Package Dependencies",
+      "subtitle": "Xcode",
+      "description": "Show Swift Package Dependencies of a Xcode Project.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:show-swift-package-dependencies.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-recent-builds-in-menu-bar.command",
+      "title": "Show Recent Builds in Menu Bar",
+      "subtitle": "Xcode",
+      "description": "View and open your recent builds from the menu bar.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:show-recent-builds-in-menu-bar.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-recent-builds.command",
+      "title": "Search Recent Builds",
+      "subtitle": "Xcode",
+      "description": "Search recent builds which are installed in a Xcode Simulator.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:search-recent-builds.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-apple-devices.command",
+      "title": "List Apple Devices",
+      "subtitle": "Xcode",
+      "description": "List Apple devices with their product name and device code name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:list-apple-devices.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-runtimes.command",
+      "title": "Manage Runtimes",
+      "subtitle": "Xcode",
+      "description": "Manage your Xcode Runtimes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:manage-runtimes.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-simulators.command",
+      "title": "Manage Simulators",
+      "subtitle": "Xcode",
+      "description": "Manage your Xcode Simulators.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:manage-simulators.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-xcode-releases.command",
+      "title": "Search Xcode Releases",
+      "subtitle": "Xcode",
+      "description": "Search, download and view the latest Xcode Releases.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:search-xcode-releases.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-developer-documentation.command",
+      "title": "Open Developer Documentation",
+      "subtitle": "Xcode",
+      "description": "Open Apple Developer Documentation.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:open-developer-documentation.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-swift-package.command",
+      "title": "Add Swift Package",
+      "subtitle": "Xcode",
+      "description": "Add a Swift Package from an URL to a Xcode Project.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:add-swift-package.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-swift-package.command",
+      "title": "Create Swift Package",
+      "subtitle": "Xcode",
+      "description": "Create a new Swift Package and open it directly in Xcode.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:create-swift-package.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-swift-playground.command",
+      "title": "Create Swift Playground",
+      "subtitle": "Xcode",
+      "description": "Create a new Swift Playground and open it directly in Xcode.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "playgroundDefaultLocation",
+          "type": "textfield",
+          "required": false,
+          "placeholder": "~/Desktop",
+          "default": "~/Desktop",
+          "title": "Default location",
+          "description": "Set the default location in which you want to save your Playgrounds."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:create-swift-playground.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-code-snippets.command",
+      "title": "Search Code Snippets",
+      "subtitle": "Xcode",
+      "description": "Search user defined Xcode Code Snippets.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:search-code-snippets.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-code-snippet.command",
+      "title": "Create Code Snippet",
+      "subtitle": "Xcode",
+      "description": "Create a new user defined Xcode Code Snippet.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:create-code-snippet.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-url-in-simulator.command",
+      "title": "Open URL in Simulator",
+      "subtitle": "Xcode",
+      "description": "Open the given URL in Simulator.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "maps://",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:open-url-in-simulator.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clear-derived-data.command",
+      "title": "Clear Derived Data",
+      "subtitle": "Xcode",
+      "description": "Removes the ~/Library/Developer/Xcode/DerivedData directory.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:clear-derived-data.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clear-swift-package-manager-cache.command",
+      "title": "Clear Swift Package Manager Cache",
+      "subtitle": "Xcode",
+      "description": "Removes the ~/Library/Caches/org.swift.swiftpm directory.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:clear-swift-package-manager-cache.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clear-swift-ui-previews-cache.command",
+      "title": "Clear SwiftUI Previews Cache",
+      "subtitle": "Xcode",
+      "description": "Removes the ~/Library/Developer/Xcode/UserData/Previews directory.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:clear-swift-ui-previews-cache.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "delete-unsupported-simulators.command",
+      "title": "Delete Unsupported Simulators",
+      "subtitle": "Xcode",
+      "description": "Deletes devices that are not supported by the current Xcode SDK.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:delete-unsupported-simulators.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "delete-unsupported-runtimes.command",
+      "title": "Delete Unsupported Runtimes",
+      "subtitle": "Xcode",
+      "description": "Deletes runtimes that are not supported by the current Xcode SDK.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.xcode:delete-unsupported-runtimes.command",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "apps.list",
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

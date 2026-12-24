@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quicktime",
+  "slug": "quicktime",
+  "name": "QuickTime Recording",
+  "description": "Start a new screen recording, movie recording or audio recording in QuickTime Player on your Mac with one command.",
+  "version": "0.1.0",
+  "author": "pradeepb28",
+  "icon": "assets/quicktime.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/quicktime",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.quicktime",
+    "37c8864e-1b95-4807-949f-fff45c104291"
+  ],
+  "commands": [
+    {
+      "name": "start-movie-recording",
+      "title": "Start Movie Recording",
+      "subtitle": "QuickTime",
+      "description": "Start movie recording using QuickTime player.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.quicktime:start-movie-recording",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-screen-recording",
+      "title": "Start Screen Recording",
+      "subtitle": "QuickTime",
+      "description": "Start screen recording using QuickTime player.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.quicktime:start-screen-recording",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-audio-recording",
+      "title": "Start Audio Recording",
+      "subtitle": "QuickTime",
+      "description": "Start audio recording using QuickTime player.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.quicktime:start-audio-recording",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "apps.list",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

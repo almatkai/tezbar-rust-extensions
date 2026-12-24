@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.toggle-menu-bar",
+  "slug": "toggle-menu-bar",
+  "name": "Toggle Menu Bar",
+  "description": "Toggle auto-hide of the macOS menu bar between two modes, or pick one of the four menu bar visibility options.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/toggle-menu-bar/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.toggle-menu-bar",
+    "c105b441-2e51-4d7c-b2cd-3a1609909866"
+  ],
+  "commands": [
+    {
+      "name": "toggle",
+      "title": "Toggle Menu Bar",
+      "description": "Toggle auto hide/show menu bar between two options of your choice.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": 60000,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.toggle-menu-bar:toggle"
+      }
+    },
+    {
+      "name": "select-menu-bar-mode",
+      "title": "Set Menu Bar Mode",
+      "description": "Choose one of the four macOS menu bar visibility modes.",
+      "mode": "view",
+      "keywords": [
+        "menu",
+        "bar",
+        "fullscreen",
+        "auto-hide",
+        "select",
+        "choose"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.toggle-menu-bar:select-menu-bar-mode"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "closeWindow",
+      "default": false,
+      "type": "checkbox",
+      "label": "Close Tezbar",
+      "description": "Close the Tezbar window after changing the menu bar mode.",
+      "required": false,
+      "title": "Close Main Window"
+    },
+    {
+      "name": "optionOne",
+      "title": "Select option 1️⃣",
+      "data": [
+        {
+          "title": "Always",
+          "value": "always"
+        },
+        {
+          "title": "On Desktop Only",
+          "value": "ondesk"
+        },
+        {
+          "title": "In Full Screen Only",
+          "value": "infull"
+        },
+        {
+          "title": "Never",
+          "value": "never"
+        }
+      ],
+      "type": "dropdown",
+      "description": "Select \"Automatically hide and show the menu bar\" option.",
+      "required": true,
+      "default": "always"
+    },
+    {
+      "name": "optionTwo",
+      "title": "Select option 2️⃣",
+      "data": [
+        {
+          "title": "Always",
+          "value": "always"
+        },
+        {
+          "title": "On Desktop Only",
+          "value": "ondesk"
+        },
+        {
+          "title": "In Full Screen Only",
+          "value": "infull"
+        },
+        {
+          "title": "Never",
+          "value": "never"
+        }
+      ],
+      "type": "dropdown",
+      "description": "Select \"Automatically hide and show the menu bar\" option.",
+      "required": true,
+      "default": "infull"
+    }
+  ],
+  "capabilities": [
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "iamyeizi",
+  "icon": "resources/icon.png"
+}

@@ -1,0 +1,345 @@
+{
+  "mac-companion-tools": [
+    "1-click-confetti",
+    "granola",
+    "podcasts"
+  ],
+  "reference-catalogs": [
+    "amazon-search",
+    "lucide-icons",
+    "mac-app-store-search"
+  ],
+  "knowledge-and-study": [
+    "anki",
+    "obsidian-bookmarks",
+    "zotero"
+  ],
+  "search-and-browser": [
+    "any-website-search",
+    "duck-duck-go-search",
+    "open-link-in-specific-browser",
+    "urban-dictionary"
+  ],
+  "local-app-tools": [
+    "anybox",
+    "logseq",
+    "screen-studio",
+    "snippetslab"
+  ],
+  "apple-maps-search": [
+    "apple-maps-search"
+  ],
+  "task-services": [
+    "asana",
+    "manage-clickup-tasks",
+    "trello"
+  ],
+  "local-media": [
+    "battery-health",
+    "flush-dns",
+    "media-converter",
+    "qr-code-scanner"
+  ],
+  "mac-productivity": [
+    "bear",
+    "craftdocs",
+    "easy-new-file",
+    "open-folders"
+  ],
+  "mac-desktop-controls": [
+    "betterdisplay",
+    "display-modes",
+    "hide-all-apps",
+    "input-switcher"
+  ],
+  "browser-launchers": [
+    "brave",
+    "microsoft-edge",
+    "mozilla-firefox"
+  ],
+  "productivity": [
+    "browser-bookmarks",
+    "sips",
+    "toothpick"
+  ],
+  "browser-workflows": [
+    "browser-history",
+    "browser-tabs",
+    "vivaldi"
+  ],
+  "public-productivity": [
+    "cal-com-share-meeting-links",
+    "github-gist",
+    "wolfram-alpha"
+  ],
+  "dates-and-paths": [
+    "calendar",
+    "copy-path",
+    "raycast-timezone-converter",
+    "unix-timestamp"
+  ],
+  "developer-reference": [
+    "can-i-use",
+    "hacker-news",
+    "search-npm",
+    "vim-bro"
+  ],
+  "prompt-tools": [
+    "ccusage",
+    "perplexity-api",
+    "promptlab",
+    "summarize-youtube-video-with-ai"
+  ],
+  "search-reference": [
+    "cheatsheets",
+    "folder-search",
+    "google-maps-search",
+    "wikipedia"
+  ],
+  "local-reference-catalogs": [
+    "claude-code-cheatsheet",
+    "git-commands"
+  ],
+  "color-casket": [
+    "color-casket"
+  ],
+  "mac-app-integrations": [
+    "colorslurp",
+    "numi",
+    "superwhisper",
+    "tableplus"
+  ],
+  "local-document-tools": [
+    "compress-pdf",
+    "renaming",
+    "shell-history"
+  ],
+  "workspace-services": [
+    "confluence",
+    "search-notion",
+    "toggl-track",
+    "zoom"
+  ],
+  "discovery": [
+    "cursor-directory",
+    "dockerhub",
+    "producthunt"
+  ],
+  "editor-projects": [
+    "cursor-recent-projects",
+    "jetbrains",
+    "vscode-project-manager",
+    "zed-recent-projects"
+  ],
+  "documentation-and-text": [
+    "dad-jokes",
+    "fancy-text",
+    "placeholder"
+  ],
+  "apple-app-workflows": [
+    "dash",
+    "facetime",
+    "xcode"
+  ],
+  "developer-docs": [
+    "devdocs",
+    "laravel-docs",
+    "stackoverflow"
+  ],
+  "desktop-tools": [
+    "devutils",
+    "shottr",
+    "toggle-menu-bar"
+  ],
+  "downloads-manager": [
+    "downloads-manager"
+  ],
+  "mac-launchers": [
+    "drafts",
+    "list-keyboard-maestro-macros",
+    "screen-saver",
+    "shortcuts-search"
+  ],
+  "easy-dictionary-reviewed": [
+    "easydict"
+  ],
+  "text-conversion": [
+    "encoding-tools",
+    "type-snob"
+  ],
+  "public-reference": [
+    "f1-standings",
+    "google-trends",
+    "material-icons"
+  ],
+  "figma-files": [
+    "figma-files"
+  ],
+  "file-manager": [
+    "file-manager"
+  ],
+  "daily-menubar": [
+    "flow",
+    "menubar-calendar",
+    "menubar-weather"
+  ],
+  "terminal-utilities": [
+    "ghostty",
+    "iterm",
+    "terminal",
+    "terminalfinder"
+  ],
+  "knowledge-tools": [
+    "git-repos",
+    "obsidian-smart-capture",
+    "raycast-explorer",
+    "twitter"
+  ],
+  "github-repository-search": [
+    "github-repository-search"
+  ],
+  "work-tracking": [
+    "gitlab",
+    "jira"
+  ],
+  "gitmoji-and-thesaurus": [
+    "gitmoji",
+    "thesaurus"
+  ],
+  "desktop-and-creative": [
+    "google-chrome-profiles",
+    "meme-generator",
+    "recents"
+  ],
+  "google-services": [
+    "google-drive"
+  ],
+  "font-and-image-services": [
+    "google-fonts",
+    "iconify",
+    "tinypng",
+    "unsplash"
+  ],
+  "development-services": [
+    "homeassistant",
+    "model-context-protocol-registry",
+    "raycast-ollama"
+  ],
+  "http-status-codes": [
+    "http-status-codes"
+  ],
+  "search-and-music": [
+    "idonthavespotify",
+    "kagi-search",
+    "youtube-search"
+  ],
+  "service-lookup": [
+    "imdb",
+    "reddit-search",
+    "temporary-email",
+    "vercast"
+  ],
+  "local-information": [
+    "installed-extensions",
+    "myip",
+    "quit-applications"
+  ],
+  "jwt-decoder": [
+    "jwt-decoder"
+  ],
+  "date-text-utilities": [
+    "kaomoji-search",
+    "link-cleaner",
+    "tldr",
+    "year-in-progress"
+  ],
+  "device-companion-actions": [
+    "keyboard-brightness",
+    "quicktime",
+    "warp"
+  ],
+  "system-and-audio": [
+    "mute-microphone",
+    "system-information"
+  ],
+  "oh-my-zsh": [
+    "ohmyzsh-plugins"
+  ],
+  "tray-and-time": [
+    "one-thing",
+    "time-tracking"
+  ],
+  "open-in-visual-studio-code": [
+    "open-in-visual-studio-code"
+  ],
+  "open-with-app": [
+    "open-with-app"
+  ],
+  "pomodoro": [
+    "pomodoro"
+  ],
+  "quick-call": [
+    "quick-call"
+  ],
+  "navigation": [
+    "quick-event",
+    "raindrop-io"
+  ],
+  "notes-and-reminders": [
+    "quick-notes"
+  ],
+  "quick-search": [
+    "quick-search"
+  ],
+  "design-tools": [
+    "ray-so",
+    "ruler",
+    "svgl",
+    "tailwindcss"
+  ],
+  "system-monitor": [
+    "raycast-system-monitor"
+  ],
+  "reading": [
+    "readwise",
+    "readwise-reader"
+  ],
+  "search-mdn": [
+    "search-mdn"
+  ],
+  "simple-reminder": [
+    "simple-reminder"
+  ],
+  "steam": [
+    "steam"
+  ],
+  "tasks-and-planning": [
+    "things",
+    "ticktick",
+    "todo-list"
+  ],
+  "todoist": [
+    "todoist"
+  ],
+  "url-shortener": [
+    "url-shortener"
+  ],
+  "url-tools": [
+    "url-tools"
+  ],
+  "video-downloader": [
+    "video-downloader"
+  ],
+  "weather": [
+    "weather"
+  ],
+  "webpage-to-markdown": [
+    "webpage-to-markdown"
+  ],
+  "whois": [
+    "whois"
+  ],
+  "word-search": [
+    "word-search"
+  ]
+}

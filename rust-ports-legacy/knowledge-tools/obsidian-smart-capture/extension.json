@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.obsidian-smart-capture",
+  "slug": "obsidian-smart-capture",
+  "name": "Obsidian Smart Capture",
+  "description": "Capture notes, links and selected text as Markdown in a configured local Obsidian vault.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/obsidian-smart-capture/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.obsidian-smart-capture",
+    "36bf10e7-082e-465c-9983-2708e46f3b09"
+  ],
+  "commands": [
+    {
+      "name": "capture",
+      "title": "Obsidian Smart Capture",
+      "description": "Capture whats on your screen into obsidian",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "vaultPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Obsidian Vault Path",
+      "description": "Absolute path to an existing local Obsidian vault.",
+      "default": ""
+    },
+    {
+      "name": "captureFolder",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Capture Folder",
+      "description": "Existing folder relative to the vault. Leave blank to capture in the vault root.",
+      "default": ""
+    }
+  ],
+  "capabilities": [
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "millin_gabani",
+  "icon": "resources/icon.png"
+}

@@ -1,0 +1,1 @@
+Simple Reminder Rust port for Tezbar: upstream raycast/extensions commit 9eec094e87a21d26b55df98dc74e7c7ba5a718ce path extensions/simple-reminder/ (Store UUID 32870ac8-9e4e-4a64-8a37-71c7d21a7895, MIT, author comoser). Upstream package.json SHA-256: bb811c30b0d235799ff5d16953ccf399cefa201272cb1b779657a14930aa65fa. See licenses/UPSTREAM-LICENSE and licenses/RAYCAST-LICENSE.

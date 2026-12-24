@@ -1,0 +1,5 @@
+Video Downloader for Tezbar is a native Rust port of the MIT-licensed Video Downloader Raycast
+extension by Victor Navarro (vimtor) and contributors. The pinned upstream files, asset origins
+and repository license are recorded in UPSTREAM.json. The assets in resources/
+retain their original design. THIRD_PARTY.md in licenses/ identifies the locked
+Rust dependency notices included with this port.

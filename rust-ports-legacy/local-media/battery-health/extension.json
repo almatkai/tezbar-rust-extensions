@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.battery-health",
+  "slug": "battery-health",
+  "name": "Battery Health",
+  "description": "Read charge, cycle count, maximum capacity, condition, temperature, power usage and time remaining where reported by the operating system.",
+  "version": "0.1.0",
+  "author": "o1y",
+  "icon": "resources/battery-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/battery-health/",
+  "replaces": [
+    "raycast.battery-health"
+  ],
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {},
+  "preferences": [],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Battery Information",
+      "description": "Shows current battery health data.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ]
+}

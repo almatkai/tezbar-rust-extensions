@@ -1,0 +1,598 @@
+[
+  {
+    "key": "font-family",
+    "group": "Font",
+    "type": "string",
+    "description": "Font family name"
+  },
+  {
+    "key": "font-size",
+    "group": "Font",
+    "type": "number",
+    "description": "Font size in points",
+    "defaultValue": "12"
+  },
+  {
+    "key": "font-style",
+    "group": "Font",
+    "type": "string",
+    "description": "Font style (e.g. Regular, Bold)"
+  },
+  {
+    "key": "font-style-bold",
+    "group": "Font",
+    "type": "string",
+    "description": "Bold font style override"
+  },
+  {
+    "key": "font-style-italic",
+    "group": "Font",
+    "type": "string",
+    "description": "Italic font style override"
+  },
+  {
+    "key": "font-style-bold-italic",
+    "group": "Font",
+    "type": "string",
+    "description": "Bold-italic font style override"
+  },
+  {
+    "key": "font-feature",
+    "group": "Font",
+    "type": "string",
+    "description": "OpenType font features (e.g. +liga, -calt)"
+  },
+  {
+    "key": "font-variation",
+    "group": "Font",
+    "type": "string",
+    "description": "Variable font axis settings"
+  },
+  {
+    "key": "adjust-cell-height",
+    "group": "Font",
+    "type": "string",
+    "description": "Adjust cell height (e.g. 25% or 2px)",
+    "defaultValue": "0"
+  },
+  {
+    "key": "adjust-cell-width",
+    "group": "Font",
+    "type": "string",
+    "description": "Adjust cell width",
+    "defaultValue": "0"
+  },
+  {
+    "key": "adjust-font-baseline",
+    "group": "Font",
+    "type": "string",
+    "description": "Adjust font baseline offset",
+    "defaultValue": "0"
+  },
+  {
+    "key": "theme",
+    "group": "Colors",
+    "type": "string",
+    "description": "Color theme name (from themes directory)"
+  },
+  {
+    "key": "background",
+    "group": "Colors",
+    "type": "color",
+    "description": "Background color",
+    "defaultValue": "#282c34"
+  },
+  {
+    "key": "foreground",
+    "group": "Colors",
+    "type": "color",
+    "description": "Foreground (text) color",
+    "defaultValue": "#ffffff"
+  },
+  {
+    "key": "cursor-color",
+    "group": "Colors",
+    "type": "color",
+    "description": "Cursor color (overrides theme)"
+  },
+  {
+    "key": "cursor-text",
+    "group": "Colors",
+    "type": "color",
+    "description": "Cursor text color"
+  },
+  {
+    "key": "selection-background",
+    "group": "Colors",
+    "type": "color",
+    "description": "Selection background color"
+  },
+  {
+    "key": "selection-foreground",
+    "group": "Colors",
+    "type": "color",
+    "description": "Selection foreground color"
+  },
+  {
+    "key": "minimum-contrast",
+    "group": "Colors",
+    "type": "number",
+    "description": "Minimum contrast ratio for text",
+    "defaultValue": "1"
+  },
+  {
+    "key": "bold-is-bright",
+    "group": "Colors",
+    "type": "boolean",
+    "description": "Use bright colors for bold text",
+    "defaultValue": "false",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "cursor-style",
+    "group": "Cursor",
+    "type": "enum",
+    "options": [
+      "block",
+      "bar",
+      "underline",
+      "block_hollow"
+    ],
+    "description": "Cursor shape",
+    "defaultValue": "block"
+  },
+  {
+    "key": "cursor-style-blink",
+    "group": "Cursor",
+    "type": "boolean",
+    "description": "Blinking cursor",
+    "defaultValue": "true",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "cursor-opacity",
+    "group": "Cursor",
+    "type": "number",
+    "description": "Cursor opacity (0.0–1.0)",
+    "defaultValue": "1.0"
+  },
+  {
+    "key": "cursor-invert-fg-bg",
+    "group": "Cursor",
+    "type": "boolean",
+    "description": "Invert fg/bg colors for cursor",
+    "defaultValue": "false",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "window-height",
+    "group": "Window",
+    "type": "number",
+    "description": "Initial window height in rows",
+    "defaultValue": "0"
+  },
+  {
+    "key": "window-width",
+    "group": "Window",
+    "type": "number",
+    "description": "Initial window width in columns",
+    "defaultValue": "0"
+  },
+  {
+    "key": "window-padding-x",
+    "group": "Window",
+    "type": "number",
+    "description": "Horizontal padding in points",
+    "defaultValue": "0"
+  },
+  {
+    "key": "window-padding-y",
+    "group": "Window",
+    "type": "number",
+    "description": "Vertical padding in points",
+    "defaultValue": "0"
+  },
+  {
+    "key": "window-padding-balance",
+    "group": "Window",
+    "type": "boolean",
+    "description": "Balance padding to center content",
+    "defaultValue": "false",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "window-decoration",
+    "group": "Window",
+    "type": "enum",
+    "options": [
+      "auto",
+      "true",
+      "false",
+      "none",
+      "client",
+      "server"
+    ],
+    "description": "Window decorations / title bar",
+    "defaultValue": "auto"
+  },
+  {
+    "key": "window-theme",
+    "group": "Window",
+    "type": "enum",
+    "options": [
+      "auto",
+      "system",
+      "light",
+      "dark",
+      "ghostty"
+    ],
+    "description": "Window color theme",
+    "defaultValue": "auto"
+  },
+  {
+    "key": "window-title-font-family",
+    "group": "Window",
+    "type": "string",
+    "description": "Font for the window title bar"
+  },
+  {
+    "key": "window-new-tab-position",
+    "group": "Window",
+    "type": "enum",
+    "options": [
+      "current",
+      "end"
+    ],
+    "description": "Where new tabs open",
+    "defaultValue": "current"
+  },
+  {
+    "key": "maximize",
+    "group": "Window",
+    "type": "boolean",
+    "description": "Start maximized",
+    "defaultValue": "false",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "fullscreen",
+    "group": "Window",
+    "type": "boolean",
+    "description": "Start in fullscreen",
+    "defaultValue": "false",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "quick-terminal-position",
+    "group": "Quick Terminal",
+    "type": "enum",
+    "options": [
+      "top",
+      "bottom",
+      "left",
+      "right",
+      "center"
+    ],
+    "description": "Quick terminal position",
+    "defaultValue": "top"
+  },
+  {
+    "key": "quick-terminal-size",
+    "group": "Quick Terminal",
+    "type": "string",
+    "description": "Quick terminal size (e.g. 40%)",
+    "defaultValue": "40%"
+  },
+  {
+    "key": "quick-terminal-autohide",
+    "group": "Quick Terminal",
+    "type": "boolean",
+    "description": "Auto-hide quick terminal when focus is lost",
+    "defaultValue": "true",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "macos-titlebar-style",
+    "group": "macOS",
+    "type": "enum",
+    "options": [
+      "native",
+      "transparent",
+      "tabs",
+      "hidden"
+    ],
+    "description": "macOS title bar style",
+    "defaultValue": "native"
+  },
+  {
+    "key": "macos-option-as-alt",
+    "group": "macOS",
+    "type": "enum",
+    "options": [
+      "true",
+      "false",
+      "left",
+      "right"
+    ],
+    "description": "Treat Option key as Alt",
+    "defaultValue": "false"
+  },
+  {
+    "key": "macos-non-native-fullscreen",
+    "group": "macOS",
+    "type": "boolean",
+    "description": "Use non-native fullscreen mode",
+    "defaultValue": "false",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "macos-window-shadow",
+    "group": "macOS",
+    "type": "boolean",
+    "description": "Show window shadow",
+    "defaultValue": "true",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "macos-auto-secure-input",
+    "group": "macOS",
+    "type": "boolean",
+    "description": "Auto enable secure input for passwords",
+    "defaultValue": "true",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "macos-secure-input-indication",
+    "group": "macOS",
+    "type": "boolean",
+    "description": "Show secure input indicator",
+    "defaultValue": "true",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "macos-icon",
+    "group": "macOS",
+    "type": "string",
+    "description": "Custom app icon variant"
+  },
+  {
+    "key": "mouse-hide-while-typing",
+    "group": "Mouse & Scroll",
+    "type": "boolean",
+    "description": "Hide cursor while typing",
+    "defaultValue": "false",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "mouse-scroll-multiplier",
+    "group": "Mouse & Scroll",
+    "type": "number",
+    "description": "Mouse scroll speed multiplier",
+    "defaultValue": "1"
+  },
+  {
+    "key": "mouse-shift-capture",
+    "group": "Mouse & Scroll",
+    "type": "boolean",
+    "description": "Capture shift+click in mouse capture mode",
+    "defaultValue": "false",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "scroll-to-bottom",
+    "group": "Mouse & Scroll",
+    "type": "string",
+    "description": "When to scroll to bottom (keystroke, no-output)",
+    "defaultValue": "keystroke,no-output"
+  },
+  {
+    "key": "right-click-action",
+    "group": "Mouse & Scroll",
+    "type": "enum",
+    "options": [
+      "context-menu",
+      "paste",
+      "copy",
+      "copy-or-paste",
+      "ignore"
+    ],
+    "description": "Right-click behavior",
+    "defaultValue": "context-menu"
+  },
+  {
+    "key": "clipboard-read",
+    "group": "Clipboard",
+    "type": "enum",
+    "options": [
+      "ask",
+      "allow",
+      "deny"
+    ],
+    "description": "Allow programs to read clipboard",
+    "defaultValue": "ask"
+  },
+  {
+    "key": "clipboard-write",
+    "group": "Clipboard",
+    "type": "enum",
+    "options": [
+      "ask",
+      "allow",
+      "deny"
+    ],
+    "description": "Allow programs to write clipboard",
+    "defaultValue": "allow"
+  },
+  {
+    "key": "clipboard-trim-trailing-spaces",
+    "group": "Clipboard",
+    "type": "boolean",
+    "description": "Trim trailing spaces when copying",
+    "defaultValue": "true",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "clipboard-paste-protection",
+    "group": "Clipboard",
+    "type": "boolean",
+    "description": "Warn before pasting multi-line text",
+    "defaultValue": "true",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "copy-on-select",
+    "group": "Clipboard",
+    "type": "enum",
+    "options": [
+      "true",
+      "false",
+      "clipboard"
+    ],
+    "description": "Auto-copy on text selection",
+    "defaultValue": "true"
+  },
+  {
+    "key": "selection-clear-on-typing",
+    "group": "Clipboard",
+    "type": "boolean",
+    "description": "Clear selection when typing",
+    "defaultValue": "true",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "shell-integration",
+    "group": "Shell",
+    "type": "enum",
+    "options": [
+      "none",
+      "detect",
+      "fish",
+      "zsh",
+      "bash",
+      "elvish"
+    ],
+    "description": "Shell integration mode",
+    "defaultValue": "detect"
+  },
+  {
+    "key": "shell-integration-features",
+    "group": "Shell",
+    "type": "string",
+    "description": "Shell integration features (cursor, sudo, title)",
+    "defaultValue": "cursor,sudo,title"
+  },
+  {
+    "key": "term",
+    "group": "Shell",
+    "type": "string",
+    "description": "TERM environment variable",
+    "defaultValue": "xterm-256color"
+  },
+  {
+    "key": "title",
+    "group": "General",
+    "type": "string",
+    "description": "Static window title (overrides dynamic)"
+  },
+  {
+    "key": "scrollback-limit",
+    "group": "General",
+    "type": "number",
+    "description": "Scrollback buffer size in bytes",
+    "defaultValue": "10000000"
+  },
+  {
+    "key": "confirm-close-surface",
+    "group": "General",
+    "type": "boolean",
+    "description": "Confirm before closing a terminal",
+    "defaultValue": "true",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "quit-after-last-window-closed",
+    "group": "General",
+    "type": "boolean",
+    "description": "Quit app when last window closes",
+    "defaultValue": "false",
+    "options": [
+      "true",
+      "false"
+    ]
+  },
+  {
+    "key": "working-directory",
+    "group": "General",
+    "type": "string",
+    "description": "Default working directory for new terminals"
+  },
+  {
+    "key": "config-file",
+    "group": "General",
+    "type": "string",
+    "description": "Additional config file to load"
+  },
+  {
+    "key": "link",
+    "group": "General",
+    "type": "string",
+    "description": "Custom URL link pattern with regex"
+  },
+  {
+    "key": "class",
+    "group": "General",
+    "type": "string",
+    "description": "WM_CLASS for the window (Linux)"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "waveRow": 284,
+  "storeId": "2e2cc974-8a9b-42b1-9426-33135f71e14b",
+  "storeUrl": "https://www.raycast.com/slavarazum/color-casket",
+  "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+  "sourcePath": "extensions/color-casket/",
+  "sourceManifestSha256": "eccc395136bb1271e92d4ff135c28828d6a0154d5ab6672e44c2b7c958de6911",
+  "nativeId": "com.tezbar.native.color-casket",
+  "ordinaryModes": {"index": "view", "picker": "no-view"}
+}

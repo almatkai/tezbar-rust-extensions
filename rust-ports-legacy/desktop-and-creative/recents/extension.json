@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.recents",
+  "slug": "recents",
+  "name": "Recents",
+  "description": "Show recently used files, folders, applications, documents and downloads on your Mac.",
+  "author": "GastroGeek",
+  "version": "0.1.0",
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/recents/",
+  "icon": "resources/recents.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.recents"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.paste",
+    "shell.open",
+    "dialog",
+    "host.quicklinks.create",
+    "clipboard.writeFiles",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "limit",
+      "title": "Limit",
+      "description": "The maximum number of items to display",
+      "type": "textfield",
+      "default": "1000",
+      "required": false
+    },
+    {
+      "name": "excludeFolders",
+      "label": "Exclude Folders",
+      "description": "From all results (except those in 'Recent Folders' command)",
+      "type": "checkbox",
+      "default": false,
+      "required": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "recents",
+      "title": "Recents",
+      "description": "Show Recently used files and folders in Raycast",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "concurrency": "serialize"
+    },
+    {
+      "name": "recentApplications",
+      "title": "Recent Applications",
+      "description": "Show Recently used applications in Raycast",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "concurrency": "serialize"
+    },
+    {
+      "name": "recentDocuments",
+      "title": "Recent Documents",
+      "description": "Show Recently used documents in Raycast",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "concurrency": "serialize"
+    },
+    {
+      "name": "recentDownloads",
+      "title": "Recent Downloads",
+      "description": "Show Recently used downloads in Raycast",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "concurrency": "serialize"
+    },
+    {
+      "name": "recentFolders",
+      "title": "Recent Folders",
+      "description": "Show Recently used folders in Raycast",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "concurrency": "serialize"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.steam",
+  "slug": "steam",
+  "name": "Steam",
+  "description": "Search Steam games and users, view game details and player counts, and browse your owned games.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/steam/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.steam"
+  ],
+  "commands": [
+    {
+      "name": "steam",
+      "title": "Search Games",
+      "subtitle": "Steam",
+      "description": "Search the Steam api for game information.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "my-games",
+      "title": "My Games",
+      "subtitle": "Steam",
+      "description": "Browse the games you own on Steam, with your pinned games on top.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "most-played",
+      "title": "Most Played Games",
+      "subtitle": "Steam",
+      "description": "See which Steam games have the most players right now.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "search-users",
+      "title": "Search Users",
+      "subtitle": "Steam",
+      "description": "Search Steam users and view public profile information.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "title": "Web API Key",
+      "description": "Required for My Games and account details. Get a user-owned key at https://steamcommunity.com/dev/apikey",
+      "placeholder": "Web API Key",
+      "required": false
+    },
+    {
+      "name": "steamid",
+      "type": "textfield",
+      "title": "Steam ID",
+      "description": "Steam ID, profile URL, or custom URL name",
+      "placeholder": "Steam ID or profile URL",
+      "required": false
+    },
+    {
+      "name": "launchOnEnter",
+      "type": "checkbox",
+      "title": "Return Key",
+      "label": "Launch games with Return",
+      "description": "Return launches the game and ⌘Return opens its details. Turn off for the opposite. Applies to My Games and the Recently Added and Recently Played lists.",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "showGames",
+      "type": "checkbox",
+      "title": "Show",
+      "label": "Games",
+      "description": "Include games",
+      "default": true,
+      "required": false
+    },
+    {
+      "name": "showSoftware",
+      "type": "checkbox",
+      "title": "Software like 3DMark",
+      "label": "Software like 3DMark",
+      "description": "Include software",
+      "default": true,
+      "required": false
+    },
+    {
+      "name": "showDlc",
+      "type": "checkbox",
+      "title": "DLC and soundtracks",
+      "label": "DLC and soundtracks",
+      "description": "Include DLC and soundtracks",
+      "default": true,
+      "required": false
+    },
+    {
+      "name": "showVideos",
+      "type": "checkbox",
+      "title": "Videos",
+      "label": "Videos",
+      "description": "Include videos",
+      "default": true,
+      "required": false
+    },
+    {
+      "name": "showHardware",
+      "type": "checkbox",
+      "title": "Hardware",
+      "label": "Hardware",
+      "description": "Include hardware",
+      "default": true,
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "KevinBatdorf"
+}

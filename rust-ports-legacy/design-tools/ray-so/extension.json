@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ray-so",
+  "slug": "ray-so",
+  "name": "ray.so",
+  "description": "Create beautiful images of code with ray.so from selected text or pasted code, with your default theme, padding and background, on Mac and Windows.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/eb711e05870440e012d06bfeb43fea8c0319b9c4/extensions/ray-so/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.ray-so",
+    "com.tezbar.ray-so"
+  ],
+  "commands": [
+    {
+      "name": "create-a-snippet",
+      "title": "Create Image from Code",
+      "description": "Use Ray.so to create beautiful images of your code",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "generate-image",
+      "title": "Generate Image",
+      "description": "Use Ray.so to create beautiful images of your code",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "theme",
+      "title": "Theme",
+      "type": "dropdown",
+      "required": false,
+      "description": "Default color theme for commands and AI tools",
+      "default": "candy",
+      "data": [
+        {
+          "title": "Vercel",
+          "value": "vercel"
+        },
+        {
+          "title": "Evil Rabbit",
+          "value": "rabbit"
+        },
+        {
+          "title": "Supabase",
+          "value": "supabase"
+        },
+        {
+          "title": "Tailwind",
+          "value": "tailwind"
+        },
+        {
+          "title": "OpenAI",
+          "value": "openai"
+        },
+        {
+          "title": "Mintlify",
+          "value": "mintlify"
+        },
+        {
+          "title": "Prisma",
+          "value": "prisma"
+        },
+        {
+          "title": "Clerk",
+          "value": "clerk"
+        },
+        {
+          "title": "ElevenLabs",
+          "value": "elevenlabs"
+        },
+        {
+          "title": "Resend",
+          "value": "resend"
+        },
+        {
+          "title": "Trigger.dev",
+          "value": "triggerdev"
+        },
+        {
+          "title": "Nuxt",
+          "value": "nuxt"
+        },
+        {
+          "title": "Browserbase",
+          "value": "browserbase"
+        },
+        {
+          "title": "Cloudflare",
+          "value": "cloudflare"
+        },
+        {
+          "title": "Gemini",
+          "value": "gemini"
+        },
+        {
+          "title": "Stripe",
+          "value": "stripe"
+        },
+        {
+          "title": "Firecrawl",
+          "value": "firecrawl"
+        },
+        {
+          "title": "Auth0",
+          "value": "auth0"
+        },
+        {
+          "title": "AWS",
+          "value": "aws"
+        },
+        {
+          "title": "Bitmap",
+          "value": "bitmap"
+        },
+        {
+          "title": "Noir",
+          "value": "noir"
+        },
+        {
+          "title": "Ice",
+          "value": "ice"
+        },
+        {
+          "title": "Sand",
+          "value": "sand"
+        },
+        {
+          "title": "Forest",
+          "value": "forest"
+        },
+        {
+          "title": "Mono",
+          "value": "mono"
+        },
+        {
+          "title": "Breeze",
+          "value": "breeze"
+        },
+        {
+          "title": "Candy",
+          "value": "candy"
+        },
+        {
+          "title": "Crimson",
+          "value": "crimson"
+        },
+        {
+          "title": "Falcon",
+          "value": "falcon"
+        },
+        {
+          "title": "Meadow",
+          "value": "meadow"
+        },
+        {
+          "title": "Midnight",
+          "value": "midnight"
+        },
+        {
+          "title": "Raindrop",
+          "value": "raindrop"
+        },
+        {
+          "title": "Sunset",
+          "value": "sunset"
+        }
+      ]
+    },
+    {
+      "name": "padding",
+      "title": "Padding",
+      "type": "dropdown",
+      "required": false,
+      "description": "Default padding around your code in commands and AI tools",
+      "default": "64",
+      "data": [
+        {
+          "title": "16",
+          "value": "16"
+        },
+        {
+          "title": "32",
+          "value": "32"
+        },
+        {
+          "title": "64",
+          "value": "64"
+        },
+        {
+          "title": "128",
+          "value": "128"
+        }
+      ]
+    },
+    {
+      "name": "darkMode",
+      "title": "Dark Mode",
+      "type": "checkbox",
+      "description": "Use dark mode by default in commands and AI tools",
+      "required": false,
+      "default": true,
+      "label": "Enabled"
+    },
+    {
+      "name": "background",
+      "title": "Background",
+      "type": "checkbox",
+      "description": "Show the gradient background by default in commands and AI tools",
+      "required": false,
+      "default": true,
+      "label": "Enabled"
+    }
+  ],
+  "capabilities": [
+    "selection.read",
+    "shell.open",
+    "window.visibility",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "garrett",
+  "icon": "resources/icon.png"
+}

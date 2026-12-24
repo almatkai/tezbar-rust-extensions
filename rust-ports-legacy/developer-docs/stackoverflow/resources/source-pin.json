@@ -1,0 +1,9 @@
+{
+  "position": 315,
+  "storeId": "0cd446d7-5a99-4510-81dd-ddf72296859d",
+  "storeUrl": "https://www.raycast.com/reckoning-dev/stackoverflow",
+  "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/stackoverflow",
+  "license": "MIT",
+  "licensePath": "licenses/RAYCAST-LICENSE"
+}

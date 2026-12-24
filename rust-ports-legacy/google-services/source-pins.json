@@ -1,0 +1,32 @@
+{
+  "hostCommit": "03cc540",
+  "sources": {
+    "google-meet": {
+      "row": 140,
+      "title": "Google Meet",
+      "storeId": "3a865776-1f58-487b-8dcb-b9ac43d35c41",
+      "storeUrl": "https://www.raycast.com/vitoorgomes/google-meet",
+      "sourceCommit": "774b77bd7549b6a130cfbc7648ccb09a3c2b17b5",
+      "sourcePath": "extensions/google-meet/",
+      "nativeId": "com.tezbar.native.google-meet",
+      "commands": {
+        "default-profile": "no-view",
+        "default-profile-and-refocus": "no-view",
+        "manual-profile": "view",
+        "manual-profile-and-refocus": "view"
+      }
+    },
+    "google-drive": {
+      "row": 144,
+      "title": "Google Drive",
+      "storeId": "c0adce9e-aca2-47b9-8cdc-140003e8b276",
+      "storeUrl": "https://www.raycast.com/vishaltelangre/google-drive",
+      "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+      "sourcePath": "extensions/google-drive/",
+      "nativeId": "com.tezbar.native.google-drive",
+      "commands": {
+        "index": "view"
+      }
+    }
+  }
+}

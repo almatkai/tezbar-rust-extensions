@@ -1,0 +1,5 @@
+Keyboard Layout Switcher for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/7c6d8d7cbe432cc0203f3ff1fbbac0e92a6f8e1a/extensions/input-switcher/
+by lucaschultz. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

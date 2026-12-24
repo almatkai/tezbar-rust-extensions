@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dad-jokes",
+  "slug": "dad-jokes",
+  "name": "Dad Jokes",
+  "description": "Get and copy a random dad joke.",
+  "version": "0.1.0",
+  "author": "pernielsentikaer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/dad-jokes/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.dad-jokes",
+    "b6205bd0-09bc-4d5b-903b-cb3affbf9a36"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Random Dad Joke",
+      "description": "Get a random dad joke",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.dad-jokes:index"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

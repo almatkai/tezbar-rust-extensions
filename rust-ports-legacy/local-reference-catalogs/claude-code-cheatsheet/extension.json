@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.claude-code-cheatsheet",
+  "slug": "claude-code-cheatsheet",
+  "name": "Claude Code Cheatsheet",
+  "description": "Search and copy Claude Code CLI commands, options, keyboard shortcuts and thinking keywords in an interactive cheatsheet.",
+  "author": "harumeri",
+  "version": "0.1.0",
+  "icon": "resources/extension_icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.claude-code-cheatsheet",
+    "02dea62d-2bce-433f-9d03-d557f689029d"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "preferences": [],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Claude Code Cheatsheet",
+      "description": "Browse, search, and copy Claude Code commands, options, and shortcuts to streamline your coding process.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.claude-code-cheatsheet:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/claude-code-cheatsheet/"
+}

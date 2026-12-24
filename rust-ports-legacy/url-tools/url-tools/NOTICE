@@ -1,0 +1,5 @@
+URL Tools for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/eb711e05870440e012d06bfeb43fea8c0319b9c4/extensions/url-tools/
+by huzef44. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

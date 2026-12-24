@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.file-manager",
+  "slug": "file-manager",
+  "name": "File Manager",
+  "description": "Browse, create, rename, reveal and move files and folders to the operating system Trash.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/file-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.file-manager",
+    "e2462187-1c59-4ad9-aa03-e6a9ebb1ab30"
+  ],
+  "commands": [
+    {
+      "name": "manage-files",
+      "title": "Manage Files",
+      "description": "Traverse the file system and create files in Raycast",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.file-manager:manage-files"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "default": "~",
+      "description": "Starting directory for the command. ~ is expanded into your home directory",
+      "name": "startDirectory",
+      "required": true,
+      "title": "Start Directory",
+      "type": "textfield"
+    },
+    {
+      "default": false,
+      "description": "Show files and directories with uppercase letters before ones with lowercase letters",
+      "label": "Case Sensitive",
+      "name": "caseSensitive",
+      "required": true,
+      "title": "Appearance",
+      "type": "checkbox"
+    },
+    {
+      "default": false,
+      "description": "Show directories before other files",
+      "label": "Directories First",
+      "name": "directoriesFirst",
+      "required": true,
+      "type": "checkbox"
+    },
+    {
+      "default": false,
+      "description": "Show dotfiles (files and directories that start with a .)",
+      "label": "Show Dotfiles",
+      "name": "showDots",
+      "required": true,
+      "type": "checkbox"
+    },
+    {
+      "default": false,
+      "description": "Show hidden files",
+      "label": "Show Hidden Files",
+      "name": "showHiddenFiles",
+      "required": false,
+      "type": "checkbox"
+    },
+    {
+      "default": false,
+      "description": "Show the permissions of files",
+      "label": "Show File Permissions",
+      "name": "showFilePermissions",
+      "required": true,
+      "type": "checkbox"
+    },
+    {
+      "default": true,
+      "description": "Show file size",
+      "label": "Show File Size",
+      "name": "showFileSize",
+      "required": true,
+      "type": "checkbox"
+    },
+    {
+      "default": false,
+      "description": "Show Delete Actions",
+      "label": "Show Delete Actions",
+      "name": "showDeleteActions",
+      "required": true,
+      "type": "checkbox"
+    },
+    {
+      "default": false,
+      "description": "Use Control+X to move to Trash and Control+Shift+X to delete",
+      "label": "Standard Action Shortcuts",
+      "name": "standardShortcuts",
+      "required": true,
+      "title": "",
+      "type": "checkbox"
+    },
+    {
+      "default": false,
+      "description": "Show iCloud Drive on macOS",
+      "label": "Show iCloud Drive",
+      "name": "showiCloudDrive",
+      "required": true,
+      "type": "checkbox"
+    },
+    {
+      "default": false,
+      "description": "Ignore files and directories that match the patterns in a .gitignore file",
+      "label": "Respect .gitignore",
+      "name": "respectGitignore",
+      "required": true,
+      "type": "checkbox"
+    },
+    {
+      "default": false,
+      "description": "Ignore files and directories that match the patterns in a .rayignore file",
+      "label": "Respect .rayignore",
+      "name": "respectRayignore",
+      "required": true,
+      "type": "checkbox"
+    },
+    {
+      "default": false,
+      "description": "Enable searching by file permissions",
+      "label": "Search by File Permissions",
+      "name": "searchByPermissions",
+      "required": true,
+      "type": "checkbox"
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal",
+    "dialog.confirm",
+    "host.quicklinks.create",
+    "apps.list",
+    "shell.openWithApp"
+  ],
+  "artifacts": {},
+  "files": {}
+}

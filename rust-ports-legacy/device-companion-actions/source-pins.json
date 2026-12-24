@@ -1,0 +1,116 @@
+{
+  "quicktime": {
+    "storeId": "37c8864e-1b95-4807-949f-fff45c104291",
+    "storeUrl": "https://www.raycast.com/pradeepb28/quicktime",
+    "sourceCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+    "waveRow": 194,
+    "nativeId": "com.tezbar.native.quicktime",
+    "sourcePath": "extensions/quicktime",
+    "sourceFilesSha256": {
+      "package.json": "cd06d4ced162ad04bffb5e60b71c6b82dd57dcd9f66b52949eaee909c120a0a4",
+      "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+      "assets/quicktime.png": "ad9f71de461ed0ba9743458facb37f09e971135dffafecf7aca90ec20035f583",
+      "src/quicktime.ts": "42431a972a06087a04532346a7fe382336c8a39d33a3e25ea05e6240e0d9ccfc",
+      "src/start-movie-recording.tsx": "85ef465cd732c56fdff4de8aa3c384f3e2f69e98b0c55ec4d0b7f7d5919c2f58",
+      "src/start-screen-recording.tsx": "c7d1c408c37f3da6aa67fc35367149dcf35020444c8b55ea31e751dfb9d2fae9",
+      "src/start-audio-recording.tsx": "857353d1e8a63495a7af068c5752663e90844f877ed9e30b795165ccc78ec701"
+    },
+    "storeCommands": {
+      "start-movie-recording": {
+        "id": "3a5e5c29-976d-4f71-a53e-bfb2f70729ce",
+        "mode": "no-view"
+      },
+      "start-screen-recording": {
+        "id": "5cf4832c-32f6-4345-9c5a-ceed4c2a1147",
+        "mode": "no-view"
+      },
+      "start-audio-recording": {
+        "id": "7c872b2a-52c6-4ee0-9660-470bef588013",
+        "mode": "no-view"
+      }
+    }
+  },
+  "warp": {
+    "storeId": "6caa8a8c-97f5-4538-ad53-f8da9d21775c",
+    "storeUrl": "https://www.raycast.com/warpdotdev/warp",
+    "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+    "waveRow": 40,
+    "nativeId": "com.tezbar.native.warp",
+    "sourcePath": "extensions/warp",
+    "sourceFilesSha256": {
+      "package.json": "1acd0d4eedacdd303f4aea69a3648a06bc2fcb87d54ebc128968517bfe49beeb",
+      "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+      "assets/warp-icon.png": "7052425d927b614c9403e72e686e6b628f947544c8d0463dedfd7e91c01fb84e",
+      "src/constants.ts": "da20c817e1b10b5629ebb18ca3943427f5d3e76c93ba49cc7b623bf3cc2aa99d",
+      "src/uri.ts": "c27e4303cdc6c2615adfa3a48c74fef394f9fc7382da335e416f9c5a208a16ac",
+      "src/launch-config.tsx": "3a5c890f4deeb7b4b142b2ab8507af5858181f9ba5f34affeff1d6951ccc124c",
+      "src/open-directory.tsx": "b28ccb761fdb599f324a587c39552a2a99f556ac618647d2e0ed111d4ddb7b89",
+      "src/open-selected-finder-item.tsx": "711856fff4d00bc7f36d7189684d9f16eb6644d08031c5ad38ee122fe7c58084",
+      "src/new-tab.tsx": "05c208d47249cec3cac6b1bcf915e7f73df462c9640a164a65e4d7b2fc6724ed",
+      "src/new-window.tsx": "0ad47659e6637732c1316ef0cbf459827ebb684e733f6adcb4b8b1bd475dbbb0"
+    },
+    "storeCommands": {
+      "launch-config": {
+        "id": "e28076bb-d27a-4e9e-aab6-81c459a6e497",
+        "mode": "view"
+      },
+      "open-directory": {
+        "id": "f5440083-5e2d-4fd2-8806-964013753fa3",
+        "mode": "view"
+      },
+      "new-tab": {
+        "id": "1045e6df-a463-4b75-8f4b-7be0acfdf000",
+        "mode": "no-view"
+      },
+      "new-window": {
+        "id": "dd23af5b-2b41-4b6a-8bbc-af67b9e9c64c",
+        "mode": "no-view"
+      },
+      "open-selected-finder-item": {
+        "id": "2dbed913-cd7e-47a7-9572-33bcce47ecd6",
+        "mode": "no-view"
+      }
+    }
+  },
+  "keyboard-brightness": {
+    "storeId": "242af3a2-77ba-402a-aca7-b7e8e791125b",
+    "storeUrl": "https://www.raycast.com/huzef44/keyboard-brightness",
+    "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+    "waveRow": 269,
+    "nativeId": "com.tezbar.native.keyboard-brightness",
+    "sourcePath": "extensions/keyboard-brightness",
+    "sourceFilesSha256": {
+      "package.json": "1811b17a4e092ed4950d45d1737a480dae618bd59f8729b12e3330541a37e131",
+      "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+      "assets/command-icon.png": "74f36a1329e1bf9dc9b5451f2037c57218ee153e24a10ca0b4c8acd1d5f53b0c",
+      "src/utils.ts": "d51c5b8d3284ba9af3f3aa1df0e932e56e18921b3d37d87a16dcb3f9d4c65eb8",
+      "src/toggle-keyboard-brightness.tsx": "3b0a022e8820e651457ed9388fca00c018433860b75e72029cb97cc1ef3d1eff",
+      "src/increase-keyboard-brightness.tsx": "5833769449340946bb89a92068e3bf1688c3a18508fd6c70b9103ae572f45673",
+      "src/decrease-keyboard-brightness.tsx": "2bae8694a7f8e18f10dd4d54bd2909f6f82e4db7f2b7ef4e1ce6e89db07bfb49",
+      "src/menubar-keyboard-brightness.tsx": "2152b73856fea04fe85a3c42f16067bdee039fabbbb46315549d9a814431c2eb",
+      "src/set-keyboard-brightness.tsx": "649f491fd98d76959e24978187568ee130add99f2f1f1af74f1845c757907218"
+    },
+    "storeCommands": {
+      "toggle-keyboard-brightness": {
+        "id": "f04a1f71-793f-46f7-afb9-a4ef1f2e3094",
+        "mode": "no-view"
+      },
+      "increase-keyboard-brightness": {
+        "id": "fa452238-6d4c-4489-8954-d4ff3f5ac1b3",
+        "mode": "no-view"
+      },
+      "decrease-keyboard-brightness": {
+        "id": "4127b095-0b2f-4932-94c9-b743d77f8b69",
+        "mode": "no-view"
+      },
+      "menubar-keyboard-brightness": {
+        "id": "0511d678-75b1-479b-bb0b-57865061387a",
+        "mode": "menu-bar"
+      },
+      "set-keyboard-brightness": {
+        "id": "5fd49186-7342-46dc-b0a6-dd98db9446ea",
+        "mode": "no-view"
+      }
+    }
+  }
+}

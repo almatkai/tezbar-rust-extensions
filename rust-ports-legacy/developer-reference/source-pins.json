@@ -1,0 +1,59 @@
+{
+  "target": "Tezbar beta.24",
+  "targetCommit": "03cc540",
+  "ports": {
+    "search-npm": {
+      "storeId": "f8c2dc0d-0b68-4966-8c95-fd09da2f9df8",
+      "storeUrl": "https://www.raycast.com/mrmartineau/search-npm",
+      "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+      "source": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/search-npm",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "commands": {
+        "index": "view",
+        "favorites": "view"
+      }
+    },
+    "hacker-news": {
+      "storeId": "8bf44697-6f6c-4097-a7be-aee72fe65351",
+      "storeUrl": "https://www.raycast.com/thomas/hacker-news",
+      "sourceCommit": "f8e165c85832e16d9c24152bbb98b4871b954fc8",
+      "source": "https://github.com/raycast/extensions/tree/f8e165c85832e16d9c24152bbb98b4871b954fc8/extensions/hacker-news",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "commands": {
+        "frontpage": "view"
+      }
+    },
+    "vim-bro": {
+      "storeId": "bd66a1ad-75d7-4b26-8ea7-92fcc9adf473",
+      "storeUrl": "https://www.raycast.com/ajaypremshankar/vim-bro",
+      "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+      "source": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/vim-bro",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "commands": {
+        "index": "view"
+      }
+    },
+    "can-i-use": {
+      "storeId": "cd8f452c-6af1-4da5-ae84-d0d7e2535218",
+      "storeUrl": "https://www.raycast.com/thomaslombart/can-i-use",
+      "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "source": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/can-i-use",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "commands": {
+        "index": "view"
+      }
+    }
+  }
+}

@@ -1,0 +1,48 @@
+{
+  "hostTarget": "beta.24 03cc540",
+  "platform": "x86_64-pc-windows-msvc",
+  "packages": [
+    {
+      "slug": "ray-so",
+      "commands": [
+        "create-a-snippet",
+        "generate-image"
+      ],
+      "executableSha256": "ff685958379cc495fd24edc9beee2cad36eddda8f7275ac2f782681f99dd0a67",
+      "successfulReplies": 6,
+      "hostCalls": 6
+    },
+    {
+      "slug": "svgl",
+      "commands": [
+        "index",
+        "request",
+        "setup-shadcn-registry"
+      ],
+      "executableSha256": "0b5a9c95803fc60f3702cb821fb0eb7c2f5ee3e018dc1cf03686537751158807",
+      "successfulReplies": 30,
+      "hostCalls": 14
+    },
+    {
+      "slug": "tailwindcss",
+      "commands": [
+        "search-documentation",
+        "search-classes",
+        "search-colors",
+        "search-components"
+      ],
+      "executableSha256": "e4165f1624391bfd06940e34286dd375aca3254a2bc5e2a1d789344e6945ed1b",
+      "successfulReplies": 34,
+      "hostCalls": 19
+    },
+    {
+      "slug": "ruler",
+      "commands": [
+        "ruler"
+      ],
+      "executableSha256": "cd2e80fafe800a1f9c96a9b1e216ec0177794f1d5934cbd162a508f52db9fbe8",
+      "successfulReplies": 4,
+      "hostCalls": 4
+    }
+  ]
+}

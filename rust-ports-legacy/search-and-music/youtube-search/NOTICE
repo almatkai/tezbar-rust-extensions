@@ -1,0 +1,5 @@
+Native Rust port of YouTube Search by muhammetakay.
+Contributors: muhammetakay.
+Pinned source and original icon: https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/youtube-search
+The original upstream copyright and license are in licenses/RAYCAST-LICENSE.
+Uses the Tezbar Rust SDK and shared search workflow patterns from Wave 9.

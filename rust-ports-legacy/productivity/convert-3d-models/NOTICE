@@ -1,0 +1,14 @@
+Convert 3D Models for Tezbar
+
+Based on the MIT-licensed Raycast Convert 3D Models extension by Felix Jen
+and contributors. The original extension credits Stephen Kaplan's SIPS
+extension and faerietree's FreeCAD conversion script. This port uses the
+command and preference contract at revision 8d846393b506d23c5d9ebae29bb35e3dc7653829,
+path extensions/convert-3d-models. The reused Rust port was originally
+implemented against revision 6734d85992290066fd31a7f5bee3cca3d3545a1a.
+
+The original logo is included unchanged. The Rust extension uses the
+Apache-2.0 Tezbar Rust extension SDK. See licenses/THIRD_PARTY.md.
+
+The package invokes a user-provided FreeCAD installation. It ships only
+the extension's script for calling FreeCAD's existing Python APIs.

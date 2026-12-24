@@ -1,0 +1,94 @@
+{
+  "tezbar": "03cc540",
+  "platform": "x86_64-pc-windows-msvc",
+  "rustc": "rustc 1.98.1 (48a229cea 2026-09-01)",
+  "cargoJobs": 1,
+  "defaultFeatures": true,
+  "incremental": false,
+  "debugSymbols": false,
+  "executables": [
+    {
+      "path": "target/debug/find-website.exe",
+      "sha256": "8bde810909f31ea2fc3830f0c9543f9f413bbaa28a2f5db533d3e55ba448a677",
+      "bytes": 3905024,
+      "peCoffSymbols": 0,
+      "peDebugTypes": [
+        13
+      ],
+      "commands": [
+        "find"
+      ],
+      "id": "com.tezbar.native.find-website",
+      "protocol": 1,
+      "sdkVersion": "0.1.1",
+      "version": "2.0.0"
+    },
+    {
+      "path": "target/debug/mastodon-search.exe",
+      "sha256": "71ef4e9b3f01e976dc007c6bbbf6f565f7afffee81c6a10cc545d3a9b3f19da8",
+      "bytes": 7392768,
+      "peCoffSymbols": 0,
+      "peDebugTypes": [
+        13
+      ],
+      "commands": [
+        "search"
+      ],
+      "id": "com.tezbar.native.mastodon-search",
+      "protocol": 1,
+      "sdkVersion": "0.1.1",
+      "version": "2.0.0"
+    },
+    {
+      "path": "target/debug/quick-event.exe",
+      "sha256": "52a563d5b4c335691667000bef39032e003e6a2d757d1c1ae90ca4eb79429d8f",
+      "bytes": 7021568,
+      "peCoffSymbols": 0,
+      "peDebugTypes": [
+        13
+      ],
+      "commands": [
+        "index"
+      ],
+      "id": "com.tezbar.native.quick-event",
+      "protocol": 1,
+      "sdkVersion": "0.1.1",
+      "version": "0.1.0"
+    },
+    {
+      "path": "target/debug/raindrop-io.exe",
+      "sha256": "4c5f14ee6127966b7fca4a9ebd37ae418dc57264f277c3f1af513caca61d10ca",
+      "bytes": 7294976,
+      "peCoffSymbols": 0,
+      "peDebugTypes": [
+        13
+      ],
+      "commands": [
+        "latest_bookmarks",
+        "search",
+        "add",
+        "save_browser_tab",
+        "quick_add"
+      ],
+      "id": "com.tezbar.native.raindrop-io",
+      "protocol": 1,
+      "sdkVersion": "0.1.1",
+      "version": "0.1.0"
+    }
+  ],
+  "rustTestsPassed": 21,
+  "syntheticProtocolTestsPassed": 5,
+  "repositoryTypecheck": "passed",
+  "repositoryTests": {
+    "arguments": [
+      "--no-cache",
+      "--maxWorkers=2",
+      "--testTimeout=20000"
+    ],
+    "passed": 750,
+    "skipped": 3
+  },
+  "installedHostAcceptance": "pending",
+  "liveServiceAcceptance": "pending",
+  "macOSAcceptance": "pending"
+}

@@ -1,0 +1,9 @@
+{
+  "storeId": "da2ac998-edd2-49a4-8614-06b57f30f619",
+  "upstream": "https://www.raycast.com/asubbotin/pomodoro",
+  "source": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/pomodoro",
+  "commit": "480c8790efdca370fda96f8f95bc914604e362d5",
+  "upstreamLicense": "MIT",
+  "tezbarReference": "03cc540",
+  "sdkCommit": "aaec571673ab64a85a136cf6bd054ef660c4d93c"
+}

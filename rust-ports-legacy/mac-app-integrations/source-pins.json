@@ -1,0 +1,143 @@
+{
+  "sources": {
+    "tableplus": {
+      "queueRow": 286,
+      "storeId": "04987041-7c15-4706-89c6-c8665825348b",
+      "storeUrl": "https://www.raycast.com/pernielsentikaer/tableplus",
+      "commit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "path": "extensions/tableplus/",
+      "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/tableplus/",
+      "nativeId": "com.tezbar.native.tableplus",
+      "commands": {
+        "database_list": "view",
+        "menubar": "menu-bar"
+      },
+      "inspectedFiles": {
+        "assets/icon.png": "3ea94ebbd77e51e790ec5c00bbea20c54b5f6a821bbd2cc74eda8a094ba8b1f0",
+        "assets/monochrome.png": "7d88cb7cff9ad22026f9c16c1069a0e315663feca2bc132cf4ab76db92afd750",
+        "assets/monochrome@dark.png": "6041cfe6d4b430f185ba0ec7c3230cce5f48d532b579bb1743ca9863f63a4486",
+        "assets/no-view.png": "91d67863cc52cc9a8a58791269f567422ed2f19fa3ac3255d92697787c639425",
+        "CHANGELOG.md": "2327f297a6b6943f8b27372619fc49bf712f2397fcdb360f81cc8a3974c5d6b0",
+        "package.json": "746a75adc4e1dd151a74c6fa448ee4b0252ce5cf8c16431251674e07d4e9d218",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "7879b999ada1187ef8436f17c72a2f97ee6c03cf3925bff610e87676ee65c9e1",
+        "src/components/Actions.tsx": "885d3d243b58c8d97ccc5f387b2a62b570e2c0621390c59d2df5fe2e67294baa",
+        "src/components/ConnectionListItem.tsx": "154665e9de398a33fe610430b895e3ed5824bae32095a5d087b5fad437a9e61c",
+        "src/components/GetAccessories.tsx": "53bf1424a8207ec4297eacea12f7a2cb42e1e77e91c7619e070063fa77752f64",
+        "src/constants.ts": "655f48dd4fa15e49d2ffa9fa16e5d8fac03a65823ded6ea5480441985eadd596",
+        "src/database_list.tsx": "0db7be831286b18b4162f27dc2a05d56e4a571f69ab8956325a99b6c0d580100",
+        "src/interfaces.ts": "eda66b6db107ef03c33fea8d5fd8b5cd7fee58f972624e8c8c3fb8c2c559b899",
+        "src/menubar.tsx": "d3742bb629a5f541d28a7674f4038f660907f7560f498b7502c37c0e4223f200",
+        "src/utils.tsx": "0e750901af029052ea721e13963129f1057362ef49e63e55172f01aef0c1d1fe"
+      },
+      "icons": {
+        "resources/icon.png": "3ea94ebbd77e51e790ec5c00bbea20c54b5f6a821bbd2cc74eda8a094ba8b1f0",
+        "resources/monochrome.png": "7d88cb7cff9ad22026f9c16c1069a0e315663feca2bc132cf4ab76db92afd750",
+        "resources/monochrome@dark.png": "6041cfe6d4b430f185ba0ec7c3230cce5f48d532b579bb1743ca9863f63a4486",
+        "resources/no-view.png": "91d67863cc52cc9a8a58791269f567422ed2f19fa3ac3255d92697787c639425"
+      }
+    },
+    "numi": {
+      "queueRow": 297,
+      "storeId": "ec574df6-c052-4c49-8a8e-3268eef7f6cc",
+      "storeUrl": "https://www.raycast.com/andresmorelos/numi",
+      "commit": "459326f4f557692a79246dba2d013746f56d724b",
+      "path": "extensions/numi/",
+      "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/numi/",
+      "nativeId": "com.tezbar.native.numi",
+      "commands": {
+        "index": "view"
+      },
+      "inspectedFiles": {
+        "assets/empty-view.png": "4d09f3b32484cca114ce94a1f0ddd08e44a4402b863009c20af9ce528e29a28a",
+        "assets/numi-icon.png": "db6bbb032f87e84f31dbbe3ac244047a4005e1491df665f49c203628ac05b753",
+        "CHANGELOG.md": "fc1a0ab7a499160c25f4f5cacc4d9d299699b7d31cf3b2b6afe7f8bfaff30de9",
+        "package.json": "3cbf978dc9b450630d0fad70a8dd2a9c990a15934df4f06532942fd528cae883",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "8eb31f973b0cfaa5d0036987c89d4b650d68a492fa24994e0b439144d1006ff1",
+        "src/index.tsx": "541e2c94630055c5d102836d1d0c1dfc856d52596c02992eace4ad27e56f664a",
+        "src/services/checkinstall.ts": "b6767a297cd64ba38ef18ce5852473f1f0a04b680d52c7d33966e159f923315e",
+        "src/services/history.ts": "a1c6001f775ae64b0b25ca766951c2538f09d553a91f727c325ab1f48bd752c4",
+        "src/services/requests.ts": "02edd680f5afa4549db061c856bdc634bfe1c369866f5a088b2fdb7c6ec137f1"
+      },
+      "icons": {
+        "resources/numi-icon.png": "db6bbb032f87e84f31dbbe3ac244047a4005e1491df665f49c203628ac05b753",
+        "resources/empty-view.png": "4d09f3b32484cca114ce94a1f0ddd08e44a4402b863009c20af9ce528e29a28a"
+      }
+    },
+    "colorslurp": {
+      "queueRow": 321,
+      "storeId": "e78de50b-216a-47aa-a5d9-f517f6aec4fa",
+      "storeUrl": "https://www.raycast.com/Jordan-Ellis/colorslurp",
+      "commit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "path": "extensions/colorslurp/",
+      "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/colorslurp/",
+      "nativeId": "com.tezbar.native.colorslurp",
+      "commands": {
+        "show-magnifier": "no-view",
+        "recent-colors": "view",
+        "convert-color": "view",
+        "edit-color": "no-view",
+        "show-palettes": "no-view",
+        "check-contrast": "no-view",
+        "show-settings": "no-view"
+      },
+      "inspectedFiles": {
+        "assets/colorslurp-icon.png": "1fad07fb5b79fbe0d58659f9e314a758e1d3f1f1ccee66c6b94e4c557e4cf079",
+        "CHANGELOG.md": "95de09310f0b34541102d154f82aa213db32544adee85f64b7d347c2de724caa",
+        "package.json": "29396885a91fad950ff9422aa37033393182e561fb2f0941c28f18b67a60c94e",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "e08ba1848a165839d0a07f5e58d7c419e5ad16b4ebc6d266c729800ca46e28bc",
+        "src/check-contrast.tsx": "77def61135ed96707f568e7471aeabfbcb6dde4a8e262a8da18fd3364f0eae13",
+        "src/convert-color.tsx": "91a227c3e5a62bff5b316b36a5f9b9ba9a6cf58fd7503c049123434dd17c7e53",
+        "src/edit-color.tsx": "d0e63c3996d2398de896cb3423fbb51f4c03496e91cac2065881f949d26fb36d",
+        "src/preferences.ts": "353323f703e6441f74f511725a62f6d06ec3d675f06585030f9bfc4c243ecf36",
+        "src/recent-colors.tsx": "d6f9554d00d354c83b774755c3017d5ada10f531f81f21063d716ef2a01f3880",
+        "src/scripts.ts": "b17b2cf64bb2cf9171491851025fe86ea047a4b4505140182af2d414db47662d",
+        "src/show-magnifier.tsx": "ed47e217cd8ec4e134b54daa4923d033f9f3b890701799f9030158487fb95e47",
+        "src/show-palettes.tsx": "7d3c0dd48ac1d4c4bb2a34b05a40ae225229a73fd6e08764ef81d38635343594",
+        "src/show-settings.tsx": "9fff6a58596e5fc8932beaa0254162168b234a428468cb4b1f7081b6d2d0d1b5",
+        "src/utilities.ts": "df8dab4a55e0763da2726bc26909b59abf1bd2841f759885bc98878c53d1bf36"
+      },
+      "icons": {
+        "resources/colorslurp-icon.png": "1fad07fb5b79fbe0d58659f9e314a758e1d3f1f1ccee66c6b94e4c557e4cf079"
+      }
+    },
+    "superwhisper": {
+      "queueRow": 257,
+      "storeId": "a15c1c86-ec1d-4e0f-a41c-63113b812883",
+      "storeUrl": "https://www.raycast.com/nchudleigh/superwhisper",
+      "commit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "path": "extensions/superwhisper/",
+      "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/superwhisper/",
+      "nativeId": "com.tezbar.native.superwhisper",
+      "commands": {
+        "toggle-record": "no-view",
+        "search-history": "view",
+        "copy-last-history": "no-view",
+        "paste-last-history": "no-view",
+        "select-mode": "view",
+        "open-settings": "no-view"
+      },
+      "inspectedFiles": {
+        "assets/superwhisper-light-icon.png": "4ff4a47bdb24e520f579d63e1e139fd35061b64fadf450620f398ee5fa44ffb1",
+        "CHANGELOG.md": "371e4335236a73a681a9be166306ad6c0c4fb2f7aba2b16750d8587e88dbba38",
+        "LICENSE": "a9a7fdcaf67134ff4006754b01b98b93140d6ff6f237f44de92b800867df851b",
+        "package.json": "b94916f81f8734bd188443406b9772d3a615ec273b89ddaa5581adfdcb447cf4",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "b969365ab4adabb71dda05a5482f5ecbb4bc10cf15f7b530a70dd583f9e9175d",
+        "src/copy-last-history.ts": "5e26c0a0fc748c6d337de3afeb0ffbf879e37da4c4423394d440b4576ff0db9f",
+        "src/hooks.ts": "b4290597e9b61c4f759722dd32324a421c4c8a4a870ea400c773b7306e071957",
+        "src/open-settings.ts": "5ce65231abe79ba4b8b3b08789120f9aaa849fc3a733f07597bec532bda57fc6",
+        "src/paste-last-history.ts": "53e7dd83646a47aa6898af5b20d3c6f5ba6d49aaebe60a9a37b4b5421042a794",
+        "src/search-history.tsx": "870510287f8d6597a95c533e12799a438eba512e9d9421cd6aaf46bdd283dfe9",
+        "src/select-mode.tsx": "e0e9708cd9bb2cf1448bbbece886a7fdb66d2a697ef3bf7b6fe25deadbc7b9bf",
+        "src/toggle-record.ts": "9b557ff2cd9cd4b453ad4aff0ae00f1718c3b209218249418cba5cfb5954c982",
+        "src/utils.ts": "970e41550d3a358bdbb2ccb04460fa9c58f37c91bddd87e5561a5f6fb4efcb6a"
+      },
+      "icons": {
+        "resources/superwhisper-light-icon.png": "4ff4a47bdb24e520f579d63e1e139fd35061b64fadf450620f398ee5fa44ffb1"
+      }
+    }
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.imdb",
+  "slug": "imdb",
+  "name": "IMDb Search",
+  "description": "Search IMDb for movies, TV series and video games, view ratings and details, and open titles on IMDb.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/imdb/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.imdb"
+  ],
+  "commands": [
+    {
+      "name": "combined",
+      "title": "Search IMDb",
+      "subtitle": "IMDb",
+      "description": "Search IMDb database.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "type": "text",
+          "required": false,
+          "description": "Search query",
+          "placeholder": "Search by title..."
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "movies",
+      "title": "Search Movies",
+      "subtitle": "IMDb",
+      "description": "Search movies by title.",
+      "mode": "view",
+      "disabledByDefault": true,
+      "arguments": [
+        {
+          "name": "search",
+          "type": "text",
+          "required": false,
+          "description": "Search query",
+          "placeholder": "Search by title..."
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "series",
+      "title": "Search TV Series",
+      "subtitle": "IMDb",
+      "description": "Search TV series by title.",
+      "mode": "view",
+      "disabledByDefault": true,
+      "arguments": [
+        {
+          "name": "search",
+          "type": "text",
+          "required": false,
+          "description": "Search query",
+          "placeholder": "Search by title..."
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "games",
+      "title": "Search Games",
+      "subtitle": "IMDb",
+      "description": "Search video games by title.",
+      "mode": "view",
+      "disabledByDefault": true,
+      "arguments": [
+        {
+          "name": "search",
+          "type": "text",
+          "required": false,
+          "description": "Search query",
+          "placeholder": "Search by title..."
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": false,
+      "title": "OMDb API Token",
+      "description": "Your OMDb API key for movie and TV search and title details.",
+      "placeholder": "Enter your API token here"
+    },
+    {
+      "name": "includeGames",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Include Games",
+      "title": "Search Results",
+      "description": "Include video games in search results"
+    },
+    {
+      "name": "openIn",
+      "title": "Open In",
+      "description": "Where to open the IMDB page by default",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "Tezbar",
+          "value": "raycast"
+        },
+        {
+          "title": "Browser",
+          "value": "browser"
+        }
+      ],
+      "default": "raycast",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "ryan",
+  "icon": "resources/icon.png"
+}

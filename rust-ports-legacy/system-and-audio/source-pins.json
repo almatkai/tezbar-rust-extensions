@@ -1,0 +1,64 @@
+[
+  {
+    "waveRow": 283,
+    "slug": "system-information",
+    "storeId": "8c833977-623a-42ba-a30d-cc5a11c9da2b",
+    "storeUrl": "https://www.raycast.com/Visual-Studio-Coder/system-information",
+    "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+    "sourcePath": "extensions/system-information/",
+    "sourceUrl": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/system-information/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryCommandIds": [
+      "index"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "upstreamFiles": {
+      "assets/command-icon.png": "366a12a671085cf00e74c6b97996809c2f082e525690a2e17a707e1b3cde1df9",
+      "LICENSE-RAYCAST": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+      "package.json": "ddbe54869639e8f676b057036d72cc31ed1289ca9241b47549ab7488aba8b321",
+      "README.md": "cfa133d1b98b95ce6148486f6314a7bba6b10d40e7ca60dc257f8b13c48a9ffd",
+      "src/index.tsx": "46543732f393c99f901eb5838285ebbf814679ff293bf342b8644aa493075679"
+    }
+  },
+  {
+    "waveRow": 302,
+    "slug": "mute-microphone",
+    "storeId": "c9ece8c4-784f-48e9-8a7a-7b67ffae12e8",
+    "storeUrl": "https://www.raycast.com/Quentin23Soleil/mute-microphone",
+    "sourceCommit": "459326f4f557692a79246dba2d013746f56d724b",
+    "sourcePath": "extensions/mute-microphone/",
+    "sourceUrl": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/mute-microphone/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryCommandIds": [
+      "mute-menu-bar",
+      "set-level",
+      "toggle-mute"
+    ],
+    "ordinaryModes": {
+      "mute-menu-bar": "menu-bar",
+      "toggle-mute": "no-view",
+      "set-level": "no-view"
+    },
+    "upstreamFiles": {
+      "assets/mute-command-icon.png": "9c3401dac54deeb6c9123ce38ef99db774ff44096592b539cdc1ab8040f3e0ab",
+      "assets/scripts/windows-get-level.ps1": "18a337caa885d88cc2a08f83ff4dbe4c1d4238a43cba717a27a66e25bdd3b8ea",
+      "assets/scripts/windows-set-level.ps1": "ed779d4672ae6495e23f3851997f38331b5295e12bdb79bf1bacf41ef39ba943",
+      "LICENSE-RAYCAST": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+      "package.json": "ddc327052c623604f0c4ae66de151be5b0ed948094118e92951934a57a528482",
+      "README.md": "0c9c2425b16e35ffd2698b52691e80d95780a1851602ac953b881f4e26731b9b",
+      "src/audio-input-level-cache.ts": "18709fc464dc06181055a5eb226b306be9845e3a47bd90480dfc803b6db1a55c",
+      "src/mute-menu-bar.tsx": "3d69a493ca332a7df295f3d474d8f97af1c10cb2e114a40d482f98cfb8f90661",
+      "src/set-level.tsx": "71659c9b2c5105e7f177506f8e61b36e8f8b7dcfe452d34d0bebfc0491f7a8cd",
+      "src/toggle-mute.tsx": "063cdd75ad25f8c67636310089d5a7f591641ad48a474a4848e1d8ae1abb390e",
+      "src/utils.ts": "45d5c3c8b5f9d70e4ea73ccadd03570e7afeeb5d9d170cad7df9fe0dd484aacf"
+    }
+  }
+]

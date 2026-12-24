@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.crypto-price",
+  "slug": "crypto-price",
+  "name": "Crypto Price",
+  "version": "0.1.0",
+  "description": "Show Bitcoin (BTC), Ethereum (ETH) and other crypto prices in your menu bar, with 24h change and volume from Binance, CoinGecko and more.",
+  "icon": "resources/extension-icon.png",
+  "author": "gutenye",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/86a5e3dc08b9e9c30a9ef9c78228701ef375f3d6/extensions/crypto-price",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "com.tezbar.crypto-price",
+    "raycast.crypto-price"
+  ],
+  "commands": [
+    {
+      "name": "menu-bar",
+      "title": "Crypto Price",
+      "description": "See cryptocurency prices and more",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": 60000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "currency",
+      "title": "Currency",
+      "description": "Currency to use for the price",
+      "type": "dropdown",
+      "required": false,
+      "default": "USD",
+      "data": [
+        {
+          "title": "🇺🇸 United States dollar",
+          "value": "USD"
+        },
+        {
+          "title": "🇪🇺 Euro",
+          "value": "EUR"
+        },
+        {
+          "title": "🇬🇧 Pound Sterling",
+          "value": "GBP"
+        },
+        {
+          "title": "🇯🇵 Japanese Yen",
+          "value": "JPY"
+        },
+        {
+          "title": "🇧🇷 Brazilian Real",
+          "value": "BRL"
+        }
+      ]
+    },
+    {
+      "name": "style",
+      "title": "Style",
+      "description": "Style to display on the system menubar",
+      "type": "dropdown",
+      "required": false,
+      "default": "price",
+      "data": [
+        {
+          "title": "$1,234",
+          "value": "price"
+        },
+        {
+          "title": "100 $1,234 200",
+          "value": "down24h-price-up24h"
+        },
+        {
+          "title": "1% $1,234 2%",
+          "value": "down24hPercent-price-up24hPercent"
+        }
+      ]
+    },
+    {
+      "name": "source",
+      "title": "Source",
+      "description": "Preferred source for fetching the price. If it's unavailable, the extension automatically falls back to the other sources.",
+      "type": "dropdown",
+      "required": false,
+      "default": "Binance",
+      "data": [
+        {
+          "title": "Binance",
+          "value": "Binance"
+        },
+        {
+          "title": "CoinGecko",
+          "value": "CoinGecko"
+        },
+        {
+          "title": "OKX",
+          "value": "OKX"
+        },
+        {
+          "title": "Coinbase",
+          "value": "Coinbase"
+        },
+        {
+          "title": "Kraken",
+          "value": "Kraken"
+        },
+        {
+          "title": "CryptoCompare (needs API key)",
+          "value": "CryptoCompare"
+        }
+      ]
+    },
+    {
+      "title": "Coins",
+      "name": "coins",
+      "description": "Coins to enable, default is BTC | ETH BNB SOL XRP",
+      "type": "textfield",
+      "default": "BTC | ETH BNB SOL XRP",
+      "required": false
+    },
+    {
+      "name": "cryptoCompareApiKey",
+      "title": "CryptoCompare API Key",
+      "description": "Optional. A free CryptoCompare (CCData) API key. Only needed to use CryptoCompare as a source — its public API now requires a key.",
+      "type": "password",
+      "required": false
+    },
+    {
+      "name": "coinGeckoApiKey",
+      "type": "password",
+      "required": false,
+      "title": "CoinGecko Demo API Key",
+      "description": "Your own Demo key, required to use the CoinGecko source."
+    }
+  ],
+  "capabilities": [
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "verification": [
+    {
+      "platform": "macOS",
+      "state": "not-run",
+      "note": "Native desktop acceptance pending."
+    },
+    {
+      "platform": "Windows",
+      "state": "not-run",
+      "note": "Native desktop acceptance pending."
+    }
+  ]
+}

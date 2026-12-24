@@ -1,0 +1,21 @@
+{
+  "waveRow": 357,
+  "storeId": "b8f9244d-d026-4d00-ba55-a787a052407c",
+  "storeUrl": "https://www.raycast.com/koinzhang/shell-history",
+  "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+  "sourcePath": "extensions/shell-history/",
+  "sourceManifestSha256": "f9530ff6cc91d2e1ff13478492fecbb7d1a606925ae06ac8426803646677502d",
+  "nativeId": "com.tezbar.native.shell-history",
+  "ordinaryModes": {
+    "index": "view"
+  },
+  "sourceFiles": {
+    "reference/package.json": "f9530ff6cc91d2e1ff13478492fecbb7d1a606925ae06ac8426803646677502d",
+    "reference/README.md": "dc45ae374965d5c511d2f3be618b2974655426ad9484322c25ef9e0dc92cc5bc",
+    "resources/shell-history-icon.png": "bc06f39bd05b437bf371cb1cb7502b83d8049aaf028c0bd4aa68fdafe14df34a",
+    "licenses/RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+    "resources/bash.png": "bc642f1a1d906241bd85820583b240555a3d3b9981cd24f327b9012b6e3ba79d",
+    "resources/zsh.png": "a70e2a7cfbe90ed9f7524555c006ba05c0388c29697a381ae75cb22df66ec864",
+    "resources/fish.png": "7e7edf83e9419ae31953edf4a5d1bdf7e367e8263d98216c7ea7fa0d2d0e22bc"
+  }
+}

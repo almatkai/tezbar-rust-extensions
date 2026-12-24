@@ -1,0 +1,5 @@
+Native Rust port of Menubar Weather by koinzhang.
+Contributors: r22, fuksman, xilopaint.
+Pinned source and original extension icon: https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/menubar-weather
+Original copyright and license: licenses/RAYCAST-LICENSE.
+The weather menu uses Open-Meteo data. SF weather PNGs are rasterizations of the pinned upstream assets.

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.model-context-protocol-registry",
+  "slug": "model-context-protocol-registry",
+  "name": "Model Context Protocol Registry",
+  "description": "Find and install MCP servers (Model Context Protocol) in Raycast, Claude, Cursor and other MCP clients from a registry.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/extension.png",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.model-context-protocol-registry",
+    "com.tezbar.model-context-protocol-registry"
+  ],
+  "commands": [
+    {
+      "name": "search-servers",
+      "title": "Search Servers",
+      "subtitle": "MCP Registry",
+      "description": "Search for MCP servers",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/413c72a2872301afba66c8968e0dea4e25f0daef/extensions/model-context-protocol-registry/",
+  "artifacts": {},
+  "files": {},
+  "minHostVersion": "0.3.0-beta.24",
+  "author": "thomas"
+}

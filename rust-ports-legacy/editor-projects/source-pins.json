@@ -1,0 +1,62 @@
+{
+  "target": "Tezbar beta.24",
+  "targetCommit": "03cc540",
+  "ports": {
+    "vscode-project-manager": {
+      "storeId": "0ceb0ec5-feb7-41fe-876c-c6c9c72940dc",
+      "storeUrl": "https://www.raycast.com/MarkusLanger/vscode-project-manager",
+      "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+      "sourcePath": "extensions/visual-studio-code-project-manager/",
+      "extensionId": "com.tezbar.native.vscode-project-manager",
+      "manifestSha256": "85009a5da6e0e73af43c264f9413e3d38f6d534dc533ef961fa478ca0dc642f7",
+      "binary": "vscode-project-manager",
+      "commands": {
+        "search-project-manager-projects": "view"
+      }
+    },
+    "cursor-recent-projects": {
+      "storeId": "dcb6bd69-97fe-4e0d-8d0a-811f5b6efbf0",
+      "storeUrl": "https://www.raycast.com/degouville/cursor-recent-projects",
+      "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "sourcePath": "extensions/cursor-recent-projects/",
+      "extensionId": "com.tezbar.native.cursor-recent-projects",
+      "manifestSha256": "3a2d04bc17d0e7ac53b9a22323b4e5a86132eeb9875cee2ac69c0aef63b10589",
+      "binary": "cursor-recent-projects",
+      "commands": {
+        "index": "view",
+        "open-with-cursor": "no-view",
+        "open-new-window": "no-view",
+        "extensions": "view",
+        "install-extension": "view",
+        "active-workspaces": "view"
+      }
+    },
+    "jetbrains": {
+      "storeId": "eea00fc3-b147-40f7-812c-499a096c539b",
+      "storeUrl": "https://www.raycast.com/gdsmith/jetbrains",
+      "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+      "sourcePath": "extensions/jetbrains/",
+      "extensionId": "com.tezbar.native.jetbrains",
+      "manifestSha256": "891b58a92811dde0f2451e4457017cc3aa222c6cc880f50c1107afa84166b172",
+      "binary": "jetbrains",
+      "commands": {
+        "recent": "view",
+        "recentMenu": "menu-bar"
+      }
+    },
+    "zed-recent-projects": {
+      "storeId": "715b336d-1cef-4f40-be8a-f740b3f1656a",
+      "storeUrl": "https://www.raycast.com/ewgenius/zed-recent-projects",
+      "sourceCommit": "4737bdda374d8272a31a286a1f56eef14779fef2",
+      "sourcePath": "extensions/zed-recent-projects/",
+      "extensionId": "com.tezbar.native.zed-recent-projects",
+      "manifestSha256": "b1095f142970cf9bd5f5234fa574f4867281284413acb55b172bb51d83e8e01e",
+      "binary": "zed-recent-projects",
+      "commands": {
+        "open": "no-view",
+        "search": "view",
+        "open-new-window": "no-view"
+      }
+    }
+  }
+}

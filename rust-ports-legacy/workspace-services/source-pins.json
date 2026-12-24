@@ -1,0 +1,76 @@
+{
+  "sources": {
+    "toggl-track": {
+      "observedPopularityRank": 173,
+      "title": "Toggl Track",
+      "storeId": "ce226a1f-7f1c-4680-8735-aa462793bca5",
+      "storeUrl": "https://www.raycast.com/franzwilhelm/toggl-track",
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "sourcePath": "extensions/toggl-track/",
+      "nativeId": "com.tezbar.native.toggl-track",
+      "sourceManifestSha256": "7b18ec0ebcf013ef7d5137104768d4f5b1158dc03eadc8cce3553b306397fcc5",
+      "commands": {
+        "index": "view",
+        "createTimeEntry": "view",
+        "stopTimeEntry": "no-view",
+        "updateTimeEntry": "view",
+        "manageWorkspaces": "view",
+        "manageTags": "view",
+        "manageClients": "view",
+        "menuBar": "menu-bar",
+        "manageProjects": "view"
+      }
+    },
+    "search-notion": {
+      "observedPopularityRank": 151,
+      "title": "Notion Page Search",
+      "storeId": "763f85c8-24c2-471a-8460-40ec1ed1d872",
+      "storeUrl": "https://www.raycast.com/reckoning-dev/search-notion",
+      "sourceCommit": "eb711e05870440e012d06bfeb43fea8c0319b9c4",
+      "sourcePath": "extensions/search-notion/",
+      "nativeId": "com.tezbar.native.search-notion",
+      "sourceManifestSha256": "2042d1ea37f90e5509ac100d52f9e7571aac7f545786b67a3fc893ee27137a67",
+      "commands": {
+        "commandSearchNotion": "view"
+      }
+    },
+    "confluence": {
+      "observedPopularityRank": 162,
+      "title": "Confluence",
+      "storeId": "8a8b441b-5751-46c0-acbc-356fd0a11713",
+      "storeUrl": "https://www.raycast.com/tbrown/confluence",
+      "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "sourcePath": "extensions/confluence-search/",
+      "nativeId": "com.tezbar.native.confluence",
+      "sourceManifestSha256": "3db0a8e03275c9e24dcef853b44784ae4526d368edc1fc570f69b532993f7feb",
+      "commands": {
+        "search": "view",
+        "people": "view",
+        "recent": "view",
+        "popular": "view",
+        "go": "view",
+        "switch-site": "view",
+        "new-page": "no-view",
+        "new-blog": "no-view",
+        "new-whiteboard": "no-view"
+      }
+    },
+    "zoom": {
+      "observedPopularityRank": 26,
+      "title": "Zoom",
+      "storeId": "4d342edf-4371-498e-8ead-a424d65f933f",
+      "storeUrl": "https://www.raycast.com/raycast/zoom",
+      "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+      "sourcePath": "extensions/zoom/",
+      "nativeId": "com.tezbar.native.zoom",
+      "sourceManifestSha256": "c92bc17b847662c19254d5cd3fd2b9c61807a6284e8da3a430ae1f2459eec2bb",
+      "commands": {
+        "schedule-meeting": "view",
+        "start-meeting": "no-view",
+        "upcoming-meetings": "view",
+        "join-meeting": "no-view",
+        "this-week-meetings": "menu-bar"
+      }
+    }
+  }
+}

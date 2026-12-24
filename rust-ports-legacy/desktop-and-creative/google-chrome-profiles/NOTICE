@@ -1,0 +1,5 @@
+Google Chrome Profiles for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/google-chrome-profiles/
+by frouo. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.crypto-portfolio-tracker",
+  "slug": "crypto-portfolio-tracker",
+  "name": "Crypto Portfolio Tracker",
+  "description": "Track the value of your Ethereum wallet addresses and see your crypto portfolio balance with real-time ETH prices.",
+  "author": "narghev",
+  "version": "0.1.0",
+  "repository": "https://github.com/raycast/extensions",
+  "icon": "resources/extension-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "com.tezbar.crypto-portfolio-tracker",
+    "raycast.crypto-portfolio-tracker"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [],
+  "migrationPaths": {
+    "legacyPackageStorage": "extensions/packages/raycast.crypto-portfolio-tracker/.tezbar-local-storage.json",
+    "legacyRegistryStorage": "extension-registry/packages/raycast.crypto-portfolio-tracker/.tezbar-local-storage.json",
+    "legacyRaycastStorage": "extensions/raycast.crypto-portfolio-tracker/.tezbar-local-storage.json",
+    "legacyOwnStorage": "extensions/packages/com.tezbar.crypto-portfolio-tracker/.tezbar-local-storage.json",
+    "legacyLocalStorage": "extensions/crypto-portfolio-tracker/.tezbar-local-storage.json"
+  },
+  "commands": [
+    {
+      "name": "add-ethereum-address",
+      "title": "Add Ethereum Address",
+      "subtitle": "Crypto Portfolio Tracker",
+      "description": "Import an Ethereum address to add to your portfolio.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "address",
+          "placeholder": "0x...",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "name",
+          "placeholder": "Main Eth Address",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "timeoutMs": 40000,
+      "refreshMs": null,
+      "concurrency": "serialize"
+    },
+    {
+      "name": "portfolio",
+      "title": "View Portfolio",
+      "subtitle": "Crypto Portfolio Tracker",
+      "description": "View the total value and breakdown of your crypto portfolio.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "timeoutMs": 40000,
+      "refreshMs": null,
+      "concurrency": "serialize"
+    }
+  ]
+}

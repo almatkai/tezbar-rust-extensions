@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jetbrains",
+  "slug": "jetbrains",
+  "name": "JetBrains Toolbox Recent Projects",
+  "author": "gdsmith",
+  "description": "Search and open recent projects from JetBrains Toolbox in IntelliJ IDEA, WebStorm, PyCharm and other JetBrains IDEs, also from the menu bar.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/jb.png",
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/jetbrains/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.jetbrains"
+  ],
+  "commands": [
+    {
+      "name": "recent",
+      "title": "Search Recent Projects",
+      "subtitle": "JetBrains Toolbox",
+      "description": "Search and open JetBrains Toolbox projects",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "recentMenu",
+      "title": "Open Recent Projects",
+      "subtitle": "JetBrains Toolbox",
+      "description": "Open recent projects from the menu bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "bin",
+      "type": "textfield",
+      "required": false,
+      "title": "Shell scripts location",
+      "description": "Where are JetBrains Tools 'shell scripts' are installed (in Toolbox → Settings → Tools)",
+      "default": "",
+      "placeholder": "/usr/local/bin"
+    },
+    {
+      "name": "toolsInstall",
+      "type": "textfield",
+      "required": false,
+      "title": "Tools Install location",
+      "description": "What is the JetBrains Tools install Location? (in Toolbox → Settings → Tools)",
+      "default": "",
+      "placeholder": "/Applications/JetBrains Toolbox.app"
+    },
+    {
+      "name": "fallback",
+      "type": "checkbox",
+      "required": false,
+      "label": "Use protocol urls if missing shell scripts",
+      "description": "Try to use the jetbrain://app-name protocol url to open projects if tools are not installed (not recommended)",
+      "default": false
+    },
+    {
+      "name": "frecencySorting",
+      "type": "checkbox",
+      "required": false,
+      "label": "Use Frecency sorting for projects",
+      "description": "Use Raycast's built in frecency sorting to order the list of projects",
+      "default": true
+    },
+    {
+      "name": "showGitBranch",
+      "type": "checkbox",
+      "required": false,
+      "label": "Show Git Branch",
+      "description": "Show the current git branch next to projects that live in a git repository",
+      "default": true
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal",
+    "clipboard.write",
+    "tray.set",
+    "tray.remove"
+  ],
+  "artifacts": {},
+  "files": {}
+}

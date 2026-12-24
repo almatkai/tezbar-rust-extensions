@@ -1,0 +1,5 @@
+Open Folders for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/5c3147d3386f53820226bd31c91b3de62db99030/extensions/open-folders/
+by timothy_boye. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.open-link-in-specific-browser",
+  "slug": "open-link-in-specific-browser",
+  "name": "Open Link in Specific Browser",
+  "description": "Open a link or search selected text in the browser of your choice, including from the menu bar, for people who switch between browsers.",
+  "author": "koinzhang",
+  "version": "0.1.0",
+  "icon": "resources/open-link.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/open-link-in-specific-browser/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "preferences": [
+    {
+      "name": "layout",
+      "type": "dropdown",
+      "description": "Set the layout of the app items.",
+      "required": false,
+      "title": "App Layout",
+      "default": "Grid",
+      "data": [
+        {
+          "title": "Grid",
+          "value": "Grid"
+        },
+        {
+          "title": "List",
+          "value": "List"
+        }
+      ]
+    },
+    {
+      "name": "columns",
+      "type": "dropdown",
+      "description": "Set the number of columns of the app items. (Only works with Grid layout)",
+      "required": false,
+      "title": "App Item Columns",
+      "default": "7",
+      "data": [
+        {
+          "title": "1",
+          "value": "1"
+        },
+        {
+          "title": "2",
+          "value": "2"
+        },
+        {
+          "title": "3",
+          "value": "3"
+        },
+        {
+          "title": "4",
+          "value": "4"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "6",
+          "value": "6"
+        },
+        {
+          "title": "7",
+          "value": "7"
+        },
+        {
+          "title": "8",
+          "value": "8"
+        }
+      ]
+    },
+    {
+      "name": "itemInset",
+      "type": "dropdown",
+      "description": "Set the inset of the app items. (Only works with Grid layout)",
+      "required": false,
+      "title": "App Item Inset",
+      "default": "sm",
+      "data": [
+        {
+          "title": "No Inset",
+          "value": ""
+        },
+        {
+          "title": "Small",
+          "value": "sm"
+        },
+        {
+          "title": "Medium",
+          "value": "md"
+        },
+        {
+          "title": "Large",
+          "value": "lg"
+        }
+      ]
+    },
+    {
+      "name": "surfEngine",
+      "type": "dropdown",
+      "required": false,
+      "title": "Search Engine",
+      "description": "Search Engine for SelectedText.",
+      "default": "Google",
+      "data": [
+        {
+          "title": "Google",
+          "value": "Google"
+        },
+        {
+          "title": "Bing",
+          "value": "Bing"
+        },
+        {
+          "title": "Baidu",
+          "value": "Baidu"
+        },
+        {
+          "title": "Brave",
+          "value": "Brave"
+        },
+        {
+          "title": "DuckDuckGo",
+          "value": "DuckDuckGo"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.open-link-in-specific-browser",
+    "90c3cdef-4fd5-473b-8d62-07cc6bc605ab"
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.openWithApp",
+    "shell.open",
+    "clipboard.read",
+    "selection.read",
+    "window.visibility",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain"
+  ],
+  "commands": [
+    {
+      "name": "open-link-in-specific-browser",
+      "title": "Open Link in Specific Browser",
+      "description": "Open link or search text in specific browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.open-link-in-specific-browser:open-link-in-specific-browser",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-link-from-menubar",
+      "title": "Open Link from Menubar",
+      "icon": "resources/open-link.png",
+      "description": "Open link or search text in specific browsers from the menubar.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.open-link-in-specific-browser:open-link-from-menubar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-selected-link",
+      "title": "Open Selected Link",
+      "description": "Open selected link in default browser.",
+      "mode": "no-view",
+      "icon": "resources/open-selected.png",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.open-link-in-specific-browser:open-selected-link",
+        "recommendation": 0
+      }
+    }
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,69 @@
+{
+  "dash": {
+    "waveRow": 159,
+    "storeId": "32e8a296-b0f6-4432-9db8-6209c22a6dd8",
+    "storeUrl": "https://www.raycast.com/RSO/dash",
+    "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+    "sourceUrl": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/dash",
+    "sourceManifestSha256": "3e1629b02543be817c49dbaee34ed21b7f5d944ce9e457dd5df7aabb0b152777",
+    "nativeId": "com.tezbar.native.dash",
+    "sourceLicense": "MIT",
+    "platform": "macOS",
+    "ordinaryModes": {
+      "index": "view",
+      "docset": "view",
+      "create-docset-link": "no-view"
+    },
+    "iconSha256": "8caf081c336ac5e565e4d669443c24db36ad811283c5b79eaff6e682ceb09f9e"
+  },
+  "xcode": {
+    "waveRow": 191,
+    "storeId": "d86c2120-7853-49f1-874d-87ccac1299a1",
+    "storeUrl": "https://www.raycast.com/SvenTiigi/xcode",
+    "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+    "sourceUrl": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/xcode",
+    "sourceManifestSha256": "aaffb95a53f2cac1c55d9530ebfbbcd2dd706055e92a8d3d52377382febc5a80",
+    "nativeId": "com.tezbar.native.xcode",
+    "sourceLicense": "MIT",
+    "platform": "macOS",
+    "ordinaryModes": {
+      "show-recent-projects-in-menu-bar.command": "menu-bar",
+      "search-recent-projects.command": "view",
+      "show-swift-package-dependencies.command": "view",
+      "show-recent-builds-in-menu-bar.command": "menu-bar",
+      "search-recent-builds.command": "view",
+      "list-apple-devices.command": "view",
+      "manage-runtimes.command": "view",
+      "manage-simulators.command": "view",
+      "search-xcode-releases.command": "view",
+      "open-developer-documentation.command": "no-view",
+      "add-swift-package.command": "view",
+      "create-swift-package.command": "view",
+      "create-swift-playground.command": "view",
+      "search-code-snippets.command": "view",
+      "create-code-snippet.command": "view",
+      "open-url-in-simulator.command": "no-view",
+      "clear-derived-data.command": "no-view",
+      "clear-swift-package-manager-cache.command": "no-view",
+      "clear-swift-ui-previews-cache.command": "no-view",
+      "delete-unsupported-simulators.command": "no-view",
+      "delete-unsupported-runtimes.command": "no-view"
+    },
+    "iconSha256": "1c295df804d302b83d4055e2aa6d3e27191c38d3ad25156fca4e6483007e6f85"
+  },
+  "facetime": {
+    "waveRow": 199,
+    "storeId": "63e02d7c-f15c-4463-88d6-ad8daa3c87b3",
+    "storeUrl": "https://www.raycast.com/ron-myers/facetime",
+    "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+    "sourceUrl": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/facetime",
+    "sourceManifestSha256": "edfd67a9be40a78f9c07e83f4f1f36a704cdbb862ab36c47a815405df2757aca",
+    "nativeId": "com.tezbar.native.facetime",
+    "sourceLicense": "MIT",
+    "platform": "macOS",
+    "ordinaryModes": {
+      "call": "view"
+    },
+    "iconSha256": "e5be985c31397073d3c2519d762c8931c4d4dbf42974a5076cf64dedf72e6006"
+  }
+}

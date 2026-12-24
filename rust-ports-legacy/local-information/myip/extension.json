@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.myip",
+  "slug": "myip",
+  "name": "MyIP",
+  "description": "Show and copy public and local IP addresses and look up public IP location.",
+  "author": "Kang",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/myip/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.myip"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show IP Address",
+      "description": "My IP information",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "timeoutMs": 60000
+    },
+    {
+      "name": "menubar",
+      "title": "IP in Menu Bar",
+      "description": "Display my IP address in the menu bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "timeoutMs": 60000
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "tray.set",
+    "tray.remove"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [],
+  "icon": "resources/icon.png"
+}

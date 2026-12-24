@@ -1,0 +1,134 @@
+[
+  {
+    "id": "vercel",
+    "name": "Vercel"
+  },
+  {
+    "id": "rabbit",
+    "name": "Evil Rabbit"
+  },
+  {
+    "id": "supabase",
+    "name": "Supabase"
+  },
+  {
+    "id": "tailwind",
+    "name": "Tailwind"
+  },
+  {
+    "id": "openai",
+    "name": "OpenAI"
+  },
+  {
+    "id": "mintlify",
+    "name": "Mintlify"
+  },
+  {
+    "id": "prisma",
+    "name": "Prisma"
+  },
+  {
+    "id": "clerk",
+    "name": "Clerk"
+  },
+  {
+    "id": "elevenlabs",
+    "name": "ElevenLabs"
+  },
+  {
+    "id": "resend",
+    "name": "Resend"
+  },
+  {
+    "id": "triggerdev",
+    "name": "Trigger.dev"
+  },
+  {
+    "id": "nuxt",
+    "name": "Nuxt"
+  },
+  {
+    "id": "browserbase",
+    "name": "Browserbase"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare"
+  },
+  {
+    "id": "gemini",
+    "name": "Gemini"
+  },
+  {
+    "id": "stripe",
+    "name": "Stripe"
+  },
+  {
+    "id": "firecrawl",
+    "name": "Firecrawl"
+  },
+  {
+    "id": "auth0",
+    "name": "Auth0"
+  },
+  {
+    "id": "aws",
+    "name": "AWS"
+  },
+  {
+    "id": "bitmap",
+    "name": "Bitmap"
+  },
+  {
+    "id": "noir",
+    "name": "Noir"
+  },
+  {
+    "id": "ice",
+    "name": "Ice"
+  },
+  {
+    "id": "sand",
+    "name": "Sand"
+  },
+  {
+    "id": "forest",
+    "name": "Forest"
+  },
+  {
+    "id": "mono",
+    "name": "Mono"
+  },
+  {
+    "id": "breeze",
+    "name": "Breeze"
+  },
+  {
+    "id": "candy",
+    "name": "Candy"
+  },
+  {
+    "id": "crimson",
+    "name": "Crimson"
+  },
+  {
+    "id": "falcon",
+    "name": "Falcon"
+  },
+  {
+    "id": "meadow",
+    "name": "Meadow"
+  },
+  {
+    "id": "midnight",
+    "name": "Midnight"
+  },
+  {
+    "id": "raindrop",
+    "name": "Raindrop"
+  },
+  {
+    "id": "sunset",
+    "name": "Sunset"
+  }
+]

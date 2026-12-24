@@ -1,0 +1,5 @@
+Confluence for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/confluence-search/
+by tbrown. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

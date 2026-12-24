@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ruler",
+  "slug": "ruler",
+  "name": "Ruler",
+  "description": "Measure the distance between two points on your screen in pixels, with a magnifier for precision, and copy the result.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/ruler/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.ruler",
+    "com.tezbar.ruler"
+  ],
+  "commands": [
+    {
+      "name": "ruler",
+      "title": "Ruler",
+      "description": "Measure Distance Between Two Points",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "reject-while-busy",
+      "timeoutMs": 180000
+    }
+  ],
+  "preferences": [
+    {
+      "required": true,
+      "name": "dragMode",
+      "title": "Drag Mode",
+      "description": "By default: Click point A and point B to measure distance",
+      "type": "checkbox",
+      "label": "Drag point A to point B to measure distance",
+      "default": false
+    },
+    {
+      "required": true,
+      "name": "copyToClipboard",
+      "title": "Copy to Clipboard",
+      "description": "Copy the distance to the clipboard",
+      "type": "checkbox",
+      "label": "Copy the distance to the clipboard",
+      "default": false
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "anwarulislam",
+  "icon": "resources/icon.png"
+}

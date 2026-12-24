@@ -1,0 +1,63 @@
+{
+  "sources": {
+    "things": {
+      "observedPopularityRank": 85,
+      "title": "Things",
+      "storeId": "1e915fb4-4a40-4555-8fad-99319ca35f19",
+      "storeUrl": "https://www.raycast.com/loris/things",
+      "sourceCommit": "f8e165c85832e16d9c24152bbb98b4871b954fc8",
+      "sourcePath": "extensions/things/",
+      "sourceManifestSha256": "22a11c32b0fe5eca1ce725fdb6e0de6c10e0fff857a9bc911eab867c63bb9a07",
+      "nativeId": "com.tezbar.native.things",
+      "commands": {
+        "show-today-list": "view",
+        "show-inbox-list": "view",
+        "show-anytime-list": "view",
+        "show-upcoming-list": "view",
+        "show-someday-list": "view",
+        "add-new-todo": "view",
+        "add-new-project": "view",
+        "quick-find": "view",
+        "show-today-in-menu-bar": "menu-bar",
+        "quick-add-todo": "no-view"
+      },
+      "iconSha256": "dae5e140b24cd0b1de4ff61bae4d77fca205c88a9d5ebd00115e8bf230746024"
+    },
+    "ticktick": {
+      "observedPopularityRank": 116,
+      "title": "TickTick",
+      "storeId": "a4d6f8e0-2159-4f3d-9a17-f8180b803354",
+      "storeUrl": "https://www.raycast.com/appest/ticktick",
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "sourcePath": "extensions/ticktick/",
+      "sourceManifestSha256": "985aa93672f3ff6b7ed2c88dea58ee06c583c0c09646c861729f5feb34194f2d",
+      "nativeId": "com.tezbar.native.ticktick",
+      "commands": {
+        "index": "view",
+        "next7Days": "view",
+        "inbox": "view",
+        "search": "view",
+        "create": "view",
+        "quickAdd": "no-view"
+      },
+      "iconSha256": "99b8d4ef7428a8692ff38f620893fb45ed239214f36170fba31fc1b4b84f68f6"
+    },
+    "todo-list": {
+      "observedPopularityRank": 138,
+      "title": "Todo List",
+      "storeId": "4ae8dc37-8d8f-42fa-81ab-bf3afd603cbe",
+      "storeUrl": "https://www.raycast.com/maggie/todo-list",
+      "sourceCommit": "eb711e05870440e012d06bfeb43fea8c0319b9c4",
+      "sourcePath": "extensions/todo-list/",
+      "sourceManifestSha256": "e559332e83aece9d082bfc672f6f67b6c7ed38aa59c3bd364facdda0755569a4",
+      "nativeId": "com.tezbar.native.todo-list",
+      "commands": {
+        "index": "view",
+        "menu_bar": "menu-bar",
+        "export-todos": "view",
+        "import-todos": "view"
+      },
+      "iconSha256": "a098b517d4a59aac340b1c27a9849c5fc3977d32bb6d387bdd3997b25e06a565"
+    }
+  }
+}

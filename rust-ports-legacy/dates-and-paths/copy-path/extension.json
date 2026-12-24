@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.copy-path",
+  "slug": "copy-path",
+  "name": "Copy Path",
+  "description": "Copy the path of the selected file or open Finder folder, or the URL of the current browser tab, with QSpace Pro support.",
+  "version": "0.1.0",
+  "author": "koinzhang",
+  "icon": "resources/copy-path.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/copy-path/",
+  "platforms": [
+    "macOS"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "selection",
+    "window"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "title": "Copy Tip",
+      "name": "showCopyTip",
+      "type": "checkbox",
+      "required": false,
+      "label": "Show Copy Tip",
+      "description": "Display a prompt when copying is successful.",
+      "default": true
+    },
+    {
+      "name": "showHudEmoji",
+      "type": "checkbox",
+      "required": false,
+      "label": "Show emoji",
+      "description": "Show a file, folder, or link emoji in copy tips.",
+      "default": true
+    },
+    {
+      "name": "showLastCopy",
+      "type": "checkbox",
+      "required": false,
+      "label": "Show Last Copy",
+      "description": "Show the path or URL of the most recent copy in the subtitle of the command.",
+      "default": true,
+      "title": "Advanced"
+    },
+    {
+      "name": "showTabTitle",
+      "type": "checkbox",
+      "required": false,
+      "label": "Show Tab Title",
+      "description": "Show the tab title of the browser when copying the URL of the current browser tab.",
+      "default": false
+    },
+    {
+      "name": "useTildeForHome",
+      "type": "checkbox",
+      "required": false,
+      "label": "Use Tilde for Home Directory",
+      "description": "Replace the home directory in copied paths with '~' for a cleaner look.",
+      "default": false
+    },
+    {
+      "name": "multiPathSeparator",
+      "type": "dropdown",
+      "required": false,
+      "title": "Multi-path Separator",
+      "description": "The separator between paths when copying multiple file paths.",
+      "default": "\\n",
+      "data": [
+        {
+          "title": "⏎",
+          "value": "\\n"
+        },
+        {
+          "title": "␣",
+          "value": " "
+        },
+        {
+          "title": ",",
+          "value": ","
+        },
+        {
+          "title": ";",
+          "value": ";"
+        },
+        {
+          "title": ":",
+          "value": ":"
+        }
+      ]
+    },
+    {
+      "name": "copyUrlContent",
+      "type": "dropdown",
+      "required": false,
+      "title": "URL Format",
+      "description": "When copying URLs, select what to copy.",
+      "default": "Original",
+      "data": [
+        {
+          "title": "Original",
+          "value": "Original"
+        },
+        {
+          "title": "Protocol://host/pathname",
+          "value": "Protocol://host/pathname"
+        },
+        {
+          "title": "Protocol://host",
+          "value": "Protocol://host"
+        },
+        {
+          "title": "Host",
+          "value": "Host"
+        }
+      ]
+    },
+    {
+      "name": "copyWhenUnSupported",
+      "type": "dropdown",
+      "required": false,
+      "title": "Unsupported App Action",
+      "description": "When copying, select what to copy when the app is not supported.",
+      "default": "windowTitle",
+      "data": [
+        {
+          "title": "None",
+          "value": "none"
+        },
+        {
+          "title": "Window Title",
+          "value": "windowTitle"
+        },
+        {
+          "title": "App Name",
+          "value": "appName"
+        },
+        {
+          "title": "App Path",
+          "value": "appPath"
+        },
+        {
+          "title": "Bundle ID",
+          "value": "bundleId"
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "name": "copy-path",
+      "title": "Copy Path or URL",
+      "description": "Copy the path of the open folder, selected file or the URL of the current browser tab.",
+      "mode": "no-view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "replaces": [
+    "raycast.copy-path"
+  ]
+}

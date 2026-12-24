@@ -1,0 +1,87 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "sources": {
+    "quick-notes": {
+      "title": "Quick Notes",
+      "storeId": "c678e5e0-0b84-4985-af11-a72871163b50",
+      "storeUrl": "https://www.raycast.com/biknandy/quick-notes",
+      "queuePosition": 303,
+      "storeInventoryRank": 271,
+      "queueStatus": "queued",
+      "sourceCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+      "sourcePath": "extensions/quick-notes/",
+      "sourceManifestSha256": "d04e3451086043d50b8dc93483b09c21556326e1cf398b499f9daf8f150e2d01",
+      "upstreamPlatforms": [
+        "Windows",
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.quick-notes",
+      "commands": {
+        "index": "view",
+        "create": "view",
+        "manage-tags": "view",
+        "search": "view",
+        "export": "view",
+        "import-notes": "view",
+        "sync": "no-view"
+      },
+      "commandPlatforms": {
+        "index": [
+          "macOS",
+          "Windows"
+        ],
+        "create": [
+          "macOS",
+          "Windows"
+        ],
+        "manage-tags": [
+          "macOS",
+          "Windows"
+        ],
+        "search": [
+          "macOS",
+          "Windows"
+        ],
+        "export": [
+          "macOS",
+          "Windows"
+        ],
+        "import-notes": [
+          "macOS",
+          "Windows"
+        ],
+        "sync": [
+          "macOS",
+          "Windows"
+        ]
+      },
+      "inspectedFiles": {
+        "src/components/actions.tsx": "e23646aa2e3e5caf402595d293c2f3aea77d8f7a5a5c6b589f6b7732910cfdf4",
+        "src/components/createEditNoteForm.tsx": "e7739bf26f37e796c092bffd64e23d78775bc1c55bae296be856feb3c61a61fb",
+        "src/components/createEditTagForm.tsx": "853a25481569b7bad1252285c0177a7e2847d08569789c01718d08e80d34c753",
+        "src/components/deleteAllNotesAction.tsx": "619239dadfb16218e3db895d57563aebd529819c3f4f03e5f289997045cebfcd",
+        "src/components/deleteNoteAction.tsx": "bb16fce7174b230c01ae1849c45b356f6639a98a7bfb332ce2f5248bc8c9414a",
+        "src/components/exportForm.tsx": "cc0e9574a4bef61c7b709eaa962db3b2b508add4208fb8cc7925798507ad115a",
+        "src/components/manageTagsList.tsx": "212244c95b4cea38bdb9e9f68fceb8bd594dd1d86d4b1286a2e07472a6587474",
+        "src/components/notesList.tsx": "be6450a1c210b5574afee16eed346445bf853dc30b4c1c23d5c47cf4140f7aa3",
+        "src/create.tsx": "be2956fc4b11f0bea8ee89d3efb9074ae92c6d71d15cb61df3243e41b004acf4",
+        "src/export.tsx": "0fb27fc68fec4a992fde61a8a3c7954a39065a252625c9a08c4d0db4b0a7be95",
+        "src/import-notes.tsx": "7663898f07118cb0bbe5e181539ba14b3554304daacb8db7954581f7b1d663c3",
+        "src/index.tsx": "717b957d646a1c1246e36826e876e42c70edb8bf57113f1f58e9797e2b406c2f",
+        "src/manage-tags.tsx": "05a601dd05db2f4bfac04a5bc346263c1df33267e4fb0c87c5a6c6a1d2090c08",
+        "src/search.tsx": "e49aedcff4c15287558703194e2359344908c00a317f422474803c18fe6735d2",
+        "src/services/atoms.ts": "508bba49a8bbd3d75fe2be7bd4cf9308c446633853d194b3e34b4a45642c7c19",
+        "src/services/config.ts": "4c965abadfdf0df87c3aa82c80d47e471b7014206ecd7ecd3602903385a19dac",
+        "src/sync.tsx": "f77a934134bf2daf5fd5b86bd1114424574b90ef001fade01eb4465a510e8880",
+        "src/utils/frontmatter.ts": "7c76631cd52d5f757d42ab82dd0519275c74778eaa22c23705c5e3a0ad85e2dc",
+        "src/utils/utils.ts": "57438e223527555a9ec58fbf09b32ab1e96cc3969eb40c7ad66de72bf6536848"
+      }
+    }
+  }
+}

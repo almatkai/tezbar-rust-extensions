@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quick-search",
+  "slug": "quick-search",
+  "name": "Quick Search",
+  "description": "Search selected or copied text on Google, GitHub or GitHub repos, or translate it with DeepL, using a hotkey.",
+  "author": "iwfan",
+  "version": "0.1.0",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.quick-search",
+    "0e2881cb-6d95-45e6-8316-03caf03fd7a6"
+  ],
+  "capabilities": [
+    "window.visibility",
+    "selection.read",
+    "clipboard.read",
+    "shell.open"
+  ],
+  "commands": [
+    {
+      "name": "google-search",
+      "title": "Google Search",
+      "subtitle": "Clipboard Searches",
+      "description": "Search selected text or clipboard text via Google.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-search:google-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "github-search",
+      "title": "GitHub Search",
+      "subtitle": "Clipboard Searches",
+      "description": "Search selected text or clipboard text via Github.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-search:github-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "github-repo",
+      "title": "GitHub Repo",
+      "subtitle": "Clipboard Searches",
+      "description": "Search selected text or clipboard text via Github repo.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-search:github-repo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "deepl-trans",
+      "title": "Deepl Translation",
+      "subtitle": "Clipboard Searches",
+      "description": "Translate selected text or clipboard text via DeepL.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-search:deepl-trans",
+        "recommendation": 0
+      }
+    }
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/quick-search/"
+}

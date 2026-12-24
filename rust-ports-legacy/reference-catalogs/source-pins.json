@@ -1,0 +1,71 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "sources": {
+    "amazon-search": {
+      "title": "Amazon Search",
+      "storeId": "85d80e3a-e4a0-4b40-89e5-aa570d549060",
+      "storeUrl": "https://www.raycast.com/xilopaint/amazon-search",
+      "queuePosition": 233,
+      "storeInventoryRank": 196,
+      "sourceCommit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+      "sourcePath": "extensions/amazon-search/",
+      "sourceManifestSha256": "588b3f82fc546185a00a1de6c9789b15e5446e13d9bab48fbe2d49bfc3fde9bb",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.amazon-search",
+      "commands": {
+        "index": "view"
+      }
+    },
+    "mac-app-store-search": {
+      "title": "Mac App Store Search",
+      "storeId": "04e9753e-fb7a-4750-8b4a-81e748f2c33a",
+      "storeUrl": "https://www.raycast.com/say4n/mac-app-store-search",
+      "queuePosition": 261,
+      "storeInventoryRank": 224,
+      "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+      "sourcePath": "extensions/mac-app-store-search/",
+      "sourceManifestSha256": "1f9a1da9d6bad5a2e23a1551ce70b884f84e31a76fe28d426a2754bd568bebc0",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "nativeId": "com.tezbar.native.mac-app-store-search",
+      "commands": {
+        "index": "view"
+      }
+    },
+    "lucide-icons": {
+      "title": "Lucide Icons Search",
+      "storeId": "92bc435d-4a6e-41d8-b316-b6241a7a7b80",
+      "storeUrl": "https://www.raycast.com/Sn0wye/lucide-icons",
+      "queuePosition": 274,
+      "storeInventoryRank": 239,
+      "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+      "sourcePath": "extensions/lucide-icons/",
+      "sourceManifestSha256": "8769e416320f452c3bf831ed901399fc09f70e0eb7f249a99143835e56c6cdf2",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.lucide-icons",
+      "commands": {
+        "index": "view"
+      }
+    }
+  }
+}

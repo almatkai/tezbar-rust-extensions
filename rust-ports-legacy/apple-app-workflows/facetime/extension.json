@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.facetime",
+  "slug": "facetime",
+  "name": "FaceTime",
+  "description": "Start FaceTime video or audio calls to your contacts on Mac, with recent calls saved.",
+  "version": "0.1.0",
+  "author": "ron-myers",
+  "icon": "resources/facetime.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/facetime",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.facetime",
+    "63e02d7c-f15c-4463-88d6-ad8daa3c87b3"
+  ],
+  "commands": [
+    {
+      "name": "call",
+      "title": "FaceTime Call",
+      "description": "Opens FaceTime ready to make a call",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.facetime:call",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "apps.list",
+    "shell.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,34 @@
+[
+  {
+    "storeId": "898a6697-111a-4a3b-9ed0-371a8d429aaa",
+    "storeUrl": "https://www.raycast.com/ron-myers/terminal",
+    "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+    "sourcePath": "extensions/terminal/",
+    "extensionId": "com.tezbar.native.terminal",
+    "manifestSha256": "bf94aa6288fc32453410db77f8336c14839122f4be215cfbaf370e6a652d5798"
+  },
+  {
+    "storeId": "4988e73c-bd17-4916-8d54-cd8d98454486",
+    "storeUrl": "https://www.raycast.com/ron-myers/iterm",
+    "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+    "sourcePath": "extensions/iterm/",
+    "extensionId": "com.tezbar.native.iterm",
+    "manifestSha256": "61c1e189796e7baf881c266c66e6a9bde33f646cc47afc747af04d3ff2d2a223"
+  },
+  {
+    "storeId": "98d3d276-3bd8-4e68-96bf-82023748038f",
+    "storeUrl": "https://www.raycast.com/jarry_chung/ghostty",
+    "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+    "sourcePath": "extensions/ghostty/",
+    "extensionId": "com.tezbar.native.ghostty",
+    "manifestSha256": "2bc69148fafe93be13a896a62b718f9b9e95e147ca5cc1a249fe7a0653d1df5f"
+  },
+  {
+    "storeId": "0428188d-1388-4143-a8ed-760a3136153f",
+    "storeUrl": "https://www.raycast.com/yedongze/terminalfinder",
+    "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+    "sourcePath": "extensions/terminalfinder/",
+    "extensionId": "com.tezbar.native.terminalfinder",
+    "manifestSha256": "c88008e69091b79059d56102d034c48eec41f92b8b46f7c3ab8890c259c656fe"
+  }
+]

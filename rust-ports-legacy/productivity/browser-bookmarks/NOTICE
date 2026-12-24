@@ -1,0 +1,5 @@
+Browser Bookmarks for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/5406694a270d116ea254f3676b49c2a4be500161/extensions/browser-bookmarks/
+by thomaslombart. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

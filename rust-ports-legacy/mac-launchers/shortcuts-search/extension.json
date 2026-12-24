@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shortcuts-search",
+  "slug": "shortcuts-search",
+  "name": "Shortcuts Search",
+  "description": "Search keyboard shortcuts for any app or the current app or website, and run a shortcut from the list.",
+  "version": "0.1.0",
+  "author": "solomkinmv",
+  "icon": "resources/extension_icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/shortcuts-search/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.shortcuts-search",
+    "6a86f2e6-65e4-48ee-baa1-4f76cda187ea"
+  ],
+  "commands": [
+    {
+      "name": "all-shortcuts",
+      "title": "List All Shortcuts",
+      "description": "Show shortcuts for all available applications",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shortcuts-search:all-shortcuts"
+      },
+      "preferences": [
+        {
+          "name": "delay",
+          "title": "Delay",
+          "description": "Seconds (0–5) to wait before running a shortcut in the application",
+          "default": "0",
+          "required": false,
+          "type": "textfield"
+        }
+      ]
+    },
+    {
+      "name": "app-shortcuts",
+      "title": "List Current Shortcuts",
+      "description": "Show shortcuts for the frontmost application",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shortcuts-search:app-shortcuts"
+      },
+      "preferences": [
+        {
+          "name": "delay",
+          "title": "Delay",
+          "description": "Seconds (0–5) to wait before running a shortcut in the app",
+          "required": false,
+          "default": "0",
+          "type": "textfield"
+        }
+      ]
+    },
+    {
+      "name": "web-shortcuts",
+      "title": "List Current Web Shortcuts",
+      "description": "Show shortcuts for the frontmost web page",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shortcuts-search:web-shortcuts"
+      },
+      "preferences": [
+        {
+          "name": "delay",
+          "title": "Delay",
+          "description": "Seconds (0–5) to wait before running a shortcut on the web page",
+          "required": false,
+          "default": "0",
+          "type": "textfield"
+        }
+      ]
+    },
+    {
+      "name": "current-app",
+      "title": "Copy Current App's ID",
+      "description": "Copy the current application identifier for this platform",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shortcuts-search:current-app"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "clipboard.write",
+    "window.visibility",
+    "host.navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.can-i-use",
+  "slug": "can-i-use",
+  "name": "Can I Use",
+  "description": "Check Can I Use browser support for HTML, CSS and JavaScript features across desktop and mobile browsers, with Browserslist support.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/can-i-use/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.can-i-use",
+    "com.tezbar.can-i-use"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Can I Use",
+      "description": "Get browser support for front-end web technologies on desktop and mobile",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "showReleaseDate",
+      "description": "Show browser release date next to version number",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show release date"
+    },
+    {
+      "name": "showPartialSupport",
+      "description": "Show version number and release date (if enabled) for partial supported browsers",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show partial support details"
+    },
+    {
+      "name": "briefMode",
+      "description": "Abbreviate feature status and shorten description",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Brief Mode"
+    },
+    {
+      "name": "defaultQuery",
+      "description": "Default Browserlist query when no project is configured",
+      "type": "textfield",
+      "required": false,
+      "default": "defaults",
+      "title": "Default Query"
+    },
+    {
+      "name": "path",
+      "description": "Path to project configured with Browserlist",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "~/my-project",
+      "title": "Project path"
+    },
+    {
+      "name": "environment",
+      "description": "Environment to use in the Browserlist configuration (e.g production, modern, etc.)",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "production",
+      "title": "Environment"
+    }
+  ],
+  "author": "thomaslombart",
+  "icon": "resources/icon.png"
+}

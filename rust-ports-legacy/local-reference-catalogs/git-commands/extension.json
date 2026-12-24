@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.git-commands",
+  "slug": "git-commands",
+  "name": "Git Commands",
+  "description": "Search Git commands and Oh My Zsh git aliases by name, description or alias, and copy them.",
+  "author": "manumorante",
+  "version": "0.1.0",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.git-commands",
+    "03d280d0-1d38-4f77-ba37-963dcb8d1aac"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "preferences": [
+    {
+      "name": "IconPinColored",
+      "title": "Colors",
+      "type": "checkbox",
+      "required": false,
+      "label": "Pin icon in yellow",
+      "description": "If it is active, it shows the pinned alias icon in yellow, otherwise in gray",
+      "default": true
+    },
+    {
+      "name": "ShowTypeIcon",
+      "type": "checkbox",
+      "required": false,
+      "label": "Show type dot icon",
+      "description": "Show a dot icon with colors according to the impact the command produces",
+      "default": true
+    },
+    {
+      "name": "MaxRecent",
+      "description": "Maximum number of recent aliases to show",
+      "type": "dropdown",
+      "required": false,
+      "title": "Total recent to show",
+      "data": [
+        {
+          "title": "None",
+          "value": "0"
+        },
+        {
+          "title": "1",
+          "value": "1"
+        },
+        {
+          "title": "2",
+          "value": "2"
+        },
+        {
+          "title": "3",
+          "value": "3"
+        },
+        {
+          "title": "4",
+          "value": "4"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "6",
+          "value": "6"
+        },
+        {
+          "title": "7",
+          "value": "7"
+        }
+      ],
+      "default": "3"
+    },
+    {
+      "name": "MaxPins",
+      "description": "Save as many as you want and show the amount you choose here",
+      "type": "dropdown",
+      "required": false,
+      "title": "Total pinned to show",
+      "data": [
+        {
+          "title": "None",
+          "value": "0"
+        },
+        {
+          "title": "1",
+          "value": "1"
+        },
+        {
+          "title": "2",
+          "value": "2"
+        },
+        {
+          "title": "3",
+          "value": "3"
+        },
+        {
+          "title": "4",
+          "value": "4"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "6",
+          "value": "6"
+        },
+        {
+          "title": "7",
+          "value": "7"
+        }
+      ],
+      "default": "3"
+    }
+  ],
+  "commands": [
+    {
+      "name": "search-commands",
+      "title": "Search Git Commands",
+      "description": "Search Git command, description or alias.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.git-commands:search-commands",
+        "recommendation": 0
+      }
+    }
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/git-commands/"
+}

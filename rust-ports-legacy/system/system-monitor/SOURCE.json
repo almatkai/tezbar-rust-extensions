@@ -1,0 +1,9 @@
+{
+  "storeId": "c59ff19f-0f2b-4241-8f3c-34903d454f40",
+  "upstream": "https://www.raycast.com/hossammourad/raycast-system-monitor",
+  "source": "https://github.com/raycast/extensions/tree/86a5e3dc08b9e9c30a9ef9c78228701ef375f3d6/extensions/system-monitor",
+  "commit": "86a5e3dc08b9e9c30a9ef9c78228701ef375f3d6",
+  "upstreamLicense": "MIT",
+  "tezbarReference": "03cc540",
+  "sdkCommit": "aaec571673ab64a85a136cf6bd054ef660c4d93c"
+}

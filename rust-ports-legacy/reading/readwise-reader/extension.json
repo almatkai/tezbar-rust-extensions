@@ -1,0 +1,339 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.readwise-reader",
+  "slug": "readwise-reader",
+  "version": "0.1.0",
+  "name": "Readwise Reader",
+  "description": "Save links, selected URLs, the clipboard or the current browser tab to Readwise Reader, list documents and open Reader views.",
+  "author": "zach",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/readwise-reader",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.readwise-reader",
+    "d3247adc-66e4-4927-98a6-551d67a1258c"
+  ],
+  "commands": [
+    {
+      "name": "open-inbox",
+      "title": "Open Inbox",
+      "description": "Opens Reader Inbox",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:open-inbox",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-later",
+      "title": "Open Later",
+      "description": "Opens Reader to the later page",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:open-later",
+        "recommendation": 1
+      }
+    },
+    {
+      "name": "open-archive",
+      "title": "Open Archive",
+      "description": "Opens Reader to the archive page",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:open-archive",
+        "recommendation": 2
+      }
+    },
+    {
+      "name": "open-home",
+      "title": "Open Home",
+      "description": "Opens Reader to the home page",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:open-home",
+        "recommendation": 3
+      }
+    },
+    {
+      "name": "save-link",
+      "title": "Save Link",
+      "description": "Save a URL to Reader; falls back to the current browser tab when omitted",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "URL (optional)",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "author",
+          "placeholder": "Author",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "tags",
+          "placeholder": "Tags",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:save-link",
+        "recommendation": 4
+      }
+    },
+    {
+      "name": "save-links",
+      "title": "Save Links",
+      "description": "Save URLs to Reader",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:save-links",
+        "recommendation": 5
+      }
+    },
+    {
+      "name": "save-selection",
+      "title": "Save Selection",
+      "description": "Save the currently selected URL",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:save-selection",
+        "recommendation": 6
+      }
+    },
+    {
+      "name": "save-clipboard",
+      "title": "Save Clipboard",
+      "description": "Save a URL from the clipboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:save-clipboard",
+        "recommendation": 7
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search",
+      "description": "Search Reader Library",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:search",
+        "recommendation": 8
+      }
+    },
+    {
+      "name": "open-shortlist",
+      "title": "Open Shortlist",
+      "description": "Opens Reader to the shortlist page",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:open-shortlist",
+        "recommendation": 9
+      }
+    },
+    {
+      "name": "list-documents",
+      "title": "List Documents",
+      "description": "List documents stored in Reader",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "defaultListLocation",
+          "data": [
+            {
+              "title": "New",
+              "value": "new"
+            },
+            {
+              "title": "Shortlist",
+              "value": "shortlist"
+            },
+            {
+              "title": "Feed",
+              "value": "feed"
+            },
+            {
+              "title": "Later",
+              "value": "later"
+            },
+            {
+              "title": "Archive",
+              "value": "archive"
+            }
+          ],
+          "required": false,
+          "default": "shortlist",
+          "type": "dropdown",
+          "description": "The default location to use when listing content",
+          "title": "Default list location"
+        },
+        {
+          "name": "defaultSortBy",
+          "title": "Default sort",
+          "description": "The default sort to use when opening List Documents",
+          "type": "dropdown",
+          "required": false,
+          "default": "last_moved_at",
+          "data": [
+            {
+              "title": "Date Moved",
+              "value": "last_moved_at"
+            },
+            {
+              "title": "Date Saved",
+              "value": "saved_at"
+            },
+            {
+              "title": "Date Published",
+              "value": "published_date"
+            },
+            {
+              "title": "Date Last Opened",
+              "value": "last_opened_at"
+            },
+            {
+              "title": "Author",
+              "value": "author"
+            },
+            {
+              "title": "Category",
+              "value": "category"
+            },
+            {
+              "title": "Length",
+              "value": "word_count"
+            },
+            {
+              "title": "Progress",
+              "value": "reading_progress"
+            },
+            {
+              "title": "Title",
+              "value": "title"
+            },
+            {
+              "title": "Random",
+              "value": "random"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-reader:list-documents",
+        "recommendation": 10
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "description": "Readwise Access Token",
+      "type": "password",
+      "required": true,
+      "title": "Access Token",
+      "placeholder": "Access Token"
+    },
+    {
+      "name": "openInDesktopApp",
+      "description": "Open links in desktop app instead of browser",
+      "type": "checkbox",
+      "required": false,
+      "title": "Desktop App",
+      "label": "Open links in desktop app",
+      "default": false
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "selection.read",
+    "clipboard.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

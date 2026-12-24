@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vim-bro",
+  "slug": "vim-bro",
+  "name": "Vim Bro - Search Vim Commands",
+  "description": "Search Vim commands and keyboard shortcuts by what they do.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/vim-bro/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.vim-bro",
+    "com.tezbar.vim-bro"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Commands",
+      "subtitle": "Vim",
+      "description": "Search Vim commands",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "preferences": [],
+  "artifacts": {},
+  "files": {},
+  "author": "ajaypremshankar",
+  "icon": "resources/icon.png"
+}

@@ -1,0 +1,15 @@
+Gitmoji Search (Tezbar native Rust port)
+
+Upstream extension:
+- Raycast Store: https://www.raycast.com/ricoberger/gitmoji
+- Store ID: b8ba9f3f-2ab4-47d2-8846-80482e5de4ab
+- Source repository: https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/gitmoji/
+- Author: ricoberger; Contributors: joshmedeski, ridemountainpig
+- License: MIT (see licenses/RAYCAST-LICENSE)
+
+Bundled and fetched Gitmoji catalog data:
+- Package: gitmojis@3.15.0 (https://registry.npmjs.org/gitmojis/-/gitmojis-3.15.0.tgz)
+- Upstream project: https://github.com/carloscuesta/gitmoji / https://gitmoji.dev/api/gitmojis
+- Author: Carlos Cuesta (carloscuesta)
+- License: MIT (see licenses/gitmojis-LICENSE)
+- Bundled fallback file: resources/gitmojis.json (74 entries, SHA-256 53d96c605bfcc2e4f76bb145a42f312fbcfa6d3a859dcf76c8e07cae2e884ec4)

@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.flow",
+  "slug": "flow",
+  "name": "Flow Timer",
+  "description": "Control the Flow pomodoro focus timer on Mac: start, pause, skip or reset sessions, start breaks, set the session title and show or hide the timer.",
+  "version": "0.1.0",
+  "author": "vimtor",
+  "icon": "resources/flow.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/flow",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.flow",
+    "01e80acf-6654-4146-834b-8c0a8e724460"
+  ],
+  "commands": [
+    {
+      "name": "start-timer",
+      "title": "Start Timer",
+      "subtitle": "Flow",
+      "description": "Resume current timer",
+      "mode": "no-view",
+      "keywords": [
+        "start",
+        "play"
+      ],
+      "arguments": [
+        {
+          "name": "title",
+          "placeholder": "Session title (optional)",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "defaultTitle",
+          "title": "Default Session Title",
+          "description": "Applied when starting without typing a title, e.g. a project name. Leave empty to keep the current title.",
+          "type": "textfield",
+          "required": false,
+          "placeholder": "e.g. Deep Work"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:start-timer"
+      }
+    },
+    {
+      "name": "pause-timer",
+      "title": "Pause Timer",
+      "subtitle": "Flow",
+      "description": "Pause current timer",
+      "mode": "no-view",
+      "keywords": [
+        "stop"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:pause-timer"
+      }
+    },
+    {
+      "name": "skip-session",
+      "title": "Skip Session",
+      "subtitle": "Flow",
+      "description": "Skip current session",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:skip-session"
+      }
+    },
+    {
+      "name": "start-next-break",
+      "title": "Start Next Break",
+      "subtitle": "Flow",
+      "description": "Start the next break",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:start-next-break"
+      }
+    },
+    {
+      "name": "hide-timer",
+      "title": "Hide Timer",
+      "subtitle": "Flow",
+      "description": "Hide visible timer",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:hide-timer"
+      }
+    },
+    {
+      "name": "show-timer",
+      "title": "Show Timer",
+      "subtitle": "Flow",
+      "description": "Show current timer",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:show-timer"
+      }
+    },
+    {
+      "name": "reset-timer",
+      "title": "Reset Timer",
+      "subtitle": "Flow",
+      "description": "Reset current timer",
+      "mode": "no-view",
+      "keywords": [
+        "reset",
+        "restart"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:reset-timer"
+      }
+    },
+    {
+      "name": "quit-flow",
+      "title": "Quit Flow",
+      "description": "Quit Flow application",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:quit-flow"
+      }
+    },
+    {
+      "name": "start-next-focus",
+      "title": "Start Next Focus",
+      "subtitle": "Flow",
+      "description": "Start the next focus session",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:start-next-focus"
+      }
+    },
+    {
+      "name": "start-previous",
+      "title": "Start Previous Session",
+      "subtitle": "Flow",
+      "description": "Reload and start the previous session",
+      "mode": "no-view",
+      "keywords": [
+        "last",
+        "repeat",
+        "previous"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:start-previous"
+      }
+    },
+    {
+      "name": "set-session-title",
+      "title": "Set Session Title",
+      "subtitle": "Flow",
+      "description": "Set the session title for Flow",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "title",
+          "placeholder": "Enter session title",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.flow:set-session-title"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "host.apps.list",
+    "host.dialog.confirm"
+  ],
+  "files": {},
+  "artifacts": {}
+}

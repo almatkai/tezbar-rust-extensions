@@ -1,0 +1,106 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "sources": {
+    "one-thing": {
+      "title": "One Thing",
+      "storeId": "4d6bcb1c-7fd1-4dc1-83fd-e143165313fd",
+      "storeUrl": "https://www.raycast.com/pernielsentikaer/one-thing",
+      "queuePosition": 258,
+      "storeInventoryRank": 221,
+      "queueStatus": "queued",
+      "sourceCommit": "459326f4f557692a79246dba2d013746f56d724b",
+      "sourcePath": "extensions/one-thing/",
+      "sourceManifestSha256": "19cf7e1a41615b9ba7057451154aa9d41ccc050599eb85456ec420f2fd5f328c",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "nativeId": "com.tezbar.native.one-thing",
+      "commands": {
+        "show-one-thing": "menu-bar",
+        "set-one-thing": "view",
+        "remove-one-thing": "no-view"
+      },
+      "commandPlatforms": {
+        "show-one-thing": [
+          "macOS"
+        ],
+        "set-one-thing": [
+          "macOS"
+        ],
+        "remove-one-thing": [
+          "macOS"
+        ]
+      },
+      "inspectedFiles": {
+        "src/remove-one-thing.tsx": "2bee3ff1bbb4b394e91a5af30aee56eaee3c4d7f92508d7d4d080423e8a96de3",
+        "src/set-one-thing.tsx": "abfdabfc94aaba4e9a7d216dcb09300b67600ffe851a404e14e157261111b579",
+        "src/show-one-thing.tsx": "f789adbbcff9671ce7945beb180a32c6046f88f4b7cde9c806cc34b9140811ca",
+        "src/tools/remove-one-thing.ts": "c627195eca17d6eb0d99ce87a78493ed548065ba639800caae6ae49941ec502f",
+        "src/tools/set-one-thing.ts": "c2b937bf85f63fccdc813955006098e10d61cf7edcad347f4fde36b7507e8dc9",
+        "src/utils.ts": "a5d23133661a1b9abd0e252f83a33a33acd6bf68cfa9f9b554592f5551199c38"
+      }
+    },
+    "time-tracking": {
+      "title": "Time Tracking",
+      "storeId": "d01c50af-e7dd-440b-8167-781d61cf40bb",
+      "storeUrl": "https://www.raycast.com/EinLinuus/time-tracking",
+      "queuePosition": 383,
+      "storeInventoryRank": 354,
+      "queueStatus": "queued",
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "sourcePath": "extensions/time-tracking/",
+      "sourceManifestSha256": "52529958353ab032b14fd3198733363bb3fda52148a7f66cb0547e76d757b36e",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.time-tracking",
+      "commands": {
+        "start-timer": "view",
+        "stop-timer": "no-view",
+        "view-project-timers": "view",
+        "summary": "view",
+        "import-timers": "no-view"
+      },
+      "commandPlatforms": {
+        "start-timer": [
+          "macOS",
+          "Windows"
+        ],
+        "stop-timer": [
+          "macOS",
+          "Windows"
+        ],
+        "view-project-timers": [
+          "macOS",
+          "Windows"
+        ],
+        "summary": [
+          "macOS",
+          "Windows"
+        ],
+        "import-timers": [
+          "macOS",
+          "Windows"
+        ]
+      },
+      "inspectedFiles": {
+        "src/import-timers.tsx": "7476274a53f250152a36bd4ea8d11ee998e96caf133bff628a6b368b6db42f96",
+        "src/start-timer.tsx": "edf62d95a36b5b08b72ddeabd6aa13ce4793de6e8e12126a4afb325f6f629b59",
+        "src/stop-timer.tsx": "0cf4073b0f6adf735c574546a55efedac53c29235b98809e9ef506cccd27564a",
+        "src/summary.tsx": "d51768294d1fe9c2f521707a3c1e4f5dc5626a3e812ad1814f4e1c8c3427ee75",
+        "src/Timers.ts": "aabc4dda319056f2d5428fc2a07f1f02f2f4adf1bc3a0b4a8c62e868eae074b5",
+        "src/view-project-timers.tsx": "b10e56e3ffbd69f7026d1c62849951e03b896a219248844d1b75873d79a20da7"
+      }
+    }
+  }
+}

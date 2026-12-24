@@ -1,0 +1,9 @@
+{
+  "storeId": "14db1a1e-3b60-415f-8e13-78b3dabde311",
+  "upstream": "https://www.raycast.com/thomas/downloads-manager",
+  "source": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/downloads-manager",
+  "commit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+  "upstreamLicense": "MIT",
+  "tezbarReference": "03cc540",
+  "sdkCommit": "aaec571673ab64a85a136cf6bd054ef660c4d93c"
+}

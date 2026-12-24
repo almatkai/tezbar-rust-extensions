@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.video-downloader",
+  "slug": "video-downloader",
+  "name": "Video Downloader",
+  "version": "0.1.0",
+  "description": "Download videos and audio from YouTube, X (Twitter), Twitch, Instagram, Bilibili and more with yt-dlp, and extract video transcripts with AI.",
+  "author": "Victor Navarro",
+  "icon": "resources/assets/extension-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "minHostVersion": "0.3.0-beta.24",
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/video-downloader/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "selection.read",
+    "shell.open",
+    "shell.reveal",
+    "settings.open"
+  ],
+  "preferences": [
+    {
+      "name": "downloadPath",
+      "title": "Download Path",
+      "description": "Path to download video",
+      "type": "directory",
+      "default": "~/Downloads",
+      "required": true
+    },
+    {
+      "name": "homebrewPath",
+      "title": "Homebrew Path",
+      "description": "Path to the Homebrew executable. You can enter `which brew` to terminal to find its path.",
+      "type": "textfield",
+      "default": "/opt/homebrew/bin/brew",
+      "required": false
+    },
+    {
+      "name": "ytdlPath",
+      "title": "yt-dlp Path",
+      "description": "Path to the yt-dlp executable. You can enter `which yt-dlp` to terminal to find its path.",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "ffmpegPath",
+      "title": "ffmpeg Path",
+      "description": "Path to the ffmpeg executable. You can enter `which ffmpeg` to terminal to find its path.",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "ffprobePath",
+      "title": "ffprobe Path",
+      "description": "Path to the ffprobe executable. Usually installed along with ffmpeg. You can enter `which ffprobe` to terminal to find its path.",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "autoLoadUrlFromClipboard",
+      "title": "Auto Load URL from Clipboard",
+      "description": "Automatically load the URL from the clipboard when the command is executed",
+      "type": "checkbox",
+      "label": "Load URL from clipboard",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "autoLoadUrlFromSelectedText",
+      "title": "Auto Load URL from Selected Text",
+      "description": "Automatically load the URL from the selected text when the command is executed",
+      "type": "checkbox",
+      "label": "Load URL from selected text",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "enableBrowserExtensionSupport",
+      "title": "Enable Browser Extension Support",
+      "description": "Enable browser extension support for reading video URLs from the browser",
+      "type": "checkbox",
+      "label": "Read video URLs from the browser",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "forceIpv4",
+      "title": "Force IPv4",
+      "description": "Route requests over IPv4. Helps when downloads fail with bot-check or 403 errors (common on YouTube over IPv6) or when your network's IPv6 is unreliable.",
+      "type": "checkbox",
+      "label": "Force IPv4 for network requests",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "cookiesFromBrowser",
+      "title": "Use Cookies from Browser",
+      "description": "Work around auth-protected media, age restrictions, and CAPTCHAs by passing your logged-in browser's cookies.",
+      "type": "dropdown",
+      "default": "none",
+      "required": false,
+      "data": [
+        {
+          "title": "None",
+          "value": "none"
+        },
+        {
+          "title": "Safari",
+          "value": "safari"
+        },
+        {
+          "title": "Chrome",
+          "value": "chrome"
+        },
+        {
+          "title": "Brave",
+          "value": "brave"
+        },
+        {
+          "title": "Microsoft Edge",
+          "value": "edge"
+        },
+        {
+          "title": "Firefox",
+          "value": "firefox"
+        },
+        {
+          "title": "Opera",
+          "value": "opera"
+        },
+        {
+          "title": "Vivaldi",
+          "value": "vivaldi"
+        }
+      ]
+    },
+    {
+      "name": "fastRemux",
+      "title": "Fast Remux",
+      "description": "Package video and audio streams directly into the target container without re-encoding. Much faster and preserves lossless quality.",
+      "type": "checkbox",
+      "label": "Remux streams without re-encoding (faster, recommended)",
+      "default": true,
+      "required": false
+    },
+    {
+      "name": "verboseLogging",
+      "title": "Debug Logging",
+      "description": "Show detailed logs in the console for debugging.",
+      "type": "checkbox",
+      "label": "Enable extra diagnostics in the console",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "strictRedaction",
+      "title": "Strict Redaction",
+      "description": "Turn on before reproducing an issue, then share only the new log lines.",
+      "type": "checkbox",
+      "label": "Also hide URL query strings and fragments in logs",
+      "default": false,
+      "required": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Download Video",
+      "subtitle": "Video Downloader",
+      "description": "Download video with parameters",
+      "mode": "view",
+      "runtime": "rust",
+      "refreshMs": 500
+    }
+  ],
+  "files": {},
+  "artifacts": {},
+  "verification": {
+    "storeId": "30370bf8-bb2c-41ad-844b-ff661ae4337a",
+    "storeUrl": "https://www.raycast.com/vimtor/video-downloader",
+    "upstreamCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+    "upstreamTree": "c0a493e3d5d0b3cba29360cc4fd3f5d4e31582ea",
+    "repositoryStatus": "proposed destination unverified until parent checks ownership/availability"
+  },
+  "replaces": [
+    "raycast.video-downloader"
+  ]
+}

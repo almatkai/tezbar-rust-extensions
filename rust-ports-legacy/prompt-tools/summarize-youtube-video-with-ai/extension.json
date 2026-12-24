@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.summarize-youtube-video-with-ai",
+  "slug": "summarize-youtube-video-with-ai",
+  "name": "Summarize YouTube Videos with AI",
+  "description": "Summarize YouTube videos with Raycast AI, OpenAI, Anthropic Claude or Ollama, and ask follow-up questions about the video, on Mac and Windows.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/summarize-youtube-video-with-ai/",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.summarize-youtube-video-with-ai"
+  ],
+  "commands": [
+    {
+      "name": "summarizeVideoWithRaycast",
+      "title": "Summarize YouTube Video with Raycast",
+      "description": "Use Raycast to create a summary of any YouTube video.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "video",
+          "placeholder": "Video URL or ID",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 75000,
+      "refreshMs": null,
+      "platforms": [
+        "Windows",
+        "macOS"
+      ]
+    },
+    {
+      "name": "summarizeVideoWithOpenAI",
+      "title": "Summarize YouTube Video with OpenAI",
+      "description": "Use OpenAI to create a summary of any YouTube video.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "video",
+          "placeholder": "Video URL or ID",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 75000,
+      "refreshMs": null,
+      "platforms": [
+        "Windows",
+        "macOS"
+      ],
+      "gap": "Direct OpenAI API integration requires a credential decision. This command displays its availability."
+    },
+    {
+      "name": "summarizeVideoWithAnthropic",
+      "title": "Summarize YouTube Video with Anthropic",
+      "description": "Use Anthropic to create a summary of any YouTube video.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "video",
+          "placeholder": "Video URL or ID",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 75000,
+      "refreshMs": null,
+      "preferences": [
+        {
+          "name": "anthropicApiToken",
+          "title": "Anthropic API Key",
+          "description": "Your Anthropic API Key. Required if you choose Anthropic Claude as your AI.",
+          "type": "password",
+          "default": "",
+          "required": false
+        },
+        {
+          "name": "anthropicModel",
+          "title": "Anthropic Model",
+          "description": "Choose the Anthropic model to use. Defaults to `claude-haiku-4-5`.",
+          "type": "textfield",
+          "required": false
+        }
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ]
+    },
+    {
+      "name": "summarizeVideoWithOllama",
+      "title": "Summarize YouTube Video with Ollama",
+      "description": "Use Ollama to create a summary of any YouTube video.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "video",
+          "placeholder": "Video URL or ID",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 75000,
+      "refreshMs": null,
+      "preferences": [
+        {
+          "name": "ollamaEndpoint",
+          "title": "Ollama Endpoint",
+          "description": "The endpoint URL for your Ollama instance (e.g. http://localhost:11434/v1)",
+          "type": "textfield",
+          "default": "http://localhost:11434/v1",
+          "required": false
+        },
+        {
+          "name": "ollamaModel",
+          "title": "Ollama Model",
+          "description": "Choose the Ollama model to use. Defaults to `llama3.2:latest`.",
+          "type": "textfield",
+          "required": false
+        }
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ]
+    },
+    {
+      "name": "summarizeVideoHistory",
+      "title": "Summarize Video History",
+      "description": "View your summary history.",
+      "mode": "view",
+      "arguments": [],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 75000,
+      "refreshMs": null,
+      "platforms": [
+        "Windows",
+        "macOS"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "language",
+      "title": "Language",
+      "description": "Define the language which Raycast AI should use to answer video questions.",
+      "type": "textfield",
+      "default": "english",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "ai.ask",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "icon": "resources/icon.png",
+  "author": "kom"
+}

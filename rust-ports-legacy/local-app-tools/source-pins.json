@@ -1,0 +1,183 @@
+{
+  "sources": {
+    "snippetslab": {
+      "queueRow": 279,
+      "storeId": "4fee279f-3a55-4f51-9e87-c75eafd3d625",
+      "storeUrl": "https://www.raycast.com/renfei_song/snippetslab",
+      "commit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+      "path": "extensions/snippetslab/",
+      "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/snippetslab/",
+      "nativeId": "com.tezbar.native.snippetslab",
+      "commands": {
+        "index": "view"
+      },
+      "inspectedFiles": {
+        "assets/extension-icon.png": "52978efe866bba4ad3212c3d197354f19086b9c830eee86d7364398c545348f2",
+        "CHANGELOG.md": "334c28dd2480e712a90e17f335b9af30c37ffae1d59d7397a9e9a92f335c0beb",
+        "package.json": "98581d00d2205fb1313541871999ffaca59bc236fd4a63e7a3d66fa66c065f6d",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "380e5108eb7fadce3f77016f3c69efbda2b4815401f54991151d8cad8ca344ec",
+        "src/components/actions.tsx": "5dce20a429c879848eae375425e8444a8a83d53a683f93bf94591bcfa129b568",
+        "src/components/details.tsx": "833da61ea793d71f4b2a83058f462ff1e977eadb7b64f94e7f155acdc98b5084",
+        "src/components/init_error.tsx": "53773ecc1c3182a6698abd638d16ec1cbe8fa074a9351a5ace4a614f5747c47c",
+        "src/components/list_item.tsx": "99dc47e2b1a8e2145672715e135e3c618e3db5dc2403292672b8c571c9be65e6",
+        "src/components/search_filter.tsx": "055d44fdb714c9e2c27875a8090a234827d668662da934ebe13a71f27a2a70f1",
+        "src/hooks/useSnippetsLab.ts": "513cdb2c6a67359ebf5de71bc724c5e4b9c9b533a9ffa5b6d091de2be7acb51e",
+        "src/index.tsx": "ff44913639e1fb88e4a84190d42a4131e3bc966370a1e96b66bff2ca8909c471",
+        "src/models/fragment.ts": "d051d95be5165961bd0b7a1e416b293c003788b7d8dd30b60dcb5ce23e2e4b0b",
+        "src/models/preferences.ts": "b7576443d80a6504da4220de2e38aed2108675189a2d87edd80776d0a9198316",
+        "src/models/response.ts": "0992ef3949999087ada3dbba5ca11d73688186b766349164d37523e083270b42",
+        "src/models/snippet.ts": "8a566358f6264344ea60ce7bef92fc8ef212d4ebb9a2bb0d74c4cb97252e7b13",
+        "src/search.tsx": "804f91b9b2e30b3345f65786b0466fe1650b67e3fb27b6cc02de2b241f1794bd"
+      },
+      "icons": {
+        "resources/extension-icon.png": "52978efe866bba4ad3212c3d197354f19086b9c830eee86d7364398c545348f2"
+      },
+      "licenses": {
+        "licenses/RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755"
+      }
+    },
+    "logseq": {
+      "queueRow": 299,
+      "storeId": "c9960edc-2756-46a4-89bc-5bba854b113b",
+      "storeUrl": "https://www.raycast.com/futantan/logseq",
+      "commit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+      "path": "extensions/logseq/",
+      "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/logseq/",
+      "nativeId": "com.tezbar.native.logseq",
+      "commands": {
+        "index": "view",
+        "logsearch": "view",
+        "tasks": "view"
+      },
+      "inspectedFiles": {
+        "assets/command-icon.png": "9f9a9f8fe6aead6a23e725fd73ff9ef33a674a97d4b323545e11d3d6f640b777",
+        "CHANGELOG.md": "9f3a811be138a77170a0a64890df0b68b210ffce1f1e77a443b63988cd0bb419",
+        "package.json": "893cf05a1ffad21d5443eadd064a35ae6816fd9fa039afacec844b47389e77e1",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "c92b270b8b2ab29579bce49f6eb0b2f0804da14721aa2f14752a4259ef50d832",
+        "src/index.tsx": "e86228b660e2270f9211a3a450acc617b8f4e368440d192404e7a6e4e168a7ba",
+        "src/logsearch.tsx": "d97b07e3f23533b7cc2b0dc84e402975be5341c6979040d48e7d985405df9d97",
+        "src/tasks.tsx": "95e6458e33558aff613e609691ec64befd5406f80397a565192826232d9ad768",
+        "src/utils.ts": "f84d1ada727addf66d7cdad123121a5abd071b4726acba1497a23e05379199ad"
+      },
+      "icons": {
+        "resources/command-icon.png": "9f9a9f8fe6aead6a23e725fd73ff9ef33a674a97d4b323545e11d3d6f640b777"
+      },
+      "licenses": {
+        "licenses/RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755"
+      }
+    },
+    "anybox": {
+      "queueRow": 365,
+      "storeId": "b5a27e56-8efe-485e-8b26-44fcabb9414f",
+      "storeUrl": "https://www.raycast.com/anybox/anybox",
+      "commit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+      "path": "extensions/anybox/",
+      "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/anybox/",
+      "nativeId": "com.tezbar.native.anybox",
+      "commands": {
+        "search": "view",
+        "quickSave": "no-view",
+        "saveCurrentTab": "no-view",
+        "saveCurrentTabWithTags": "view",
+        "saveCurrentTabWithFolder": "view",
+        "paste": "no-view",
+        "pasteWithTags": "view",
+        "pasteWithFolder": "view",
+        "saveNote": "view",
+        "toggleAnydock": "no-view",
+        "toggleStashbox": "no-view",
+        "toggleLinkDetection": "no-view",
+        "switchAnydock": "view",
+        "openAnydock": "view",
+        "showList": "view"
+      },
+      "inspectedFiles": {
+        "assets/anybox-icon.png": "6fc851f0fc19d604a4070d8ccd7c2c3c93376180cc853c318d6b18bc6f6b1f17",
+        "CHANGELOG.md": "31f6cd7ace5718b2aa7f62b0ac6247864b47c2568bfe15a2019efba10c31a900",
+        "package.json": "aebace49e16ba13f8a1fe12cba135a017739289dd483ac858a6da7866934f434",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "0dcca762ef939c8e1938636aea153f148dde0ebb2cc9cf9d91cce93dafbc80b2",
+        "src/components/AnydockItem.tsx": "bcfb45cd0e7a28ac0a2d8e3044bdf225de8d9817ea9da61e635dd8add22b4a1f",
+        "src/components/FolderForm.tsx": "9895a257a195eb9d2f38d0b768362d2dfd8895c767aa315e37ea76575de0b6ec",
+        "src/components/FolderItem.tsx": "a30402ab7c99ce0fb8f3a67130d59854bf471321839182b154dd38053196f842",
+        "src/components/LinkItem.tsx": "b55919d353e844e096a14bf816c816f4925a1902fd2c9607f3775059e673194e",
+        "src/components/TagForm.tsx": "d148633d8e336876e12bd039112c768d50cadfdd9d5c2cca347328c4c9884157",
+        "src/components/TagItem.tsx": "92bc1d9f1a6a94ec4b39d6f970a7ff10e5acf99334f5678eb36769288e0a42b7",
+        "src/emptyStashbox.tsx": "9c8c9a011bca28766e3da59049735860a5b2b1bed02048acb6c02be6f08caa85",
+        "src/openAnydock.tsx": "86b3d2e6aac4ea2406b9b9b8c8b527660a109e6ee1ad19319d0ac16fd0b5f40d",
+        "src/paste.tsx": "8b15855923471bb1facd773a83e17562b96998925596b0ba32d35cf3c0b00e99",
+        "src/pasteWithFolder.tsx": "8aa3ad29493d2c888375a7f9291244e1b1fa7311c5ffc0a891f96cc2a0474a82",
+        "src/pasteWithTags.tsx": "b8548ae1761b152eadee89f8cc04bd1caaabfe1a969f6283fa24a10079ce4206",
+        "src/quickSave.tsx": "d468c2a30b6e6c78818ea5b92827185ec150e7e5d3bbfa9e39ed83ae1d780e5b",
+        "src/saveCurrentTab.tsx": "252bc3e77b9b006013de5c5089ae72ff178102c2eb1db29c9416275d2a783f7f",
+        "src/saveCurrentTabWithFolder.tsx": "1db9eba717add5151b1231c0160fa04201af7e1b4d4285c8aac0b8d441462d49",
+        "src/saveCurrentTabWithTags.tsx": "da2fc9c17858943da7c9be6d9dfa7936b8b5db13e10e078c195f28e5e74848d9",
+        "src/saveNote.tsx": "b229f3552e7ac6043e6c246dd44bf9d49ef07de5d776ff1f997055d7719983c7",
+        "src/search.tsx": "a3ede2787fb1098214e75ee5059bf5a060b01df9c3d9374d78947f535abab757",
+        "src/searchFolder.tsx": "a4eedd3d516ab0d083f8a3991ea8ff5a087626ab2f0e3ba8b5b8d6d10331f2dc",
+        "src/searchTag.tsx": "df2405dbe06ef8c8ee22920297117e82fb9f984a69b4d7a24803a71ec0dcd326",
+        "src/showList.tsx": "20eb7cbe7729577810741a94b94bf333d91ecd9f65a6142ec46108b16a0158c8",
+        "src/switchAnydock.tsx": "c2dc86bfb501f0f8a80f3a8c3521fe52b86bd8d0e90b7cd018f352fca7b92bb9",
+        "src/toggleAnydock.tsx": "13b12a44ea200af0e44e1683949079c10ce4ccf1f4fd826990adac00f8b3ad97",
+        "src/toggleLinkDetection.tsx": "55c4b553621a76381d6aa2c1882a1a07b6cf83cb773dfb9e8afc78dac39207f7",
+        "src/toggleStashbox.tsx": "1582ced472b528a41880772e5b74f2e16f1428be0e1f828555c57e302c2d267e",
+        "src/utilities/fetch.tsx": "35e61750921b49145e96b43f77c8551654d4b30fb2ca5925262ea511082d32ee",
+        "src/utilities/searchRequest.tsx": "755bbe30ff5494537c9eb93b723decb80fb366aac6e60ce1e319c710bca9951f"
+      },
+      "icons": {
+        "resources/anybox-icon.png": "6fc851f0fc19d604a4070d8ccd7c2c3c93376180cc853c318d6b18bc6f6b1f17"
+      },
+      "licenses": {
+        "licenses/RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755"
+      }
+    },
+    "screen-studio": {
+      "queueRow": 378,
+      "storeId": "2b21dc5e-ce01-4a9d-b190-d4a5319b10df",
+      "storeUrl": "https://www.raycast.com/screen-studio/screen-studio",
+      "commit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+      "path": "extensions/screen-studio/",
+      "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/screen-studio/",
+      "nativeId": "com.tezbar.native.screen-studio",
+      "commands": {
+        "record-display": "no-view",
+        "record-window": "no-view",
+        "record-area": "no-view",
+        "finish-recording": "no-view",
+        "cancel-recording": "no-view",
+        "restart-recording": "no-view",
+        "toggle-recording-area-cover": "no-view",
+        "toggle-recording-controls": "no-view",
+        "open-projects-folder": "no-view",
+        "open-settings": "no-view",
+        "copy-and-zip-project": "no-view"
+      },
+      "inspectedFiles": {
+        "assets/command-icon.png": "847c2a9cf82d1778f9f1d80ad5bb00e56ee1414d0f896c10d241681c1c30423f",
+        "CHANGELOG.md": "6b443611dc7dbb4c150cd9d074873710c89d6ca9dc100268d824f5b5ce20b257",
+        "package.json": "856e5ed1452bc85bddc9280cb7346b4ffdc558daa1e3adf4aa21b3781e8cff6b",
+        "RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+        "README.md": "df89f6cf307489fc5946f840fa5ecd1a4a41da24cc07b1e35cc8bd26aef0e00e",
+        "src/cancel-recording.tsx": "5cb37981fac9273154c6a37245163a5184b0bae54cec518e29af3a0b941cf69b",
+        "src/copy-and-zip-project.tsx": "d39bc0d72d3b0dd502a83bd7bf602f85c8e79e273210f1b22bbc7dddbed26025",
+        "src/finish-recording.tsx": "9f59a3ceb7e439c3ff790df1720e8412e7976c76e3fa8cbee34dd3a08d6cabc8",
+        "src/open-projects-folder.tsx": "7a0d31e43a15151db46f95baff5f10e4aeef844cf718c94e53c9ea5b1a0b90bb",
+        "src/open-settings.tsx": "2c5c91653394dc6ae86dad0fe06048e0698bad6860515c3eea0af116468aeaec",
+        "src/record-area.tsx": "51866180d8f7b7e0bee5c842466619f07ca172fafff0531bedc85060bfcb5fcc",
+        "src/record-display.tsx": "dfef087d37edb907f049d6e01689772f226f0fe03fdab5ebcaeb9b690a107c0b",
+        "src/record-window.tsx": "c4d8a0fe5ce8df84a36099abc2f9601812b485167e0c157792b3176c6d183efd",
+        "src/restart-recording.tsx": "d896c873040178304a443fa750f21ce1a6541266be28b03f997be7a0cba1eb33",
+        "src/toggle-recording-area-cover.tsx": "4f1d10e808f0b1821fd545f529ee06034bf7749ba440abe53b5c6f36f8f32957",
+        "src/toggle-recording-controls.tsx": "3f6ae05b16223f0b2b5d2de8141d1e5f74211c4f47b5b9a23c9874ef8c911001"
+      },
+      "icons": {
+        "resources/command-icon.png": "847c2a9cf82d1778f9f1d80ad5bb00e56ee1414d0f896c10d241681c1c30423f"
+      },
+      "licenses": {
+        "licenses/RAYCAST-LICENSE": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755"
+      }
+    }
+  }
+}

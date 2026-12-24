@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vscode-project-manager",
+  "slug": "vscode-project-manager",
+  "name": "Visual Studio Code - Project Manager",
+  "author": "MarkusLanger",
+  "description": "Search and open your Visual Studio Code Project Manager projects, filter by tag, or open them in Terminal or your Git client.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/command-icon.png",
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/visual-studio-code-project-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.vscode-project-manager"
+  ],
+  "commands": [
+    {
+      "name": "search-project-manager-projects",
+      "title": "Search Project Manager",
+      "subtitle": "Visual Studio Code",
+      "description": "Search and open projects from Visual Studio Code Project Manager",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "groupProjectsByTag",
+      "type": "checkbox",
+      "required": false,
+      "title": "Group Projects...",
+      "default": true,
+      "label": "by tag",
+      "description": "Groups projects by tag instead of just showing"
+    },
+    {
+      "name": "hideProjectsWithoutTag",
+      "type": "checkbox",
+      "required": false,
+      "title": "Hide Projects...",
+      "default": false,
+      "label": "without tag",
+      "description": "Hide projects without tag"
+    },
+    {
+      "name": "hideProjectsNotEnabled",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "not enabled",
+      "description": "Hide projects with enabled set to false"
+    },
+    {
+      "name": "vscodeApp",
+      "type": "appPicker",
+      "required": false,
+      "title": "VSCode",
+      "default": "/Applications/Visual Studio Code.app",
+      "description": "Path to the VSCode app"
+    },
+    {
+      "name": "projectManagerDataPath",
+      "type": "directory",
+      "required": false,
+      "title": "Projects Location",
+      "description": "If you have changed the 'Projects Location' setting for the VSCode Project Manager extension, set this to the same directory. Otherwise, leave blank."
+    },
+    {
+      "name": "terminalApp",
+      "type": "appPicker",
+      "required": false,
+      "default": "/Applications/iTerm.app",
+      "title": "Terminal App Path",
+      "description": "Path to the terminal app"
+    },
+    {
+      "name": "gitClientApp",
+      "type": "appPicker",
+      "required": false,
+      "default": "/Applications/Fork.app",
+      "title": "Git Client App Path",
+      "description": "Path to the Git client app"
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

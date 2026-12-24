@@ -1,0 +1,49 @@
+{
+  "target": "Tezbar beta.24",
+  "targetCommit": "03cc540",
+  "ports": {
+    "wikipedia": {
+      "storeId": "aed07bad-1c18-413b-852b-031d7b8dc91b",
+      "storeUrl": "https://www.raycast.com/vimtor/wikipedia",
+      "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+      "source": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/wikipedia",
+      "commands": {
+        "search-page": "view",
+        "open-page": "view",
+        "random-page": "no-view",
+        "featured-page": "no-view"
+      }
+    },
+    "google-maps-search": {
+      "storeId": "8c7fc31e-ff31-4074-ba10-4f9f9a935ff5",
+      "storeUrl": "https://www.raycast.com/ratoru/google-maps-search",
+      "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+      "source": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/google-maps-search",
+      "commands": {
+        "travelHome": "no-view",
+        "travelTo": "view",
+        "quickSearchMaps": "no-view",
+        "find": "view"
+      }
+    },
+    "folder-search": {
+      "storeId": "10749020-4fc4-4e10-9666-ee6da3088c2d",
+      "storeUrl": "https://www.raycast.com/GastroGeek/folder-search",
+      "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+      "source": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/folder-search",
+      "commands": {
+        "search": "view",
+        "move": "view"
+      }
+    },
+    "cheatsheets": {
+      "storeId": "e37ade8d-84d5-4262-9cbc-376e32f55ad4",
+      "storeUrl": "https://www.raycast.com/destiner/cheatsheets",
+      "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "source": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/cheatsheets",
+      "commands": {
+        "show-cheatsheets": "view"
+      }
+    }
+  }
+}

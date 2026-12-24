@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vivaldi",
+  "slug": "vivaldi",
+  "version": "0.1.0",
+  "name": "Vivaldi",
+  "description": "Search Vivaldi browser tabs, bookmarks and history across profiles, and open new tabs and windows.",
+  "author": "crisboarna",
+  "icon": "resources/vivaldi-logo.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/vivaldi",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.vivaldi",
+    "cc4b2f8f-6017-4327-9563-d2677ee9b576"
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.openWithApp",
+    "clipboard.write",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {},
+  "commands": [
+    {
+      "name": "new-tab",
+      "title": "New Tab",
+      "description": "Open a new Vivaldi tab.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.vivaldi:new-tab",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "new-window",
+      "title": "New Window",
+      "description": "Open a new Vivaldi window.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.vivaldi:new-window",
+        "recommendation": 1
+      }
+    },
+    {
+      "name": "search-tab",
+      "title": "Search Tabs",
+      "description": "List all tabs and go to the selected.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.vivaldi:search-tab",
+        "recommendation": 2
+      }
+    },
+    {
+      "name": "search-history",
+      "title": "Search History",
+      "description": "Search browser history.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.vivaldi:search-history",
+        "recommendation": 3
+      }
+    },
+    {
+      "name": "search-bookmarks",
+      "title": "Search Bookmarks",
+      "description": "Search browser bookmarks.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.vivaldi:search-bookmarks",
+        "recommendation": 4
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openTabInProfile",
+      "title": "Open Tab In Profile",
+      "type": "dropdown",
+      "required": false,
+      "description": "When 'Default(classic), the tab will be opened in the profile open, or topmost profile window if multiple windows are open. When 'Current Profile', the tab will be opened in the profile specified in the 'Profile' field. When 'Original Profile' it will open in original profile tab is sourced from",
+      "default": "default",
+      "data": [
+        {
+          "title": "Default(classic)",
+          "value": "default"
+        },
+        {
+          "title": "Current Profile",
+          "value": "profile_current"
+        },
+        {
+          "title": "Original Profile",
+          "value": "profile_original"
+        }
+      ]
+    }
+  ]
+}

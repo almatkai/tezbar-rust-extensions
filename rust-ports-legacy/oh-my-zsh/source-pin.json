@@ -1,0 +1,12 @@
+{
+  "waveRow": 307,
+  "storeId": "7b2bc8e2-d18e-478d-ab6d-c2a360536ac3",
+  "storeUrl": "https://www.raycast.com/k8scat/ohmyzsh-plugins",
+  "sourceCommit": "459326f4f557692a79246dba2d013746f56d724b",
+  "sourcePath": "extensions/ohmyzsh-plugins/",
+  "sourceManifestSha256": "2c09a638964e040dc2e083a2bf7772187ea853b5d5b2274d8787a7421e50a695",
+  "nativeId": "com.tezbar.native.ohmyzsh-plugins",
+  "catalogCommit": "2dee1cb94f5221de0bc13f4f3fa3680d58207f9e",
+  "catalogArchiveSha256": "604404f7e2f9255350bc19da4e850b268a0581110ba34f8863ec1923d24ea051",
+  "catalogSha256": "bc01a4014e70904c72f8fe75d14633a09b41975c2967c761952c805c7792dcbd"
+}

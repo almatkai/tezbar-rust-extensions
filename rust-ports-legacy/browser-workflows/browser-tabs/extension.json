@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.browser-tabs",
+  "slug": "browser-tabs",
+  "version": "0.1.0",
+  "name": "Browser Tabs",
+  "description": "Search and switch to open browser tabs in Chrome, Safari, Edge, Arc, Brave, Vivaldi, Opera and Orion on Mac and Windows.",
+  "author": "koinzhang",
+  "icon": "resources/browser-tabs-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/browser-tabs",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.browser-tabs",
+    "e83eb1b1-9653-4a01-9568-15ccad4bd0b2"
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.open",
+    "shell.openWithApp",
+    "clipboard.write",
+    "window.visibility",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Browser Tabs",
+      "description": "Search and open tabs from your browsers.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.browser-tabs:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "title": "Tabs",
+      "name": "showDomain",
+      "label": "Show Domain",
+      "description": "When enabled, the domain of the tab will be displayed as a subtitle.",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    },
+    {
+      "name": "recentOnTop",
+      "label": "Recent Tabs on Top",
+      "description": "When enabled, the recent tabs will be displayed on top.",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    },
+    {
+      "title": "Advanced",
+      "name": "rememberFilterTag",
+      "label": "Remember Filter Tag",
+      "description": "When enabled, the last used filter tag will be remembered and used as the default filter tag.",
+      "type": "checkbox",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "searchEngine",
+      "type": "dropdown",
+      "required": false,
+      "title": "Search Engine",
+      "description": "Search Engine when searching text.",
+      "default": "Google",
+      "data": [
+        {
+          "title": "Google",
+          "value": "Google"
+        },
+        {
+          "title": "Bing",
+          "value": "Bing"
+        },
+        {
+          "title": "Baidu",
+          "value": "Baidu"
+        },
+        {
+          "title": "Brave",
+          "value": "Brave"
+        },
+        {
+          "title": "DuckDuckGo",
+          "value": "DuckDuckGo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "flow": {
+    "status": "passed",
+    "commands": 11,
+    "missingApp": true,
+    "titleFallback": true,
+    "phaseAndConfirmation": true,
+    "rejectsPhaseTransitionDuringConfirmation": true,
+    "fixtureExecutableSha256": "0a249eca7ff416c8410523f26f5b31b6b4b830c8f8241c66be9b551174d5952f"
+  },
+  "menubar-calendar": {
+    "status": "passed",
+    "calendarAndReminders": true,
+    "eventAndReminderDeepLinks": true,
+    "configureAndSearch": true,
+    "durableSelectionAndRestore": true,
+    "reminderMutationsAndConfirmation": true,
+    "permissionUnavailable": true,
+    "settingsRoute": true,
+    "rejectsDeleteAfterRefresh": true,
+    "rejectsDeleteAfterSourceDisable": true,
+    "rejectsDeleteAfterTargetMoves": true,
+    "rejectsDeleteAfterTargetEdit": true,
+    "rejectsDuplicatePendingConfirmation": true,
+    "fixtureExecutableSha256": "f29c15001efe73fce9ee9c1b86a5e5449afd4e1603aa02eb2007c48a86db0f0f"
+  }
+}

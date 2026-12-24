@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.list-keyboard-maestro-macros",
+  "slug": "list-keyboard-maestro-macros",
+  "name": "Keyboard Maestro - List Macros",
+  "description": "List, search and run Keyboard Maestro macros by name, and enable, disable or edit them.",
+  "version": "0.1.0",
+  "author": "eluce2",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/keyboard-maestro/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.list-keyboard-maestro-macros",
+    "17838371-08ce-48f8-acc4-52a8fed57934"
+  ],
+  "commands": [
+    {
+      "name": "list",
+      "title": "List Macros",
+      "description": "List and quickly trigger Keyboard Maestro Macros",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.list-keyboard-maestro-macros:list"
+      },
+      "subtitle": "Keyboard Maestro",
+      "arguments": [
+        {
+          "name": "name",
+          "placeholder": "Macro Name",
+          "type": "text",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "displayShortcuts",
+      "description": "Do you want to display macro shortcuts?",
+      "type": "checkbox",
+      "required": false,
+      "title": "Display Details",
+      "label": "Shortcuts",
+      "default": false
+    },
+    {
+      "name": "displayTriggers",
+      "description": "Do you want to display macro text triggers?",
+      "type": "checkbox",
+      "required": false,
+      "label": "Text Triggers",
+      "default": false
+    },
+    {
+      "name": "displayIcon",
+      "description": "Do you want to display icons?",
+      "type": "checkbox",
+      "required": false,
+      "label": "Icons",
+      "default": false
+    },
+    {
+      "name": "filterPattern",
+      "description": "Enter a group name to filter. Use double quotes for an exact match; otherwise, it will be treated as a partial name.",
+      "type": "textfield",
+      "required": false,
+      "title": "Filter Macro Groups",
+      "placeholder": "Macro group name, partial name, or regex",
+      "default": ""
+    },
+    {
+      "name": "useRegex",
+      "description": "Use regex to filter macro groups",
+      "type": "checkbox",
+      "required": false,
+      "label": "Use Regex",
+      "default": false
+    },
+    {
+      "name": "showDisabled",
+      "description": "Do you want to include disabled macros?",
+      "type": "checkbox",
+      "required": false,
+      "title": "Filter Macros",
+      "label": "Show Disabled Macros",
+      "default": false
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

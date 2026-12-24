@@ -1,0 +1,69 @@
+{
+  "repository": "https://github.com/raycast/extensions",
+  "sources": {
+    "easy-new-file": {
+      "storeId": "05dcf33b-6a0b-4034-bc30-28428b6a1828",
+      "storeUrl": "https://www.raycast.com/koinzhang/easy-new-file",
+      "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+      "sourcePath": "extensions/easy-new-file",
+      "extensionId": "com.tezbar.native.easy-new-file",
+      "manifestSha256": "ac40c42f6a4da2860a88263874176a1f4b42704dc3e3b859c67cb0874824ac5e",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "verifiedTarget": "aarch64-apple-darwin",
+      "iconSha256": "5192a1c228fa26677ea1ef487253ac12773bf898125f0bfd7a6f28b68c6cd55f"
+    },
+    "open-folders": {
+      "storeId": "594302a2-3f4a-4dbd-8fa7-cc2d2e8ceabc",
+      "storeUrl": "https://www.raycast.com/timothy_boye/open-folders",
+      "sourceCommit": "5c3147d3386f53820226bd31c91b3de62db99030",
+      "sourcePath": "extensions/open-folders",
+      "extensionId": "com.tezbar.native.open-folders",
+      "manifestSha256": "30213583d5ac636529c22ecc91fb474387705d22c74166c399a8e553b836d12d",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "verifiedTarget": "aarch64-apple-darwin",
+      "iconSha256": "13dca965e19ffd3296c16544f0ede5b94c45593f02f3db0bf917fe9d9baf2df4"
+    },
+    "bear": {
+      "storeId": "6c89b0aa-e9ed-420b-b4fd-34b67fa8e842",
+      "storeUrl": "https://www.raycast.com/hmarr/bear",
+      "sourceCommit": "61ee81b7e9bd2cb65ba506a2ff0c119e352df4c9",
+      "sourcePath": "extensions/bear",
+      "extensionId": "com.tezbar.native.bear",
+      "manifestSha256": "a8e3974cd0bd64e3c3e05cdaba321f2c6c2395655dd9d43c6ace7aaeb9c5311f",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "verifiedTarget": "aarch64-apple-darwin",
+      "iconSha256": "a74b1b50a3b35fe8bf638b50d00732895911b879969c5416559604ed9012b547"
+    },
+    "craftdocs": {
+      "storeId": "8f3afa09-d8a4-4752-b63d-1fa8b90e5aab",
+      "storeUrl": "https://www.raycast.com/sfkmk/craftdocs",
+      "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "sourcePath": "extensions/craftdocs",
+      "extensionId": "com.tezbar.native.craftdocs",
+      "manifestSha256": "058a72d54b5e2a2bf14bb7735f6a1d37eadd767aab61f3e6fa37eaaa446d256c",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "verifiedTarget": "aarch64-apple-darwin",
+      "iconSha256": "bb43f3cd9ee0c3f66494e8f610aad736c3d2ddb4d0a4308b7e5238c643c90e74"
+    }
+  }
+}

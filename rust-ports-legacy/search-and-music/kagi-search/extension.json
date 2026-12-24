@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kagi-search",
+  "slug": "kagi-search",
+  "version": "0.1.0",
+  "name": "Kagi Search",
+  "description": "Search the web with Kagi, with search suggestions and quick answers from Kagi FastGPT.",
+  "author": "fearoffish",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/kagi-search",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.kagi-search",
+    "c6b7e69f-3a12-4731-9e44-ebddb7d8fa44"
+  ],
+  "capabilities": [
+    "shell.open",
+    "window.visibility",
+    "settings.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Kagi",
+      "description": "Kagi search with autosuggestions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kagi-search:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "title": "Kagi Session Link",
+      "description": "Optional Kagi session link for browser searches. Leave blank to use your browser's existing Kagi login.",
+      "required": false
+    },
+    {
+      "name": "apiKey",
+      "title": "Kagi API Key",
+      "description": "Your Kagi API key from https://kagi.com/settings?p=api. Required for search results and FastGPT.",
+      "type": "password",
+      "required": false
+    },
+    {
+      "label": "Use API for Search",
+      "name": "useApiForSearch",
+      "title": "Use API for Search",
+      "description": "Should Kagi results be displayed in Raycast? If no, responses will be opened in browser",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    },
+    {
+      "label": "Enable FastGPT Shortcut",
+      "name": "fastGptShortcut",
+      "title": "Enable FastGPT Shortcut",
+      "description": "Enables in-Raycast answers from FastGPT by ending query with '?'",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    }
+  ],
+  "artifacts": {},
+  "files": {}
+}

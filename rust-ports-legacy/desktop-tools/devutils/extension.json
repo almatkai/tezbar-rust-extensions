@@ -1,0 +1,738 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.devutils",
+  "slug": "devutils",
+  "name": "DevUtils",
+  "description": "Open all pinned DevUtils tools on macOS or run available local clipboard transformations on Windows.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/devutils/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.devutils",
+    "951560e5-15cb-4c8d-9bfd-8c8d4008c461"
+  ],
+  "commands": [
+    {
+      "name": "auto",
+      "title": "Auto Detect the Best Tool",
+      "description": "Let the auto-detect feature decide which tool to activate based on your current clipboard string",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:auto"
+      }
+    },
+    {
+      "name": "backslash",
+      "title": "Backslash Escape/Unescape",
+      "description": "Escape (or unescape) backslashes in your current clipboard string",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:backslash"
+      }
+    },
+    {
+      "name": "base64encode",
+      "title": "Base64 String Encode/Decode",
+      "description": "Decode the Base64 string in clipboard (if it’s decodable)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:base64encode"
+      }
+    },
+    {
+      "name": "base64image",
+      "title": "Base64 Image Encode/Decode",
+      "description": "Decode the Base64 string in clipboard to an image (if it’s decodable)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:base64image"
+      }
+    },
+    {
+      "name": "colortools",
+      "title": "Color Converter",
+      "description": "Pick and convert colors (hex, rgb, hsv, hsv, cymk, etc.)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:colortools"
+      }
+    },
+    {
+      "name": "cronparser",
+      "title": "Cron Job Parser",
+      "description": "Parse the cron job expression in clipboard (if it’s a valid cron expression)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:cronparser"
+      }
+    },
+    {
+      "name": "cssformatter",
+      "title": "CSS Beautify/Minify",
+      "description": "Beautify or minify your current clipboard as CSS",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:cssformatter"
+      }
+    },
+    {
+      "name": "csv2json",
+      "title": "CSV to JSON",
+      "description": "Convert your current clipboard from CSV to JSON",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:csv2json"
+      }
+    },
+    {
+      "name": "erbformatter",
+      "title": "ERB Beautify/Minify",
+      "description": "Beautify or minify your current clipboard as ERB",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:erbformatter"
+      }
+    },
+    {
+      "name": "hashing",
+      "title": "Hash Generator",
+      "description": "Calculate the hash of your current clipboard string",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:hashing"
+      }
+    },
+    {
+      "name": "html2jsx",
+      "title": "HTML to JSX",
+      "description": "Convert the HTML string in clipboard to JSX",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:html2jsx"
+      }
+    },
+    {
+      "name": "htmlencode",
+      "title": "HTML Entity Encode/Decode",
+      "description": "Escape (or unescape) the HTML entities your current clipboard string",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:htmlencode"
+      }
+    },
+    {
+      "name": "htmlformatter",
+      "title": "HTML Beautify/Minify",
+      "description": "Beautify or minify your current clipboard as HTML",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:htmlformatter"
+      }
+    },
+    {
+      "name": "htmlpreview",
+      "title": "HTML Preview",
+      "description": "Show a HTML preview of your current clipboard string",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:htmlpreview"
+      }
+    },
+    {
+      "name": "jsformatter",
+      "title": "JS Beautify/Minify",
+      "description": "Beautify or minify your current clipboard as JavaScript",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:jsformatter"
+      }
+    },
+    {
+      "name": "json2csv",
+      "title": "JSON to CSV",
+      "description": "Convert your current clipboard from JSON to CSV",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:json2csv"
+      }
+    },
+    {
+      "name": "json2php",
+      "title": "JSON to PHP",
+      "description": "Convert a JSON string in your clipboard to PHP object/array",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:json2php"
+      }
+    },
+    {
+      "name": "json2yaml",
+      "title": "JSON to YAML",
+      "description": "Convert your current clipboard from JSON to YAML",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:json2yaml"
+      }
+    },
+    {
+      "name": "jsonformatter",
+      "title": "JSON Format/Validate",
+      "description": "Format the JSON string currently in your clipboard (if it’s a valid JSON)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:jsonformatter"
+      }
+    },
+    {
+      "name": "jwt",
+      "title": "JWT Debugger",
+      "description": "Decode and verify the current JWT token in your clipboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:jwt"
+      }
+    },
+    {
+      "name": "lessformatter",
+      "title": "LESS Beautify/Minify",
+      "description": "Beautify or minify your current clipboard as LESS",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:lessformatter"
+      }
+    },
+    {
+      "name": "loremipsum",
+      "title": "Lorem Ipsum Generator",
+      "description": "Get some randomly generated lorem ipsum strings",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:loremipsum"
+      }
+    },
+    {
+      "name": "markdownpreview",
+      "title": "Markdown Preview",
+      "description": "Preview the markdown string currently in your clipboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:markdownpreview"
+      }
+    },
+    {
+      "name": "numberbase",
+      "title": "Number Base Converter",
+      "description": "Convert numbers between bases (oct, hex, binary, etc.)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:numberbase"
+      }
+    },
+    {
+      "name": "php2json",
+      "title": "PHP to JSON",
+      "description": "Convert a PHP object/array in your clipboard to JSON",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:php2json"
+      }
+    },
+    {
+      "name": "phpserializer",
+      "title": "PHP Serializer",
+      "description": "Serialize the PHP object/array in your clipboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:phpserializer"
+      }
+    },
+    {
+      "name": "phpunserializer",
+      "title": "PHP Unserializer",
+      "description": "Unserialize the string in your clipboard to a PHP object/array",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:phpunserializer"
+      }
+    },
+    {
+      "name": "qrcode",
+      "title": "QR Code Reader/Generator",
+      "description": "Generate a QR code from your current clipboard string",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:qrcode"
+      }
+    },
+    {
+      "name": "querystringparser",
+      "title": "URL Parser",
+      "description": "Parse the URL string currently in your clipboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:querystringparser"
+      }
+    },
+    {
+      "name": "randomstringgenerator",
+      "title": "Random String Generator",
+      "description": "Generate password or random string with symbols, digits, words, etc.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:randomstringgenerator"
+      }
+    },
+    {
+      "name": "regextester",
+      "title": "RegExp Tester",
+      "description": "Test your regular expression with a string and inspect matches, groups, etc.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:regextester"
+      }
+    },
+    {
+      "name": "scssformatter",
+      "title": "SCSS Beautify/Minify",
+      "description": "Beautify or minify your current clipboard as SCSS",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:scssformatter"
+      }
+    },
+    {
+      "name": "sqlformatter",
+      "title": "SQL Formatter",
+      "description": "Format the SQL string currently in your clipboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:sqlformatter"
+      }
+    },
+    {
+      "name": "stringcaseconverter",
+      "title": "String Case Converter",
+      "description": "Convert a string in clipboard into various naming conventions",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:stringcaseconverter"
+      }
+    },
+    {
+      "name": "stringinspect",
+      "title": "String Inspector",
+      "description": "Inspect your current clipboard string (length, words count, unicode, etc.)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:stringinspect"
+      }
+    },
+    {
+      "name": "textdiff",
+      "title": "Text Diff Checker",
+      "description": "Compare two texts and find diff (per characters, words, lines, etc.)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:textdiff"
+      }
+    },
+    {
+      "name": "unixtime",
+      "title": "Unix Time Converter",
+      "description": "Parse and display UNIX the timestamp string currently in your clipboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:unixtime"
+      }
+    },
+    {
+      "name": "urlencode",
+      "title": "URL Encode/Decode",
+      "description": "Decode the current URL string in your clipboard (if any)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:urlencode"
+      }
+    },
+    {
+      "name": "uuidtool",
+      "title": "UUID/ULID Generate/Decode",
+      "description": "Decode the UUID in your clipboard (if any), or generate UUIDs",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:uuidtool"
+      }
+    },
+    {
+      "name": "xmlformatter",
+      "title": "XML Beautify/Minify",
+      "description": "Beautify or minify your current clipboard as XML",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:xmlformatter"
+      }
+    },
+    {
+      "name": "yaml2json",
+      "title": "YAML to JSON",
+      "description": "Convert your current clipboard from YAML to JSON",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.devutils:yaml2json"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "apps.list",
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "vietanhlehuu",
+  "icon": "resources/icon.png"
+}

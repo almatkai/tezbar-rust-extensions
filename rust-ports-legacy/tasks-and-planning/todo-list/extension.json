@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.todo-list",
+  "slug": "todo-list",
+  "name": "Todo List",
+  "version": "0.1.0",
+  "description": "Create, search and organize local todos with pins, tags, priorities and due dates on Mac and Windows, back them up, and view them in the Mac menu bar.",
+  "author": "Tezbar",
+  "repository": "https://github.com/raycast/extensions/tree/eb711e05870440e012d06bfeb43fea8c0319b9c4/extensions/todo-list/",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "minHostVersion": "0.3.0-beta.24",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.todo-list",
+    "com.tezbar.todo-list"
+  ],
+  "capabilities": [
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "completed",
+      "type": "dropdown",
+      "required": false,
+      "title": "Completed tasks in Menu Bar",
+      "description": "Show only 3 latest completed tasks, or show/hide all.",
+      "default": "hide_all",
+      "data": [
+        {
+          "title": "Show Latest",
+          "value": "latest"
+        },
+        {
+          "title": "Show All",
+          "value": "show_all"
+        },
+        {
+          "title": "Hide All",
+          "value": "hide_all"
+        }
+      ]
+    },
+    {
+      "name": "sortOrder",
+      "type": "dropdown",
+      "required": false,
+      "title": "Task sorting",
+      "description": "The order in which task are sorted.",
+      "default": "creation_date_ascending",
+      "data": [
+        {
+          "title": "Creation Date (ascending)",
+          "value": "creation_date_ascending"
+        },
+        {
+          "title": "Creation Date (descending)",
+          "value": "creation_date_descending"
+        },
+        {
+          "title": "Title (ascending)",
+          "value": "title_ascending"
+        },
+        {
+          "title": "Title (descending)",
+          "value": "title_descending"
+        }
+      ]
+    },
+    {
+      "name": "groupByPriority",
+      "type": "dropdown",
+      "required": false,
+      "title": "Group by priority",
+      "description": "Controls if task are grouped by priority",
+      "default": "group_todo_completed",
+      "data": [
+        {
+          "title": "Todo and Completed",
+          "value": "group_todo_completed"
+        },
+        {
+          "title": "Todo",
+          "value": "group_todo"
+        },
+        {
+          "title": "Completed",
+          "value": "group_completed"
+        }
+      ]
+    }
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "subtitle": "Todo List",
+      "title": "Manage Todo List",
+      "description": "Create and delete items, mark them as completed and pin important tasks.",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 180000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "menu_bar",
+      "subtitle": "Todo List",
+      "title": "Todo List",
+      "description": "See your Todos at a glance",
+      "mode": "menu-bar",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "timeoutMs": 180000,
+      "concurrency": "serialize",
+      "refreshMs": 300000
+    },
+    {
+      "name": "export-todos",
+      "subtitle": "Todo List",
+      "title": "Export Todo Backup",
+      "description": "Save all todos and their details to a portable JSON backup.",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 180000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "import-todos",
+      "subtitle": "Todo List",
+      "title": "Import Todo Backup",
+      "description": "Restore todos from a backup or an original todo.json file.",
+      "mode": "view",
+      "runtime": "rust",
+      "timeoutMs": 180000,
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    }
+  ]
+}

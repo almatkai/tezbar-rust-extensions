@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.search-npm",
+  "slug": "search-npm",
+  "name": "Search npm Packages",
+  "description": "Search npm packages, view READMEs, bundle size from Bundlephobia and Snyk vulnerabilities, copy install commands and save favorites.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/search-npm/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.search-npm",
+    "com.tezbar.search-npm"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Packages",
+      "subtitle": "npm",
+      "description": "Search for npm package information. Also view bundlephobia.com cost, the package's README and Snyk vulnerability info",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "preferences": [
+        {
+          "name": "size",
+          "description": "How many packages to request per page",
+          "type": "textfield",
+          "required": false,
+          "default": "20",
+          "title": "Page Size"
+        }
+      ]
+    },
+    {
+      "name": "favorites",
+      "title": "View Favorites",
+      "subtitle": "npm",
+      "description": "View your favorite packages",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "defaultCopyAction",
+      "description": "The package manager to use by default",
+      "type": "dropdown",
+      "required": false,
+      "data": [
+        {
+          "title": "yarn",
+          "value": "yarn"
+        },
+        {
+          "title": "npm",
+          "value": "npm"
+        },
+        {
+          "title": "pnpm",
+          "value": "pnpm"
+        },
+        {
+          "title": "bun",
+          "value": "bun"
+        },
+        {
+          "title": "Aube",
+          "value": "aube"
+        }
+      ],
+      "default": "npm",
+      "title": "Default Package Manager"
+    },
+    {
+      "name": "secondaryCopyAction",
+      "description": "The secondary package manager to use",
+      "type": "dropdown",
+      "required": false,
+      "data": [
+        {
+          "title": "yarn",
+          "value": "yarn"
+        },
+        {
+          "title": "npm",
+          "value": "npm"
+        },
+        {
+          "title": "pnpm",
+          "value": "pnpm"
+        },
+        {
+          "title": "bun",
+          "value": "bun"
+        },
+        {
+          "title": "Aube",
+          "value": "aube"
+        }
+      ],
+      "default": "yarn",
+      "title": "Secondary Package Manager"
+    },
+    {
+      "name": "defaultOpenAction",
+      "description": "How to open the selected package when Enter is pressed",
+      "type": "dropdown",
+      "required": false,
+      "data": [
+        {
+          "title": "Open Repository",
+          "value": "openRepository"
+        },
+        {
+          "title": "Open Homepage",
+          "value": "openHomepage"
+        },
+        {
+          "title": "npm Package Page",
+          "value": "npmPackagePage"
+        },
+        {
+          "title": "Skypack.dev Package Page",
+          "value": "skypackPackagePage"
+        },
+        {
+          "title": "npmx Package Page",
+          "value": "npmxPackagePage"
+        }
+      ],
+      "default": "openRepository",
+      "title": "Default Open Action"
+    },
+    {
+      "name": "historyCount",
+      "description": "How many items to store in your history",
+      "type": "textfield",
+      "required": false,
+      "default": "30",
+      "title": "History Count"
+    },
+    {
+      "name": "searchResultsProvider",
+      "description": "The website used for external package search results",
+      "type": "dropdown",
+      "required": false,
+      "data": [
+        {
+          "title": "npmjs.com",
+          "value": "npmjs"
+        },
+        {
+          "title": "npmx.dev",
+          "value": "npmx"
+        }
+      ],
+      "default": "npmjs",
+      "title": "Search Results Provider"
+    },
+    {
+      "name": "showLinkToSearchResultsInListView",
+      "description": "Show a link to the selected search results provider in list view",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show external search results in list view"
+    }
+  ],
+  "author": "mrmartineau",
+  "icon": "resources/icon.png"
+}

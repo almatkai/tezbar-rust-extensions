@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.apple-maps-search",
+  "slug": "apple-maps-search",
+  "name": "Apple Maps Search",
+  "description": "Search places in Apple Maps and get directions to any destination or straight home, with your preferred travel mode.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/apple-maps-search/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.apple-maps-search"
+  ],
+  "commands": [
+    {
+      "name": "directionsHome",
+      "title": "Directions Home",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "directionsTo",
+      "title": "Directions To",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "searchMaps",
+      "title": "Search Maps",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Location or Category",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "homeAddress",
+      "title": "Home Address",
+      "description": "Used when you request directions to or from home.",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "Street Address, City, State, ZIP Code"
+    },
+    {
+      "name": "preferredMode",
+      "title": "Preferred Mode of Transport",
+      "description": "Select your preferred type of transport.",
+      "type": "dropdown",
+      "required": true,
+      "default": "r",
+      "data": [
+        {
+          "title": "Driving",
+          "value": "d"
+        },
+        {
+          "title": "Walking",
+          "value": "w"
+        },
+        {
+          "title": "Transit",
+          "value": "r"
+        },
+        {
+          "title": "Cycling",
+          "value": "c"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "djpowers"
+}

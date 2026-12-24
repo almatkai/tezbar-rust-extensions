@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.open-with-app",
+  "slug": "open-with-app",
+  "name": "Open With App",
+  "description": "Choose an installed app to open items selected in Finder or File Explorer.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/open-with-app/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.open-with-app"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open With…",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "selection.read",
+    "apps.list",
+    "shell.openWithApp"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "fturcheti"
+}

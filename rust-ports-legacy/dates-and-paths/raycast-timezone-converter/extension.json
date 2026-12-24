@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-timezone-converter",
+  "slug": "raycast-timezone-converter",
+  "name": "Timezone Converter",
+  "description": "Convert any time between time zones, compare a list of time zones, and see them on a world map.",
+  "version": "0.1.0",
+  "author": "joao.mainka",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/timezone-converter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "capabilities": [
+    "storage"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "sortTimezones",
+      "description": "Sort added timezones",
+      "type": "dropdown",
+      "required": true,
+      "title": "Sort Options",
+      "placeholder": "Sort the list of added timezones",
+      "data": [
+        {
+          "title": "Sort Alphabetically",
+          "value": "alphabetically"
+        },
+        {
+          "title": "Sort Manually",
+          "value": "manually"
+        }
+      ]
+    },
+    {
+      "name": "hideWorldMap",
+      "description": "Hide world map to display more time zones in the list",
+      "label": "Hide World Map",
+      "type": "checkbox",
+      "required": false,
+      "title": "Hide World Map",
+      "default": false
+    }
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Timezone Converter",
+      "description": "Converts any time to any timezone",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "replaces": [
+    "raycast.raycast-timezone-converter"
+  ]
+}

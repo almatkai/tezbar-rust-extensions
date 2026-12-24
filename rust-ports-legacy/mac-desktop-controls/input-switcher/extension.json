@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.input-switcher",
+  "slug": "input-switcher",
+  "name": "Keyboard Layout Switcher",
+  "description": "Switch keyboard layouts and input sources, or toggle to the next layout with a hotkey.",
+  "version": "0.1.0",
+  "author": "lucaschultz",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/7c6d8d7cbe432cc0203f3ff1fbbac0e92a6f8e1a/extensions/input-switcher/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.input-switcher",
+    "ad44610c-bf78-45e2-82a4-4426c1e11690"
+  ],
+  "commands": [
+    {
+      "name": "switch",
+      "title": "Switch Layouts",
+      "description": "Show the active keyboard layout and switch to other available layouts",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "closeRaycast",
+          "type": "checkbox",
+          "label": "Close Raycast",
+          "description": "Close Raycast after activating a layout.",
+          "required": false,
+          "default": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.input-switcher:switch"
+      }
+    },
+    {
+      "name": "toggle",
+      "title": "Toggle Next Layout",
+      "description": "Toggle to the next keyboard layout",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "closeRaycast",
+          "type": "checkbox",
+          "label": "Close Raycast",
+          "description": "Close Raycast after activating a layout.",
+          "required": false,
+          "default": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.input-switcher:toggle"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "dialog.confirm",
+    "window.visibility",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

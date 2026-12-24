@@ -1,0 +1,5 @@
+{
+  "battery": {"EstimatedChargeRemaining": 50, "EstimatedRunTime": 95, "Status": "OK"},
+  "status": {"RemainingCapacity": 24000, "PowerOnline": false, "DischargeRate": 6000},
+  "design": 54000, "full": 48000, "cycles": 117, "temperature": 3021
+}

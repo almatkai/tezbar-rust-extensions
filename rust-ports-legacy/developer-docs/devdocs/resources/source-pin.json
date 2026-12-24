@@ -1,0 +1,9 @@
+{
+  "position": 275,
+  "storeId": "718783dc-e693-4a56-afe2-381f23a6f422",
+  "storeUrl": "https://www.raycast.com/djpowers/devdocs",
+  "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/devdocs",
+  "license": "MIT",
+  "licensePath": "licenses/RAYCAST-LICENSE"
+}

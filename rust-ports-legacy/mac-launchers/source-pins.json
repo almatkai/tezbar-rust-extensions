@@ -1,0 +1,267 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "sources": {
+    "screen-saver": {
+      "title": "Screen Saver",
+      "storeId": "ae3364fc-9057-441a-afea-0d180e8e2f88",
+      "storeUrl": "https://www.raycast.com/koinzhang/screen-saver",
+      "queuePosition": 250,
+      "storeInventoryRank": 213,
+      "queueStatus": "queued",
+      "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+      "sourcePath": "extensions/screen-saver/",
+      "sourceManifestSha256": "58f53c8bcb1b6b2499c0a334e417fe95734417e711ad025f57c0e193ccc7674a",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "nativeId": "com.tezbar.native.screen-saver",
+      "commands": {
+        "start-screen-saver": "no-view"
+      },
+      "commandPlatforms": {
+        "start-screen-saver": [
+          "macOS"
+        ]
+      },
+      "inspectedFiles": {
+        "package.json": "58f53c8bcb1b6b2499c0a334e417fe95734417e711ad025f57c0e193ccc7674a",
+        "src/start-screen-saver.tsx": "575ecf66c3107a7aa56717454856b78449fce5f9d7d557f0cbd0e4365c54b887",
+        "src/utils/applescript-utils.ts": "a0fca9c679fb30556737992bd58de0128d7dc26ef538bf5f224ae563abcbbfe6"
+      }
+    },
+    "list-keyboard-maestro-macros": {
+      "title": "Keyboard Maestro - List Macros",
+      "storeId": "17838371-08ce-48f8-acc4-52a8fed57934",
+      "storeUrl": "https://www.raycast.com/eluce2/list-keyboard-maestro-macros",
+      "queuePosition": 266,
+      "storeInventoryRank": 229,
+      "queueStatus": "queued",
+      "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+      "sourcePath": "extensions/keyboard-maestro/",
+      "sourceManifestSha256": "4adc70193936de878a1889b2cf001f545f69d740498ae4ce36bc59b6b55f8416",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "nativeId": "com.tezbar.native.list-keyboard-maestro-macros",
+      "commands": {
+        "list": "view"
+      },
+      "commandPlatforms": {
+        "list": [
+          "macOS"
+        ]
+      },
+      "inspectedFiles": {
+        "package.json": "4adc70193936de878a1889b2cf001f545f69d740498ae4ce36bc59b6b55f8416",
+        "src/list.tsx": "65331b1b014cf6d1b6d478917e98072a1505050d675e6664a8b0f11611ce81e9",
+        "src/lib/fetch-macros.tsx": "734c60b233a7250ca1a12cc7409e74dcb947c4f6850f489c3f7211026856fb7c",
+        "src/lib/types.tsx": "fac168531c2aec99d794bac55486d8cc7a0062263a00703181694087251be5e5",
+        "src/components/action-panel.tsx": "fe0b7bea2c8338eb244e64469abf66b5c0fab444b61a08420e9874bc17cc910d"
+      }
+    },
+    "drafts": {
+      "title": "Drafts",
+      "storeId": "80ad0a61-f8b0-4933-9d97-f9f7e500f4f5",
+      "storeUrl": "https://www.raycast.com/FlohGro/drafts",
+      "queuePosition": 298,
+      "storeInventoryRank": 265,
+      "queueStatus": "queued",
+      "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+      "sourcePath": "extensions/drafts/",
+      "sourceManifestSha256": "2680a83dc78be60f08ff9fda3d33d739841bf2709231beaf67b5dd9e4c85e903",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "nativeId": "com.tezbar.native.drafts",
+      "commands": {
+        "create-draft-and-open": "view",
+        "create-draft-background": "view",
+        "open-new-draft": "no-view",
+        "create-draft-from-clipboard-and-open": "no-view",
+        "create-draft-from-clipboard-background": "no-view",
+        "create-draft-from-selection-and-open": "no-view",
+        "create-draft-from-selection-background": "no-view",
+        "open-drafts-dictate": "no-view",
+        "workspace-list": "view",
+        "action-runner-list": "view",
+        "drafts-list-options": "view",
+        "quicklink-helper": "view",
+        "quicklink-open-draft-creator": "view",
+        "capture": "no-view",
+        "find-drafts": "view",
+        "find-actions": "view",
+        "find-latest-actions": "view",
+        "find-workspace": "view"
+      },
+      "commandPlatforms": {
+        "create-draft-and-open": [
+          "macOS"
+        ],
+        "create-draft-background": [
+          "macOS"
+        ],
+        "open-new-draft": [
+          "macOS"
+        ],
+        "create-draft-from-clipboard-and-open": [
+          "macOS"
+        ],
+        "create-draft-from-clipboard-background": [
+          "macOS"
+        ],
+        "create-draft-from-selection-and-open": [
+          "macOS"
+        ],
+        "create-draft-from-selection-background": [
+          "macOS"
+        ],
+        "open-drafts-dictate": [
+          "macOS"
+        ],
+        "workspace-list": [
+          "macOS"
+        ],
+        "action-runner-list": [
+          "macOS"
+        ],
+        "drafts-list-options": [
+          "macOS"
+        ],
+        "quicklink-helper": [
+          "macOS"
+        ],
+        "quicklink-open-draft-creator": [
+          "macOS"
+        ],
+        "capture": [
+          "macOS"
+        ],
+        "find-drafts": [
+          "macOS"
+        ],
+        "find-actions": [
+          "macOS"
+        ],
+        "find-latest-actions": [
+          "macOS"
+        ],
+        "find-workspace": [
+          "macOS"
+        ]
+      },
+      "inspectedFiles": {
+        "package.json": "2680a83dc78be60f08ff9fda3d33d739841bf2709231beaf67b5dd9e4c85e903",
+        "src/utils/Defines.tsx": "c7bef41d7d8008bd240443c473082277e66d3db449d6377fd4e436ad4eb58647",
+        "src/utils/CallbackUrlUtils.tsx": "8f8764ef11bd15676eaef970181ddc2e6faaa91382ef4c3358fb6d7f20abab92",
+        "src/utils/ApplicationInstalledCheck.tsx": "a70b2243fd8317f8ff29002f4efbd4edecd71c91d30320712226b7c93fadb077",
+        "src/utils/databaseAccessConfirmation.tsx": "c42078ef76089bbe2f1fc45113807d28547a1d3ab1ed434dcafb073a3b72eb35",
+        "src/utils/ActionRunnerUtils.tsx": "cff6f3649b8d9511c8ba0f81a2066f1bc42c50ba1a506c70ac4fb804f7daf849",
+        "src/utils/DateUtils.ts": "8becc8118b1785558aa0c313b1f5c70eae20da563c5c2f258854d057326c75b8",
+        "src/utils/NotificationUtils.tsx": "0f4f35a33a3c7c80293beb9ad4e9adab86891744c7bd2e84a6a46071201ebc05",
+        "src/utils/get-drafts.ts": "fb74725083ca5a5be1fbe30c7e1b5bb86395792ba16b90e9634e08c1ad864db6",
+        "src/utils/get-all-actions.ts": "b29622f7538e9b2aaa7a2a740f8562e164b810d5a7051560aa8c03491d06787a",
+        "src/utils/get-latest-actions.ts": "60a0107e2355a84a7f41a7d7f1ebc9e76370c599f8167803f13a897cff1fcfeb",
+        "src/utils/get-favorite-actions.ts": "fa9a6ea4f6b9f15e18ce46d0bddbb1b740ebfa2196fa7f9c5a9f781ad327ef23",
+        "src/utils/get-workspaces.ts": "79f06a5bac97f5f996a780202f9a1d78a563eddafcc89d0bd1cf869589bec858",
+        "src/create-draft-and-open.tsx": "50554352dd563dae95ced849ee59656c5fcd78ab90949796379704ee03d0aef2",
+        "src/create-draft-background.tsx": "43980d61d9982cb01f14a410e4d6c8804d6289e649e4d0b3e677d74f921de2bb",
+        "src/open-new-draft.tsx": "bfbe92775a9bffe9a7a219f61a312b6968b2d9ecceaed4409b69fed8b1f66e69",
+        "src/create-draft-from-clipboard-and-open.tsx": "a4f8ddb037c4c9d4e863d05606bc37bff3e0273de5dffb940558be7368b6e210",
+        "src/create-draft-from-clipboard-background.tsx": "143efe367fee7382e34da216c20a3fb4146e4b26086d2aa11b1598acf89eddd1",
+        "src/create-draft-from-selection-and-open.tsx": "25efe74374789fecf3b7e4c34ff37b58279a0261134094dc7f3ee8b5e9ce46e4",
+        "src/create-draft-from-selection-background.tsx": "8ec8f2d7bd898c923a53643fa5c15fcef993abb2ee50f52a6483dd674c61e336",
+        "src/open-drafts-dictate.tsx": "32edd4874b04aba22b11eddc1f28af6d45448b3d186f80f09420196bb3742dc1",
+        "src/workspace-list.tsx": "2e65f72efe2423b4b8b24ebb168adae2384b5cc8683f6670db6d1a65cb1a3bf8",
+        "src/action-runner-list.tsx": "643f8584419bbb4c670d5671517537541c551abc85ae82ce88dcac284c486237",
+        "src/drafts-list-options.tsx": "1db90e52fd13f763c6e34f4dfe8914e01031af731bc0103d6725cf193b167dd8",
+        "src/quicklink-helper.tsx": "7b1b6b61bcbdd3b7907b179e41f06bad1052b7cad37bb3730e242f364fc7b7e4",
+        "src/quicklink-open-draft-creator.tsx": "6b55b7ea32d4766987f1c72d5137508ae1dfd2eb728246686d5e53d101120ecf",
+        "src/capture.tsx": "7836de49b35ee839cb7e08e2b5dc64f8c0f839fcca1d1796a08140a858efeb01",
+        "src/find-drafts.tsx": "2cc46a1569877cacf3f5d195fa8585b76aa23546c37bf1c6259f0fc3caf356a4",
+        "src/find-actions.tsx": "646de4aef9ae3f28e551b1d65ceb262664ef1ad7280397c1d0527160a06b6b28",
+        "src/find-latest-actions.tsx": "ce06e5861d23a41456f5107233a028ea7e5dea4039980ef682fa52f77278be18",
+        "src/find-workspace.tsx": "522c845aca2a330dd599cb016e7ac408d755fe25f11d2cad1d57255b763fa7ba"
+      }
+    },
+    "shortcuts-search": {
+      "title": "Shortcuts Search",
+      "storeId": "6a86f2e6-65e4-48ee-baa1-4f76cda187ea",
+      "storeUrl": "https://www.raycast.com/solomkinmv/shortcuts-search",
+      "queuePosition": 301,
+      "storeInventoryRank": 268,
+      "queueStatus": "queued",
+      "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+      "sourcePath": "extensions/shortcuts-search/",
+      "sourceManifestSha256": "35e4840a82d40808114cf5864bb3fd637ca04f752d313fac4807f895cdd44dd3",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS"
+      ],
+      "nativeId": "com.tezbar.native.shortcuts-search",
+      "commands": {
+        "all-shortcuts": "view",
+        "app-shortcuts": "view",
+        "web-shortcuts": "view",
+        "current-app": "no-view"
+      },
+      "commandPlatforms": {
+        "all-shortcuts": [
+          "macOS",
+          "Windows"
+        ],
+        "app-shortcuts": [
+          "macOS",
+          "Windows"
+        ],
+        "web-shortcuts": [
+          "macOS",
+          "Windows"
+        ],
+        "current-app": [
+          "macOS",
+          "Windows"
+        ]
+      },
+      "inspectedFiles": {
+        "package.json": "35e4840a82d40808114cf5864bb3fd637ca04f752d313fac4807f895cdd44dd3",
+        "src/all-shortcuts.tsx": "4489e02ce357377a2aca2e47c80258d9ae2eb10bbf0a43a89b33330642f7e02b",
+        "src/app-shortcuts.tsx": "4e30c072855380aa86c788476629c2fd6bfc96f051a18d5bbe0965c33584751c",
+        "src/web-shortcuts.tsx": "e76b52d65856531557b655891a93289d201e76491c70eb1ad214b54c95e3b7bc",
+        "src/current-app.ts": "63794a53644abeab4b0cb8f4b34bdb619530e86e9f51ac2bae8ba992ad642196",
+        "src/app-matching.ts": "78939201023e7b48f9ee45dcbc907bc80c860ff8191ddcd54bcfb24e4f1702ac",
+        "src/config/catalog.ts": "a0085bcc81df8e106c629f4529583043126c2ca48a2d173b43f94dbb3af48158",
+        "src/load/apps-provider.ts": "7fa876909337f651596b41c9ef22f18f85d156fc9955c695a2492375d9ab2c0c",
+        "src/load/app-shortcuts-provider.ts": "b18514443210e4cde482c5214777b4993a38b8ecdae976bacec3ee3aba26fd8a",
+        "src/load/input-parser.ts": "00125f1d9b0591b6924071ffb7a4b170da4a70ce22e21011dca90b3226d7b08d",
+        "src/load/key-codes-provider.ts": "79a061ded26696a97a8d699d7e5db2bde0cbee130f330dad22e7ac47f9150ba3",
+        "src/load/windows-key-names.ts": "0df6f622b237dc598c0cad470d52780f3058f6ae8b645dc6ed55dae9cb75d896",
+        "src/shortcut-core/parser.ts": "b5c05adba0cedd70e6b536fd9846e5e3eb019813adb8fec77ecc8cc3d6e988a1",
+        "src/shortcut-core/platforms.ts": "ec7b6c0cd738a75a90a5d5cf01451d3566113dd11cd7fe7610dd7d35635208e6",
+        "src/model/internal/modifiers.ts": "b128d58e375e3595de2371533ab73bdcda7956063a5ec36bd55059ef5a5f8bb4",
+        "src/view/apps-list.tsx": "61b32c9f131830fce952000a0209aa66db8a2d5f07bed90c5fc60af4c1188884",
+        "src/view/shortcuts-list.tsx": "a208c94a4cd4debaadf5697aac85ac12d7a4656f25d01cf138f812ed80e765b3",
+        "src/view/hotkey-text-formatter.ts": "67e3ff6c706a2d32df837e58e38da75be7f27179cc4ab1080403a7dc07f1652a",
+        "src/engine/execution-target.ts": "dbe9712202302e574efd75f9744351f6ac5110198b1bbcd9657058f4edd4645c",
+        "src/engine/desktop-target.ts": "ec8d53958b93f84a3c9001ca9c49c561dd283eb69cbe40af4acd1cb0f4ff0c95",
+        "src/engine/frontmost-hostname-fetcher.tsx": "be0508960e153ce4af127eaffd36a6e2cd146ac3571eb4e575fd1490e6f707d2",
+        "src/engine/hostname-matcher.ts": "4bd0cd99c5cc6eae407bba951805fb5789181b905c2dfb6a6afd593c6676a596",
+        "src/engine/shortcut-runner.ts": "3c772ae3f2165e6388300b3e586be53f628bc0e65681a9b23876ffa996400d9f",
+        "src/engine/windows-shortcut-runner.ts": "e08a325cd971eef0f78b1412500a0cc1f806c0a9e03f8b58a931ae9de0e82cdb"
+      }
+    }
+  }
+}

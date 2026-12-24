@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mute-microphone",
+  "slug": "mute-microphone",
+  "name": "Toggle Audio Input (Microphone)",
+  "description": "Mute or unmute your microphone with a hotkey and set the input level on Mac and Windows, and see the mic status in the Mac menu bar.",
+  "author": "Quentin23Soleil",
+  "version": "0.1.0",
+  "icon": "resources/mute-command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/459326f4f557692a79246dba2d013746f56d724b/extensions/mute-microphone/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.mute-microphone",
+    "c9ece8c4-784f-48e9-8a7a-7b67ffae12e8"
+  ],
+  "commands": [
+    {
+      "name": "mute-menu-bar",
+      "title": "Menubar Toggle Mute Audio Input",
+      "description": "See microphone toggle on the menubar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.mute-microphone:mute-menu-bar",
+        "recommendation": 0
+      },
+      "refreshMs": 300000
+    },
+    {
+      "name": "toggle-mute",
+      "title": "Toggle Mute Audio Input",
+      "description": "Mute/unmute audio input (microphone)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.mute-microphone:toggle-mute",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "set-level",
+      "title": "Set Level of Audio Input",
+      "description": "Set level of audio input (microphone)",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.mute-microphone:set-level",
+        "recommendation": 0
+      },
+      "arguments": [
+        {
+          "name": "level",
+          "placeholder": "0 - 100 or empty for default.",
+          "type": "text",
+          "required": false
+        }
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "hideIconWhenUnmuted",
+      "description": "Hide the icon in the Menu Bar when Audio Input is unmuted",
+      "type": "checkbox",
+      "label": "Hide icon when unmuted",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "tint",
+      "description": "Select muted icon color for Menu Bar",
+      "type": "dropdown",
+      "required": false,
+      "default": "true",
+      "title": "Muted icon color",
+      "data": [
+        {
+          "title": "Red",
+          "value": "true"
+        },
+        {
+          "title": "System",
+          "value": "false"
+        }
+      ]
+    },
+    {
+      "name": "default-level",
+      "title": "Default Input level",
+      "description": "Default level of audio input",
+      "type": "textfield",
+      "placeholder": "Must be a number from 0 to 100",
+      "default": "100",
+      "required": true
+    }
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

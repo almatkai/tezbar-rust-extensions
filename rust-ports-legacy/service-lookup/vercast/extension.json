@@ -1,0 +1,270 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vercast",
+  "slug": "vercast",
+  "name": "Vercel",
+  "description": "Manage Vercel projects, deployments, domains and environment variables, check domain availability and Vercel status, and explore AI Gateway.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/vercast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.vercast"
+  ],
+  "commands": [
+    {
+      "name": "search-projects",
+      "title": "Search Projects",
+      "description": "Explore your Vercel projects",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "search-deployments",
+      "title": "Search Deployments",
+      "description": "Explore your Vercel deployments",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "menu-bar-deployments",
+      "title": "Deploy & Status",
+      "description": "View recent deployments and Vercel's service status in the menu bar",
+      "mode": "menu-bar",
+      "preferences": [
+        {
+          "name": "maxDeployments",
+          "title": "Max Deployments",
+          "description": "The maximum number of deployments to show",
+          "type": "textfield",
+          "required": false,
+          "placeholder": "10"
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": 900000,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "search-components",
+      "title": "Search Components",
+      "description": "Search the Vercel styleguide",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "search-domains",
+      "title": "Search Domains",
+      "description": "Explore your Vercel domains",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "check-domain-availability",
+      "title": "Check Domain Availability",
+      "description": "Check if a domain is available",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "domain",
+          "description": "The domain to check",
+          "type": "text",
+          "placeholder": "example.com",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "open-latest-deployment",
+      "title": "Open Latest Deployment",
+      "description": "Open your latest deployment in the browser",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "openTarget",
+          "title": "Open Target",
+          "description": "Choose where to open the latest deployment",
+          "type": "dropdown",
+          "required": false,
+          "default": "vercel",
+          "data": [
+            {
+              "title": "Vercel Dashboard",
+              "value": "vercel"
+            },
+            {
+              "title": "Deploy URL",
+              "value": "deployUrl"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "search-ai-gateway-models",
+      "title": "Search AI Gateway Models",
+      "description": "Search for AI models available in the Vercel AI Gateway",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "search-ai-gateway-logs",
+      "title": "Search AI Gateway Logs",
+      "description": "View AI Gateway inference request logs from the past 12 hours",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "ai-gateway-leaderboard",
+      "title": "AI Gateway Leaderboard",
+      "description": "Explore popular AI Gateway models and creators",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "ai-gateway-playground",
+      "title": "AI Gateway Playground",
+      "description": "Send a prompt through Vercel AI Gateway",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "service-status",
+      "title": "Service Status",
+      "description": "Check the status of Vercel services, active incidents and scheduled maintenance",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": false,
+      "title": "Access Token",
+      "description": "Your Vercel access token",
+      "placeholder": "Enter your Access Token",
+      "link": "https://vercel.com/account/tokens"
+    },
+    {
+      "name": "aiGatewayApiKey",
+      "type": "password",
+      "required": false,
+      "title": "AI Gateway Inference Key",
+      "description": "A separate inference key created in the Vercel AI Gateway dashboard",
+      "placeholder": "Enter your AI Gateway key",
+      "link": "https://vercel.com/ai-gateway"
+    },
+    {
+      "name": "teamId",
+      "title": "Team ID",
+      "type": "textfield",
+      "description": "Optional Vercel team ID for scoped resources.",
+      "required": false
+    },
+    {
+      "name": "ownerSlug",
+      "title": "Dashboard Owner",
+      "type": "textfield",
+      "description": "Optional team slug or username for Vercel dashboard links.",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "MaxLeiter",
+  "icon": "resources/icon.png"
+}

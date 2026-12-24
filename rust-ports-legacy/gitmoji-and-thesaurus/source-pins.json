@@ -1,0 +1,52 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "sources": {
+    "gitmoji": {
+      "title": "Gitmoji Search",
+      "storeId": "b8ba9f3f-2ab4-47d2-8846-80482e5de4ab",
+      "storeUrl": "https://www.raycast.com/ricoberger/gitmoji",
+      "queuePosition": 360,
+      "storeInventoryRank": 329,
+      "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+      "sourcePath": "extensions/gitmoji/",
+      "sourceManifestSha256": "e71eab29d3e8274ad6a28c8c903a462f44d6a3da2130e18070f0d1cd54b6449c",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.gitmoji",
+      "commands": {
+        "gitmoji": "view"
+      }
+    },
+    "thesaurus": {
+      "title": "Thesaurus",
+      "storeId": "09cb2f58-b8f4-401e-a6a2-5a490d64319b",
+      "storeUrl": "https://www.raycast.com/ABukSwienty/thesaurus",
+      "queuePosition": 270,
+      "storeInventoryRank": 234,
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "sourcePath": "extensions/thesaurus/",
+      "sourceManifestSha256": "5055e953fe795fcc649665730db6f9ff5b092387084f99bad4cb10423c81f629",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.thesaurus",
+      "commands": {
+        "thesaurus": "view",
+        "thesaurus-search-selected": "view"
+      }
+    }
+  }
+}

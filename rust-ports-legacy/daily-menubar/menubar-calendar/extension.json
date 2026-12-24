@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.menubar-calendar",
+  "slug": "menubar-calendar",
+  "name": "Menubar Calendar",
+  "description": "Show a calendar with your upcoming Calendar events and Reminders in the Mac menu bar, and choose which calendars and lists appear.",
+  "version": "0.1.0",
+  "author": "koinzhang",
+  "icon": "resources/calendar-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/menubar-calendar",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.menubar-calendar",
+    "5be54b64-8da3-4dd2-a2cd-fe53909246a7"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Menubar Calendar",
+      "subtitle": "Calendar",
+      "description": "Show calendar and reminders in the menu bar.",
+      "mode": "menu-bar",
+      "preferences": [
+        {
+          "title": "Week Start",
+          "name": "weekStart",
+          "type": "dropdown",
+          "description": "Start day of the week",
+          "required": false,
+          "default": "1",
+          "data": [
+            {
+              "title": "Monday",
+              "value": "1"
+            },
+            {
+              "title": "Sunday",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "title": "Menubar Style",
+          "name": "menubarStyle",
+          "type": "dropdown",
+          "description": "Show calendar icon and date in the menu bar",
+          "required": false,
+          "default": "iconOnly",
+          "data": [
+            {
+              "title": "Icon and Date",
+              "value": "both"
+            },
+            {
+              "title": "Icon Only",
+              "value": "iconOnly"
+            },
+            {
+              "title": "Date Only",
+              "value": "dateOnly"
+            }
+          ]
+        },
+        {
+          "title": "Menubar Icon Style",
+          "name": "menubarIconStyle",
+          "type": "dropdown",
+          "description": "Show different icon style in the menu bar",
+          "required": false,
+          "default": "Day",
+          "data": [
+            {
+              "title": "Day",
+              "value": "Day"
+            },
+            {
+              "title": "Calendar",
+              "value": "Calendar"
+            }
+          ]
+        },
+        {
+          "title": "Menubar Item Icon Style",
+          "name": "menubarItemIconStyle",
+          "type": "dropdown",
+          "description": "Show different icon style in the menu bar item",
+          "required": false,
+          "default": "Raycast",
+          "data": [
+            {
+              "title": "Raycast",
+              "value": "Raycast"
+            },
+            {
+              "title": "Native",
+              "value": "Native"
+            },
+            {
+              "title": "None",
+              "value": "None"
+            }
+          ]
+        },
+        {
+          "title": "Show Events in Menubar",
+          "name": "showEventsInMenubar",
+          "type": "dropdown",
+          "description": "Show calendar events in the menu bar",
+          "required": false,
+          "default": "0.5",
+          "data": [
+            {
+              "title": "Never",
+              "value": "0"
+            },
+            {
+              "title": "10 minutes before",
+              "value": "0.16"
+            },
+            {
+              "title": "20 minutes before",
+              "value": "0.33"
+            },
+            {
+              "title": "30 minutes before",
+              "value": "0.5"
+            },
+            {
+              "title": "1 hour before",
+              "value": "1"
+            },
+            {
+              "title": "As long as they are upcoming",
+              "value": "6"
+            },
+            {
+              "title": "Always",
+              "value": "-1"
+            }
+          ]
+        },
+        {
+          "title": "Title Max Length",
+          "name": "titleTruncateLength",
+          "type": "textfield",
+          "description": "Truncate length of the title",
+          "required": false,
+          "default": "60",
+          "placeholder": "60"
+        },
+        {
+          "title": "Calendar Style",
+          "name": "largeCalendar",
+          "label": "Large Calendar",
+          "type": "checkbox",
+          "description": "Large calendar for more visibility",
+          "required": false,
+          "default": false
+        },
+        {
+          "name": "highlightCalendar",
+          "label": "Highlight Calendar",
+          "type": "checkbox",
+          "description": "Highlight calendar for more visibility",
+          "required": false,
+          "default": true
+        },
+        {
+          "name": "showWeekNumber",
+          "label": "Show Week Number",
+          "type": "checkbox",
+          "description": "Show week number in the calendar",
+          "required": false,
+          "default": true
+        },
+        {
+          "name": "dateFormat",
+          "title": "Date Fromat",
+          "type": "dropdown",
+          "description": "Choose the time format to display.",
+          "required": false,
+          "default": "macOS",
+          "data": [
+            {
+              "title": "Default",
+              "value": "macOS"
+            },
+            {
+              "title": "MM/dd/yyyy",
+              "value": "MM/dd/yyyy"
+            },
+            {
+              "title": "dd/MM/yyyy",
+              "value": "dd/MM/yyyy"
+            },
+            {
+              "title": "yyyy/MM/dd",
+              "value": "yyyy/MM/dd"
+            },
+            {
+              "title": "yyyy-MM-dd",
+              "value": "yyyy-MM-dd"
+            },
+            {
+              "title": "dd.MM.yyyy",
+              "value": "dd.MM.yyyy"
+            }
+          ]
+        },
+        {
+          "name": "calendarView",
+          "type": "dropdown",
+          "data": [
+            {
+              "title": "None",
+              "value": "none"
+            },
+            {
+              "title": "Today",
+              "value": "today"
+            },
+            {
+              "title": "Upcoming",
+              "value": "upcoming"
+            },
+            {
+              "title": "All",
+              "value": "all"
+            }
+          ],
+          "default": "today",
+          "required": false,
+          "title": "Calendar View",
+          "description": "Choose which calendar events you want to see in your menu bar."
+        },
+        {
+          "name": "remindersView",
+          "type": "dropdown",
+          "data": [
+            {
+              "title": "None",
+              "value": "none"
+            },
+            {
+              "title": "Today",
+              "value": "today"
+            },
+            {
+              "title": "Upcoming",
+              "value": "upcoming"
+            },
+            {
+              "title": "All",
+              "value": "all"
+            }
+          ],
+          "default": "today",
+          "required": false,
+          "title": "Reminders View",
+          "description": "Choose which reminder view you want to see in your menu bar."
+        },
+        {
+          "title": "Extra Items",
+          "name": "showCalendar",
+          "label": "Show Calendar",
+          "type": "checkbox",
+          "description": "Show Calendar in the menu bar item",
+          "required": false,
+          "default": true
+        },
+        {
+          "name": "showReminders",
+          "label": "Show Reminders",
+          "type": "checkbox",
+          "description": "Show Reminders in the menu bar item",
+          "required": false,
+          "default": true
+        },
+        {
+          "name": "showSettings",
+          "label": "Show Settings",
+          "type": "checkbox",
+          "description": "Show Settings in the menu bar item",
+          "required": false,
+          "default": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 300000,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.menubar-calendar:index"
+      }
+    },
+    {
+      "name": "index2",
+      "title": "Configure Calendar List",
+      "description": "Configure calendar and reminders list displayed in the menu bar.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.menubar-calendar:index2"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "host.tray.set",
+    "host.tray.remove",
+    "host.background.retain",
+    "host.background.release",
+    "host.shell.open",
+    "host.settings.open",
+    "host.dialog.confirm"
+  ],
+  "files": {},
+  "artifacts": {}
+}

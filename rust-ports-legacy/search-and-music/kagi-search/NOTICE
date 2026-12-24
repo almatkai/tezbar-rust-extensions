@@ -1,0 +1,5 @@
+Native Rust port of Kagi Search by fearoffish.
+Contributors: goto10, ridemountainpig, xmok.
+Pinned source and original icon: https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/kagi-search
+The original upstream copyright and license are in licenses/RAYCAST-LICENSE.
+Uses the Tezbar Rust SDK and shared search workflow patterns from Wave 9.

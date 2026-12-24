@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.figma-files",
+  "slug": "figma-files",
+  "name": "Figma File Search",
+  "description": "Search your Figma files and projects across teams, star favorites, see recent files in the menu bar and open them in Figma.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/figma-files/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.figma-files-raycast-extension"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Files",
+      "subtitle": "Figma",
+      "description": "Lists Figma files allowing you to search and navigate to them.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "menu-bar",
+      "title": "Quicklook",
+      "subtitle": "Figma",
+      "description": "See your Figma most recent files at a glance",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": 7200000
+    },
+    {
+      "name": "open-file-url-from-clipboard",
+      "title": "Open File URL from Clipboard",
+      "subtitle": "Figma",
+      "description": "Opens the Figma file URL currently in the clipboard.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "PERSONAL_ACCESS_TOKEN",
+      "type": "password",
+      "required": false,
+      "title": "Personal Access Token",
+      "description": "A Figma personal access token with folders:read is required for team file search."
+    },
+    {
+      "name": "TEAM_ID",
+      "type": "textfield",
+      "required": false,
+      "title": "Team ID/s",
+      "description": "Find this in the url after navigating to your team page. Add multiple Team IDs separated by a comma."
+    }
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "michaelschultz"
+}

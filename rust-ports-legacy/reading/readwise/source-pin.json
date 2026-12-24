@@ -1,0 +1,16 @@
+{
+  "waveRow": 369,
+  "storeId": "a877dd29-7ff9-43ca-9f02-7378660025c7",
+  "storeUrl": "https://www.raycast.com/natterstefan/readwise",
+  "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+  "sourcePath": "extensions/readwise/",
+  "sourceManifestSha256": "97a85d4b13d3097dc219f1ca82d30df355d722c8754557600e68287978e815d3",
+  "nativeId": "com.tezbar.native.readwise",
+  "ordinaryModes": {
+    "dailyreview": "no-view",
+    "library": "no-view",
+    "highlights": "view",
+    "books": "view",
+    "tags": "view"
+  }
+}

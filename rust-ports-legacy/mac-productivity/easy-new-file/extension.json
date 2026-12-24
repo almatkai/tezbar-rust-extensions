@@ -1,0 +1,362 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.easy-new-file",
+  "slug": "easy-new-file",
+  "name": "Easy New File",
+  "description": "Create new files in the open Finder window from templates (text, Markdown, Word, Excel, code, scripts) or from selected or clipboard text.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/easy-new-file/",
+  "icon": "resources/easy-new-file-icon.png",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.easy-new-file",
+    "05dcf33b-6a0b-4034-bc30-28428b6a1828"
+  ],
+  "commands": [
+    {
+      "name": "new-file-now",
+      "title": "New File Now",
+      "subtitle": "Easy New File",
+      "description": "Create a new file with selected or clipboard text now.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "fileName",
+          "type": "text",
+          "required": false,
+          "placeholder": "txt, .txt or filename.txt"
+        },
+        {
+          "name": "fileContent",
+          "type": "text",
+          "required": false,
+          "placeholder": "file content"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "nullArgumentsAction",
+          "type": "dropdown",
+          "required": false,
+          "title": "Action When Empty Arguments",
+          "description": "Action when the file name and file contents (all arguments of the command) are empty.",
+          "default": "createWithTemplate",
+          "data": [
+            {
+              "title": "Open New File With Template",
+              "value": "createWithTemplate"
+            },
+            {
+              "title": "Create With Default File Type",
+              "value": "createWithDefault"
+            }
+          ]
+        },
+        {
+          "name": "defaultFileType",
+          "type": "dropdown",
+          "required": false,
+          "title": "Default File Type",
+          "description": "Default file type when the file name (the first argument of the command) is empty.",
+          "default": "txt",
+          "data": [
+            {
+              "title": "Text",
+              "value": "txt"
+            },
+            {
+              "title": "Markdown",
+              "value": "md"
+            },
+            {
+              "title": "Java",
+              "value": "java"
+            },
+            {
+              "title": "Javascript",
+              "value": "js"
+            },
+            {
+              "title": "Typescript",
+              "value": "ts"
+            },
+            {
+              "title": "Json",
+              "value": "json"
+            },
+            {
+              "title": "XML",
+              "value": "xml"
+            },
+            {
+              "title": "CSS",
+              "value": "css"
+            },
+            {
+              "title": "Html",
+              "value": "html"
+            },
+            {
+              "title": "SVG",
+              "value": "svg"
+            },
+            {
+              "title": "Apple",
+              "value": "applescript"
+            },
+            {
+              "title": "Groovy",
+              "value": "groovy"
+            },
+            {
+              "title": "Perl",
+              "value": "pl"
+            },
+            {
+              "title": "PHP",
+              "value": "php"
+            },
+            {
+              "title": "Python",
+              "value": "py"
+            },
+            {
+              "title": "Ruby",
+              "value": "rb"
+            },
+            {
+              "title": "Shell",
+              "value": "sh"
+            }
+          ]
+        },
+        {
+          "name": "defaultFileContent",
+          "type": "dropdown",
+          "required": false,
+          "title": "Default File Content",
+          "description": "Default file content when the file content (the second argument of the command)  is empty.",
+          "default": "selectedFirst",
+          "data": [
+            {
+              "title": "Empty",
+              "value": "empty"
+            },
+            {
+              "title": "Selected First",
+              "value": "selectedFirst"
+            },
+            {
+              "title": "Clipboard First",
+              "value": "clipboardFirst"
+            }
+          ]
+        },
+        {
+          "name": "createdAction",
+          "type": "dropdown",
+          "required": false,
+          "title": "Action After Creation",
+          "description": "Action after the file is created.",
+          "default": "show",
+          "data": [
+            {
+              "title": "No Action",
+              "value": "no"
+            },
+            {
+              "title": "Open File",
+              "value": "open"
+            },
+            {
+              "title": "Show in Finder",
+              "value": "show"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "new-file-with-template",
+      "title": "New File with Template",
+      "subtitle": "Easy New File",
+      "description": "Create a new file with templates in the open Finder window.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "layout",
+          "type": "dropdown",
+          "description": "Set the layout of the file items.",
+          "required": false,
+          "title": "File Layout",
+          "default": "Grid",
+          "data": [
+            {
+              "title": "Grid",
+              "value": "Grid"
+            },
+            {
+              "title": "List",
+              "value": "List"
+            },
+            {
+              "title": "Form",
+              "value": "Form"
+            }
+          ]
+        },
+        {
+          "name": "columns",
+          "type": "dropdown",
+          "description": "Set the number of columns of the file items. (Only works with Grid layout)",
+          "required": false,
+          "title": "File Item Columns",
+          "default": "8",
+          "data": [
+            {
+              "title": "1",
+              "value": "1"
+            },
+            {
+              "title": "2",
+              "value": "2"
+            },
+            {
+              "title": "3",
+              "value": "3"
+            },
+            {
+              "title": "4",
+              "value": "4"
+            },
+            {
+              "title": "5",
+              "value": "5"
+            },
+            {
+              "title": "6",
+              "value": "6"
+            },
+            {
+              "title": "7",
+              "value": "7"
+            },
+            {
+              "title": "8",
+              "value": "8"
+            }
+          ]
+        },
+        {
+          "name": "createdActions",
+          "type": "dropdown",
+          "required": false,
+          "title": "Actions after Creation",
+          "description": "Operations after file creation.",
+          "default": "open",
+          "data": [
+            {
+              "title": "No Action",
+              "value": "no"
+            },
+            {
+              "title": "Open File",
+              "value": "open"
+            },
+            {
+              "title": "Show in Finder",
+              "value": "show"
+            }
+          ]
+        },
+        {
+          "name": "showDocument",
+          "type": "checkbox",
+          "required": false,
+          "title": "Show File Template",
+          "description": "Show file templates for document types.",
+          "default": true,
+          "label": "Document"
+        },
+        {
+          "name": "showCode",
+          "type": "checkbox",
+          "required": false,
+          "description": "Show file templates for code types.",
+          "default": true,
+          "label": "Code"
+        },
+        {
+          "name": "showScript",
+          "type": "checkbox",
+          "required": false,
+          "description": "Show file templates for script types.",
+          "default": true,
+          "label": "Script"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "add-file-template",
+      "title": "Add File Template",
+      "subtitle": "Easy New File",
+      "description": "Add a file template that you can use in the New File With Template command.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "title": "Default Directory",
+      "name": "defaultDirectory",
+      "label": "Default Directory",
+      "type": "directory",
+      "description": "Default directory to create files in. If the directory is not set, it will use the Desktop.",
+      "required": false,
+      "default": "~/Desktop"
+    },
+    {
+      "name": "useFinderDirectory",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Use Front Finder Window",
+      "label": "Use front Finder window",
+      "description": "Use the default destination when Finder has no open window or this option is off."
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "selection.read",
+    "clipboard.read"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "koinzhang"
+}

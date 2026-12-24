@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.1-click-confetti",
+  "slug": "1-click-confetti",
+  "name": "1-Click Confetti",
+  "description": "Show a native confetti burst with optional sound.",
+  "version": "0.1.0",
+  "author": "peduarte",
+  "icon": "assets/icon-confetti.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/1-click-confetti",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.1-click-confetti",
+    "37700da2-562a-4f3b-8c1c-d7de9835bdd3"
+  ],
+  "commands": [
+    {
+      "name": "confetti-menu",
+      "title": "Confetti in Menu Bar",
+      "description": "Confetti Gun with just 1 click.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.1-click-confetti:confetti-menu",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "confetti-no-view",
+      "title": "Confetti Command",
+      "description": "Confetti Gun.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.1-click-confetti:confetti-no-view",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "confettiSound",
+      "description": "Play sound when confetti is fired",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Enable sound"
+    }
+  ],
+  "capabilities": [
+    "background.retain",
+    "background.release",
+    "tray.set",
+    "tray.remove"
+  ],
+  "artifacts": {},
+  "files": {}
+}

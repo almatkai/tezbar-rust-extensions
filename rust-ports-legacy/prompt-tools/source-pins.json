@@ -1,0 +1,231 @@
+[
+  {
+    "slug": "ccusage",
+    "storeId": "f3d9667a-c814-4126-b0a2-a2b402608c91",
+    "storeUrl": "https://www.raycast.com/nyatinte/ccusage",
+    "sourceCommit": "86a5e3dc08b9e9c30a9ef9c78228701ef375f3d6",
+    "sourcePath": "extensions/ccusage/",
+    "ordinaryCommandIds": [
+      "ccusage",
+      "claude-code-stats",
+      "menubar-ccusage"
+    ],
+    "upstreamToolNames": [
+      "get-daily-usage",
+      "get-monthly-usage",
+      "get-session-usage",
+      "get-total-usage",
+      "get-usage-limits"
+    ],
+    "manifestSha256": "7b545ab4075044fc1b161ca912af9b1c73137f0896afc1afb80576b8a18ca1e8",
+    "upstreamCommands": [
+      {
+        "name": "ccusage",
+        "mode": "view"
+      },
+      {
+        "name": "menubar-ccusage",
+        "mode": "menu-bar"
+      },
+      {
+        "name": "claude-code-stats",
+        "mode": "no-view"
+      }
+    ],
+    "nativeId": "com.tezbar.native.ccusage",
+    "storePlatforms": [
+      "macOS"
+    ]
+  },
+  {
+    "slug": "perplexity-api",
+    "storeId": "013b111a-8613-432f-bf54-c3c26955e4f9",
+    "storeUrl": "https://www.raycast.com/ilian/perplexity-api",
+    "sourceCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+    "sourcePath": "extensions/perplexity-api/",
+    "ordinaryCommandIds": [
+      "aiChat",
+      "ask",
+      "casual",
+      "coding",
+      "custom",
+      "friendly",
+      "grammar",
+      "improve",
+      "longer",
+      "professional",
+      "shorter",
+      "summarize",
+      "synonyms",
+      "taskBreakdown",
+      "translate"
+    ],
+    "upstreamToolNames": [
+      "deep-research",
+      "search"
+    ],
+    "manifestSha256": "dff827f2b1d079f212e3c2fa940ea438aa812724fd370d97a3dac58ab12e9e8a",
+    "upstreamCommands": [
+      {
+        "name": "aiChat",
+        "mode": "view"
+      },
+      {
+        "name": "summarize",
+        "mode": "view"
+      },
+      {
+        "name": "grammar",
+        "mode": "view"
+      },
+      {
+        "name": "shorter",
+        "mode": "view"
+      },
+      {
+        "name": "longer",
+        "mode": "view"
+      },
+      {
+        "name": "improve",
+        "mode": "view"
+      },
+      {
+        "name": "ask",
+        "mode": "view"
+      },
+      {
+        "name": "coding",
+        "mode": "view"
+      },
+      {
+        "name": "casual",
+        "mode": "view"
+      },
+      {
+        "name": "friendly",
+        "mode": "view"
+      },
+      {
+        "name": "professional",
+        "mode": "view"
+      },
+      {
+        "name": "synonyms",
+        "mode": "view"
+      },
+      {
+        "name": "custom",
+        "mode": "view"
+      },
+      {
+        "name": "translate",
+        "mode": "view"
+      },
+      {
+        "name": "taskBreakdown",
+        "mode": "view"
+      }
+    ],
+    "nativeId": "com.tezbar.native.perplexity-api",
+    "storePlatforms": [
+      "macOS",
+      "Windows"
+    ]
+  },
+  {
+    "slug": "promptlab",
+    "storeId": "3805aee5-0254-46e8-8e76-0db24cb50b54",
+    "storeUrl": "https://www.raycast.com/HelloImSteven/promptlab",
+    "sourceCommit": "eb711e05870440e012d06bfeb43fea8c0319b9c4",
+    "sourcePath": "extensions/promptlab/",
+    "ordinaryCommandIds": [
+      "chat",
+      "create-command",
+      "discover-commands",
+      "import-commands",
+      "manage-models",
+      "menubar-item",
+      "search-commands"
+    ],
+    "upstreamToolNames": [],
+    "manifestSha256": "07291c5105e58844480e48545116e1396cd240d6aed6cdd2983803d1cb853320",
+    "upstreamCommands": [
+      {
+        "name": "create-command",
+        "mode": "view"
+      },
+      {
+        "name": "search-commands",
+        "mode": "view"
+      },
+      {
+        "name": "chat",
+        "mode": "view"
+      },
+      {
+        "name": "import-commands",
+        "mode": "view"
+      },
+      {
+        "name": "discover-commands",
+        "mode": "view"
+      },
+      {
+        "name": "manage-models",
+        "mode": "view"
+      },
+      {
+        "name": "menubar-item",
+        "mode": "menu-bar"
+      }
+    ],
+    "nativeId": "com.tezbar.native.promptlab",
+    "storePlatforms": null
+  },
+  {
+    "slug": "summarize-youtube-video-with-ai",
+    "storeId": "3467356e-f607-4589-acb4-98bb6151aebf",
+    "storeUrl": "https://www.raycast.com/kom/summarize-youtube-video-with-ai",
+    "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+    "sourcePath": "extensions/summarize-youtube-video-with-ai/",
+    "ordinaryCommandIds": [
+      "summarizeVideoHistory",
+      "summarizeVideoWithAnthropic",
+      "summarizeVideoWithOllama",
+      "summarizeVideoWithOpenAI",
+      "summarizeVideoWithRaycast"
+    ],
+    "upstreamToolNames": [
+      "answer-video-question"
+    ],
+    "manifestSha256": "a7c040e4f8d8d6de5d8bd1aad2597d4ac45b50c3fcc3e594553659afd32d508a",
+    "upstreamCommands": [
+      {
+        "name": "summarizeVideoWithRaycast",
+        "mode": "view"
+      },
+      {
+        "name": "summarizeVideoWithOpenAI",
+        "mode": "view"
+      },
+      {
+        "name": "summarizeVideoWithAnthropic",
+        "mode": "view"
+      },
+      {
+        "name": "summarizeVideoWithOllama",
+        "mode": "view"
+      },
+      {
+        "name": "summarizeVideoHistory",
+        "mode": "view"
+      }
+    ],
+    "nativeId": "com.tezbar.native.summarize-youtube-video-with-ai",
+    "storePlatforms": [
+      "Windows",
+      "macOS"
+    ]
+  }
+]

@@ -1,0 +1,189 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.brave",
+  "slug": "brave",
+  "name": "Brave",
+  "description": "Search open tabs, bookmarks and history in Brave Browser, and open new tabs, windows and private windows.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/icon.png",
+  "repository": "https://github.com/raycast/extensions/tree/4ecf3f9ebaf1a33d9ca727d3535d6effe7f4e328/extensions/brave/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.brave"
+  ],
+  "commands": [
+    {
+      "name": "new-tab",
+      "title": "Open New Tab",
+      "description": "Open a new Brave tab.",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "open-new-window",
+      "title": "Open New Window",
+      "description": "Open a new Brave window.",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "open-new-incognito-window",
+      "title": "Open New Incognito Window",
+      "description": "Open a new Brave incognito window.",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "search-tab",
+      "title": "Search Tabs",
+      "description": "List all tabs and go to the selected.",
+      "mode": "view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "search-history",
+      "title": "Search History",
+      "description": "Search browser history.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "search-bookmarks",
+      "title": "Search Bookmarks",
+      "description": "Search browser bookmarks.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "search-bookmark-folders",
+      "title": "Search Bookmark Folders",
+      "description": "Search browser bookmark folders.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openTabInProfile",
+      "title": "Open Tab In Profile",
+      "type": "dropdown",
+      "required": false,
+      "description": "When 'Default(classic), the tab will be opened in the profile open, or topmost profile window if multiple windows are open. When 'Current Profile', the tab will be opened in the profile specified in the 'Profile' field. When 'Original Profile' it will open in original profile tab is sourced from",
+      "default": "default",
+      "data": [
+        {
+          "title": "Default(classic)",
+          "value": "default"
+        },
+        {
+          "title": "Current Profile",
+          "value": "profile_current"
+        },
+        {
+          "title": "Original Profile",
+          "value": "profile_original"
+        }
+      ]
+    },
+    {
+      "name": "browserOption",
+      "title": "Brave Browser Option",
+      "description": "Select the Brave Browser you want to use.",
+      "type": "dropdown",
+      "required": false,
+      "default": "Brave Browser",
+      "data": [
+        {
+          "title": "Brave Browser",
+          "value": "Brave Browser"
+        },
+        {
+          "title": "Brave Browser Beta",
+          "value": "Brave Browser Beta"
+        },
+        {
+          "title": "Brave Browser Nightly",
+          "value": "Brave Browser Nightly"
+        }
+      ]
+    },
+    {
+      "name": "bravePath",
+      "title": "Brave Executable (Windows)",
+      "description": "Optional full path to brave.exe for custom or portable installations. Overrides browser channel selection for launching. Enter an absolute path.",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "userDataPath",
+      "title": "User Data Directory (Windows)",
+      "description": "Optional path to the User Data folder containing Local State and profile folders for a custom or portable installation. Enter an absolute path.",
+      "type": "textfield",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.openWithApp",
+    "clipboard.write",
+    "settings.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "ron-myers"
+}

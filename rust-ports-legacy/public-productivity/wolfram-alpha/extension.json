@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wolfram-alpha",
+  "slug": "wolfram-alpha",
+  "version": "0.1.0",
+  "name": "Wolfram Alpha",
+  "description": "Ask Wolfram Alpha math, science, unit conversion and general knowledge questions and see the full visual result.",
+  "author": "mathieudutour",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/wolfram-alpha",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.wolfram-alpha",
+    "c908deb4-665f-48ca-aa5a-ad6423388a1b"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Query Wolfram Alpha",
+      "description": "Compute and display a visual Wolfram Alpha result.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.wolfram-alpha:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "appId",
+      "type": "password",
+      "required": false,
+      "title": "Wolfram Alpha App ID",
+      "description": "See the extension's README for instructions about how to create an App ID",
+      "link": "https://developer.wolframalpha.com/portal/myapps/"
+    },
+    {
+      "name": "units",
+      "type": "dropdown",
+      "required": false,
+      "title": "Units",
+      "data": [
+        {
+          "title": "Metric",
+          "value": "metric"
+        },
+        {
+          "title": "Imperial",
+          "value": "imperial"
+        }
+      ],
+      "description": "The system of units to use for measurements and quantities"
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

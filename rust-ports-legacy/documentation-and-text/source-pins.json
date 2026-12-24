@@ -1,0 +1,71 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "sources": {
+    "placeholder": {
+      "title": "Placeholder",
+      "storeId": "cee840fc-59b9-465a-8c6b-571ff70cbc39",
+      "storeUrl": "https://www.raycast.com/koinzhang/placeholder",
+      "inventoryPosition": 345,
+      "sourceCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+      "sourcePath": "extensions/placeholder/",
+      "sourceManifestSha256": "17e44e9353352a6cf212d643d5df73b2fd966ba78c5415c3c39c635ccde7531f",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.placeholder",
+      "commands": {
+        "search-placeholder-images": "view",
+        "random-placeholder-image": "no-view"
+      }
+    },
+    "fancy-text": {
+      "title": "Fancy Text",
+      "storeId": "a7d27b6c-265d-4529-9199-73365aabe227",
+      "storeUrl": "https://www.raycast.com/peduarte/fancy-text",
+      "inventoryPosition": 349,
+      "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+      "sourcePath": "extensions/fancy-text/",
+      "sourceManifestSha256": "b60428c2c20385d240a0fd3bcb365ad7c21e0d55dce73ceaddb899e4611c9f46",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.fancy-text",
+      "commands": {
+        "generate-fancy-text": "view"
+      }
+    },
+    "dad-jokes": {
+      "title": "Dad Jokes",
+      "storeId": "b6205bd0-09bc-4d5b-903b-cb3affbf9a36",
+      "storeUrl": "https://www.raycast.com/pernielsentikaer/dad-jokes",
+      "inventoryPosition": 379,
+      "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "sourcePath": "extensions/dad-jokes/",
+      "sourceManifestSha256": "ded73756a00c73a73f55ba087ccffe516bd46f7e4709446d9edbb61d9378eafb",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.dad-jokes",
+      "commands": {
+        "index": "view"
+      }
+    }
+  }
+}

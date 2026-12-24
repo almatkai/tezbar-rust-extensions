@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.downloads-manager",
+  "slug": "downloads-manager",
+  "name": "Downloads Manager",
+  "version": "0.1.0",
+  "description": "Find downloads and act on the latest file in the configured folder.",
+  "author": "thomas",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/downloads-manager/",
+  "replaces": [
+    "raycast.downloads-manager"
+  ],
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "preferences": [
+    {
+      "name": "downloadsFolder",
+      "title": "Downloads Folder",
+      "type": "directory",
+      "required": false
+    },
+    {
+      "name": "primaryAction",
+      "title": "Primary Action",
+      "type": "dropdown",
+      "required": false,
+      "default": "open",
+      "data": [
+        {
+          "value": "open",
+          "title": "Open"
+        },
+        {
+          "value": "copy",
+          "title": "Copy File"
+        }
+      ]
+    },
+    {
+      "name": "showHiddenFiles",
+      "title": "Show Hidden Files",
+      "label": "Show Hidden Files",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "fileOrder",
+      "title": "File Order",
+      "type": "dropdown",
+      "required": false,
+      "default": "modifiedTime",
+      "data": [
+        {
+          "value": "modifiedTime",
+          "title": "Modified Time"
+        },
+        {
+          "value": "createTime",
+          "title": "Created Time"
+        },
+        {
+          "value": "addTime",
+          "title": "Accessed Time"
+        }
+      ]
+    },
+    {
+      "name": "lastestDownloadOrder",
+      "title": "Latest Download Order",
+      "type": "dropdown",
+      "required": false,
+      "default": "modifiedTime",
+      "data": [
+        {
+          "value": "modifiedTime",
+          "title": "Modified Time"
+        },
+        {
+          "value": "createTime",
+          "title": "Created Time"
+        },
+        {
+          "value": "addTime",
+          "title": "Accessed Time"
+        },
+        {
+          "value": "birthTime",
+          "title": "Birth Time"
+        }
+      ]
+    },
+    {
+      "name": "deletionBehavior",
+      "title": "Deletion Behavior",
+      "type": "dropdown",
+      "required": false,
+      "default": "trash",
+      "data": [
+        {
+          "value": "trash",
+          "title": "Move to Trash"
+        },
+        {
+          "value": "permaDel",
+          "title": "Permanently Delete"
+        }
+      ]
+    },
+    {
+      "name": "showDeletingFilename",
+      "title": "Show Filename in Delete Confirmation",
+      "label": "Show Filename in Delete Confirmation",
+      "type": "checkbox",
+      "required": false,
+      "default": true
+    }
+  ],
+  "commands": [
+    {
+      "name": "manage-downloads",
+      "title": "Manage Downloads",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "open-latest-download",
+      "title": "Open Latest Download",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "copy-latest-download",
+      "title": "Copy Latest Download",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "paste-latest-download",
+      "title": "Paste Latest Download",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "show-latest-download",
+      "title": "Show Latest Download",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "delete-latest-download",
+      "title": "Delete Latest Download",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    },
+    {
+      "name": "toggle-deletion-behavior",
+      "title": "Toggle Deletion Behavior",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000
+    }
+  ],
+  "capabilities": [
+    "clipboard.writeFiles",
+    "clipboard.paste",
+    "shell.open",
+    "shell.reveal",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {},
+  "icon": "resources/icon.png"
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.material-icons",
+  "slug": "material-icons",
+  "name": "Material Icons",
+  "version": "0.1.0",
+  "description": "Search and preview Google Material Icons and download them as SVG or PNG for web, Android or iOS.",
+  "author": "creasty",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/material-icons/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Material Icons",
+      "description": "Search and preview Material Icons",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.material-icons:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "view",
+      "title": "Preferred view",
+      "description": "Select the preferred view",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "Grid",
+          "value": "grid"
+        },
+        {
+          "title": "List",
+          "value": "list"
+        }
+      ],
+      "default": "grid",
+      "required": false
+    }
+  ],
+  "replaces": [
+    "raycast.material-icons",
+    "194a6015-0559-4ea6-99c4-32cc1578cf06"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

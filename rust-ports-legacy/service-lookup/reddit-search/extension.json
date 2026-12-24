@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.reddit-search",
+  "slug": "reddit-search",
+  "name": "Reddit Search",
+  "description": "Search Reddit posts, find and favorite subreddits, and search within a subreddit, with sorting by relevance, hot, top or latest.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/reddit-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.reddit-search"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Reddit",
+      "description": "Search Reddit posts and list the results with the option to sort or open them on Reddit.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "search-subreddits",
+      "title": "Search Subreddits",
+      "description": "Search for subreddits, then browse or favorite them.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    {
+      "name": "quick-search-subreddit",
+      "title": "Quick Search Subreddit",
+      "subtitle": "Reddit",
+      "description": "Search within a subreddit and open the results on Reddit.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "subreddit",
+          "placeholder": "subreddit (e.g. macapps)",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "query",
+          "placeholder": "Search terms (optional)",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "resultLimit",
+      "description": "How many results to fetch per search (1–100). A larger fetch costs the same single request and is cached, so you can filter over more results.",
+      "type": "textfield",
+      "required": false,
+      "title": "Number of results to fetch (1–100)",
+      "default": "50"
+    },
+    {
+      "name": "redditToken",
+      "title": "Reddit OAuth Access Token",
+      "type": "password",
+      "description": "An approved Reddit app OAuth access token with read scope.",
+      "required": false
+    },
+    {
+      "name": "redditUserAgent",
+      "title": "Reddit App User Agent",
+      "type": "textfield",
+      "description": "Identify your Reddit app, including the Reddit account responsible for it.",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "ewlcheng",
+  "icon": "resources/icon.png"
+}

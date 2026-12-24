@@ -1,0 +1,224 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.iterm",
+  "slug": "iterm",
+  "name": "iTerm",
+  "description": "Open iTerm windows, tabs and split panes, open iTerm in the selected Finder folder, and switch sessions, profiles and color presets.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/iterm/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.iterm"
+  ],
+  "commands": [
+    {
+      "name": "new-iterm-window",
+      "title": "New iTerm Window",
+      "description": "Launch new window in iTerm",
+      "mode": "view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "new-iterm-tab",
+      "title": "New iTerm Tab",
+      "description": "Launch new tab in iTerm",
+      "mode": "view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "split-iterm-horizontally",
+      "title": "Split iTerm Horizontally",
+      "description": "Split Horizontally with Current Profile",
+      "mode": "view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "split-iterm-vertically",
+      "title": "Split iTerm Vertically",
+      "description": "Split Vertically with Current Profile",
+      "mode": "view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "edit-in-iterm",
+      "title": "Edit in iTerm",
+      "description": "Edit the selected file(s) in iTerm using $EDITOR",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "windowOrTab",
+          "type": "dropdown",
+          "required": false,
+          "title": "Open Behavior",
+          "description": "Choose whether to open in a new window or a new tab",
+          "default": "new-window",
+          "data": [
+            {
+              "title": "New Window",
+              "value": "new-window"
+            },
+            {
+              "title": "New Tab",
+              "value": "new-tab"
+            }
+          ]
+        }
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "open-iterm-here",
+      "title": "Open iTerm Here",
+      "description": "Open iTerm in the currently selected folder(s)",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "windowOrTab",
+          "type": "dropdown",
+          "required": false,
+          "title": "Open Behavior",
+          "description": "Choose whether to open in a new window or a new tab",
+          "default": "new-window",
+          "data": [
+            {
+              "title": "New Window",
+              "value": "new-window"
+            },
+            {
+              "title": "New Tab",
+              "value": "new-tab"
+            }
+          ]
+        }
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "open-iterm-profile",
+      "title": "Open iTerm Profile",
+      "description": "Open a specific iTerm profile in a new window or tab",
+      "mode": "view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "switch-tab",
+      "title": "Switch iTerm Session",
+      "description": "List and switch to any open iTerm session, grouped by window and tab",
+      "mode": "view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "switch-color-preset",
+      "title": "Switch iTerm Color Preset",
+      "description": "Apply a color preset to the current iTerm profile",
+      "mode": "view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "move-session",
+      "title": "Move iTerm Session",
+      "description": "Move the current iTerm pane to a new or existing window",
+      "mode": "view",
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "search-projects",
+      "title": "Search Projects in iTerm",
+      "description": "Browse and open project folders in iTerm",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "projectsDirectory",
+          "type": "textfield",
+          "required": false,
+          "title": "Projects Directory",
+          "description": "Path to the directory containing your projects (supports ~)",
+          "default": "~/Projects",
+          "placeholder": "~/Projects"
+        }
+      ],
+      "platforms": [
+        "macOS"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "selection.read",
+    "apps.list",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "ron-myers"
+}

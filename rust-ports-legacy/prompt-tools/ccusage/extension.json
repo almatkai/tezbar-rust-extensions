@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ccusage",
+  "slug": "ccusage",
+  "name": "Claude Usage (ccusage)",
+  "description": "Monitor Claude Code usage and costs with ccusage: daily, monthly and session token stats, usage limits, and a menu bar view.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/86a5e3dc08b9e9c30a9ef9c78228701ef375f3d6/extensions/ccusage/",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.ccusage"
+  ],
+  "commands": [
+    {
+      "name": "ccusage",
+      "title": "Claude Usage",
+      "subtitle": "ccusage",
+      "description": "Monitor Claude Code usage with real-time tracking",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 75000,
+      "refreshMs": null,
+      "preferences": [
+        {
+          "name": "showToday",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show Today",
+          "description": "Daily tokens and costs.",
+          "default": true
+        },
+        {
+          "name": "showThisWeek",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show This Week",
+          "description": "Weekly totals and comparisons.",
+          "default": true
+        },
+        {
+          "name": "showThisMonth",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show This Month",
+          "description": "Monthly totals and comparisons.",
+          "default": true
+        },
+        {
+          "name": "showSessions",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show Sessions",
+          "description": "Recent usage sessions.",
+          "default": true
+        },
+        {
+          "name": "showCosts",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show Costs",
+          "description": "Total spending and costs by model.",
+          "default": true
+        },
+        {
+          "name": "showModels",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show Models",
+          "description": "Tokens and costs by model.",
+          "default": true
+        }
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ]
+    },
+    {
+      "name": "menubar-ccusage",
+      "title": "Claude Usage in Menu Bar",
+      "subtitle": "ccusage",
+      "description": "Show Claude Code usage in menu bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 75000,
+      "refreshMs": 300000,
+      "preferences": [
+        {
+          "name": "sectionTodayUsage",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show Today's Usage",
+          "description": "Show today's usage section in the menu bar dropdown",
+          "default": true
+        },
+        {
+          "name": "sectionThisWeek",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show This Week",
+          "description": "Show this week's usage section in the menu bar dropdown",
+          "default": true
+        },
+        {
+          "name": "sectionMonthlyUsage",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show Monthly Usage",
+          "description": "Show the monthly usage section in the menu bar dropdown",
+          "default": true
+        },
+        {
+          "name": "sectionTotalUsage",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show Total Usage",
+          "description": "Show the total usage section in the menu bar dropdown",
+          "default": true
+        }
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ]
+    },
+    {
+      "name": "claude-code-stats",
+      "title": "Claude Code Stats",
+      "subtitle": "ccusage",
+      "description": "Update command subtitle with Claude Code usage data",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 75000,
+      "refreshMs": null,
+      "preferences": [
+        {
+          "name": "subtitleTemplate",
+          "type": "textfield",
+          "required": false,
+          "title": "Subtitle Template",
+          "description": "Template for the subtitle. Available placeholders: {dailyCost}, {dailyTokens}, {dailyInputTokens}, {dailyOutputTokens}, {dailyRatio}, {monthlyCost}, {monthlyTokens}, {monthlyRatio}, {usageLimit}",
+          "default": "Today: {dailyCost}",
+          "placeholder": "e.g. Today: {dailyCost} · Month: {monthlyCost}"
+        }
+      ],
+      "platforms": [
+        "Windows",
+        "macOS"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "usageLogsDirectory",
+      "type": "textfield",
+      "required": false,
+      "title": "Claude Code Projects Folder",
+      "description": "Optional absolute path to your Claude Code projects folder. Tezbar reads local usage totals from JSONL files when set.",
+      "placeholder": "Absolute path to the projects folder"
+    },
+    {
+      "name": "defaultView",
+      "type": "dropdown",
+      "required": false,
+      "title": "Default View",
+      "description": "Choose the default section to display when opening the extension",
+      "default": "today",
+      "data": [
+        {
+          "title": "Today Usage",
+          "value": "today"
+        },
+        {
+          "title": "This Week",
+          "value": "week"
+        },
+        {
+          "title": "This Month",
+          "value": "month"
+        },
+        {
+          "title": "Session History",
+          "value": "sessions"
+        },
+        {
+          "title": "Costs",
+          "value": "costs"
+        },
+        {
+          "title": "Models",
+          "value": "models"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "icon": "resources/icon.png",
+  "author": "nyatinte"
+}

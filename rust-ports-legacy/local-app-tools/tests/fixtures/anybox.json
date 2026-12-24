@@ -1,0 +1,14 @@
+{
+  "search": [{
+    "id": "bookmark-1",
+    "title": "Rust & Notes",
+    "url": "https://fixture.invalid/rust?q=a%26b",
+    "folder": {"name": "Inbox"},
+    "tags": [{"originalName": "Rust"}]
+  }, {"id":"note-2","title":"Fixture note","url":"javascript:alert(1)"}],
+  "tags": [{"id":"tag-1","name":"Rust"}],
+  "folders": [{"id":"folder-1","name":"Inbox"}],
+  "anydock-profiles": [{"id":"profile-1","name":"Work"}],
+  "presets": [{"id":"all","name":"All"}],
+  "filters": [{"id":"filter-1","name":"Read Later"}]
+}

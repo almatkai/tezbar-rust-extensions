@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.modify-hash",
+  "slug": "modify-hash",
+  "name": "Modify Hash",
+  "description": "Modify or restore media hashes and work with portable ZIP archives.",
+  "author": "isfeng",
+  "version": "0.2.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/almatkai/modify-hash",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.modify-hash",
+    "com.tezbar.modify-hash"
+  ],
+  "commands": [
+    {
+      "name": "modifyHash",
+      "title": "Modify Hash",
+      "subtitle": "Media Files",
+      "description": "Batch modify the hash of media files.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "timeoutMs": 300000
+    },
+    {
+      "name": "restoreHash",
+      "title": "Restore Hash",
+      "subtitle": "Media Files",
+      "description": "Batch restore the hash of media files.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "timeoutMs": 300000
+    },
+    {
+      "name": "zipCompress",
+      "title": "Zip Compress",
+      "subtitle": "Files",
+      "description": "Create a portable ZIP archive.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "timeoutMs": 300000
+    },
+    {
+      "name": "zipExtract",
+      "title": "Zip Extract",
+      "subtitle": "Zip Files",
+      "description": "Extract a portable ZIP archive.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "refreshMs": null,
+      "timeoutMs": 300000
+    }
+  ],
+  "capabilities": [
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {},
+  "icon": "resources/hasher.png",
+  "preferences": [
+    {
+      "label": "Show MD5 Log",
+      "name": "showMD5Log",
+      "description": "Show modify file md5 log by default, turn off it can save time when there are large video files.",
+      "type": "checkbox",
+      "required": false,
+      "default": true
+    },
+    {
+      "label": "Enable Zip Password",
+      "name": "enableZipPassword",
+      "description": "Portable ZIP commands report an error for a nonempty password.",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    },
+    {
+      "title": "Zip Password",
+      "name": "zipPassword",
+      "description": "Password for zip compress and extract.",
+      "type": "textfield",
+      "required": false,
+      "default": "1024"
+    },
+    {
+      "title": "Enable to Modify the Type of Media Files",
+      "name": "enableVideo",
+      "label": "Video",
+      "description": "Enable to modify the hash of video files.",
+      "type": "checkbox",
+      "required": false,
+      "default": true
+    },
+    {
+      "name": "enableAudio",
+      "label": "Audio",
+      "description": "Enable to modify the hash of audio files.",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "enableImage",
+      "label": "Image",
+      "description": "Enable to modify the hash of image files.",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    }
+  ]
+}

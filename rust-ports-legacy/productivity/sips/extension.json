@@ -1,0 +1,642 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sips",
+  "slug": "sips",
+  "name": "Image Modification",
+  "description": "Resize, rotate, flip, convert, and optimize images. Apply filters, strip metadata, and remove simple backgrounds.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.sips",
+    "com.tezbar.sips"
+  ],
+  "commands": [
+    {
+      "name": "flip-horizontally",
+      "title": "Flip Images Horizontally",
+      "description": "Flip the selected images horizontally",
+      "mode": "no-view",
+      "keywords": [
+        "reverse",
+        "mirror"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "flip-vertically",
+      "title": "Flip Images Vertically",
+      "description": "Flip the selected images vertically",
+      "mode": "no-view",
+      "keywords": [
+        "mirror"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "rotate",
+      "title": "Rotate Images",
+      "description": "Rotate the selected images by the specified amount of degrees",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "angle",
+          "placeholder": "Angle",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preferences": [
+        {
+          "name": "rotationUnit",
+          "title": "Rotation Unit",
+          "description": "The unit of the angle to rotate selected images by",
+          "type": "dropdown",
+          "data": [
+            {
+              "title": "Degrees",
+              "value": "degrees"
+            },
+            {
+              "title": "Radians",
+              "value": "radians"
+            }
+          ],
+          "default": "degrees",
+          "required": false
+        }
+      ],
+      "keywords": [
+        "turn",
+        "revolve",
+        "pivot",
+        "spin"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "convert",
+      "title": "Convert Images",
+      "description": "Convert the selected images to the specified format",
+      "mode": "view",
+      "preferences": [
+        {
+          "title": "Enabled Formats",
+          "label": "ASTC",
+          "name": "showASTC",
+          "description": "Whether to show ASTC as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "AVIF",
+          "name": "showAVIF",
+          "description": "Whether to show AVIF as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "BMP",
+          "name": "showBMP",
+          "description": "Whether to show BMP as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "DDS",
+          "name": "showDDS",
+          "description": "Whether to show DDS as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "EXR",
+          "name": "showEXR",
+          "description": "Whether to show EXR as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "GIF",
+          "name": "showGIF",
+          "description": "Whether to show GIF as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "HEIC",
+          "name": "showHEIC",
+          "description": "Whether to show HEIC as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "HEICS",
+          "name": "showHEICS",
+          "description": "Whether to show HEICS as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "ICNS",
+          "name": "showICNS",
+          "description": "Whether to show ICNS as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "ICO",
+          "name": "showICO",
+          "description": "Whether to show ICO as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "JPEG",
+          "name": "showJPEG",
+          "description": "Whether to show JPEG as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "JP2",
+          "name": "showJP2",
+          "description": "Whether to show JP2 as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "KTX",
+          "name": "showKTX",
+          "description": "Whether to show KTX as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "PBM",
+          "name": "showPBM",
+          "description": "Whether to show PBM as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "PDF",
+          "name": "showPDF",
+          "description": "Whether to show PDF as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "PNG",
+          "name": "showPNG",
+          "description": "Whether to show PNG as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "PSD",
+          "name": "showPSD",
+          "description": "Whether to show PSD as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "PVR",
+          "name": "showPVR",
+          "description": "Whether to show PVR as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "TGA",
+          "name": "showTGA",
+          "description": "Whether to show TGA as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "TIFF",
+          "name": "showTIFF",
+          "description": "Whether to show TIFF as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "label": "WEBP",
+          "name": "showWEBP",
+          "description": "Whether to show WEBP as a conversion option",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "title": "JPEG Extension",
+          "name": "jpegExtension",
+          "description": "The extension to use when converting to JPEG",
+          "type": "dropdown",
+          "data": [
+            {
+              "title": "jpg",
+              "value": "jpg"
+            },
+            {
+              "title": "jpeg",
+              "value": "jpeg"
+            }
+          ],
+          "default": "jpeg",
+          "required": false
+        }
+      ],
+      "keywords": [
+        "change",
+        "transform"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "resize",
+      "title": "Resize Images",
+      "description": "Resize the selected images to the specified width and/or height",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "width",
+          "placeholder": "Width",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "height",
+          "placeholder": "Height",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "scale",
+      "title": "Scale Images",
+      "description": "Scale the selected images by the provided factor",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "scaleFactor",
+          "placeholder": "Scale Factor",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "keywords": [
+        "rescale",
+        "enlarge",
+        "shrink",
+        "size"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "pad",
+      "title": "Pad Images",
+      "description": "Pad images to the specified size using the provided color",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "amount",
+          "placeholder": "Amount",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "hexcolor",
+          "placeholder": "Color",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "defaultPadColor",
+          "title": "Default Pad Color",
+          "description": "The default color to use when padding images",
+          "type": "textfield",
+          "default": "#FFFFFF",
+          "required": false
+        }
+      ],
+      "keywords": [
+        "border",
+        "outline"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "apply-filter",
+      "title": "Apply Image Filter",
+      "description": "Apply a raster filter to the selected images",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "hiddenFilters",
+          "title": "Hidden Filters",
+          "description": "Comma-separated names of filters to hide.",
+          "type": "textfield",
+          "default": "",
+          "required": false,
+          "placeholder": "e.g. Mono, Gaussian Blur"
+        }
+      ],
+      "keywords": [
+        "effect",
+        "style"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "optimize",
+      "title": "Optimize Images",
+      "description": "Optimize images by compressing them",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "optimizationFactor",
+          "placeholder": "Power (0 to 100)",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "keywords": [
+        "compress",
+        "improve",
+        "reduce",
+        "shrink"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "create-image",
+      "title": "Create New Image",
+      "description": "Create a new image by specifying its dimensions, color, and pattern.",
+      "mode": "view",
+      "keywords": [
+        "generate",
+        "make",
+        "build",
+        "construct"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "strip-exif",
+      "title": "Strip Exif Data",
+      "description": "Remove EXIF data from images",
+      "mode": "no-view",
+      "keywords": [
+        "exif",
+        "metadata",
+        "remove"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "remove-bg",
+      "title": "Remove Background",
+      "description": "Remove a simple background connected to the image edges",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "bgcolor",
+          "placeholder": "Replacement Color",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "crop",
+          "placeholder": "Crop To Subject",
+          "type": "dropdown",
+          "required": false,
+          "data": [
+            {
+              "title": "Yes",
+              "value": "yes"
+            },
+            {
+              "title": "No",
+              "value": "no"
+            }
+          ]
+        }
+      ],
+      "preferences": [
+        {
+          "name": "defaultBgColor",
+          "title": "Default Replacement Color",
+          "description": "RGB or RGBA hex color for the replacement background. Leave blank for transparency.",
+          "type": "textfield",
+          "default": "",
+          "required": false
+        },
+        {
+          "name": "cropByDefault",
+          "label": "Crop By Default",
+          "description": "Whether to crop images to the subject by default. If disabled, the dimensions of the original image will be preserved, and the subject will remain at its original position. Otherwise, the image will be cropped to the smallest possible size that contains the subject. This option is only used when the 'Crop To Subject' argument is not provided.",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        },
+        {
+          "name": "preserveFormat",
+          "label": "Preserve Image Format",
+          "description": "Whether to preserve the original image format when saving the result. When disabled, the result will be saved as a PNG image.",
+          "type": "checkbox",
+          "default": true,
+          "required": false
+        }
+      ],
+      "keywords": [
+        "erase",
+        "delete",
+        "cutout",
+        "mask",
+        "isolate"
+      ],
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "title": "Image Input",
+      "name": "inputMethod",
+      "description": "Where to obtain the image to modify.",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "File Manager Selection",
+          "value": "Finder"
+        },
+        {
+          "title": "Clipboard",
+          "value": "Clipboard"
+        }
+      ],
+      "default": "Finder",
+      "required": false
+    },
+    {
+      "title": "Image Output",
+      "name": "imageResultHandling",
+      "description": "How to handle the result of the image modification, i.e. where to save the modified image, or whether to copy it to the clipboard.",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "Replace Original",
+          "value": "replaceOriginal"
+        },
+        {
+          "title": "Save In Containing Folder",
+          "value": "saveInContainingFolder"
+        },
+        {
+          "title": "Copy to Clipboard",
+          "value": "copyToClipboard"
+        },
+        {
+          "title": "Open in Default Image Viewer",
+          "value": "openInPreview"
+        },
+        {
+          "title": "Save To Downloads",
+          "value": "saveToDownloads"
+        },
+        {
+          "title": "Save to Desktop",
+          "value": "saveToDesktop"
+        }
+      ],
+      "default": "replaceOriginal",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.writeFiles",
+    "shell.open",
+    "clipboard.writeImage"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/sips/",
+  "artifacts": {},
+  "files": {},
+  "author": "HelloImSteven",
+  "icon": "resources/icon.png"
+}

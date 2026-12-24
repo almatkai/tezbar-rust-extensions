@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.search-mdn",
+  "slug": "search-mdn",
+  "name": "Search MDN",
+  "description": "Search MDN Web Docs for HTML, CSS, JavaScript and web APIs, with browser compatibility details.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/search-mdn/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.search-mdn"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Web Docs",
+      "mode": "view",
+      "preferences": [
+        {
+          "type": "dropdown",
+          "title": "Default Action",
+          "data": [
+            {
+              "title": "Read Document",
+              "value": "preview"
+            },
+            {
+              "title": "Open in Browser",
+              "value": "open"
+            }
+          ],
+          "required": false,
+          "default": "preview",
+          "name": "defaultAction",
+          "description": "Choose which action appears first"
+        },
+        {
+          "type": "dropdown",
+          "title": "Language",
+          "data": [
+            {
+              "title": "English (US)",
+              "value": "en-US"
+            },
+            {
+              "title": "Español",
+              "value": "es"
+            },
+            {
+              "title": "Français",
+              "value": "fr"
+            },
+            {
+              "title": "日本語",
+              "value": "ja"
+            },
+            {
+              "title": "한국어",
+              "value": "ko"
+            },
+            {
+              "title": "Português (Brasil)",
+              "value": "pt-BR"
+            },
+            {
+              "title": "Русский",
+              "value": "ru"
+            },
+            {
+              "title": "简体中文",
+              "value": "zh-CN"
+            },
+            {
+              "title": "繁體中文",
+              "value": "zh-TW"
+            }
+          ],
+          "required": false,
+          "default": "en-US",
+          "name": "language",
+          "description": "Language used for MDN search results"
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "krzysztofzuraw"
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.keyboard-brightness",
+  "slug": "keyboard-brightness",
+  "name": "Keyboard Brightness",
+  "description": "Control MacBook keyboard backlight brightness: toggle, increase, decrease or set a percentage, with menu bar controls.",
+  "version": "0.1.0",
+  "author": "huzef44",
+  "icon": "assets/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/keyboard-brightness",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.keyboard-brightness",
+    "242af3a2-77ba-402a-aca7-b7e8e791125b"
+  ],
+  "commands": [
+    {
+      "name": "toggle-keyboard-brightness",
+      "title": "Toggle Keyboard Brightness",
+      "subtitle": "Toggle Keyboard Brightness",
+      "description": "Toggle Keyboard Brightness",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.keyboard-brightness:toggle-keyboard-brightness",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "increase-keyboard-brightness",
+      "title": "Increase Keyboard Brightness",
+      "subtitle": "Increase Keyboard Brightness",
+      "description": "Increase Keyboard Brightness",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.keyboard-brightness:increase-keyboard-brightness",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "decrease-keyboard-brightness",
+      "title": "Decrease Keyboard Brightness",
+      "subtitle": "Decrease Keyboard Brightness",
+      "description": "Decrease Keyboard Brightness",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.keyboard-brightness:decrease-keyboard-brightness",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menubar-keyboard-brightness",
+      "title": "Enable Keyboard Brightness Menubar",
+      "subtitle": "Enable Keyboard Brightness Menubar",
+      "description": "Enable Keyboard Brightness Menubar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.keyboard-brightness:menubar-keyboard-brightness",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "set-keyboard-brightness",
+      "title": "Set Keyboard Brightness",
+      "subtitle": "Set Keyboard Brightness",
+      "description": "Set Keyboard Brightness to a specific percentage",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "percentage",
+          "type": "text",
+          "placeholder": "0-100",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.keyboard-brightness:set-keyboard-brightness",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "window.visibility",
+    "background.retain",
+    "background.release",
+    "tray.set",
+    "tray.remove"
+  ],
+  "artifacts": {},
+  "files": {}
+}

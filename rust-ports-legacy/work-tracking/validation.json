@@ -1,0 +1,57 @@
+{
+  "hostCommit": "03cc540",
+  "platform": "x86_64-pc-windows-msvc",
+  "cargo": {
+    "offline": true,
+    "locked": true,
+    "jobs": 1,
+    "debugInfo": 0,
+    "incremental": false,
+    "unitTestsPassed": 4,
+    "formatCheck": "passed with installed stable rustfmt",
+    "fixtureBuild": "passed",
+    "productionBuild": "passed"
+  },
+  "upstreamManifestComparison": {
+    "matched": [
+      "command names",
+      "titles",
+      "modes",
+      "arguments",
+      "refresh intervals"
+    ],
+    "commands": {
+      "jira": 9,
+      "gitlab": 23
+    }
+  },
+  "fixtureProtocol": {
+    "result": "passed",
+    "commands": 32,
+    "network": "IPv4 loopback only",
+    "accounts": "generated synthetic credentials",
+    "desktopEffects": "mocked",
+    "credentialStorage": "Windows current-user DPAPI in isolated temporary directories"
+  },
+  "productionSmoke": {
+    "result": "passed",
+    "providerRequests": 0,
+    "desktopEffects": "mocked"
+  },
+  "productionBinaries": {
+    "../google-workspace/target/debug/jira.exe": "30b91a9f5d99374948cc1b8b7f24eecd2aea9ba9286d9278c845929e6957f24b",
+    "../google-workspace/target/debug/gitlab.exe": "d858f1340133f49019eb0807a35668438b8238b96585b00517ef4633b12a69f4"
+  },
+  "repositoryQualityGates": {
+    "pnpm typecheck": "passed",
+    "pnpm test": {
+      "passed": 750,
+      "skipped": 3
+    }
+  },
+  "pendingAcceptance": [
+    "beta.24 local ZIP import and desktop rendering",
+    "macOS build and Keychain",
+    "Live user-owned provider authentication"
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkCommit": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "sources": {
+    "year-in-progress": {
+      "title": "Year in Progress",
+      "storeId": "54ef2a05-45c7-40fb-b459-9d82c96bbd7a",
+      "storeUrl": "https://www.raycast.com/thomas/year-in-progress",
+      "inventoryPosition": 194,
+      "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+      "sourcePath": "extensions/year-in-progress/",
+      "sourceManifestSha256": "ac329d2b287de16f3de33be59513c2f43eca6f3f634f485b76e98e9add3aa282",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.year-in-progress",
+      "commands": {
+        "show-year-progress": "no-view",
+        "year-in-progress": "no-view",
+        "index": "menu-bar",
+        "x-in-progress": "view"
+      }
+    },
+    "link-cleaner": {
+      "title": "Link Cleaner",
+      "storeId": "6a94d01f-963c-4241-a141-8ae4e974b267",
+      "storeUrl": "https://www.raycast.com/MisakiCoca/link-cleaner",
+      "inventoryPosition": 195,
+      "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+      "sourcePath": "extensions/link-cleaner/",
+      "sourceManifestSha256": "68bc1a6c6b56ceabc14bf56ba5cc28f9ffe3c78a44afeafc697fdefcbe5d5272",
+      "upstreamPlatforms": [
+        "macOS"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.link-cleaner",
+      "commands": {
+        "clean-selected-text": "no-view",
+        "clean-clipboard-text": "no-view"
+      }
+    },
+    "kaomoji-search": {
+      "title": "Kaomoji Search",
+      "storeId": "da34e506-4642-4a96-b1dc-56477312f1b1",
+      "storeUrl": "https://www.raycast.com/yalishanda/kaomoji-search",
+      "inventoryPosition": 251,
+      "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+      "sourcePath": "extensions/kaomoji-search/",
+      "sourceManifestSha256": "df9323d54af329f0c7b2318a24ec43c40f74cd58c014bbc95a259c0f18ae66dd",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.kaomoji-search",
+      "commands": {
+        "index": "view"
+      }
+    },
+    "tldr": {
+      "title": "TLDR Pages",
+      "storeId": "4f67fbb7-cabf-4dc3-bb20-42a9d5eb1cfa",
+      "storeUrl": "https://www.raycast.com/pomdtr/tldr",
+      "inventoryPosition": 204,
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "sourcePath": "extensions/tldr/",
+      "sourceManifestSha256": "c9027b7f40cadadbae8aee76e706dfae31c366c94f4893c3e2c525b96c46a2ea",
+      "upstreamPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ],
+      "nativeId": "com.tezbar.native.tldr",
+      "commands": {
+        "search": "view"
+      }
+    }
+  }
+}

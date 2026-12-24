@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tinypng",
+  "slug": "tinypng",
+  "name": "TinyPNG",
+  "description": "Compress PNG, JPEG and other images with TinyPNG, compress them multiple times, or resize them, right from your file selection.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/tinypng/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.tinypng"
+  ],
+  "commands": [
+    {
+      "name": "compressImages",
+      "title": "Compress Images",
+      "subtitle": "TinyPNG",
+      "description": "Compress selected images with TinyPNG.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "compressImagesMultipleTimes",
+      "title": "Compress Images Multiple Times",
+      "subtitle": "TinyPNG",
+      "description": "Compress selected images with TinyPNG multiple times.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "count",
+          "placeholder": "2 times",
+          "type": "dropdown",
+          "description": "Number of compression passes",
+          "required": false,
+          "data": [
+            {
+              "value": "2 times",
+              "title": "2 times"
+            },
+            {
+              "value": "3 times",
+              "title": "3 times"
+            },
+            {
+              "value": "4 times",
+              "title": "4 times"
+            },
+            {
+              "value": "5 times",
+              "title": "5 times"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    },
+    {
+      "name": "resizingImages",
+      "title": "Resizing Images",
+      "subtitle": "TinyPNG",
+      "description": "Compress and resizing selected images with TinyPNG.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "method",
+          "placeholder": "fit",
+          "type": "dropdown",
+          "description": "Resize method",
+          "required": true,
+          "data": [
+            {
+              "value": "fit",
+              "title": "fit"
+            },
+            {
+              "value": "scale",
+              "title": "scale"
+            },
+            {
+              "value": "cover",
+              "title": "cover"
+            },
+            {
+              "value": "thumb",
+              "title": "thumb"
+            }
+          ]
+        },
+        {
+          "name": "width",
+          "placeholder": "width(px)",
+          "type": "text",
+          "description": "Width to be resized",
+          "required": false
+        },
+        {
+          "name": "height",
+          "placeholder": "height(px)",
+          "type": "text",
+          "description": "height to be resized",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "title": "Destination Folder Path",
+      "name": "destinationFolderPath",
+      "description": "Set Destination Folder path. Specify an absolute path or a relative path from the target file.",
+      "type": "textfield",
+      "required": true,
+      "default": "./compressed-images"
+    },
+    {
+      "title": "Resizing Destination Folder Path",
+      "name": "resizeDestinationFolderPath",
+      "description": "Set Destination Folder path used by the Resizing command. Specify an absolute path or a relative path from the target file.",
+      "type": "textfield",
+      "required": true,
+      "default": "./resized-images"
+    },
+    {
+      "title": "Options",
+      "name": "saveSingleFileNextToOriginal",
+      "label": "Save Single File Next to Original",
+      "description": "When saving a single image, write the result next to the original file with a suffix (e.g. \"-compressed\") added to its name, instead of using the Destination Folder Path.",
+      "type": "checkbox",
+      "default": true,
+      "required": false
+    },
+    {
+      "name": "overwrite",
+      "label": "Overwrite Original Image File",
+      "description": "Whether to overwrite the original image file.",
+      "type": "checkbox",
+      "default": false,
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "selection"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "kawamataryo"
+}

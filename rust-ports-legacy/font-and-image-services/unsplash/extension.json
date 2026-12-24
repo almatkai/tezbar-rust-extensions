@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.unsplash",
+  "slug": "unsplash",
+  "name": "Unsplash",
+  "description": "Search Unsplash photos and collections, download or copy images, view liked photos and set an Unsplash image or a random one as your wallpaper.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/unsplash/",
+  "icon": "resources/icon.png",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.unsplash"
+  ],
+  "commands": [
+    {
+      "name": "images",
+      "title": "Search Images",
+      "subtitle": "Unsplash",
+      "description": "Search images on Unsplash.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "collections",
+      "title": "Search Collections",
+      "subtitle": "Unsplash",
+      "description": "Search collections on Unsplash.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "likes",
+      "title": "Liked Images",
+      "subtitle": "Unsplash",
+      "description": "View your liked images on Unsplash.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "random",
+      "title": "Set Random Wallpaper",
+      "subtitle": "Unsplash",
+      "description": "Set a random wallpaper from Unsplash.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "gridItemSize",
+      "title": "Grid Item Size",
+      "description": "The size of the grid items.",
+      "type": "dropdown",
+      "default": "medium",
+      "required": false,
+      "data": [
+        {
+          "value": "small",
+          "title": "Small"
+        },
+        {
+          "value": "medium",
+          "title": "Medium"
+        },
+        {
+          "value": "large",
+          "title": "Large"
+        }
+      ]
+    },
+    {
+      "name": "showImageTitle",
+      "label": "Show Image Title",
+      "description": "Show the image title in the grid view.",
+      "type": "checkbox",
+      "default": false,
+      "required": false
+    },
+    {
+      "name": "downloadSize",
+      "title": "Default Download Size",
+      "description": "The default size of the image to download. This might not be effective on every image, it will be applied where possible.",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "Original",
+          "value": "raw"
+        },
+        {
+          "title": "Full",
+          "value": "full"
+        },
+        {
+          "title": "Regular",
+          "value": "regular"
+        },
+        {
+          "title": "Small",
+          "value": "small"
+        }
+      ],
+      "required": false,
+      "default": "full"
+    },
+    {
+      "name": "collections",
+      "title": "Custom Collections",
+      "placeholder": "Collection IDs, comma & space separated",
+      "description": "Leave blank for pre-selected ones - Collections to search for images on Set Random Wallpaper. Comma & space separated list of collection IDs.",
+      "type": "textfield",
+      "required": false,
+      "default": ""
+    },
+    {
+      "name": "includeDefaults",
+      "title": "Include Default Collections",
+      "type": "dropdown",
+      "description": "If you're using custom collections, select whether to include the default ones or not.",
+      "data": [
+        {
+          "title": "Yes",
+          "value": "yes"
+        },
+        {
+          "title": "No",
+          "value": "no"
+        }
+      ],
+      "required": false,
+      "default": "no"
+    },
+    {
+      "name": "wallpaperPath",
+      "title": "Wallpaper Path",
+      "placeholder": "~/Pictures/Wallpapers",
+      "description": "The folder to store wallpapers.",
+      "type": "textfield",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "clipboard",
+    "shell"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "eggsy"
+}

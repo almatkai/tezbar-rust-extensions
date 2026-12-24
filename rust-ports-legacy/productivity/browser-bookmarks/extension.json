@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.browser-bookmarks",
+  "slug": "browser-bookmarks",
+  "name": "Browser Bookmarks",
+  "description": "Integrate bookmarks from Brave, ChatGPT Atlas, Chrome, Dia, DuckDuckGo, Edge, Firefox, Safari, Arc, Ardia, Vivaldi, Vivaldi Snapshot, Zen, Whale, Helium, or Search.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.browser-bookmarks",
+    "com.tezbar.browser-bookmarks"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Browser Bookmarks",
+      "description": "Search bookmarks from your browsers.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "type": "checkbox",
+      "label": "Show Bookmark Domain",
+      "name": "showDomain",
+      "description": "When enabled, the domain of the bookmark will be displayed as a subtitle.",
+      "default": true,
+      "required": false
+    },
+    {
+      "type": "checkbox",
+      "label": "Use Configured Browser",
+      "name": "openBookmarkBrowser",
+      "description": "Open bookmarks with Browser Application Path when configured. Otherwise use the system default.",
+      "default": true,
+      "required": false
+    },
+    {
+      "type": "dropdown",
+      "title": "Copy Link Shortcut",
+      "name": "copyLinkShortcut",
+      "description": "The keyboard shortcut used to copy the bookmark's link.",
+      "default": "cmd-c",
+      "required": false,
+      "data": [
+        {
+          "title": "⌘ C (Ctrl+C on Windows)",
+          "value": "cmd-c"
+        },
+        {
+          "title": "⌘ ⌥ C (Ctrl+Alt+C on Windows)",
+          "value": "cmd-opt-c"
+        }
+      ]
+    },
+    {
+      "type": "dropdown",
+      "title": "Search Strictness",
+      "name": "searchStrictness",
+      "description": "How closely a bookmark must match your search. A stricter search hides loose matches on short queries.",
+      "default": "0.4",
+      "required": false,
+      "data": [
+        {
+          "title": "Loose",
+          "value": "0.4"
+        },
+        {
+          "title": "Balanced",
+          "value": "0.3"
+        },
+        {
+          "title": "Strict",
+          "value": "0.2"
+        }
+      ]
+    },
+    {
+      "name": "bookmarkSources",
+      "title": "Bookmark Files or Directories",
+      "type": "textfield",
+      "required": false,
+      "description": "Absolute paths separated by |. Supports bookmark exports, Chromium Bookmarks, Firefox places.sqlite and Safari Bookmarks.plist."
+    },
+    {
+      "name": "browserPath",
+      "title": "Browser Application Path",
+      "type": "textfield",
+      "required": false,
+      "description": "Optional absolute browser application path for Open Bookmark's Browser."
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.openWithApp",
+    "clipboard.write",
+    "host.quicklinks.create",
+    "settings.open"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/5406694a270d116ea254f3676b49c2a4be500161/extensions/browser-bookmarks/",
+  "artifacts": {},
+  "files": {},
+  "author": "thomaslombart",
+  "icon": "resources/icon.png"
+}

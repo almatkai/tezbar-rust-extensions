@@ -1,0 +1,89 @@
+{
+  "hostCommit": "03cc54055b87eba19073d6d3412e3f5a5aa18cae",
+  "platform": "x86_64-pc-windows-msvc",
+  "rustc": "1.98.1",
+  "artifacts": {
+    "google-meet": {
+      "path": "target/debug/google-meet.exe",
+      "bytes": 7754752,
+      "sha256": "9a58dc8532a0b914c2c4fb0dfd2a5a13d8920c5751e7d763feda7bd38e8bf313",
+      "protocolInfo": {
+        "commands": [
+          "default-profile",
+          "default-profile-and-refocus",
+          "manual-profile",
+          "manual-profile-and-refocus"
+        ],
+        "id": "com.tezbar.native.google-meet",
+        "protocol": 1,
+        "sdkVersion": "0.1.1",
+        "version": "0.1.0"
+      },
+      "peDebugDirectorySize": 28
+    },
+    "google-drive": {
+      "path": "target/debug/google-drive.exe",
+      "bytes": 2478592,
+      "sha256": "503381b4e5800548e7859781e2972124712140edb38aa77c7fa87c9b6ad86707",
+      "protocolInfo": {
+        "commands": [
+          "index"
+        ],
+        "id": "com.tezbar.native.google-drive",
+        "protocol": 1,
+        "sdkVersion": "0.1.1",
+        "version": "0.1.0"
+      },
+      "peDebugDirectorySize": 28
+    }
+  },
+  "checks": {
+    "queueRowsAndCommandModes": "passed",
+    "cargoFmtCheck": "passed",
+    "fixtureProcessProtocol": "passed",
+    "productionBuildNoFixtureFeature": "passed",
+    "productionProcessSmoke": "passed",
+    "portableExecutableSymbolTable": "absent",
+    "pnpmTypecheck": "passed",
+    "pnpmTest": {
+      "passed": 750,
+      "skipped": 3
+    },
+    "standalonePdbReference": "absent"
+  },
+  "fixtureCoverage": {
+    "google-meet": [
+      "all four commands",
+      "credential-free setup",
+      "client ID validation",
+      "explicit consent",
+      "callback state mismatch",
+      "PKCE S256",
+      "scope by command",
+      "denial",
+      "cancellation",
+      "verified named account",
+      "expiry refresh",
+      "401 refresh retry",
+      "revoked refresh token",
+      "sign-out",
+      "DPAPI persistence"
+    ],
+    "google-drive": [
+      "index",
+      "missing mount setup",
+      "fuzzy search",
+      "folders",
+      "hidden files",
+      "exclusions",
+      "open",
+      "reveal",
+      "copy path",
+      "details",
+      "favorites",
+      "reindex",
+      "stale action rejection"
+    ]
+  },
+  "verificationBoundary": "Standalone JSONL process tests with synthetic beta.24 host effects, local files, and loopback OAuth and Meet responses. Live Google services, desktop focus and packages are outside this receipt."
+}

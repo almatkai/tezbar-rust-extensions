@@ -1,0 +1,12 @@
+Material Icons derives from the Raycast extension by creasty and contributors, under MIT.
+Pinned source: https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/material-icons/
+
+The executable embeds a 2,122-entry Google Fonts Material Icons metadata snapshot from https://fonts.google.com/metadata/icons .
+Snapshot SHA-256: a11ffe515c30e93b876ace34ede86ae88fe2677e480e44f8438aea4b2fbf2c7c
+
+SVG and PNG assets are fetched from https://fonts.gstatic.com/ . Google distributes Material Icons under the Apache License, Version 2.0.
+https://developers.google.com/fonts/docs/material_icons#licensing
+https://github.com/google/material-design-icons/blob/master/LICENSE
+
+See licenses/RAYCAST-LICENSE and licenses/GOOGLE-APACHE-2.0.
+The download writer uses tempfile 3.27.0 under MIT. See licenses/TEMPFILE-MIT.

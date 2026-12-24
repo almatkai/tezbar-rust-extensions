@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.whois",
+  "slug": "whois",
+  "name": "Whois",
+  "description": "Look up public domain and IP registration information using the authoritative RDAP service.",
+  "version": "0.1.0",
+  "author": "zavbala",
+  "icon": "resources/extension_icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.whois",
+    "d8efbf96-fc88-4c9b-b282-539f63f18e2d"
+  ],
+  "commands": [
+    {
+      "name": "whois",
+      "title": "Whois",
+      "description": "Look up public registration data for a domain or IP address.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "input",
+          "title": "Input",
+          "description": "Domain or IP to lookup",
+          "placeholder": "raycast.com, 1.1.1.1",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.whois:whois",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "registrarName",
+      "title": "Preferred Registrar Name",
+      "description": "The name of your preferred domain registrar. If provided along with the search URL, a 'Register' action will appear for available domains.",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "e.g. Namecheap"
+    },
+    {
+      "name": "registrarUrl",
+      "title": "Registrar Search URL",
+      "description": "The search URL for your registrar. Use '{domain}' where the domain name should be injected.",
+      "type": "textfield",
+      "required": false,
+      "placeholder": "e.g. https://www.namecheap.com/domains/registration/results/?domain={domain}"
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/whois/"
+}

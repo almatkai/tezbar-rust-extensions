@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kaomoji-search",
+  "slug": "kaomoji-search",
+  "name": "Kaomoji Search",
+  "description": "Search kaomoji, Japanese text emoticons, by keyword and copy them to the clipboard.",
+  "version": "0.1.0",
+  "author": "yalishanda",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/kaomoji-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.kaomoji-search",
+    "da34e506-4642-4a96-b1dc-56477312f1b1"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Kaomoji",
+      "description": "Search for kaomoji by a keyword description.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.kaomoji-search:index"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "displayMode",
+      "title": "Display Mode",
+      "required": false,
+      "description": "Choose how to display the results.",
+      "default": "list",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "List",
+          "value": "list"
+        },
+        {
+          "title": "Grid",
+          "value": "grid"
+        }
+      ]
+    },
+    {
+      "name": "primaryAction",
+      "title": "Primary Action",
+      "required": false,
+      "description": "Choose the primary action for the results.",
+      "default": "paste-to-active-app",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy-to-clipboard"
+        },
+        {
+          "title": "Paste to Active App",
+          "value": "paste-to-active-app"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

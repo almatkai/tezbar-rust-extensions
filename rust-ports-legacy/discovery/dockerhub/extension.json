@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dockerhub",
+  "slug": "dockerhub",
+  "name": "Docker Hub",
+  "description": "Search Docker Hub images, repositories, tags, extensions and plugins, and manage your Docker Hub personal access tokens.",
+  "version": "0.1.0",
+  "author": "k8scat",
+  "icon": "resources/docker-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/dockerhub/",
+  "platforms": [
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.dockerhub",
+    "38883ff2-0059-4e4b-8209-0ed4345918c8"
+  ],
+  "commands": [
+    {
+      "name": "search-image",
+      "title": "Search Images",
+      "description": "Search images on Docker Hub",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.dockerhub:search-image"
+      }
+    },
+    {
+      "name": "search-repository",
+      "title": "Search Repository",
+      "description": "Search repositories on Docker Hub",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.dockerhub:search-repository"
+      }
+    },
+    {
+      "name": "search-extension",
+      "title": "Search Extensions",
+      "description": "Search extensions on Docker Hub",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.dockerhub:search-extension"
+      }
+    },
+    {
+      "name": "search-plugin",
+      "title": "Search Plugins",
+      "description": "Search plugins on Docker Hub",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.dockerhub:search-plugin"
+      }
+    },
+    {
+      "name": "manage-access-token",
+      "title": "Manage Personal Access Token",
+      "description": "Manage personal access tokens on Docker Hub",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.dockerhub:manage-access-token"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "username",
+      "title": "Docker Hub Username",
+      "description": "Docker ID for Search Repository.",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "personalAccessToken",
+      "title": "Docker Hub Personal Access Token",
+      "description": "Read-enabled Docker Hub PAT for Search Repository.",
+      "type": "password",
+      "required": false
+    },
+    {
+      "name": "accountBearerToken",
+      "title": "Docker Hub Account Bearer",
+      "description": "Optional account bearer authorized to list personal access tokens. Used only by Manage Personal Access Token.",
+      "type": "password",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

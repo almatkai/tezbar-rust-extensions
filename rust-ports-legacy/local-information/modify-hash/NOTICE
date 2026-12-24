@@ -1,0 +1,13 @@
+Modify Hash native process port
+Copyright (c) 2022 Tisfeng. See LICENSE.
+
+The filesystem, media and ZIP modules are adapted from almatkai/modify-hash
+at eaf3a9bc6257fcf07f419d21806315c6eff50622. Media classification includes
+rules derived from file-type 21.3.4. See LICENSE-file-type.
+
+Raycast source identity and behavior reference
+raycast/extensions at 459326f4f557692a79246dba2d013746f56d724b
+extensions/modify-hash
+
+resources/hasher.png is from that Raycast pin.
+SHA-256 df59209ea6d50585d5fca4214ae616ce98c3bfb824b0b5fc79ab2f8063c94fc5

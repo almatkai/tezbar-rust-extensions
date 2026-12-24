@@ -1,0 +1,11 @@
+Thesaurus (Tezbar native Rust port)
+
+Upstream extension:
+- Raycast Store: https://www.raycast.com/ABukSwienty/thesaurus
+- Store ID: 09cb2f58-b8f4-401e-a6a2-5a490d64319b
+- Source repository: https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/thesaurus/
+- Author: ABukSwienty; Contributors: YourMCGeek, mbuvarp
+- License: MIT (see licenses/RAYCAST-LICENSE)
+
+External web data source:
+- Live lookups request public pages from Merriam-Webster's Thesaurus (https://www.merriam-webster.com/thesaurus/) and open Merriam-Webster Thesaurus/Dictionary pages in the user's browser on request. No Merriam-Webster dataset is bundled in this package.

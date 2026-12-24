@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.svgl",
+  "slug": "svgl",
+  "name": "Svgl",
+  "description": "Search SVG logos for brands and tech companies from svgl, copy them as SVG or React components, and request new logos.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/svgl/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.svgl",
+    "com.tezbar.svgl"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search SVG Logos",
+      "description": "Search SVG logos via svgl",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "preferences": [
+        {
+          "name": "svgDefaultAction",
+          "title": "SVG default Action",
+          "description": "Default action for the SVG",
+          "required": false,
+          "type": "dropdown",
+          "default": "copySvg",
+          "data": [
+            {
+              "value": "copySvg",
+              "title": "Copy SVG"
+            },
+            {
+              "value": "copySvgFile",
+              "title": "Copy SVG File"
+            },
+            {
+              "value": "copySvgWordmark",
+              "title": "Copy SVG Wordmark"
+            },
+            {
+              "value": "copyShadcnRegistry",
+              "title": "Copy shadcn/ui Registry"
+            },
+            {
+              "value": "copyReactComponent",
+              "title": "Copy React Component"
+            },
+            {
+              "value": "copyVueComponent",
+              "title": "Copy Vue Component"
+            },
+            {
+              "value": "copySvelteComponent",
+              "title": "Copy Svelte Component"
+            },
+            {
+              "value": "copyAngularComponent",
+              "title": "Copy Angular Component"
+            },
+            {
+              "value": "copySvgUrl",
+              "title": "Copy SVG URL"
+            },
+            {
+              "value": "copySvgWordmarkUrl",
+              "title": "Copy SVG Wordmark URL"
+            },
+            {
+              "value": "copyAstroComponent",
+              "title": "Copy Astro Component"
+            },
+            {
+              "value": "operation",
+              "title": "Operation"
+            },
+            {
+              "value": "svgInfo",
+              "title": "SVG Info"
+            }
+          ]
+        },
+        {
+          "name": "showWordmark",
+          "title": "Show Wordmark",
+          "description": "Show wordmark SVG copy actions in the action panel",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show wordmark actions"
+        },
+        {
+          "name": "defaultPackageManager",
+          "title": "Default Package Manager",
+          "description": "Default package manager",
+          "type": "dropdown",
+          "required": false,
+          "data": [
+            {
+              "value": "pnpm",
+              "title": "pnpm"
+            },
+            {
+              "value": "npm",
+              "title": "npm"
+            },
+            {
+              "value": "yarn",
+              "title": "yarn"
+            },
+            {
+              "value": "bun",
+              "title": "bun"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "request",
+      "title": "Request SVG Logo",
+      "description": "Request SVG logo to the svgl repository",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "setup-shadcn-registry",
+      "title": "Setup shadcn/ui Registry",
+      "description": "Copy svgl registry JSON to clipboard",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "shell.open",
+    "host.navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "1weiho",
+  "icon": "resources/icon.png"
+}

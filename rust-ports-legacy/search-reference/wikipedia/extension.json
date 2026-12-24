@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wikipedia",
+  "slug": "wikipedia",
+  "name": "Wikipedia",
+  "description": "Search and read Wikipedia articles by language.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/wikipedia/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.wikipedia",
+    "com.tezbar.wikipedia"
+  ],
+  "commands": [
+    {
+      "name": "search-page",
+      "title": "Search Page",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "arguments": [
+        {
+          "name": "title",
+          "placeholder": "Title",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "viewType",
+          "title": "View Type",
+          "type": "dropdown",
+          "default": "list",
+          "required": false,
+          "data": [
+            {
+              "title": "List",
+              "value": "list"
+            },
+            {
+              "title": "Grid",
+              "value": "grid"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "open-page",
+      "title": "Open Page",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "arguments": [
+        {
+          "name": "title",
+          "placeholder": "Title",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "random-page",
+      "title": "Random Page",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "featured-page",
+      "title": "Featured Page",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openIn",
+      "title": "Open In",
+      "type": "dropdown",
+      "default": "raycast",
+      "required": false,
+      "data": [
+        {
+          "title": "Tezbar",
+          "value": "raycast"
+        },
+        {
+          "title": "Browser",
+          "value": "browser"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "host.window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "vimtor",
+  "icon": "resources/icon.png"
+}

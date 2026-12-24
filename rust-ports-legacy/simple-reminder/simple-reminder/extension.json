@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.simple-reminder",
+  "slug": "simple-reminder",
+  "name": "Simple Reminder",
+  "description": "Set reminders in plain English, like \"remind me to call Jane at 6pm\", get notified on time, and see them in the Mac menu bar.",
+  "version": "0.1.0",
+  "author": "comoser",
+  "icon": "resources/logo.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/simple-reminder/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.simple-reminder",
+    "32870ac8-9e4e-4a64-8a37-71c7d21a7895"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Add Reminder",
+      "description": "Add a new reminder or check existing ones. You will be notified when the reminder time is reached.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.simple-reminder:index"
+      }
+    },
+    {
+      "name": "reminderNotifications",
+      "title": "Reminder System Notifications",
+      "description": "Background service to notify the user through a system notification when a reminder date is right up",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.simple-reminder:reminderNotifications"
+      }
+    },
+    {
+      "name": "reminderMenuBar",
+      "title": "Reminder Menu Bar",
+      "subtitle": "Simple Reminder",
+      "description": "See your simple reminders in your macOS menu bar.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 60000,
+      "icon": "resources/menu-bar-logo.png",
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.simple-reminder:reminderMenuBar"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "mobileNotificationNtfy",
+      "description": "With this option turned on, you will receive notifications (through ntfy) in your mobile phone when a reminder time is up",
+      "type": "checkbox",
+      "default": false,
+      "required": false,
+      "label": "Mobile notifications with ntfy",
+      "title": "Mobile Notifications"
+    },
+    {
+      "name": "mobileNotificationNtfyTopic",
+      "description": "Specify the topic you want to receive notifications in. Can be used for the default ntfy server or a self-hosted one",
+      "type": "textfield",
+      "default": "",
+      "required": false,
+      "title": "ntfy topic"
+    },
+    {
+      "name": "mobileNotificationNtfyServerUrl",
+      "description": "When ntfy mobile notifications are on, if this url is set (from a self-hosted ntfy server), it will be used to send the notification",
+      "type": "textfield",
+      "default": "",
+      "placeholder": "Only use this if you're using a self-hosted ntfy server",
+      "required": false,
+      "title": "ntfy server url"
+    },
+    {
+      "name": "mobileNotificationNtfyServerAccessToken",
+      "description": "When ntfy mobile notifications are on and a self-hosted ntfy url is being used, this is the authentication access token to use to authenticate against the server",
+      "type": "password",
+      "default": "",
+      "placeholder": "Only use this if you're using a self-hosted ntfy server",
+      "required": false,
+      "title": "ntfy server access token"
+    }
+  ],
+  "capabilities": [
+    "background.retain",
+    "background.release",
+    "clipboard.write",
+    "dialog.confirm",
+    "notifications.show",
+    "notifications.remove",
+    "tray.set",
+    "tray.remove"
+  ],
+  "artifacts": {},
+  "files": {}
+}

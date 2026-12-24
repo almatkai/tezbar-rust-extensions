@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.granola",
+  "slug": "granola",
+  "name": "Granola",
+  "description": "Import, search, and export Granola meetings with your API key or a local collection.",
+  "version": "0.1.0",
+  "author": "Rob",
+  "icon": "assets/extension-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/granola",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.granola",
+    "9bc7e304-9102-40c5-8eb9-4fde9018739e"
+  ],
+  "commands": [
+    {
+      "name": "search-notes",
+      "title": "Search Notes",
+      "description": "Search imported Granola meeting titles and summaries",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.granola:search-notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-note",
+      "title": "Create Note",
+      "description": "Hand off a new recording to the Granola desktop app",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.granola:create-note",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export-transcripts",
+      "title": "Export Transcripts",
+      "description": "Select Granola transcripts to copy as Markdown",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.granola:export-transcripts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export-notes",
+      "title": "Export Notes",
+      "description": "Select Granola notes to copy as Markdown",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.granola:export-notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-note-from-transcript",
+      "title": "Create Note from Transcript",
+      "description": "Make a local Markdown draft from a pasted transcript",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.granola:create-note-from-transcript",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-people",
+      "title": "Search People",
+      "description": "Find attendees and their imported meetings",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.granola:search-people",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-companies",
+      "title": "Search Companies",
+      "description": "Find meetings by attendee email domain",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.granola:search-companies",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "Granola API Key",
+      "description": "Your own key from Granola > Settings > Connectors > API keys (Business or Enterprise). A read-only key is enough."
+    },
+    {
+      "name": "createdBefore",
+      "type": "textfield",
+      "required": false,
+      "title": "Granola Created Before",
+      "description": "Optional UTC cutoff (YYYY-MM-DD) for browsing older Granola meetings."
+    },
+    {
+      "name": "collectionPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Local Collection Path",
+      "description": "Set an absolute JSON path to use the local collection instead of the Granola API."
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

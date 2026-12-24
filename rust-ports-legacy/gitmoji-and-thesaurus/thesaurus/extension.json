@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.thesaurus",
+  "slug": "thesaurus",
+  "name": "Thesaurus",
+  "description": "Look up synonyms and antonyms for any word, or the selected text, on Merriam-Webster's Thesaurus.",
+  "version": "0.1.0",
+  "author": "ABukSwienty",
+  "icon": "resources/extension_icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/thesaurus/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.thesaurus",
+    "09cb2f58-b8f4-401e-a6a2-5a490d64319b"
+  ],
+  "commands": [
+    {
+      "name": "thesaurus",
+      "title": "Thesaurus Search",
+      "description": "Thesaurus search",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.thesaurus:thesaurus"
+      }
+    },
+    {
+      "name": "thesaurus-search-selected",
+      "title": "Thesaurus Search Selected",
+      "subtitle": "Thesaurus",
+      "description": "Search the thesaurus using the selected text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.thesaurus:thesaurus-search-selected"
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "clipboard.write",
+    "selection.read",
+    "shell.open",
+    "window.visibility",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

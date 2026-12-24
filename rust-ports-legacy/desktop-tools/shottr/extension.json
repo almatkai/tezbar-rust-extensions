@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shottr",
+  "slug": "shottr",
+  "name": "Shottr",
+  "description": "Take screenshots with Shottr on your Mac: full screen, area, window, scrolling and delayed captures, OCR text recognition, and open uploads.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/shottr/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.shottr",
+    "34f0894a-e1e8-4373-8162-95cf92e05cf6"
+  ],
+  "commands": [
+    {
+      "name": "sstr",
+      "title": "Open Shottr",
+      "description": "Open Shottr App",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:sstr"
+      }
+    },
+    {
+      "name": "ssst",
+      "title": "Open Shottr Settings",
+      "description": "Open Shottr Settings App",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:ssst"
+      }
+    },
+    {
+      "name": "ssfs",
+      "title": "Capture Fullscreen",
+      "description": "Fullscreen Screenshot",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:ssfs"
+      }
+    },
+    {
+      "name": "ssa",
+      "title": "Capture Area",
+      "description": "Area Screenshot",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:ssa"
+      }
+    },
+    {
+      "name": "ssw",
+      "title": "Capture Repeat",
+      "description": "Repeat Screenshot",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:ssw"
+      }
+    },
+    {
+      "name": "ssrg",
+      "title": "Capture Window",
+      "description": "Window Screenshot",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:ssrg"
+      }
+    },
+    {
+      "name": "sss",
+      "title": "Capture Scrolling",
+      "description": "Scrolling Screenshot",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:sss"
+      }
+    },
+    {
+      "name": "sssr",
+      "title": "Capture Scrolling Reverse",
+      "description": "Scrolling Reverse Screenshot",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:sssr"
+      }
+    },
+    {
+      "name": "ssds",
+      "title": "Capture Delayed",
+      "description": "Delayed Screenshot",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "delay",
+          "placeholder": "Delay (secs)",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "inlineArgument": {
+          "name": "delay",
+          "title": "Delay in seconds",
+          "prompt": "Delay (default 3 seconds)",
+          "validation": {
+            "kind": "integer",
+            "min": 0,
+            "max": 86400,
+            "maxLength": 5,
+            "message": "Enter a delay from 0 to 86400 seconds"
+          }
+        },
+        "id": "extcmd:raycast.shottr:ssds"
+      }
+    },
+    {
+      "name": "ssap",
+      "title": "Capture Append",
+      "description": "Append Screenshot",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:ssap"
+      }
+    },
+    {
+      "name": "sso",
+      "title": "OCR",
+      "description": "Optical Character Recognition",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:sso"
+      }
+    },
+    {
+      "name": "ssc",
+      "title": "Load Clipboard",
+      "description": "Load from Clipboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:ssc"
+      }
+    },
+    {
+      "name": "ssf",
+      "title": "Load File",
+      "description": "Load from File",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:ssf"
+      }
+    },
+    {
+      "name": "ssu",
+      "title": "Uploads",
+      "description": "Open Uploads",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.shottr:ssu"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "closeMainWindow",
+      "title": "Close Main Window",
+      "description": "Close the Tezbar window before sending the command to Shottr.",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "label": "Close Tezbar before capturing"
+    }
+  ],
+  "capabilities": [
+    "apps.list",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "fernando_barrios",
+  "icon": "resources/icon.png"
+}

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0"><dict>
+    <key>NSCalendarsFullAccessUsageDescription</key>
+    <string>Display your enabled calendars in Menubar Calendar.</string>
+    <key>NSCalendarsUsageDescription</key>
+    <string>Display your enabled calendars in Menubar Calendar.</string>
+    <key>NSRemindersFullAccessUsageDescription</key>
+    <string>Display and manage reminders from your enabled lists in Menubar Calendar.</string>
+    <key>NSRemindersUsageDescription</key>
+    <string>Display and manage reminders from your enabled lists in Menubar Calendar.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Control your Flow Timer sessions from Tezbar.</string>
+</dict></plist>

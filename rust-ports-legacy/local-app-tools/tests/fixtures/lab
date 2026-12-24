@@ -1,0 +1,23 @@
+#!/bin/sh
+set -eu
+case "$1:$2" in
+    list:--launch)
+        test "$3" = filters
+        printf '%s\n' '{"folders":[{"id":"folder-1","name":"Development"}],"tags":[],"languages":[]}'
+        ;;
+    search:--launch)
+        shift 2
+        if [ "$1" = --folder ]; then
+            test "$2" = folder-1
+            shift 2
+        fi
+        test "$1" = --
+        test "$#" = 2
+        case "$2" in
+            "error") exit 42 ;;
+            "" | "codec" | '-x; $(touch SHOULD_NOT_RUN)') cat "$(dirname "$0")/snippets.json" ;;
+            *) printf '%s\n' '{"snippets":[]}' ;;
+        esac
+        ;;
+    *) exit 43 ;;
+esac

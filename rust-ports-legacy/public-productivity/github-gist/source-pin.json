@@ -1,0 +1,15 @@
+{
+  "storeId": "e0b18790-ecc7-404d-be74-573372dfe450",
+  "storeUrl": "https://www.raycast.com/koinzhang/github-gist",
+  "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+  "waveRow": 348,
+  "nativeId": "com.tezbar.native.github-gist",
+  "sourcePath": "extensions/github-gist",
+  "sourceManifestSha256": "f1530711dcc8cbf15d94ab8f43e8a62a1a51b1ee43435feaa678b00f1d03fea5",
+  "iconSha256": "b811dad4408361d82550c57c3515e2d5072e8fc2e5b66a986f8e272b0c3490c8",
+  "licenseSha256": "7f727f8b20cdd0e65f84e70b9cac2fce337dcecee4dc88955eb012ea27f02755",
+  "ordinaryModes": {
+    "search-gists": "view",
+    "create-gist": "view"
+  }
+}

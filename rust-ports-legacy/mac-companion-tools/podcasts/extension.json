@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.podcasts",
+  "slug": "podcasts",
+  "name": "Podcasts",
+  "description": "Control playback in Apple Podcasts on this Mac.",
+  "version": "0.1.0",
+  "author": "ron-myers",
+  "icon": "assets/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/podcasts",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.podcasts",
+    "c323c111-1830-4bbe-a818-e1e69cd34dba"
+  ],
+  "commands": [
+    {
+      "name": "play",
+      "title": "Play",
+      "subtitle": "Podcasts",
+      "description": "Plays current episode in Podcasts",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.podcasts:play",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pause",
+      "title": "Pause",
+      "subtitle": "Podcasts",
+      "description": "Pause current episode in Podcasts.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.podcasts:pause",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "togglePlayPause",
+      "title": "Toggle Play/Pause",
+      "subtitle": "Podcasts",
+      "description": "Toggles play/pause of current episode in Podcasts",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.podcasts:togglePlayPause",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "rewind",
+      "title": "Rewind 15 seconds",
+      "subtitle": "Podcasts",
+      "description": "Rewind the current episode in Podcasts by 15 seconds.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.podcasts:rewind",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "skipThirtySeconds",
+      "title": "Skip 30 seconds",
+      "subtitle": "Podcasts",
+      "description": "Skip the current episode in Podcasts by 30 seconds.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "id": "extcmd:raycast.podcasts:skipThirtySeconds",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "apps.list",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

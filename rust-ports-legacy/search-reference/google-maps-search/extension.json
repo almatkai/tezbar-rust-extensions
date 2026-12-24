@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-maps-search",
+  "slug": "google-maps-search",
+  "name": "Google Maps Search",
+  "description": "Search Google Maps and get directions from current, home, or custom locations.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/google-maps-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.google-maps-search",
+    "com.tezbar.google-maps-search"
+  ],
+  "commands": [
+    {
+      "name": "travelHome",
+      "title": "Get Me Home",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "travelTo",
+      "title": "Get Me Somewhere",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "quickSearchMaps",
+      "title": "Quickly Search Google Maps",
+      "mode": "no-view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Location or Category",
+          "type": "text",
+          "required": true
+        }
+      ]
+    },
+    {
+      "name": "find",
+      "title": "Search Google Maps",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "homeAddress",
+      "title": "Home Address",
+      "type": "textfield",
+      "required": false,
+      "description": "Used when you request directions to or from home."
+    },
+    {
+      "name": "preferredOrigin",
+      "title": "Preferred Starting Location",
+      "type": "dropdown",
+      "default": "curloc",
+      "required": false,
+      "data": [
+        {
+          "title": "Current Location",
+          "value": "curloc"
+        },
+        {
+          "title": "Home",
+          "value": "home"
+        },
+        {
+          "title": "Custom Address",
+          "value": "custom"
+        }
+      ]
+    },
+    {
+      "name": "preferredMode",
+      "title": "Preferred Mode of Transport",
+      "type": "dropdown",
+      "default": "transit",
+      "required": false,
+      "data": [
+        {
+          "title": "Driving",
+          "value": "driving"
+        },
+        {
+          "title": "Transit",
+          "value": "transit"
+        },
+        {
+          "title": "Walking",
+          "value": "walking"
+        },
+        {
+          "title": "Cycling",
+          "value": "bicycling"
+        }
+      ]
+    },
+    {
+      "name": "useSelected",
+      "title": "Autofill Directions Destination",
+      "label": "Use selected or clipboard text",
+      "type": "checkbox",
+      "required": false,
+      "default": false
+    },
+    {
+      "name": "saveSearchHistory",
+      "title": "Save Search History",
+      "label": "Save searches opened in Google Maps",
+      "type": "checkbox",
+      "required": false,
+      "default": true
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "ratoru",
+  "icon": "resources/icon.png"
+}

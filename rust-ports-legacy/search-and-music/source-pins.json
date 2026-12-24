@@ -1,0 +1,61 @@
+{
+  "kagi-search": {
+    "waveRow": 309,
+    "storeId": "c6b7e69f-3a12-4731-9e44-ebddb7d8fa44",
+    "storeUrl": "https://www.raycast.com/fearoffish/kagi-search",
+    "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+    "sourceGitTree": "0acf6fda8dc7e54ef50e29176be0b5badf8f8540",
+    "sourceManifestSha256": "c31ddbb0a40a73b2714eb2f4a48a96c9ee43dccb5d294060b02cc46414aa3c00",
+    "sourceUrl": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/kagi-search",
+    "nativeId": "com.tezbar.native.kagi-search",
+    "platforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    }
+  },
+  "youtube-search": {
+    "waveRow": 247,
+    "storeId": "07008e92-3034-4970-abf5-58dcfeccc559",
+    "storeUrl": "https://www.raycast.com/muhammetakay/youtube-search",
+    "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+    "sourceGitTree": "6274e46d4558ad78a7c2ccc7bc7c92257412d47f",
+    "sourceManifestSha256": "4025fb1c6f35788d4ccf1ac305e15605fbf220e7d3460d1c22fd3ae1021c7787",
+    "sourceUrl": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/youtube-search",
+    "nativeId": "com.tezbar.native.youtube-search",
+    "platforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "searchSelectText": "no-view"
+    }
+  },
+  "idonthavespotify": {
+    "waveRow": 372,
+    "storeId": "57f6ef92-565c-4af1-96ca-161780092ea5",
+    "storeUrl": "https://www.raycast.com/sjdonado/idonthavespotify",
+    "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+    "sourceGitTree": "1350a71b64df52611cc8658b93a5251e0fb01aad",
+    "sourceManifestSha256": "645f330479c0bdec7c39adf654952cb5daf3c13a6f81ee31a656c2c012084216",
+    "sourceUrl": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/idonthavespotify",
+    "nativeId": "com.tezbar.native.idonthavespotify",
+    "platforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "toSpotify": "no-view",
+      "toYouTube": "no-view",
+      "toAppleMusic": "no-view",
+      "toDeezer": "no-view",
+      "toSoundCloud": "no-view",
+      "toTidal": "no-view",
+      "toQobuz": "no-view",
+      "toBandcamp": "no-view",
+      "toPandora": "no-view"
+    }
+  }
+}

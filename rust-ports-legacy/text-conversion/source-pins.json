@@ -1,0 +1,51 @@
+[
+  {
+    "waveRow": 364,
+    "slug": "encoding-tools",
+    "storeId": "5dcea8df-e42c-4a4a-aa9c-6bc486847943",
+    "storeUrl": "https://www.raycast.com/eth-p/encoding-tools",
+    "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+    "sourcePath": "extensions/encoding-tools/",
+    "sourceUrl": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/encoding-tools/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryCommandIds": [
+      "base64-decode",
+      "base64-encode",
+      "bcrypt",
+      "md5",
+      "sha1",
+      "sha256",
+      "sha512"
+    ],
+    "ordinaryModes": {
+      "md5": "no-view",
+      "sha1": "no-view",
+      "sha256": "no-view",
+      "sha512": "no-view",
+      "base64-encode": "no-view",
+      "base64-decode": "no-view",
+      "bcrypt": "no-view"
+    }
+  },
+  {
+    "waveRow": 329,
+    "slug": "type-snob",
+    "storeId": "8ba9b3f0-a8ad-4821-9d42-70056ca80802",
+    "storeUrl": "https://www.raycast.com/sawyerh/type-snob",
+    "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+    "sourcePath": "extensions/type-snob/",
+    "sourceUrl": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/type-snob/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryCommandIds": [
+      "index"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    }
+  }
+]

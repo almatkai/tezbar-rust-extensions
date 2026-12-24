@@ -1,0 +1,13 @@
+{
+  "waveRow": 292,
+  "storeId": "0bf54336-1f39-4d38-8d0c-1ff13b4e92f8",
+  "storeUrl": "https://www.raycast.com/reckoning-dev/zotero",
+  "sourceCommit": "86a5e3dc08b9e9c30a9ef9c78228701ef375f3d6",
+  "sourcePath": "extensions/zotero/",
+  "sourceManifestSha256": "7580f078c932ab569e3e41981af7a38080c0d8d635ecff3262deeeee585c07b3",
+  "nativeId": "com.tezbar.native.zotero",
+  "ordinaryModes": {
+    "commandSearchZotero": "view"
+  },
+  "iconSha256": "ba457ec08567224051114d2feafa6084c7baf1f4d9eadffbb9b20141338bfba3"
+}

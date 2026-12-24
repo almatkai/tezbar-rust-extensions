@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cheatsheets",
+  "slug": "cheatsheets",
+  "name": "Cheatsheets",
+  "description": "Find and read Devhints programming cheatsheets.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/cheatsheets/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.cheatsheets",
+    "com.tezbar.cheatsheets"
+  ],
+  "commands": [
+    {
+      "name": "show-cheatsheets",
+      "title": "Show Cheatsheets",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "destiner",
+  "icon": "resources/icon.png"
+}

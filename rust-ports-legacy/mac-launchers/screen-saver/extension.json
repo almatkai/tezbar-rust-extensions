@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.screen-saver",
+  "slug": "screen-saver",
+  "name": "Screen Saver",
+  "description": "Start the screen saver on your Mac instantly, from a command or a hotkey.",
+  "version": "0.1.0",
+  "author": "koinzhang",
+  "icon": "resources/screen-saver.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/9eec094e87a21d26b55df98dc74e7c7ba5a718ce/extensions/screen-saver/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.screen-saver",
+    "ae3364fc-9057-441a-afea-0d180e8e2f88"
+  ],
+  "commands": [
+    {
+      "name": "start-screen-saver",
+      "title": "Start Screen Saver",
+      "description": "Start screen saver of your Mac.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.screen-saver:start-screen-saver"
+      },
+      "subtitle": "Screen Saver"
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

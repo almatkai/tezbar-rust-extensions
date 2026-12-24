@@ -1,0 +1,27 @@
+{
+  "easy-new-file": [
+    "explicit name, reveal target, collision and traversal",
+    "selection then clipboard fallback",
+    "custom binary import, duplicate rejection, reuse",
+    "Office archives and form creation",
+    "open failure preserves the newly created file"
+  ],
+  "open-folders": [
+    "folder browse, hidden filtering and copy",
+    "download ordering and cancel Trash",
+    "every direct open and speed dial",
+    "pin and recent persistence across process restart"
+  ],
+  "bear": [
+    "Bear 1 and 2 read-only schemas, matching, tags, locked and excluded notes",
+    "preview and encoded window, capture and create effects",
+    "native tray install, item action and removal"
+  ],
+  "craftdocs": [
+    "read-only FTS5 block and document query plus Space filtering",
+    "encoded open and create targets",
+    "daily shortcuts and leap-date validation",
+    "append URL and clipboard fallback",
+    "Space rename and disable persistence; originals byte-for-byte unchanged"
+  ]
+}

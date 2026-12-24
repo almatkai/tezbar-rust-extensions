@@ -1,0 +1,42 @@
+{
+  "icons": [
+    {
+      "path": "resources/assets/extension-icon.png",
+      "source": "upstream/assets/extension-icon.png",
+      "sha256": "4a544816340e881bea7fb38b84a1a5b8d1d7b251692226d9c2221993597c8b2c",
+      "bytes": 4839
+    },
+    {
+      "path": "resources/media/video-downloader.png",
+      "source": "upstream/media/video-downloader.png",
+      "sha256": "f1354070b45710a9ace5ac444ec7a0854b7dd86320029d6fffbaca72bd21379c",
+      "bytes": 359286
+    },
+    {
+      "path": "resources/metadata/video-downloader-1.png",
+      "source": "upstream/metadata/video-downloader-1.png",
+      "sha256": "f1354070b45710a9ace5ac444ec7a0854b7dd86320029d6fffbaca72bd21379c",
+      "bytes": 359286
+    },
+    {
+      "path": "resources/metadata/video-downloader-2.png",
+      "source": "upstream/metadata/video-downloader-2.png",
+      "sha256": "e6ef6db6776271fb90fa78c71c5e030be2d545863cb4e7c7bf56f7589085374d",
+      "bytes": 427960
+    },
+    {
+      "path": "resources/metadata/video-downloader-3.png",
+      "source": "upstream/metadata/video-downloader-3.png",
+      "sha256": "4de86018e76313aa5ae8821403ae04865f79ad47657995b1b324d59d8bec6383",
+      "bytes": 355622
+    },
+    {
+      "path": "resources/metadata/video-downloader-4.png",
+      "source": "upstream/metadata/video-downloader-4.png",
+      "sha256": "2d71a307dbf3a3127536df5a64910922c22b72276662676a9d32c846705ee159",
+      "bytes": 334335
+    }
+  ],
+  "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+  "storeId": "30370bf8-bb2c-41ad-844b-ff661ae4337a"
+}

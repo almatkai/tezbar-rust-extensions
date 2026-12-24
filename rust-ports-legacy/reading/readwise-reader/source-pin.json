@@ -1,0 +1,22 @@
+{
+  "waveRow": 282,
+  "storeId": "d3247adc-66e4-4927-98a6-551d67a1258c",
+  "storeUrl": "https://www.raycast.com/zach/readwise-reader",
+  "sourceCommit": "9eec094e87a21d26b55df98dc74e7c7ba5a718ce",
+  "sourcePath": "extensions/readwise-reader/",
+  "sourceManifestSha256": "f7fb4b22d8a844644361cc9fb1c161c9c4de403e45128443cdb8c399e788bb4d",
+  "nativeId": "com.tezbar.native.readwise-reader",
+  "ordinaryModes": {
+    "open-inbox": "no-view",
+    "open-later": "no-view",
+    "open-archive": "no-view",
+    "open-home": "no-view",
+    "save-link": "no-view",
+    "save-links": "view",
+    "save-selection": "no-view",
+    "save-clipboard": "no-view",
+    "search": "no-view",
+    "open-shortlist": "no-view",
+    "list-documents": "view"
+  }
+}

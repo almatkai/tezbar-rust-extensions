@@ -1,0 +1,52 @@
+{
+  "target": "Tezbar beta.24",
+  "targetCommit": "03cc540",
+  "ports": {
+    "unix-timestamp": {
+      "storeId": "a8d461aa-3521-46b6-8f42-4c561a8f8368",
+      "storeUrl": "https://www.raycast.com/destiner/unix-timestamp",
+      "sourceCommit": "886cbd73fe377ad1d8f0c17083e6cd4c96748a33",
+      "source": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/unix-timestamp",
+      "sourceManifestSha256": "14a563c28ceea07cf6c295a8d0b6841b8e1da8be622b017d8a26758963a11404",
+      "nativeId": "com.tezbar.native.unix-timestamp",
+      "commands": {
+        "current-timestamp": "no-view",
+        "timestamp-to-date": "view",
+        "date-to-timestamp": "view"
+      }
+    },
+    "raycast-timezone-converter": {
+      "storeId": "88224f81-2df0-4bf1-aa09-8857d5ba06bb",
+      "storeUrl": "https://www.raycast.com/joao.mainka/raycast-timezone-converter",
+      "sourceCommit": "c4e0f79975a011e16032382f2d1263f712f8b43c",
+      "source": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/timezone-converter",
+      "sourceManifestSha256": "a2fa13618b676125a9ef3af8568a2782f5057738011cfaa67f2fc801cd9143ca",
+      "nativeId": "com.tezbar.native.raycast-timezone-converter",
+      "commands": {
+        "index": "view"
+      }
+    },
+    "calendar": {
+      "storeId": "fed7bf0c-eed3-4af2-95ed-7ec1be5e273d",
+      "storeUrl": "https://www.raycast.com/fuksman/calendar",
+      "sourceCommit": "3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae",
+      "source": "https://github.com/raycast/extensions/tree/3627d9b15ba4506ca8c8ac9d93c4585c5d2ec7ae/extensions/calendar",
+      "sourceManifestSha256": "d9f298d9baf35d44b9c3b3d63081894e35e1a4d13bed70beb7fac6ca7af8b67a",
+      "nativeId": "com.tezbar.native.calendar",
+      "commands": {
+        "index": "view"
+      }
+    },
+    "copy-path": {
+      "storeId": "bf72f769-a5aa-4e6f-968a-714c9dc61daf",
+      "storeUrl": "https://www.raycast.com/koinzhang/copy-path",
+      "sourceCommit": "8d846393b506d23c5d9ebae29bb35e3dc7653829",
+      "source": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/copy-path",
+      "sourceManifestSha256": "d12c58f5bc40132184eeadcb6bf09d190ff2ea54831c99089789cec22880045c",
+      "nativeId": "com.tezbar.native.copy-path",
+      "commands": {
+        "copy-path": "no-view"
+      }
+    }
+  }
+}

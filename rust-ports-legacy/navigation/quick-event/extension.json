@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quick-event",
+  "slug": "quick-event",
+  "name": "Quick Event",
+  "version": "0.1.0",
+  "description": "Create Apple Calendar events or open a Windows calendar draft from natural language.",
+  "author": "mblode",
+  "icon": "resources/command-icon.png",
+  "repository": "https://github.com/raycast/extensions/tree/eb711e05870440e012d06bfeb43fea8c0319b9c4/extensions/quick-event/",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.quick-event"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Create Quick Event",
+      "subtitle": "Calendar",
+      "description": "Create a new event in your calendar",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "concurrency": "serialize"
+    }
+  ],
+  "preferences": [
+    {
+      "name": "calendars",
+      "type": "textfield",
+      "required": false,
+      "title": "Your calendars",
+      "description": "Specify your calendar or multiple calendars (comma separated)",
+      "placeholder": "calendar1,calendar2,..."
+    },
+    {
+      "name": "focus",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Focus Calendar on Completion",
+      "title": "Focus Calendar on Completion",
+      "description": "Checkbox to focus on created event in Calendar application on completion"
+    }
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {},
+  "verification": [
+    {
+      "platform": "macOS",
+      "state": "not-run",
+      "note": "Installed-host desktop acceptance pending."
+    },
+    {
+      "platform": "Windows",
+      "state": "not-run",
+      "note": "Installed-host desktop acceptance pending."
+    }
+  ]
+}

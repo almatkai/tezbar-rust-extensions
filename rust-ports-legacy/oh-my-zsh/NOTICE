@@ -1,0 +1,9 @@
+The embedded README documentation is from the Oh My Zsh project by Robby
+Russell and contributors. The repository's MIT license is included at
+licenses/OH-MY-ZSH-LICENSE. Original plugin-specific licenses are included at
+licenses/oh-my-zsh-plugins/ under the respective plugin names.
+
+The original READMEs are available in each plugin directory at this revision:
+https://github.com/ohmyzsh/ohmyzsh/tree/2dee1cb94f5221de0bc13f4f3fa3680d58207f9e/plugins
+
+The icon is from k8scat's Raycast extension. See licenses/RAYCAST-LICENSE.

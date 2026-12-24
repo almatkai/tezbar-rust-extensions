@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.system-information",
+  "slug": "system-information",
+  "name": "System Information",
+  "description": "View your system info like processor, memory, serial number, OS version, disk space, IP addresses and running processes, on Mac and Windows.",
+  "author": "Visual-Studio-Coder",
+  "version": "0.1.0",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/system-information/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.system-information",
+    "8c833977-623a-42ba-a30d-cc5a11c9da2b"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "View System Information",
+      "description": "View your system information",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.system-information:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "capabilities": [
+    "dialog.confirm",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

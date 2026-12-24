@@ -1,0 +1,58 @@
+{
+  "hostRelease": "0.3.0-beta.24",
+  "hostCommit": "03cc540",
+  "sdkRev": "413d0cc6923023d14188315ba405b40b49f68fd1",
+  "extensions": {
+    "f1-standings": {
+      "waveRow": 306,
+      "observedPopularityRank": 274,
+      "storeId": "24011643-ba33-4622-b53e-580b310e2ea9",
+      "storeUrl": "https://www.raycast.com/csigritz/f1-standings",
+      "sourceCommit": "18750b5bc7fe87eb76991e86f0cda47200daa48f",
+      "repository": "https://github.com/raycast/extensions/tree/18750b5bc7fe87eb76991e86f0cda47200daa48f/extensions/f1-standings/",
+      "nativeId": "com.tezbar.native.f1-standings",
+      "ordinaryCommands": {
+        "driver": "view",
+        "constructor": "view",
+        "schedule": "view"
+      },
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    "google-trends": {
+      "waveRow": 359,
+      "observedPopularityRank": 328,
+      "storeId": "139c0131-dde7-43fb-8579-9cc1e9530069",
+      "storeUrl": "https://www.raycast.com/Kang/google-trends",
+      "sourceCommit": "dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8",
+      "repository": "https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/google-trends/",
+      "nativeId": "com.tezbar.native.google-trends",
+      "ordinaryCommands": {
+        "daily": "view",
+        "realtime": "view"
+      },
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ]
+    },
+    "material-icons": {
+      "waveRow": 363,
+      "observedPopularityRank": 332,
+      "storeId": "194a6015-0559-4ea6-99c4-32cc1578cf06",
+      "storeUrl": "https://www.raycast.com/creasty/material-icons",
+      "sourceCommit": "5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b",
+      "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/material-icons/",
+      "nativeId": "com.tezbar.native.material-icons",
+      "ordinaryCommands": {
+        "index": "view"
+      },
+      "portPlatforms": [
+        "macOS",
+        "Windows"
+      ]
+    }
+  }
+}

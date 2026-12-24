@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.confluence",
+  "slug": "confluence",
+  "name": "Confluence",
+  "description": "Search Confluence pages, blogs and people, see recent and popular pages, and create pages, blogs and whiteboards across your Atlassian sites.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "icon": "resources/command-icon.png",
+  "platforms": [
+    "Windows",
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.confluence",
+    "com.tezbar.confluence"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search",
+      "subtitle": "Confluence",
+      "description": "Search for pages and blogs across Confluence.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "people",
+      "title": "People",
+      "subtitle": "Confluence",
+      "description": "Search for people in Confluence.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "recent",
+      "title": "Recent",
+      "subtitle": "Confluence",
+      "description": "See your recently viewed pages.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "popular",
+      "title": "Popular",
+      "subtitle": "Confluence",
+      "description": "See what's popular in Confluence.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "go",
+      "title": "Go",
+      "subtitle": "Confluence",
+      "description": "Quickly jump to useful places in Confluence.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "switch-site",
+      "title": "Switch Site",
+      "subtitle": "Confluence",
+      "description": "Switch your active Confluence site.",
+      "mode": "view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "new-page",
+      "title": "Create Page",
+      "subtitle": "Confluence",
+      "description": "Create a new page.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "new-blog",
+      "title": "Create Blog",
+      "subtitle": "Confluence",
+      "description": "Create a new blog.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    },
+    {
+      "name": "new-whiteboard",
+      "title": "Create Whiteboard",
+      "subtitle": "Confluence",
+      "description": "Create a new whiteboard.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/confluence-search/",
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "siteUrl",
+      "title": "Confluence Cloud Site",
+      "description": "Primary site URL, for example https://example.atlassian.net",
+      "type": "textfield",
+      "required": true
+    },
+    {
+      "name": "secondSiteUrl",
+      "title": "Second Confluence Cloud Site",
+      "description": "Optional second site URL on the same Atlassian account.",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "atlassianEmail",
+      "title": "Atlassian Email",
+      "description": "Email for the API token owner.",
+      "type": "textfield",
+      "required": false
+    },
+    {
+      "name": "atlassianToken",
+      "title": "Atlassian API Token",
+      "description": "User-owned API token for direct Confluence Cloud REST calls.",
+      "type": "password",
+      "required": false
+    }
+  ],
+  "author": "tbrown"
+}

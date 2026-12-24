@@ -1,0 +1,14 @@
+{
+  "storeId": "688897de-62df-48a4-8fb8-58149d057389",
+  "storeUrl": "https://www.raycast.com/karbassi/quick-call",
+  "sourceCommit": "480c8790efdca370fda96f8f95bc914604e362d5",
+  "sourcePath": "extensions/quick-call/",
+  "nativeId": "com.tezbar.native.quick-call",
+  "slug": "quick-call",
+  "sourceManifestSha256": "1007347538eda61b1b94b87db9c622cecd417d41cec4213e68532c43ba13f562",
+  "files": {
+    "package.json": "1007347538eda61b1b94b87db9c622cecd417d41cec4213e68532c43ba13f562",
+    "src/quick-call.tsx": "569ae70a9afe4921224ccb45cd3a696dd683cc1159e1a4344472b91b7c1fddc5",
+    "assets/phone-icon.png": "ba2416315e39b6f36daf5e33f6121d4e934b107924b106b0aa2e0b64fa212883"
+  }
+}

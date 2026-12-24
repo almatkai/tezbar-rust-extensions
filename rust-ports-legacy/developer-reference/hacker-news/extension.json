@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hacker-news",
+  "slug": "hacker-news",
+  "name": "Hacker News",
+  "description": "Read Hacker News feeds, search stories, open discussions, and copy article links.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/f8e165c85832e16d9c24152bbb98b4871b954fc8/extensions/hacker-news/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.hacker-news",
+    "com.tezbar.hacker-news"
+  ],
+  "commands": [
+    {
+      "name": "frontpage",
+      "title": "Hacker News",
+      "description": "Get the latest Hacker News stories.",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 60000
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "preferences": [],
+  "artifacts": {},
+  "files": {},
+  "author": "thomas",
+  "icon": "resources/icon.png"
+}

@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-explorer",
+  "slug": "raycast-explorer",
+  "name": "Raycast Explorer",
+  "description": "Browse the live Ray.so catalog and add compatible web Quick Links to Tezbar.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/raycast-explorer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.raycast-explorer",
+    "a02e27d2-e48e-4960-81a6-f78b3e921ac7"
+  ],
+  "commands": [
+    {
+      "name": "explore-prompts",
+      "title": "Explore Prompts",
+      "description": "Find some inspiration in our AI prompts base.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "explore-presets",
+      "title": "Explore Presets",
+      "description": "Find some inspiration in our AI Presets base.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "explore-quicklinks",
+      "title": "Explore Quicklinks",
+      "description": "Browse quicklinks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "explore-themes",
+      "title": "Explore Themes",
+      "description": "Find some inspiration in our themes base.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    },
+    {
+      "name": "explore-snippets",
+      "title": "Explore Snippets",
+      "description": "Find some inspiration in our snippets base.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null
+    }
+  ],
+  "preferences": [
+    {
+      "name": "startModifier",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "!",
+          "value": "!"
+        },
+        {
+          "title": ":",
+          "value": ":"
+        },
+        {
+          "title": "_",
+          "value": "_"
+        },
+        {
+          "title": "__",
+          "value": "__"
+        },
+        {
+          "title": "-",
+          "value": "-"
+        },
+        {
+          "title": "@",
+          "value": "@"
+        },
+        {
+          "title": "@@",
+          "value": "@@"
+        },
+        {
+          "title": "$",
+          "value": "$"
+        },
+        {
+          "title": ";",
+          "value": ";"
+        },
+        {
+          "title": ";;",
+          "value": ";;"
+        },
+        {
+          "title": "/",
+          "value": "/"
+        },
+        {
+          "title": "//",
+          "value": "//"
+        },
+        {
+          "title": "none",
+          "value": "none"
+        }
+      ],
+      "default": "!",
+      "required": false,
+      "title": "Start Modifier",
+      "description": "This modifiers is used as prefix for your snippets' keyword."
+    },
+    {
+      "name": "endModifier",
+      "type": "dropdown",
+      "data": [
+        {
+          "title": "!",
+          "value": "!"
+        },
+        {
+          "title": ":",
+          "value": ":"
+        },
+        {
+          "title": "_",
+          "value": "_"
+        },
+        {
+          "title": "__",
+          "value": "__"
+        },
+        {
+          "title": "-",
+          "value": "-"
+        },
+        {
+          "title": "@",
+          "value": "@"
+        },
+        {
+          "title": "@@",
+          "value": "@@"
+        },
+        {
+          "title": "$",
+          "value": "$"
+        },
+        {
+          "title": ";",
+          "value": ";"
+        },
+        {
+          "title": ";;",
+          "value": ";;"
+        },
+        {
+          "title": "/",
+          "value": "/"
+        },
+        {
+          "title": "//",
+          "value": "//"
+        },
+        {
+          "title": "none",
+          "value": "none"
+        }
+      ],
+      "default": "none",
+      "required": false,
+      "title": "End Modifier",
+      "description": "This modifiers is used as suffix for your snippets' keyword."
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "host.quicklinks.create"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "thomaslombart",
+  "icon": "resources/icon.png"
+}

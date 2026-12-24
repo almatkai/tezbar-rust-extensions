@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quick-notes",
+  "slug": "quick-notes",
+  "name": "Quick Notes",
+  "description": "Create, search and tag local Markdown notes, sync them two-way with a folder, and import or export notes, on Mac and Windows.",
+  "version": "0.1.0",
+  "author": "biknandy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/480c8790efdca370fda96f8f95bc914604e362d5/extensions/quick-notes/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.quick-notes",
+    "c678e5e0-0b84-4985-af11-a72871163b50"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "View Notes",
+      "description": "Create, view, and manage your quick notes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.quick-notes:index"
+      }
+    },
+    {
+      "name": "create",
+      "title": "Create Note",
+      "description": "Create a quick note.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.quick-notes:create"
+      },
+      "arguments": [
+        {
+          "name": "title",
+          "placeholder": "Title",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "note",
+          "placeholder": "Note",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "manage-tags",
+      "title": "Manage Tags",
+      "description": "Create, edit, and delete your tags.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.quick-notes:manage-tags"
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Notes",
+      "description": "Search notes by title, body, or tag",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.quick-notes:search"
+      },
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "Search",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "tag",
+          "placeholder": "Tag",
+          "type": "text",
+          "required": false
+        }
+      ]
+    },
+    {
+      "name": "export",
+      "title": "Export Notes",
+      "description": "Export all notes to a directory.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.quick-notes:export"
+      }
+    },
+    {
+      "name": "import-notes",
+      "title": "Import Notes",
+      "description": "Import markdown files into your notes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.quick-notes:import-notes"
+      }
+    },
+    {
+      "name": "sync",
+      "title": "Sync with Folder",
+      "description": "Explicit bounded manual 2-way sync of managed Markdown notes and safe read-only import of unmanaged .md files from the Auto Save Location.",
+      "mode": "no-view",
+      "disabledByDefault": true,
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": null,
+      "launcher": {
+        "recommendation": 0,
+        "id": "extcmd:raycast.quick-notes:sync"
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "fileLocation",
+      "title": "Auto Save Location",
+      "description": "Select a folder to save markdown files",
+      "type": "directory",
+      "required": false
+    }
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

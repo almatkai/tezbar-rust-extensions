@@ -1,0 +1,5 @@
+Logseq for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/logseq/
+by futantan. See licenses/RAYCAST-LICENSE.
+Product names belong to their owners; no affiliation is implied.

@@ -1,0 +1,510 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.media-converter",
+  "slug": "media-converter",
+  "name": "Media Converter",
+  "description": "Convert, merge, trim, edit and inspect local video, image and audio with FFmpeg and FFprobe.",
+  "version": "0.1.0",
+  "author": "leandro.maia",
+  "icon": "resources/extension-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/5bcd41ff46cf8ad355e98f11bb7e716c6fdafc4b/extensions/media-converter/",
+  "replaces": [
+    "raycast.media-converter"
+  ],
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "capabilities": [
+    "shell.open",
+    "selection"
+  ],
+  "artifacts": {},
+  "files": {},
+  "preferences": [
+    {
+      "name": "defaultImageOutputFormat",
+      "type": "dropdown",
+      "title": "Default Image Output Format",
+      "default": ".jpg",
+      "required": false,
+      "data": [
+        {
+          "title": ".JPG",
+          "value": ".jpg"
+        },
+        {
+          "title": ".PNG",
+          "value": ".png"
+        },
+        {
+          "title": ".WEBP",
+          "value": ".webp"
+        },
+        {
+          "title": ".TIFF",
+          "value": ".tiff"
+        },
+        {
+          "title": ".AVIF",
+          "value": ".avif"
+        }
+      ],
+      "description": "Default output format for image conversions."
+    },
+    {
+      "name": "defaultJpgQuality",
+      "type": "dropdown",
+      "title": "Default JPG Quality",
+      "default": "80",
+      "required": false,
+      "data": [
+        {
+          "title": "100",
+          "value": "100"
+        },
+        {
+          "title": "95",
+          "value": "95"
+        },
+        {
+          "title": "90",
+          "value": "90"
+        },
+        {
+          "title": "85",
+          "value": "85"
+        },
+        {
+          "title": "80 (Default)",
+          "value": "80"
+        },
+        {
+          "title": "75",
+          "value": "75"
+        },
+        {
+          "title": "70",
+          "value": "70"
+        },
+        {
+          "title": "65",
+          "value": "65"
+        },
+        {
+          "title": "60",
+          "value": "60"
+        },
+        {
+          "title": "55",
+          "value": "55"
+        },
+        {
+          "title": "50",
+          "value": "50"
+        },
+        {
+          "title": "45",
+          "value": "45"
+        },
+        {
+          "title": "40",
+          "value": "40"
+        },
+        {
+          "title": "35",
+          "value": "35"
+        },
+        {
+          "title": "30",
+          "value": "30"
+        },
+        {
+          "title": "25",
+          "value": "25"
+        },
+        {
+          "title": "20",
+          "value": "20"
+        },
+        {
+          "title": "15",
+          "value": "15"
+        },
+        {
+          "title": "10",
+          "value": "10"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "0",
+          "value": "0"
+        }
+      ],
+      "description": "Default quality for JPG conversions (0-100)."
+    },
+    {
+      "name": "defaultWebpQuality",
+      "type": "dropdown",
+      "title": "Default WEBP Quality",
+      "default": "80",
+      "required": false,
+      "data": [
+        {
+          "title": "Lossless (when supported)",
+          "value": "lossless"
+        },
+        {
+          "title": "100",
+          "value": "100"
+        },
+        {
+          "title": "95",
+          "value": "95"
+        },
+        {
+          "title": "90",
+          "value": "90"
+        },
+        {
+          "title": "85",
+          "value": "85"
+        },
+        {
+          "title": "80 (Default)",
+          "value": "80"
+        },
+        {
+          "title": "75",
+          "value": "75"
+        },
+        {
+          "title": "70",
+          "value": "70"
+        },
+        {
+          "title": "65",
+          "value": "65"
+        },
+        {
+          "title": "60",
+          "value": "60"
+        },
+        {
+          "title": "55",
+          "value": "55"
+        },
+        {
+          "title": "50",
+          "value": "50"
+        },
+        {
+          "title": "45",
+          "value": "45"
+        },
+        {
+          "title": "40",
+          "value": "40"
+        },
+        {
+          "title": "35",
+          "value": "35"
+        },
+        {
+          "title": "30",
+          "value": "30"
+        },
+        {
+          "title": "25",
+          "value": "25"
+        },
+        {
+          "title": "20",
+          "value": "20"
+        },
+        {
+          "title": "15",
+          "value": "15"
+        },
+        {
+          "title": "10",
+          "value": "10"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "0",
+          "value": "0"
+        }
+      ],
+      "description": "Default quality for WEBP conversions (Lossless or 0-100)."
+    },
+    {
+      "name": "defaultVideoOutputFormat",
+      "type": "dropdown",
+      "title": "Default Video Output Format",
+      "default": ".mp4",
+      "required": false,
+      "data": [
+        {
+          "title": ".MP4",
+          "value": ".mp4"
+        },
+        {
+          "title": ".AVI",
+          "value": ".avi"
+        },
+        {
+          "title": ".MOV",
+          "value": ".mov"
+        },
+        {
+          "title": ".MKV",
+          "value": ".mkv"
+        },
+        {
+          "title": ".MPG",
+          "value": ".mpg"
+        },
+        {
+          "title": ".WEBM",
+          "value": ".webm"
+        }
+      ],
+      "description": "Default output format for video conversions."
+    },
+    {
+      "name": "defaultAudioOutputFormat",
+      "type": "dropdown",
+      "title": "Default Audio Output Format",
+      "default": ".mp3",
+      "required": false,
+      "data": [
+        {
+          "title": ".MP3",
+          "value": ".mp3"
+        },
+        {
+          "title": ".AAC",
+          "value": ".aac"
+        },
+        {
+          "title": ".M4A",
+          "value": ".m4a"
+        },
+        {
+          "title": ".WAV",
+          "value": ".wav"
+        },
+        {
+          "title": ".FLAC",
+          "value": ".flac"
+        }
+      ],
+      "description": "Default output format for audio conversions."
+    },
+    {
+      "name": "defaultGifFps",
+      "type": "dropdown",
+      "title": "Default GIF FPS",
+      "default": "15",
+      "required": false,
+      "data": [
+        {
+          "title": "10 fps",
+          "value": "10"
+        },
+        {
+          "title": "15 fps (Default)",
+          "value": "15"
+        },
+        {
+          "title": "24 fps",
+          "value": "24"
+        },
+        {
+          "title": "30 fps",
+          "value": "30"
+        }
+      ],
+      "description": "Default frame rate for GIF conversions."
+    },
+    {
+      "name": "defaultGifWidth",
+      "type": "dropdown",
+      "title": "Default GIF Width",
+      "default": "original",
+      "required": false,
+      "data": [
+        {
+          "title": "Original (no resize)",
+          "value": "original"
+        },
+        {
+          "title": "480 px",
+          "value": "480"
+        },
+        {
+          "title": "720 px",
+          "value": "720"
+        },
+        {
+          "title": "1080 px",
+          "value": "1080"
+        }
+      ],
+      "description": "Default horizontal resolution for GIF conversions."
+    },
+    {
+      "name": "defaultOutputLocation",
+      "type": "dropdown",
+      "title": "Default Output Location",
+      "default": "sameAsInput",
+      "required": false,
+      "data": [
+        {
+          "title": "Same folder as input (Default)",
+          "value": "sameAsInput"
+        },
+        {
+          "title": "Custom folder",
+          "value": "customFolder"
+        }
+      ],
+      "description": "Where converted files are written by default."
+    },
+    {
+      "name": "customOutputFolder",
+      "type": "textfield",
+      "title": "Custom Output Folder",
+      "placeholder": "/path/to/output/folder",
+      "required": false,
+      "description": "Used when 'Default Output Location' is set to 'Custom folder'. Must be an existing folder you can write to."
+    },
+    {
+      "name": "defaultStripMetadata",
+      "type": "checkbox",
+      "title": "Strip Metadata By Default",
+      "label": "Remove EXIF/GPS/tags from converted files by default",
+      "default": false,
+      "required": false,
+      "description": "When on, converted files will have their metadata removed unless you override in the form."
+    },
+    {
+      "name": "ffmpeg_path",
+      "type": "textfield",
+      "placeholder": "path/to/ffmpeg/binary",
+      "required": false,
+      "title": "Custom FFmpeg Path (Advanced)",
+      "description": "Absolute path to an installed FFmpeg binary. Keep FFprobe beside FFmpeg."
+    }
+  ],
+  "commands": [
+    {
+      "name": "convert",
+      "title": "Convert Media",
+      "description": "Converts a media file to a different file format",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 300000
+    },
+    {
+      "name": "merge",
+      "title": "Merge Media",
+      "description": "Concatenate multiple video or audio files into a single output file",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 300000
+    },
+    {
+      "name": "history",
+      "title": "View Conversion History",
+      "description": "Browse, re-run or clear your recent conversions",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 300000
+    },
+    {
+      "name": "presets",
+      "title": "Manage Presets",
+      "description": "Create, edit and delete conversion presets",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 300000
+    },
+    {
+      "name": "inspect",
+      "title": "Inspect Media",
+      "description": "Inspect codecs, streams, dimensions, bitrate and metadata",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 300000
+    },
+    {
+      "name": "queue",
+      "title": "Conversion Queue",
+      "description": "Run, monitor, cancel and retry queued conversions",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 300000
+    },
+    {
+      "name": "edit",
+      "title": "Edit Media",
+      "description": "Resize, crop, change speed or frame rate, remove or extract audio, normalize loudness, or edit subtitles",
+      "mode": "view",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "runtime": "rust",
+      "refreshMs": null,
+      "concurrency": "serialize",
+      "timeoutMs": 300000
+    }
+  ]
+}

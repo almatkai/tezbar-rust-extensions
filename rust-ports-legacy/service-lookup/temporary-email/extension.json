@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.temporary-email",
+  "slug": "temporary-email",
+  "name": "Temporary Email",
+  "description": "Create a disposable temporary email address with maildrop.cc or harakirimail.com and copy it.",
+  "version": "0.1.0",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/c4e0f79975a011e16032382f2d1263f712f8b43c/extensions/temporary-email/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "raycast.temporary-email"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Create a Temporary Email",
+      "description": "Create a temporary email address quickly and easily.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": null,
+      "platforms": [
+        "macOS",
+        "Windows"
+      ]
+    }
+  ],
+  "preferences": [
+    {
+      "name": "mailservice",
+      "type": "dropdown",
+      "title": "Mail Service",
+      "description": "Choose your preferred mail service",
+      "default": "maildrop.cc",
+      "required": false,
+      "data": [
+        {
+          "title": "maildrop.cc",
+          "value": "maildrop.cc"
+        },
+        {
+          "title": "harakirimail.com",
+          "value": "harakirimail.com"
+        }
+      ]
+    }
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {},
+  "author": "natterstefan",
+  "icon": "resources/icon.png"
+}

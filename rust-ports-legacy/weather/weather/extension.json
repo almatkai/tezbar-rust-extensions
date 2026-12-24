@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.weather",
+  "slug": "weather",
+  "name": "Weather",
+  "version": "0.1.0",
+  "description": "See the current weather and multi-day forecast for any city or your location, with weather in the menu bar, powered by wttr.in.",
+  "icon": "resources/extension-icon.png",
+  "author": "tonka3000",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/weather",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "replaces": [
+    "com.tezbar.weather",
+    "raycast.weather"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Weather",
+      "description": "Weather forecast via wttr.in",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": null
+    },
+    {
+      "name": "menubar",
+      "title": "Weather Menu Bar",
+      "description": "Show weather in menu bar",
+      "mode": "menu-bar",
+      "preferences": [
+        {
+          "name": "showmenuicon",
+          "description": "Show Icon",
+          "type": "checkbox",
+          "required": false,
+          "title": "Appearance",
+          "label": "Show Icon",
+          "default": true
+        },
+        {
+          "name": "showmenutext",
+          "description": "Show Text",
+          "type": "checkbox",
+          "required": false,
+          "label": "Show Text",
+          "default": true
+        },
+        {
+          "name": "menutemperature",
+          "type": "dropdown",
+          "title": "Temperature",
+          "description": "Which temperature to show as menu bar text",
+          "required": false,
+          "default": "actual",
+          "data": [
+            {
+              "title": "Actual",
+              "value": "actual"
+            },
+            {
+              "title": "Feels Like",
+              "value": "feelslike"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "timeoutMs": 60000,
+      "concurrency": "serialize",
+      "refreshMs": 1800000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "unitsystem",
+      "type": "dropdown",
+      "title": "Unit System",
+      "required": false,
+      "default": "metric",
+      "description": "Unit System",
+      "data": [
+        {
+          "title": "Metric System",
+          "value": "metric"
+        },
+        {
+          "title": "Imperial Units",
+          "value": "imperial"
+        }
+      ]
+    },
+    {
+      "name": "defaultquery",
+      "type": "textfield",
+      "title": "Default query",
+      "placeholder": "Empty or location (e.g. London)",
+      "required": false,
+      "default": "",
+      "description": "Default query when search bar is empty. Same content as in the search bar."
+    },
+    {
+      "name": "clockformat",
+      "description": "Clock Format",
+      "type": "dropdown",
+      "title": "Clock Format",
+      "default": "12h",
+      "required": false,
+      "data": [
+        {
+          "title": "12 Hours",
+          "value": "12h"
+        },
+        {
+          "title": "24 Hours",
+          "value": "24h"
+        }
+      ]
+    },
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": false,
+      "title": "Forecast Language",
+      "description": "Language for weather descriptions.",
+      "data": [
+        {
+          "title": "English",
+          "value": "en"
+        },
+        {
+          "title": "Deutsch",
+          "value": "de"
+        },
+        {
+          "title": "Fran?ais",
+          "value": "fr"
+        }
+      ],
+      "default": "en"
+    }
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open",
+    "window"
+  ],
+  "artifacts": {},
+  "files": {},
+  "verification": [
+    {
+      "platform": "macOS",
+      "state": "not-run",
+      "note": "Native desktop acceptance pending."
+    },
+    {
+      "platform": "Windows",
+      "state": "not-run",
+      "note": "Native desktop acceptance pending."
+    }
+  ]
+}

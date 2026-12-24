@@ -1,0 +1,35 @@
+[package]
+name = "tezbar-dates-and-paths"
+version = "0.1.0"
+edition = "2021"
+publish = false
+
+[workspace]
+
+[profile.dev]
+debug = 0
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false
+
+[profile.release]
+debug = 0
+incremental = false
+
+[dependencies]
+tezbar-visible-replies = { path = "../common" }
+tezbar-extension-sdk = { git = "https://github.com/almatkai/tezbar-extension-sdk-rust", rev = "413d0cc6923023d14188315ba405b40b49f68fd1" }
+serde = { version = "=1.0.228", features = ["derive"] }
+serde_json = "=1.0.145"
+tokio = { version = "=1.48.0", features = ["rt-multi-thread", "macros", "process", "time"] }
+chrono = { version = "=0.4.42", default-features = false, features = ["clock"] }
+tz-rs = "=0.7.0"
+tzdb = { version = "=0.7.2", default-features = false }
+tzdb_data = "=0.2.4"
+iana-time-zone = "=0.1.64"
+base64 = "=0.22.1"
+tempfile = "=3.23.0"
+uuid = { version = "1", features = ["v4"] }
+url = "=2.5.8"

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.compress-pdf",
+  "slug": "compress-pdf",
+  "name": "Compress PDF",
+  "description": "Compress PDF files locally and save smaller copies.",
+  "version": "0.1.0",
+  "author": "felixhaeberle",
+  "icon": "resources/command-icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/8d846393b506d23c5d9ebae29bb35e3dc7653829/extensions/compress-pdf/",
+  "platforms": [
+    "macOS"
+  ],
+  "replaces": [
+    "raycast.compress-pdf",
+    "42e01722-c96b-4440-8b10-994090b6c13e"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Compress PDF",
+      "description": "Compress PDF files",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "launcher": {
+        "id": "extcmd:raycast.compress-pdf:index",
+        "recommendation": 0
+      },
+      "timeoutMs": 180000
+    }
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}
