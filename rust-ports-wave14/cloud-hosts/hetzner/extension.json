@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.hetzner:addProject",
         "recommendation": 0
@@ -44,7 +44,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.hetzner:manageProject",
         "recommendation": 0
@@ -62,7 +62,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.hetzner:manageServer",
         "recommendation": 0

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.aqua-registry-search",
+  "slug": "aqua-registry-search",
+  "name": "Aqua Registry Search",
+  "version": "0.1.0",
+  "description": "Find command line tools in the aqua registry, see their files and platforms, and copy the add command.",
+  "author": "raycast_0ukl",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/aqua-registry-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-aqua-registry",
+      "title": "Search Aqua Registry",
+      "description": "Search the packages of the standard aqua registry.",
+      "mode": "view",
+      "keywords": [
+        "aqua",
+        "package",
+        "registry",
+        "cli"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.aqua-registry-search:search-aqua-registry",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.aqua-registry-search",
+    "add62384-ed87-40bd-a0e1-0f0afc63fcbe"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

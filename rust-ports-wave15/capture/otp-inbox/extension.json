@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.otp-inbox",
+  "slug": "otp-inbox",
+  "name": "OTP Inbox",
+  "version": "0.1.0",
+  "description": "Find the sign-in codes in your newest Gmail messages, then paste or copy them.",
+  "author": "chroxify",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/otp-inbox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "otp-inbox",
+      "title": "OTP Inbox",
+      "description": "See the codes that arrived by email in the last ten minutes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.otp-inbox:otp-inbox",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "password",
+      "required": true,
+      "title": "Google Client ID",
+      "description": "The client ID of your own Google Cloud OAuth client of the type Desktop app. It ends with .apps.googleusercontent.com. The Gmail API has to be enabled in its project.",
+      "placeholder": "*********.apps.googleusercontent.com"
+    },
+    {
+      "name": "hideVerificationCodes",
+      "type": "checkbox",
+      "required": false,
+      "title": "Hide Verification Codes",
+      "label": "Hide Codes",
+      "description": "Shows dots in the list in place of the codes."
+    },
+    {
+      "name": "emailFilterKeywords",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom Email Filter Keywords",
+      "description": "Words separated by commas. Only messages with one of them are shown. They replace the built-in words.",
+      "placeholder": "login,verification,sign up,otp,..."
+    }
+  ],
+  "replaces": [
+    "raycast.otp-inbox",
+    "3ec72d95-e3e1-4669-b5a6-fec57a442db3"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "window.suppressBlur"
+  ],
+  "artifacts": {},
+  "files": {}
+}

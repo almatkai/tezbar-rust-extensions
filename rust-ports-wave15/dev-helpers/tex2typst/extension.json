@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tex2typst",
+  "slug": "tex2typst",
+  "name": "Tex2Typst",
+  "version": "0.1.0",
+  "description": "Translate a math formula on the clipboard from LaTeX to Typst, or from Typst to LaTeX.",
+  "author": "nac-39",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tex2typst/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert-tex-to-typst",
+      "title": "Convert TeX to Typst",
+      "description": "Replace the LaTeX formula on the clipboard with Typst",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tex2typst:convert-tex-to-typst",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-typst-to-tex",
+      "title": "Convert Typst to TeX",
+      "description": "Replace the Typst formula on the clipboard with LaTeX",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tex2typst:convert-typst-to-tex",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.tex2typst",
+    "130be8a6-d079-4c69-a2d9-5ee1ac22a094"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

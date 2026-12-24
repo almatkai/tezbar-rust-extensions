@@ -47,7 +47,7 @@ impl SimpleLogin {
         // The service takes the search as a request body, so this read is a POST.
         let request = self.request(Method::POST, &path)?.body(web::Body::Json(json!({"query": text(screen, "query")})));
         let request = if text(screen, "query").is_empty() { request.body(web::Body::Empty) } else { request };
-        let rows = kit::rows(&mut kit::read(request, self.secret()).await?["aliases"])?;
+        let rows = kit::rows(&kit::read(request, self.secret()).await?["aliases"])?;
         screen["page"] = json!(page);
         screen["more"] = json!(rows.len() == PAGE);
         kit::collect(screen, rows);
@@ -83,7 +83,7 @@ impl App for SimpleLogin {
             "list" => self.load_aliases(screen).await?,
             "form" => {
                 let (options, boxes) = tokio::join!(self.get("/v5/alias/options"), self.get("/v2/mailboxes"));
-                let mut boxes = kit::rows(&mut boxes?["mailboxes"])?;
+                let mut boxes = kit::rows(&boxes?["mailboxes"])?;
                 boxes.retain(|m| m["verified"] == true);
                 screen["options"] = options?;
                 screen["mailboxes"] = json!(boxes);

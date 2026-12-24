@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bcuninstaller",
+  "slug": "bcuninstaller",
+  "name": "BCUninstaller",
+  "version": "0.1.0",
+  "description": "See the installed programs and uninstall several at once with BC Uninstaller.",
+  "author": "sansaxena789",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bcuninstaller/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-applications",
+      "title": "Uninstall Applications",
+      "description": "Pick installed programs and uninstall them together.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.bcuninstaller:list-applications",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "bcuPath",
+      "type": "textfield",
+      "required": true,
+      "title": "BCU Path",
+      "description": "The folder of BC Uninstaller, or its BCU-console.exe.",
+      "placeholder": "C:\\Program Files\\BCUninstaller"
+    },
+    {
+      "name": "autoRemoveHighConfidenceJunk",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Auto-Remove High-Confidence Leftovers",
+      "label": "Enable automatic high-confidence leftover cleanup",
+      "description": "After an uninstall, let BC Uninstaller also delete the files and registry entries that it is sure are left over."
+    }
+  ],
+  "replaces": [
+    "raycast.bcuninstaller",
+    "e51f34f7-7a87-465b-b29e-85be50645dac"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

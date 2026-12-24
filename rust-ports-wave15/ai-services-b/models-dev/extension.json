@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.models-dev",
+  "slug": "models-dev",
+  "name": "Models.dev",
+  "version": "0.1.0",
+  "description": "Search AI models from models.dev by name, provider or capability, and compare specs, pricing and context window size.",
+  "author": "carlesandres",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/models-dev/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-models",
+      "title": "Search Models",
+      "subtitle": "Models.dev",
+      "description": "Find a model by name, provider or capability, and see its price and limits.",
+      "mode": "view",
+      "keywords": [
+        "llm",
+        "gpt",
+        "claude",
+        "gemini",
+        "search",
+        "find"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.models-dev:search-models",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-providers",
+      "title": "Search Providers",
+      "subtitle": "Models.dev",
+      "description": "Browse providers and the models each one offers.",
+      "mode": "view",
+      "keywords": [
+        "openai",
+        "anthropic",
+        "google",
+        "provider",
+        "vendor"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.models-dev:search-providers",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.models-dev",
+    "3f8f23e0-5d96-4b31-9c90-d8772ba447f3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "quran-quick-insert",
+    "storeId": "03da6226-3017-4da8-a609-0f378ce2639b",
+    "storeUrl": "https://www.raycast.com/yshalsager/quran-quick-insert",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/quran-quick-insert/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-quran": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bhagavad-gita-quotes",
+    "storeId": "6c154d07-fee4-47de-b75f-0ca3adee8c15",
+    "storeUrl": "https://www.raycast.com/swayam_mehta/bhagavad-gita-quotes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bhagavad-gita-quotes/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "gamaliel",
+    "storeId": "2960e399-df75-4517-a719-ed63fa08d3aa",
+    "storeUrl": "https://www.raycast.com/cirne/gamaliel",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gamaliel/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "ask-gamaliel": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "moon-mansions",
+    "storeId": "df1fd325-5bd2-424d-9924-e0e385f3e119",
+    "storeUrl": "https://www.raycast.com/minhaaj_rehman/moon-mansions",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/moon-mansions/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "info": "view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "iching-divination",
+    "storeId": "bc1ab78b-7b3d-4e7a-a31d-629cda37c9a4",
+    "storeUrl": "https://www.raycast.com/gkVkJzQEErnBzmm/iching-divination",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/iching-divination/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "iching-divination": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "persian-calendar",
+    "storeId": "f2a5e1cb-4067-48c0-9d5e-558fad838485",
+    "storeUrl": "https://www.raycast.com/mimsalavati/persian-calendar",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/persian-calendar/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "persian-calendar": "view",
+      "today-date": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "united-nations",
+    "storeId": "36fc8e7f-56ff-42c3-a7bb-4db1db1d66b6",
+    "storeUrl": "https://www.raycast.com/litomore/united-nations",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/united-nations/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "un-documents": "view",
+      "un-news": "view",
+      "un-photos": "view",
+      "un-press": "view",
+      "un-site-index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "vade-mecum",
+    "storeId": "c0b3397a-cf75-425e-ace5-7aa3fcb37ddd",
+    "storeUrl": "https://www.raycast.com/xilopaint/vade-mecum",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vade-mecum/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nusmods",
+    "storeId": "8db6fdc0-2933-4bae-8d4a-914b4dde0311",
+    "storeUrl": "https://www.raycast.com/wxiaoyun/nusmods",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nusmods/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-nus-courses": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tategaki",
+    "storeId": "bbe7d29e-e2ef-4f18-a3bf-8ddcc04c05d8",
+    "storeUrl": "https://www.raycast.com/haruka_odenkun/tategaki",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tategaki/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "japanese-vertical-text": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hevy",
+  "slug": "hevy",
+  "name": "Hevy",
+  "version": "0.1.0",
+  "description": "Your Hevy workouts and routines with all exercises and sets.",
+  "author": "clins1994",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hevy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-workouts",
+      "title": "Search Workouts",
+      "subtitle": "Hevy",
+      "description": "Your workouts, the latest first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.hevy:search-workouts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-routines",
+      "title": "Search Routines",
+      "subtitle": "Hevy",
+      "description": "Your saved routines",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.hevy:search-routines",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your key from Hevy, under Settings, Developer. Hevy gives keys to Pro users.",
+      "placeholder": "your-api-key"
+    }
+  ],
+  "replaces": [
+    "raycast.hevy",
+    "9e2f1961-984d-470d-b5f2-893a36481682"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

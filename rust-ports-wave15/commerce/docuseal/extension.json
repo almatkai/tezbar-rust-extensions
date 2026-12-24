@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.docuseal",
+  "slug": "docuseal",
+  "name": "DocuSeal",
+  "version": "0.1.0",
+  "description": "Find DocuSeal templates, see who has signed, and archive or remove submissions.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/docuseal/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-templates",
+      "title": "Search Templates and Submissions",
+      "description": "Templates and the submissions sent from them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.docuseal:search-templates",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "instance_url",
+      "type": "textfield",
+      "required": true,
+      "title": "Instance URL",
+      "description": "https://api.docuseal.com, https://api.docuseal.eu, or the address of your own server.",
+      "placeholder": "https://api.docuseal.com"
+    },
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "API key from the DocuSeal API settings.",
+      "placeholder": "xxx...XXX"
+    }
+  ],
+  "replaces": [
+    "raycast.docuseal",
+    "29d25a35-481a-4388-8982-2269a54a1b86"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

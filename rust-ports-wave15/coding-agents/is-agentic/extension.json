@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.is-agentic",
+  "slug": "is-agentic",
+  "name": "Is Agentic",
+  "version": "0.1.0",
+  "description": "Find out how well a website works for AI agents, what to improve, and how it compares with another one.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/is-agentic/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "check-is-agentic",
+      "title": "Check Agent Readiness",
+      "subtitle": "Is Agentic",
+      "description": "Show the score of a website and what would raise it.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "type": "text",
+          "placeholder": "https://example.com",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.is-agentic:check-is-agentic",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-history",
+      "title": "View Report History",
+      "subtitle": "Is Agentic",
+      "description": "Return to the reports you opened before.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.is-agentic:view-history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.is-agentic",
+    "bea9aad4-752e-442f-a5ac-7aec495d6394"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

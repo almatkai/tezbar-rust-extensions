@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.homebox:home",
         "recommendation": 0
@@ -44,7 +44,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.homebox:search-items",
         "recommendation": 0
@@ -61,7 +61,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.homebox:search-labels",
         "recommendation": 0
@@ -78,7 +78,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.homebox:search-locations",
         "recommendation": 0

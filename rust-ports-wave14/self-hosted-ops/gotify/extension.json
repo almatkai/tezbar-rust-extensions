@@ -46,7 +46,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 45000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.gotify:messages",
         "recommendation": 0

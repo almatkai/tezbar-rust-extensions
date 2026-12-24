@@ -28,7 +28,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:list-domains",
         "recommendation": 0
@@ -54,7 +54,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:add-domain",
         "recommendation": 0
@@ -72,7 +72,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:get-ownership-code",
         "recommendation": 0
@@ -90,7 +90,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:update-domain-settings",
         "recommendation": 0
@@ -108,7 +108,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:list-users",
         "recommendation": 0
@@ -126,7 +126,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:create-user",
         "recommendation": 0
@@ -144,7 +144,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:list-routing-rules",
         "recommendation": 0
@@ -162,7 +162,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:create-routing-rule",
         "recommendation": 0
@@ -181,7 +181,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:check-account-credit",
         "recommendation": 0
@@ -213,7 +213,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:create-app-password",
         "recommendation": 0
@@ -245,7 +245,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.purelymail:delete-app-password",
         "recommendation": 0

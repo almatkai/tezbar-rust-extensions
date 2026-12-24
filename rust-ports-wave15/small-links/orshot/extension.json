@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.orshot",
+  "slug": "orshot",
+  "name": "Orshot",
+  "version": "0.1.0",
+  "description": "Save a screenshot of a website or a tweet with Orshot.",
+  "author": "rishi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/orshot/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-tweet-screenshot",
+      "title": "Create Tweet Screenshot",
+      "subtitle": "Orshot",
+      "description": "Save a picture of a tweet from its link",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "tweetUrl",
+          "placeholder": "twitter.com/orshotapp/status/123456789",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.orshot:create-tweet-screenshot",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-website-screenshot",
+      "title": "Create Website Screenshot",
+      "subtitle": "Orshot",
+      "description": "Save a picture of a website from its address",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "websiteUrl",
+          "placeholder": "orshot.com",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.orshot:create-website-screenshot",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "Orshot API Key",
+      "description": "Your Orshot API key. Without one the service allows only a few screenshots."
+    },
+    {
+      "name": "saveDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "~/Desktop",
+      "title": "Save Directory",
+      "description": "Folder for the screenshots"
+    }
+  ],
+  "replaces": [
+    "raycast.orshot",
+    "4f6ad162-11e2-4669-8119-e069302d71d5"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

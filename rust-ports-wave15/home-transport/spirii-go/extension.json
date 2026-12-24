@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.spirii-go",
+  "slug": "spirii-go",
+  "name": "Spirii Go",
+  "version": "0.1.0",
+  "description": "Finds Spirii charging stations around you and shows the prices of a chargepoint.",
+  "author": "alexandervarney",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/spirii-go/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "nearby-locations",
+      "title": "Nearby Chargers",
+      "subtitle": "Spirii Go",
+      "description": "Lists charging stations, nearest first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.spirii-go:nearby-locations",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-chargepoint",
+      "title": "My Chargepoint",
+      "subtitle": "Spirii Go",
+      "description": "Shows status and prices of your chargepoint",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.spirii-go:my-chargepoint",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "favoriteEvseId",
+      "type": "textfield",
+      "required": false,
+      "title": "My Chargepoint ID",
+      "description": "The chargepoint that My Chargepoint shows",
+      "placeholder": "DK.SPI.Z000000*1"
+    },
+    {
+      "name": "priceGranularity",
+      "type": "dropdown",
+      "required": false,
+      "default": "hour",
+      "title": "Price Granularity",
+      "description": "How finely coming prices are listed",
+      "data": [
+        {
+          "title": "Hourly (average)",
+          "value": "hour"
+        },
+        {
+          "title": "15 minutes (raw)",
+          "value": "15min"
+        }
+      ]
+    },
+    {
+      "name": "lat",
+      "type": "textfield",
+      "required": false,
+      "title": "Latitude Override",
+      "description": "Together with Longitude, the place to search around",
+      "placeholder": "55.6761"
+    },
+    {
+      "name": "lon",
+      "type": "textfield",
+      "required": false,
+      "title": "Longitude Override",
+      "description": "Together with Latitude, the place to search around",
+      "placeholder": "12.5683"
+    }
+  ],
+  "replaces": [
+    "raycast.spirii-go",
+    "a25ee13e-1675-4562-af40-2cc87e4f12c6"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

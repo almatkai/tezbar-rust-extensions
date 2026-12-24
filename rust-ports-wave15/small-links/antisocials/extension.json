@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.antisocials",
+  "slug": "antisocials",
+  "name": "AntiSocials",
+  "version": "0.1.0",
+  "description": "Open the X or Instagram link on your clipboard in a private frontend.",
+  "author": "danny_vogel",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/antisocials/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open Link Antisocially",
+      "description": "Open the copied X or Instagram link in xcancel or Imginn",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.antisocials:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.antisocials",
+    "ce78c308-bfce-41ae-8478-7d9b88fa7e50"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

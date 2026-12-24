@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zread-ai",
+  "slug": "zread-ai",
+  "name": "Zread.ai",
+  "version": "0.1.0",
+  "description": "Open the zread.ai guide of a GitHub repository, or the trending list.",
+  "author": "alexi.build",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zread-ai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-page",
+      "title": "Open Zread.ai Page",
+      "description": "Open the guide of a repository address, or of the page in your browser.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "repoIdentifier",
+          "type": "text",
+          "required": false,
+          "placeholder": "Optional: GitHub URL or org/repo"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.zread-ai:open-page",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "trending-repositories",
+      "title": "Open Trending Page",
+      "description": "Open the list of trending repositories.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.zread-ai:trending-repositories",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.zread-ai",
+    "a0dc73dd-9920-41dd-844c-4bc49a02e5fa"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

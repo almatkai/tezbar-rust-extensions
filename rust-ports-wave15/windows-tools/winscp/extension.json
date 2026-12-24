@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.winscp",
+  "slug": "winscp",
+  "name": "WinSCP",
+  "version": "0.1.0",
+  "description": "Find a saved WinSCP site on Windows and connect to it over SFTP, SCP, FTP, WebDAV or S3.",
+  "author": "bossdaily",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/winscp/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "scp",
+      "title": "SCP",
+      "subtitle": "WinSCP",
+      "description": "Find a saved WinSCP site and open it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.winscp:scp",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "programPath",
+      "type": "directory",
+      "required": false,
+      "default": "",
+      "title": "WinSCP Installation Folder",
+      "description": "The folder with WinSCP.exe. Needed only when WinSCP is not on PATH and not in a usual install folder."
+    }
+  ],
+  "replaces": [
+    "raycast.winscp",
+    "ac9ce4f6-1f92-48c9-9702-65ac8fd29cfc"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.swiss-dummy-data",
+  "slug": "swiss-dummy-data",
+  "name": "Swiss Dummy Data",
+  "version": "0.1.0",
+  "description": "Makes random Swiss social security numbers (AHV) with a valid check digit, as test data.",
+  "author": "cmdr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/swiss-dummy-data/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-ssn",
+      "title": "Generate SSN",
+      "subtitle": "Generates a fake Social Security Number",
+      "description": "Makes a random AHV number for tests, to copy or paste.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.swiss-dummy-data:generate-ssn",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "history",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "History",
+      "label": "Keep previously generated values",
+      "description": "Lists earlier numbers below the new one. Turning this off deletes them."
+    },
+    {
+      "name": "historySize",
+      "type": "textfield",
+      "required": false,
+      "default": "20",
+      "title": "History Size",
+      "description": "How many earlier numbers are kept."
+    }
+  ],
+  "replaces": [
+    "raycast.swiss-dummy-data",
+    "e3e3f9de-0e44-4d6f-860e-58edd6b644ac"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

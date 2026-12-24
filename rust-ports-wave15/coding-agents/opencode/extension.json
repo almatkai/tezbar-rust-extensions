@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.opencode",
+  "slug": "opencode",
+  "name": "OpenCode",
+  "version": "0.1.0",
+  "description": "Check your OpenCode Console key and see which models your workspace offers.",
+  "author": "vimtor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/opencode/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "refresh-models",
+      "title": "Refresh Models",
+      "description": "Ask OpenCode Console which models you can use, and report the result.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.opencode:refresh-models",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The key of your OpenCode Console workspace. Service Accounts > API Keys creates one.",
+      "placeholder": "oc_sk_..."
+    }
+  ],
+  "replaces": [
+    "raycast.opencode",
+    "5165648a-bc64-428b-9cb1-b6152498194c"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

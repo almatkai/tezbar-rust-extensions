@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.winutils",
+  "slug": "winutils",
+  "name": "Winutils",
+  "version": "0.1.0",
+  "description": "Start WinUtil by Chris Titus Tech, a tool that sets up and tunes Windows, with administrator rights.",
+  "author": "makhlouf_belouadah",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/winutils/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "winutils",
+      "title": "WinUtils",
+      "description": "Download the current WinUtil script and run it as administrator.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.winutils:winutils",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.winutils",
+    "6ed714e8-1d58-4d41-ae6b-beb31cb97753"
+  ],
+  "capabilities": [
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

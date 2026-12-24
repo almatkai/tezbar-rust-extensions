@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.number-formatter",
+  "slug": "number-formatter",
+  "name": "Number Formatter",
+  "version": "0.1.0",
+  "description": "Writes a number with digit groups, in short and long compact forms, and in scientific form.",
+  "author": "dydent",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/number-formatter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "format-number",
+      "title": "Format Number",
+      "description": "Shows a typed number in four forms that are easier to read.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "locale",
+          "type": "dropdown",
+          "required": true,
+          "default": "system",
+          "title": "Number Locale",
+          "description": "The language whose marks and unit words are used to read and write numbers.",
+          "data": [
+            {
+              "title": "System Default",
+              "value": "system"
+            },
+            {
+              "title": "English (United States)",
+              "value": "en-US"
+            },
+            {
+              "title": "English (United Kingdom)",
+              "value": "en-GB"
+            },
+            {
+              "title": "German (Germany)",
+              "value": "de-DE"
+            },
+            {
+              "title": "German (Switzerland)",
+              "value": "de-CH"
+            },
+            {
+              "title": "French (France)",
+              "value": "fr-FR"
+            },
+            {
+              "title": "Italian (Italy)",
+              "value": "it-IT"
+            },
+            {
+              "title": "Spanish (Spain)",
+              "value": "es-ES"
+            }
+          ]
+        },
+        {
+          "name": "decimalDetail",
+          "type": "dropdown",
+          "required": true,
+          "default": "2",
+          "title": "Decimal Detail",
+          "description": "The most digits shown after the decimal mark. Zeros at the end are left out.",
+          "data": [
+            {
+              "title": "0",
+              "value": "0"
+            },
+            {
+              "title": "1",
+              "value": "1"
+            },
+            {
+              "title": "2",
+              "value": "2"
+            },
+            {
+              "title": "3",
+              "value": "3"
+            },
+            {
+              "title": "4",
+              "value": "4"
+            },
+            {
+              "title": "5",
+              "value": "5"
+            },
+            {
+              "title": "6",
+              "value": "6"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.number-formatter:format-number",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.number-formatter",
+    "010f8a16-ead9-4ade-9e69-15ea6288077e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

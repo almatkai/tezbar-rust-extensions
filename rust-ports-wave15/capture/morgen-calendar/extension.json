@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.morgen-calendar",
+  "slug": "morgen-calendar",
+  "name": "Morgen Calendar",
+  "version": "0.1.0",
+  "description": "See and create events and tasks in Morgen.",
+  "author": "ctacta621",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/morgen-calendar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-event",
+      "title": "Create Event",
+      "subtitle": "Morgen Calendar",
+      "description": "Add an event to one of your Morgen calendars.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.morgen-calendar:create-event",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "events",
+      "title": "View Events",
+      "subtitle": "Morgen Calendar",
+      "description": "See what is coming up, change events or delete them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.morgen-calendar:events",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "subtitle": "Morgen Calendar",
+      "description": "Add a task to Morgen.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.morgen-calendar:create-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tasks",
+      "title": "View Tasks",
+      "subtitle": "Morgen Calendar",
+      "description": "See open tasks, complete, change or delete them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.morgen-calendar:tasks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Morgen API Key",
+      "description": "The key from platform.morgen.so/developers-api. The plan of your account has to include the API."
+    }
+  ],
+  "replaces": [
+    "raycast.morgen-calendar",
+    "2f7b6e4b-1ba7-4dd6-b1cc-f34ecbe0c0d0"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

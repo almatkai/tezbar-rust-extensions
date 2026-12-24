@@ -234,7 +234,10 @@ async fn render(command: &str, payload: &Value, state: &mut Value) -> Value {
         "search-things" if !inside => search_view(payload, &key, state).await,
         _ => thing_form(&key, inside, state).await,
     };
-    result.unwrap_or_else(|failure| shared::failed(state, NAME, &failure.text, inside))
+    result.unwrap_or_else(|failure| match command {
+        "search-things" if !inside => shared::failed_search(state, NAME, &failure.text),
+        _ => shared::failed(state, NAME, &failure.text, inside),
+    })
 }
 
 pub async fn handle(ctx: &ExtensionContext, command: &str, op: &str, payload: &Value, state: &mut Value) -> CoreResult {

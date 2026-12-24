@@ -28,7 +28,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.mailersend:api-quota",
         "recommendation": 0
@@ -46,7 +46,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.mailersend:domains",
         "recommendation": 0
@@ -64,7 +64,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.mailersend:templates",
         "recommendation": 0
@@ -82,7 +82,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.mailersend:tokens",
         "recommendation": 0
@@ -100,7 +100,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.mailersend:users",
         "recommendation": 0

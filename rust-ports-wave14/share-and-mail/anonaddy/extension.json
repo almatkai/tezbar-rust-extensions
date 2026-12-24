@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.anonaddy:create-alias",
         "recommendation": 0
@@ -44,7 +44,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.anonaddy:generate-alias",
         "recommendation": 0
@@ -95,7 +95,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.anonaddy:create-alias-ai",
         "recommendation": 0

@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.sevalla:search-databases",
         "recommendation": 0
@@ -44,7 +44,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.sevalla:search-static-sites",
         "recommendation": 0

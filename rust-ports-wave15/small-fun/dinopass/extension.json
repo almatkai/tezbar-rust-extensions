@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dinopass",
+  "slug": "dinopass",
+  "name": "DinoPass",
+  "version": "0.1.0",
+  "description": "Gets a simple or a strong password from dinopass.com and copies it.",
+  "author": "campo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dinopass/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "simple-password",
+      "title": "Generate Simple Password",
+      "description": "Copy a password that is easy to remember.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dinopass:simple-password",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "strong-password",
+      "title": "Generate Strong Password",
+      "description": "Copy a password that is harder to guess.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dinopass:strong-password",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.dinopass",
+    "3a7749c0-664c-41de-ab4b-ac505f3292c9"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

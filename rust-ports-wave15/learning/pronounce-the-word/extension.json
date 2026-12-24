@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pronounce-the-word",
+  "slug": "pronounce-the-word",
+  "name": "Pronounce the Word",
+  "version": "0.1.0",
+  "description": "See how an English word is pronounced, listen to recordings in several accents, and read what it means.",
+  "author": "SandeepBaskaran",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pronounce-the-word/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "pronounce",
+      "title": "Pronounce",
+      "description": "Look up and hear an English word",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pronounce-the-word:pronounce",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.pronounce-the-word",
+    "f9b39362-d495-4b6e-97aa-3d6be4c49bb4"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "host.audio.play"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cocart-docs",
+  "slug": "cocart-docs",
+  "name": "CoCart Docs",
+  "version": "0.1.0",
+  "description": "Search the CoCart docs: guides, endpoints, hooks, filters and error codes for headless WooCommerce stores.",
+  "author": "cocart_headless",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cocart-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-docs",
+      "title": "Search CoCart User Guides",
+      "description": "Search guides, tutorials and help articles about CoCart.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.cocart-docs:search-docs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-endpoints",
+      "title": "Browse API Reference",
+      "description": "List the API endpoints by version, with their parameters and responses.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.cocart-docs:browse-endpoints",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-hooks-filters",
+      "title": "Search Hooks & Filters",
+      "description": "Find actions, filters and functions, and copy their example code.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.cocart-docs:search-hooks-filters",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-error-codes",
+      "title": "Lookup Error Codes",
+      "description": "Find out what an API error code means.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.cocart-docs:search-error-codes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-docs",
+      "title": "Recent CoCart Docs",
+      "description": "Return to pages you opened, or start from a few useful ones.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.cocart-docs:recent-docs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-links",
+      "title": "CoCart Quick Links",
+      "description": "Open a section of the docs or a CoCart website.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cocart-docs:quick-links",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "whats-new",
+      "title": "What's New in CoCart",
+      "description": "Read release notes and breaking changes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.cocart-docs:whats-new",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "CoCart Docs Menu Bar",
+      "description": "Keep recent and useful pages in the menu bar or the system tray.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.cocart-docs:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cocart-docs",
+    "8e8e0403-f52d-4b41-8128-cb74470ac70a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

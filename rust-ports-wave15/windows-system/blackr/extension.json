@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.blackr",
+  "slug": "blackr",
+  "name": "Blackr",
+  "version": "0.1.0",
+  "description": "Makes the main display black for a while, so you can clean it and see dust and smudges.",
+  "author": "li_jin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/blackr/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "blackr",
+      "title": "Blackr",
+      "description": "Covers the main display with black. Press Esc or click Exit to end it early.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "durationSeconds",
+          "type": "textfield",
+          "required": false,
+          "default": "60",
+          "title": "Cleaning Duration",
+          "description": "Seconds until the black screen closes by itself, from 10 to 600.",
+          "placeholder": "60"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.blackr:blackr",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.blackr",
+    "4def9688-7bff-468e-878c-f7426366a549"
+  ],
+  "capabilities": [
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

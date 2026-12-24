@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tabstack",
+  "slug": "tabstack",
+  "name": "Tabstack",
+  "version": "0.1.0",
+  "description": "Read a web page as Markdown, get an analysis of it, research a question, or let a browser agent do a task.",
+  "author": "tessak22",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tabstack/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "extract",
+      "title": "Extract to Markdown",
+      "description": "Turn a web page into Markdown",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "https://...",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tabstack:extract",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate",
+      "title": "Analyze a Page",
+      "description": "Get a summary of a web page for your question",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "https://...",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "instructions",
+          "placeholder": "What should I look for?",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tabstack:generate",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "research",
+      "title": "Research a Question",
+      "description": "Get an answer with sources from the web",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Ask a question...",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preferences": [
+        {
+          "name": "researchMode",
+          "type": "dropdown",
+          "required": false,
+          "default": "fast",
+          "title": "Depth",
+          "description": "Fast answers sooner. Balanced reads more sources.",
+          "data": [
+            {
+              "title": "Fast",
+              "value": "fast"
+            },
+            {
+              "title": "Balanced",
+              "value": "balanced"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tabstack:research",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "automate",
+      "title": "Automate a Task",
+      "description": "Let a browser agent work on a page and read its answer",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "task",
+          "placeholder": "What should the agent do?",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "url",
+          "placeholder": "https://...",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tabstack:automate",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Tabstack API Key",
+      "description": "Create a key at console.tabstack.ai"
+    }
+  ],
+  "replaces": [
+    "raycast.tabstack",
+    "83066285-b92c-46eb-b0e8-0e2942903394"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

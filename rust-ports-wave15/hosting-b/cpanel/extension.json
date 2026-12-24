@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cpanel",
+  "slug": "cpanel",
+  "name": "cPanel",
+  "version": "0.1.0",
+  "description": "One cPanel account: domains and DNS, email and FTP accounts, databases, files and API tokens.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cpanel/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "email-accounts",
+      "title": "View Email Accounts",
+      "subtitle": "cPanel",
+      "description": "Shows email accounts with their disk use, and creates accounts.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cpanel:email-accounts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "domains",
+      "title": "View Domains",
+      "subtitle": "cPanel",
+      "description": "Shows domains and their DNS zones, and creates or deletes DNS records.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.cpanel:domains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "databases",
+      "title": "View Databases",
+      "subtitle": "cPanel",
+      "description": "Shows MySQL or PostgreSQL databases with their size, users and schema.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "database_type",
+          "type": "dropdown",
+          "required": true,
+          "placeholder": "DATABASE_TYPE",
+          "data": [
+            {
+              "title": "MySQL",
+              "value": "Mysql"
+            },
+            {
+              "title": "PostgreSQL",
+              "value": "Postgresql"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cpanel:databases",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "files",
+      "title": "View Files",
+      "subtitle": "cPanel",
+      "description": "Walks through the folders of the account and shows text files.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "show_raw_mime_type",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show Raw Mime Type",
+          "description": "Shows the exact file type, such as text/x-php, next to each file."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cpanel:files",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "account",
+      "title": "View Account",
+      "subtitle": "cPanel",
+      "description": "Shows details, limits and usage of the account, and changes its password.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cpanel:account",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ftp-accounts",
+      "title": "View FTP Accounts",
+      "subtitle": "cPanel",
+      "description": "Shows FTP accounts with their disk use, and creates accounts.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cpanel:ftp-accounts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "api-tokens",
+      "title": "Manage API Tokens",
+      "subtitle": "cPanel",
+      "description": "Shows API tokens, and creates or revokes them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.cpanel:api-tokens",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "cpanel_url",
+      "type": "textfield",
+      "required": true,
+      "title": "cPanel URL w/ Port",
+      "description": "The address of cPanel with its port, usually 2083.",
+      "placeholder": "https://example.com:2083"
+    },
+    {
+      "name": "cpanel_username",
+      "type": "textfield",
+      "required": true,
+      "title": "cPanel Username",
+      "description": "The user name you sign in to cPanel with.",
+      "placeholder": "user"
+    },
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "cPanel API Token",
+      "description": "A token from Manage API Tokens in cPanel.",
+      "placeholder": "U7HMR63FHY282DQZ4H5BIH16JLYSO01M"
+    }
+  ],
+  "replaces": [
+    "raycast.cpanel",
+    "e385c5b7-e070-4b80-a7d5-83201da4bf50"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

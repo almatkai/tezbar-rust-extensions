@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bikeshare-station-status",
+  "slug": "bikeshare-station-status",
+  "name": "Bikeshare Station Status",
+  "version": "0.1.0",
+  "description": "Shows free bikes and docks at stations of Citi Bike, Bay Wheels, Divvy, Capital Bikeshare and Biketown.",
+  "author": "itsmingjie",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bikeshare-station-status/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "station-status",
+      "title": "Check Station Availability",
+      "description": "Finds a station and shows its bikes and docks",
+      "mode": "view",
+      "keywords": [
+        "bike",
+        "bikeshare",
+        "lyft",
+        "citibike",
+        "bay wheels",
+        "divvy",
+        "capital bikeshare",
+        "biketown"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.bikeshare-station-status:station-status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite-stations",
+      "title": "Menu Bar Favorite Stations",
+      "description": "Keeps your favorite stations in the menu bar",
+      "mode": "menu-bar",
+      "interval": "10m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.bikeshare-station-status:favorite-stations",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "region",
+      "type": "dropdown",
+      "required": true,
+      "title": "Region",
+      "description": "The bike-share system you use",
+      "data": [
+        {
+          "title": "Bay Wheels (San Francisco Bay Area)",
+          "value": "BAY"
+        },
+        {
+          "title": "Citi Bike (New York City)",
+          "value": "BKN"
+        },
+        {
+          "title": "Divvy (Chicago)",
+          "value": "CHI"
+        },
+        {
+          "title": "Capital Bikeshare (Washington DC)",
+          "value": "DC"
+        },
+        {
+          "title": "Biketown (Portland)",
+          "value": "PDX"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.bikeshare-station-status",
+    "ab96cdd4-c3c8-4281-b3e6-450e3983799e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.unify-path-separator",
+  "slug": "unify-path-separator",
+  "name": "Unify Path Separator",
+  "version": "0.1.0",
+  "description": "Switch the path in the clipboard between slashes and backslashes.",
+  "author": "patrick_dawson",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/unify-path-separator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "unify-path-separators-in-clipboard",
+      "title": "Unify Path Separators in Clipboard",
+      "description": "Give the path in the clipboard one kind of separator.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.unify-path-separator:unify-path-separators-in-clipboard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.unify-path-separator",
+    "c1b964c6-eb1e-4c30-9f89-88b67ba68516"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.inbound:domains-and-addresses",
         "recommendation": 0
@@ -44,7 +44,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.inbound:endpoints",
         "recommendation": 0
@@ -61,7 +61,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.inbound:send-email",
         "recommendation": 0

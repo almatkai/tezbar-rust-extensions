@@ -120,8 +120,8 @@ impl Addy {
         let (mut all, mut page) = (vec![], 1);
         loop {
             let path = format!("aliases?page%5Bnumber%5D={page}&page%5Bsize%5D=100&with=recipients&filter%5Bdeleted%5D=with");
-            let mut data = self.get(&path).await?;
-            all.extend(kit::rows(&mut data["data"])?.iter().map(slim));
+            let data = self.get(&path).await?;
+            all.extend(kit::rows(&data["data"])?.iter().map(slim));
             let last = data["meta"]["last_page"].as_u64().unwrap_or(1);
             if page >= last || page >= PAGES {
                 return Ok((all, page < last));
@@ -246,7 +246,7 @@ impl App for Addy {
             "create" => {
                 let (options, recipients) = tokio::join!(self.options(), self.get("recipients?filter%5Bverified%5D=true"));
                 screen["options"] = options?;
-                screen["recipients"] = json!(kit::rows(&mut recipients?["data"])?);
+                screen["recipients"] = json!(kit::rows(&recipients?["data"])?);
             }
             "edit" => {
                 let path = format!("aliases/{}", sdk::encode_component(text(screen, "id")));

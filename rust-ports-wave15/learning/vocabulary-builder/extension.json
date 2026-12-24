@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vocabulary-builder",
+  "slug": "vocabulary-builder",
+  "name": "Vocabulary Builder",
+  "version": "0.1.0",
+  "description": "Keep a word list for every language you learn. Add words quickly, search and edit them, and see how many you added.",
+  "author": "stefann",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/vocabulary-builder/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-words",
+      "title": "Search and Manage Words",
+      "description": "Search, add, edit and delete words",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.vocabulary-builder:search-words",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-languages",
+      "title": "Manage Languages",
+      "description": "Add, edit and delete languages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.vocabulary-builder:manage-languages",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "statistics-and-overview",
+      "title": "Statistics and Overview",
+      "description": "Count your words, list them, and import or export them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.vocabulary-builder:statistics-and-overview",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-add",
+      "title": "Quick Add",
+      "description": "Add a word without opening a window",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "word",
+          "type": "text",
+          "placeholder": "Word",
+          "required": true
+        },
+        {
+          "name": "translation",
+          "type": "text",
+          "placeholder": "Translation",
+          "required": true
+        },
+        {
+          "name": "language",
+          "type": "text",
+          "placeholder": "Language (e.g. es)"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "defaultLanguage",
+          "type": "textfield",
+          "required": false,
+          "title": "Default Language",
+          "description": "The language used when you leave the language empty, by abbreviation or name",
+          "placeholder": "Default Language (e.g. es)"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.vocabulary-builder:quick-add",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.vocabulary-builder",
+    "89565512-0955-4c50-bc34-1db1d218bca7"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

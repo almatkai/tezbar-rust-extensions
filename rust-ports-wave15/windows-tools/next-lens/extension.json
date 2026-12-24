@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.next-lens",
+  "slug": "next-lens",
+  "name": "Next Lens",
+  "version": "0.1.0",
+  "description": "Browse the API routes and pages of a Next.js project that the next-lens server is running for.",
+  "author": "1weiho",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/next-lens/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-api-routes",
+      "title": "List API Routes",
+      "subtitle": "Next Lens",
+      "description": "Find an API route of your Next.js project and open its file.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.next-lens:list-api-routes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-page-routes",
+      "title": "List Page Routes",
+      "subtitle": "Next Lens",
+      "description": "Find a page of your Next.js project and open its file.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.next-lens:list-page-routes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "ideApp",
+      "type": "appPicker",
+      "required": true,
+      "title": "IDE Application",
+      "description": "The app that opens the source files."
+    },
+    {
+      "name": "nextLensPort",
+      "type": "textfield",
+      "required": false,
+      "title": "next-lens Port",
+      "description": "The port of the next-lens server. Empty means 9453.",
+      "placeholder": "9453"
+    }
+  ],
+  "replaces": [
+    "raycast.next-lens",
+    "1c0c2180-8cd4-45d2-b46d-ff565af483b7"
+  ],
+  "capabilities": [
+    "apps.list",
+    "clipboard.write",
+    "settings.open",
+    "shell.openWithApp"
+  ],
+  "artifacts": {},
+  "files": {}
+}

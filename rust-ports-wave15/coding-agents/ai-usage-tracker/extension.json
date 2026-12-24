@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ai-usage-tracker",
+  "slug": "ai-usage-tracker",
+  "name": "AI Usage Tracker",
+  "version": "0.1.0",
+  "description": "Compare the AI requests you have used this month with the working days that are left.",
+  "author": "cdeligny",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ai-usage-tracker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "track-ai-usage",
+      "title": "Track AI Usage",
+      "subtitle": "Will you need to use your brain more or nah?",
+      "description": "Enter your usage and see whether you are ahead of the month or behind it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-usage-tracker:track-ai-usage",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ai-usage-tracker",
+    "9e369e86-0fee-42a0-b985-1b27f1243c0d"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

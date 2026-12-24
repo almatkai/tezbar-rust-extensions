@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wled-controller",
+  "slug": "wled-controller",
+  "name": "WLED Controller",
+  "version": "0.1.0",
+  "description": "Controls WLED light strips in your network: power, colors, effects, brightness and scenes.",
+  "author": "creative-koda-lab",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wled-controller/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Control WLED Devices",
+      "subtitle": "WLED Controller",
+      "description": "Lists your light strips and changes them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.wled-controller:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-scene",
+      "title": "Create WLED Scene",
+      "subtitle": "WLED Controller",
+      "description": "Saves how your light strips are lit now",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.wled-controller:create-scene",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "set-scene",
+      "title": "Set WLED Scene",
+      "subtitle": "WLED Controller",
+      "description": "Applies a saved scene",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.wled-controller:set-scene",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.wled-controller",
+    "c6486481-7326-40e2-bb88-806e33d9b344"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

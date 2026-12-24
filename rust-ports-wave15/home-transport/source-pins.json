@@ -1,0 +1,182 @@
+[
+  {
+    "slug": "nmbs-planner",
+    "storeId": "ff506424-9c86-41f2-9637-73dabd70a7db",
+    "storeUrl": "https://www.raycast.com/Samuel3865/nmbs-planner",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nmbs-planner/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "trainride": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bikeshare-station-status",
+    "storeId": "ab96cdd4-c3c8-4281-b3e6-450e3983799e",
+    "storeUrl": "https://www.raycast.com/itsmingjie/bikeshare-station-status",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bikeshare-station-status/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "station-status": "view",
+      "favorite-stations": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "spirii-go",
+    "storeId": "a25ee13e-1675-4562-af40-2cc87e4f12c6",
+    "storeUrl": "https://www.raycast.com/alexandervarney/spirii-go",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/spirii-go/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "nearby-locations": "view",
+      "my-chargepoint": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tesla",
+    "storeId": "9f18dce4-4f6b-4e56-bef7-ec333ec91c49",
+    "storeUrl": "https://www.raycast.com/williamwelsh/tesla",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tesla/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "viewCar": "view",
+      "carStatus": "view",
+      "turnClimateOn": "view",
+      "turnClimateOff": "view",
+      "turnSentryOn": "view",
+      "turnSentryOff": "view",
+      "honk": "view",
+      "fart": "view",
+      "openChargeDoor": "view",
+      "closeChargeDoor": "view",
+      "startCharging": "view",
+      "stopCharging": "view",
+      "viewCharges": "view",
+      "viewDrives": "view",
+      "changeImage": "view",
+      "flashLights": "view",
+      "tires": "view",
+      "startDefrost": "view",
+      "stopDefrost": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tesla-energy",
+    "storeId": "5c476d5a-b440-42dc-9b4e-7bf478a162d6",
+    "storeUrl": "https://www.raycast.com/chrismessina/tesla-energy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tesla-energy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "view-solar-production": "view",
+      "menu-bar-status": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wled-controller",
+    "storeId": "c6486481-7326-40e2-bb88-806e33d9b344",
+    "storeUrl": "https://www.raycast.com/creative-koda-lab/wled-controller",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wled-controller/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "create-scene": "view",
+      "set-scene": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ring-intercom",
+    "storeId": "ce229594-5196-4575-9c34-89b044ad992a",
+    "storeUrl": "https://www.raycast.com/stefanbd/ring-intercom",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ring-intercom/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "unlock": "no-view",
+      "select-intercom": "view",
+      "authenticate": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "yandex-smart-home",
+    "storeId": "5429d400-6fe2-4d16-84b2-2226da22e556",
+    "storeUrl": "https://www.raycast.com/devall/yandex-smart-home",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/yandex-smart-home/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "devices": "view",
+      "scenarios": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bsr-entsorgung",
+    "storeId": "c2d6150b-3e27-453e-bca6-cb7bd326dd4f",
+    "storeUrl": "https://www.raycast.com/Futos/bsr-entsorgung",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bsr-entsorgung/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-waste": "view",
+      "collection-calendar": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hue-palette",
+    "storeId": "4e86a072-93b3-40f4-88c4-82451b884c39",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/hue-palette",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hue-palette/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "hue-palette": "view",
+      "hue-generator": "view",
+      "random-hue-generator": "view",
+      "hue-generate-record": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

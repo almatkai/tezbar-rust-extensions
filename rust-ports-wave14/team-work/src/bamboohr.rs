@@ -260,7 +260,7 @@ impl App for Bamboo {
                 screen["note"] = Value::Null;
                 match directory {
                     Ok(directory) => {
-                        for entry in &mut out {
+                        for entry in out.iter_mut().filter(|entry| entry.is_object()) {
                             let wanted = id(&entry["employeeId"]);
                             let found = array(&directory["employees"]).iter().find(|e| !wanted.is_empty() && id(&e["id"]) == wanted);
                             entry["person"] = found.cloned().unwrap_or_default();

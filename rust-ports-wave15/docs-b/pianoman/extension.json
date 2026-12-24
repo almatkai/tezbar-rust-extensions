@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pianoman",
+  "slug": "pianoman",
+  "name": "Pianoman",
+  "version": "0.1.0",
+  "description": "See any piano chord and its inversions on a keyboard.",
+  "author": "juhamust",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pianoman/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "pianoman-chord",
+      "title": "Search Piano Chord",
+      "description": "Choose a root note and see its chords.",
+      "mode": "view",
+      "keywords": [
+        "music",
+        "piano",
+        "chord"
+      ],
+      "arguments": [
+        {
+          "name": "rootNote",
+          "placeholder": "note",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.pianoman:pianoman-chord",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.pianoman",
+    "62c60f8b-2b85-459b-a770-3b3a6215ee52"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

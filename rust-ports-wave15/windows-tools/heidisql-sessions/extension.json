@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.heidisql-sessions",
+  "slug": "heidisql-sessions",
+  "name": "HeidiSQL Sessions",
+  "version": "0.1.0",
+  "description": "Find a saved HeidiSQL session and open the database, on Mac and Windows.",
+  "author": "THEN00P",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/heidisql-sessions/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-sessions",
+      "title": "Search Sessions",
+      "subtitle": "HeidiSQL",
+      "description": "Find a saved HeidiSQL session and open it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.heidisql-sessions:search-sessions",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "heidiExePath",
+      "type": "file",
+      "required": false,
+      "title": "HeidiSQL Executable",
+      "description": "Where heidisql.exe (Windows) or heidisql.app (Mac) is. Leave it empty to look in the usual places."
+    },
+    {
+      "name": "portableMode",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Session Source",
+      "label": "Force portable mode",
+      "description": "Windows only. Always read the sessions from portable_settings.txt next to HeidiSQL. Without this, the file is used when it is there."
+    },
+    {
+      "name": "showOpenEntry",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Extra Entry",
+      "label": "Show an \"Open HeidiSQL\" entry",
+      "description": "Keep a row in the list that starts HeidiSQL without a session."
+    }
+  ],
+  "replaces": [
+    "raycast.heidisql-sessions",
+    "da444fe5-7d51-4466-9930-9a53504f3dc7"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

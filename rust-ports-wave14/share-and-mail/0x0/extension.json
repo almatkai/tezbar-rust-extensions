@@ -46,7 +46,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.0x0:history",
         "recommendation": 0

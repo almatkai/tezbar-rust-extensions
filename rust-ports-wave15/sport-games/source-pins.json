@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "fotcast",
+    "storeId": "a7f56ca0-a229-47bb-b8d9-06a05c995cc5",
+    "storeUrl": "https://www.raycast.com/fcarysnyder/fotcast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fotcast/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "matches": "view",
+      "favorites": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "laliga",
+    "storeId": "39e74ec4-23ae-48fe-accf-e916beaa49be",
+    "storeUrl": "https://www.raycast.com/anhthang/laliga",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/laliga/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "standing": "view",
+      "result": "view",
+      "other": "view",
+      "club": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bundesliga",
+    "storeId": "3020bf7a-6640-4636-a44d-23013b360998",
+    "storeUrl": "https://www.raycast.com/anhthang/bundesliga",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bundesliga/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "table": "view",
+      "result": "view",
+      "club": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hevy",
+    "storeId": "9e2f1961-984d-470d-b5f2-893a36481682",
+    "storeUrl": "https://www.raycast.com/clins1994/hevy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hevy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-workouts": "view",
+      "search-routines": "view"
+    },
+    "aiToolsNotPorted": [
+      "fetch-workouts",
+      "fetch-routines"
+    ]
+  },
+  {
+    "slug": "fitdesk",
+    "storeId": "76ea3d0f-518b-4464-ade1-daf710897a90",
+    "storeUrl": "https://www.raycast.com/rasheed_s/fitdesk",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fitdesk/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "start-workout": "view",
+      "browse-exercises": "view",
+      "view-statistics": "view",
+      "exercise-reminder": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "yazio-tracker",
+    "storeId": "013ba1bb-4d29-4bf1-9b2e-cc41a383c7eb",
+    "storeUrl": "https://www.raycast.com/zsombor_biro/yazio-tracker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/yazio-tracker/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view-daily-goals": "view",
+      "view-daily-foods": "view",
+      "log-food": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "eurovision-song-contest",
+    "storeId": "9eee6ea5-72f8-4a07-b45e-9d7181ce7bf9",
+    "storeUrl": "https://www.raycast.com/jacpd/eurovision-song-contest",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/eurovision-song-contest/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "explore-contests": "view",
+      "explore-entries": "view",
+      "wins-leaderboard": "view",
+      "explore-countries": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "freetogame",
+    "storeId": "9f158226-a424-4a68-ab22-0f194f870e48",
+    "storeUrl": "https://www.raycast.com/alexi.build/freetogame",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/freetogame/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-games": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "geforce-now",
+    "storeId": "53d3e49c-d9a7-4c4a-92af-709a247d0c64",
+    "storeUrl": "https://www.raycast.com/NvIte0o0/geforce-now",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/geforce-now/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "launch-game": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "playnite-launcher",
+    "storeId": "2e2e98ad-ff68-44a9-bd19-cc5e586b52f2",
+    "storeUrl": "https://www.raycast.com/bennettsh/playnite-launcher",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/playnite-launcher/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "play-game": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

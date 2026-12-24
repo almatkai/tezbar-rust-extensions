@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.habitify-raycast",
+  "slug": "habitify-raycast",
+  "name": "Habitify",
+  "version": "0.1.0",
+  "description": "Check off today's Habitify habits, see what is due now or in an area, and how the month is going.",
+  "author": "razz13",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/habitify-raycast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Today Habits",
+      "description": "See, complete, skip and log the habits of today",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.habitify-raycast:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "current-time-of-day",
+      "title": "Current Time of Day",
+      "description": "See only the habits for this part of the day",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.habitify-raycast:current-time-of-day",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "areas",
+      "title": "Habit Areas",
+      "description": "Open an area to see its habits",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.habitify-raycast:areas",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "today-stats",
+      "title": "Today Stats",
+      "description": "See how today, this week and this month went, and your streaks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.habitify-raycast:today-stats",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Habitify API Key",
+      "description": "Create the key in Habitify under Settings, API."
+    },
+    {
+      "name": "rowColorMode",
+      "type": "dropdown",
+      "required": true,
+      "default": "status",
+      "title": "Row Color Mode",
+      "description": "What decides the color of the icon in each row",
+      "data": [
+        {
+          "title": "Status Colors",
+          "value": "status"
+        },
+        {
+          "title": "Habit Colors",
+          "value": "habit"
+        },
+        {
+          "title": "Area Colors",
+          "value": "area"
+        },
+        {
+          "title": "Off",
+          "value": "off"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.habitify-raycast",
+    "0f6e3c1d-9806-4b4c-ae66-14e1b216bfd8"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

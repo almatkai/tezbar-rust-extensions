@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dreamhost",
+  "slug": "dreamhost",
+  "name": "DreamHost",
+  "version": "0.1.0",
+  "description": "The domains of your DreamHost account with their DNS records. Adds and deletes A, AAAA and TXT records.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dreamhost/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-dns-records",
+      "title": "Manage DNS Records",
+      "description": "Shows your domains and their DNS records, and adds or deletes records.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.dreamhost:manage-dns-records",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "textfield",
+      "required": true,
+      "title": "API Key",
+      "description": "A key for the current DreamHost API, with permission to read websites and to read and write DNS. Keys of the previous API do not work.",
+      "placeholder": "XXXXXXXXXXXXXXXX"
+    }
+  ],
+  "replaces": [
+    "raycast.dreamhost",
+    "bded4e70-ac1f-415e-ad4f-3ccd68d8bbb8"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -28,7 +28,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.lunatask:new-task",
         "recommendation": 0
@@ -46,7 +46,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.lunatask:add-area",
         "recommendation": 0
@@ -64,7 +64,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.lunatask:list-areas",
         "recommendation": 0

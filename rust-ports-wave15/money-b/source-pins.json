@@ -1,0 +1,172 @@
+[
+  {
+    "slug": "maybe",
+    "storeId": "dd53d463-6688-4c0e-9357-00d452041041",
+    "storeUrl": "https://www.raycast.com/xmok/maybe",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/maybe/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-accounts": "view",
+      "search-transactions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ducat",
+    "storeId": "ea9267f2-84ad-4718-8847-a0a411d60624",
+    "storeUrl": "https://www.raycast.com/rahulchowdhury/ducat",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ducat/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "record-transaction": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kurslog",
+    "storeId": "0ad0a5d5-b581-4175-a9cb-ab4a8f733dc4",
+    "storeUrl": "https://www.raycast.com/kurslog/kurslog",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kurslog/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "exchange-rates": "view",
+      "check-rate": "view",
+      "exchangers": "view",
+      "favorites": "view",
+      "quick-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nif",
+    "storeId": "7031ef9c-3210-4d63-a943-e47e8a20cd9f",
+    "storeUrl": "https://www.raycast.com/rgllm/nif",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nif/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "nif": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "vietqr-transfer",
+    "storeId": "e97eb9b4-f51c-4ffd-b5dd-16eb9a0d493f",
+    "storeUrl": "https://www.raycast.com/annguyen/vietqr-transfer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vietqr-transfer/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "transfer-qr-generator": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wlthy",
+    "storeId": "d16817b2-8dc7-4cad-a802-eb499fa63713",
+    "storeUrl": "https://www.raycast.com/alirbaba/wlthy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wlthy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "net-worth": "view",
+      "allocation": "view",
+      "by-country": "view",
+      "assets": "view",
+      "debts": "view",
+      "net-worth-menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "average-saham-indonesia",
+    "storeId": "75eaa8f8-dabe-417b-b1f1-11d653367803",
+    "storeUrl": "https://www.raycast.com/uluumbch/average-saham-indonesia",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/average-saham-indonesia/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "average": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bcassessment",
+    "storeId": "1db8c0f7-19d0-41d5-acd7-849178ad2363",
+    "storeUrl": "https://www.raycast.com/martins/bcassessment",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bcassessment/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-address": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "near-rewards",
+    "storeId": "75a858cb-bda6-4637-b085-1c1536b1490b",
+    "storeUrl": "https://www.raycast.com/dmytro_sheleh/near-rewards",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/near-rewards/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "near-rewards": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "evm-toolkit",
+    "storeId": "e522cb17-42da-4ab1-9215-597fc458f133",
+    "storeUrl": "https://www.raycast.com/imqdee/evm-toolkit",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/evm-toolkit/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "toolkit": "view",
+      "explorer": "no-view",
+      "arkham": "no-view",
+      "metasleuth": "no-view",
+      "bubblemaps": "no-view",
+      "code": "no-view",
+      "debank": "no-view",
+      "zerion": "no-view",
+      "eip": "no-view",
+      "repository": "no-view",
+      "simulate": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

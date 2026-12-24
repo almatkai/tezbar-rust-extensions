@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rollcast",
+  "slug": "rollcast",
+  "name": "Rollcast",
+  "version": "0.1.0",
+  "description": "Rolls dice such as 2d20 and lists every die, also with advantage or disadvantage.",
+  "author": "troalexis",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rollcast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Dice Roll",
+      "description": "Roll dice such as 2d20, d8 or d20:adv.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rollcast:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "copy_to_clipboard",
+      "type": "checkbox",
+      "required": true,
+      "title": "Options",
+      "label": "Copy dice result to clipboard when rolling",
+      "description": "Copies the total after every roll."
+    }
+  ],
+  "replaces": [
+    "raycast.rollcast",
+    "3a017406-1472-4db1-bf86-b6422a7696e8"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

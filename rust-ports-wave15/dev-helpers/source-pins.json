@@ -1,0 +1,158 @@
+[
+  {
+    "slug": "latex-board",
+    "storeId": "08948725-794a-4600-aacc-70870a615e3a",
+    "storeUrl": "https://www.raycast.com/273/latex-board",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/latex-board/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-templates": "view",
+      "organize-equations": "view",
+      "create-equation": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tex2typst",
+    "storeId": "130be8a6-d079-4c69-a2d9-5ee1ac22a094",
+    "storeUrl": "https://www.raycast.com/nac-39/tex2typst",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tex2typst/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "convert-tex-to-typst": "no-view",
+      "convert-typst-to-tex": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "webhook-sender",
+    "storeId": "eda183fd-8e42-43ff-949e-68606817a4ae",
+    "storeUrl": "https://www.raycast.com/BinaryBlitz10/webhook-sender",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/webhook-sender/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "defuddle",
+    "storeId": "049fe973-820c-4550-9cca-959bb56dc8e8",
+    "storeUrl": "https://www.raycast.com/0xdhrv/defuddle",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/defuddle/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "get-markdown": "view",
+      "recent-markdown": "view"
+    },
+    "aiToolsNotPorted": [
+      "extract-markdown"
+    ]
+  },
+  {
+    "slug": "sitemap",
+    "storeId": "d9f25072-694f-4095-8473-2164a67f143f",
+    "storeUrl": "https://www.raycast.com/alexi.build/sitemap",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sitemap/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-sitemap": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "json-to-gcf-converter",
+    "storeId": "843bbf03-4b2d-46a9-abfe-231cef6d6eac",
+    "storeUrl": "https://www.raycast.com/blackwell-systems/json-to-gcf-converter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/json-to-gcf-converter/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "convert-json": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "schemastore",
+    "storeId": "ea0c3a64-e4ca-498a-bee1-baf8dc6c4836",
+    "storeUrl": "https://www.raycast.com/hasansezertasan/schemastore",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/schemastore/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-schema-store": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "definitelytyped",
+    "storeId": "00582c40-6895-415a-b9f2-19a7421a059f",
+    "storeUrl": "https://www.raycast.com/tcelestino/definitelytyped",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/definitelytyped/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-types": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "e18e-module-replacements",
+    "storeId": "423a08ba-bc4c-4f51-b545-600713402841",
+    "storeUrl": "https://www.raycast.com/tm.wrnr/e18e-module-replacements",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/e18e-module-replacements/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-module-replacements": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "manifest-viewer",
+    "storeId": "708188cb-1207-42ac-9dc1-f4bbf5e7875d",
+    "storeUrl": "https://www.raycast.com/stonko1994/manifest-viewer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/manifest-viewer/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "view-manifest": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

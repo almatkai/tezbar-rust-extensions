@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sharex",
+  "slug": "sharex",
+  "name": "ShareX",
+  "version": "0.1.0",
+  "description": "Start the capture tools of ShareX, and look through the pictures and videos it saved.",
+  "author": "the_revolution",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sharex/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "browse-library",
+      "title": "Browse Library",
+      "description": "Shows the captures of ShareX, newest first.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:browse-library",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "capture-screenshot",
+      "title": "Capture Screenshot",
+      "description": "Lets you mark an area for a screenshot.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:capture-screenshot",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "capture-video",
+      "title": "Capture Video",
+      "description": "Starts or stops a screen recording as a video.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:capture-video",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "capture-gif",
+      "title": "Capture GIF",
+      "description": "Starts or stops a screen recording as a GIF.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:capture-gif",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "capture-screenshot-delayed",
+      "title": "Capture Screenshot (Delayed)",
+      "description": "Waits some seconds, then lets you mark an area.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "delay",
+          "placeholder": "Delay in seconds (default: 3)",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:capture-screenshot-delayed",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ocr",
+      "title": "OCR",
+      "description": "Reads the text in a part of the screen.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:ocr",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "color-picker",
+      "title": "Color Picker",
+      "description": "Picks a color from the screen.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:color-picker",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "image-effects",
+      "title": "Image Effects",
+      "description": "Opens the image effects tool.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:image-effects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "image-splitter",
+      "title": "Image Splitter",
+      "description": "Opens the tool that cuts a picture into parts.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:image-splitter",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "qr-code",
+      "title": "QR Code",
+      "description": "Opens the QR code tool.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:qr-code",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clipboard-upload",
+      "title": "Clipboard Upload",
+      "description": "Uploads what is on the clipboard with ShareX, after asking you.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sharex:clipboard-upload",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "screenshotsPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Screenshots Path",
+      "description": "Folder of the ShareX captures. Leave empty for the standard one in Documents.",
+      "placeholder": "Leave empty for default path"
+    },
+    {
+      "name": "sharexPath",
+      "type": "textfield",
+      "required": false,
+      "default": "C:\\Program Files\\ShareX\\ShareX.exe",
+      "title": "ShareX Executable Path",
+      "description": "Where ShareX.exe is.",
+      "placeholder": "C:\\Program Files\\ShareX\\ShareX.exe"
+    },
+    {
+      "name": "folderLimit",
+      "type": "textfield",
+      "required": false,
+      "default": "5",
+      "title": "Folder Limit",
+      "description": "How many of the newest folders to show.",
+      "placeholder": "5"
+    },
+    {
+      "name": "gridColumns",
+      "type": "dropdown",
+      "required": false,
+      "default": "5",
+      "title": "Grid Columns",
+      "description": "How many pictures stand side by side.",
+      "data": [
+        {
+          "title": "3",
+          "value": "3"
+        },
+        {
+          "title": "4",
+          "value": "4"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "6",
+          "value": "6"
+        },
+        {
+          "title": "7",
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "name": "aspectRatio",
+      "type": "dropdown",
+      "required": false,
+      "default": "4/3",
+      "title": "Aspect Ratio",
+      "description": "Shape of the pictures in the grid.",
+      "data": [
+        {
+          "title": "1:1",
+          "value": "1/1"
+        },
+        {
+          "title": "3:2",
+          "value": "3/2"
+        },
+        {
+          "title": "4:3",
+          "value": "4/3"
+        },
+        {
+          "title": "16:9",
+          "value": "16/9"
+        }
+      ]
+    },
+    {
+      "name": "mockMode",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Mock Mode",
+      "label": "Enable Mock Mode",
+      "description": "Show sample pictures from the internet instead of your own, to try out the grid."
+    }
+  ],
+  "replaces": [
+    "raycast.sharex",
+    "8dbe9b60-ee6f-48f7-aa4f-3f9271b7617a"
+  ],
+  "capabilities": [
+    "window.visibility",
+    "dialog.confirm",
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -380,10 +380,10 @@ impl App for Sevalla {
             }
             "database" => {
                 let path = format!("v2/databases/{}?internal=true&external=true", enc(text(&screen["database"], "id")));
-                screen["details"] = login.get(&path).await?["database"].take();
+                screen["details"] = login.get(&path).await?["database"].clone();
             }
-            "site" => screen["details"] = login.get(&format!("v2/static-sites/{}", enc(text(&screen["site"], "id")))).await?["static_site"].take(),
-            "deployment" => screen["details"] = login.get(&format!("v2/static-sites/deployments/{}", enc(text(&screen["deployment"], "id")))).await?["deployment"].take(),
+            "site" => screen["details"] = login.get(&format!("v2/static-sites/{}", enc(text(&screen["site"], "id")))).await?["static_site"].clone(),
+            "deployment" => screen["details"] = login.get(&format!("v2/static-sites/deployments/{}", enc(text(&screen["deployment"], "id")))).await?["deployment"].clone(),
             "engine" => {
                 let clusters = login.get("v3/resources/clusters").await?;
                 screen["clusters"] = if clusters.is_array() { clusters } else { clusters["data"].clone() };

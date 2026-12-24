@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.virtfusion:manage-panels",
         "recommendation": 0

@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.daytona:create-sandbox",
         "recommendation": 0
@@ -62,7 +62,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.daytona:create-snapshot",
         "recommendation": 0
@@ -97,7 +97,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.daytona:read-documentation",
         "recommendation": 0
@@ -114,7 +114,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.daytona:open-dashboard",
         "recommendation": 0

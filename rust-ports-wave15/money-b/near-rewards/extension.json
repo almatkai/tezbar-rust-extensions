@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.near-rewards",
+  "slug": "near-rewards",
+  "name": "Near Rewards",
+  "version": "0.1.0",
+  "description": "See the balance, staking, rewards and lockup of a NEAR account, with values in US dollars.",
+  "author": "dmytro_sheleh",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/near-rewards/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "near-rewards",
+      "title": "Near Rewards",
+      "description": "Check balance, stake and rewards of a NEAR account",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.near-rewards:near-rewards",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.near-rewards",
+    "75a858cb-bda6-4637-b085-1c1536b1490b"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

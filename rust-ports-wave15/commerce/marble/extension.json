@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.marble",
+  "slug": "marble",
+  "name": "Marble",
+  "version": "0.1.0",
+  "description": "Write and manage the posts, authors, categories and tags of a Marble blog.",
+  "author": "dominikdev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/marble/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-posts",
+      "title": "View Posts",
+      "subtitle": "Marble",
+      "description": "Find, read, edit or delete posts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.marble:view-posts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-post",
+      "title": "Create Post",
+      "subtitle": "Marble",
+      "description": "Write a new post as a draft or publish it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.marble:create-post",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-authors",
+      "title": "View Authors",
+      "subtitle": "Marble",
+      "description": "Find, edit or delete authors",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.marble:view-authors",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-author",
+      "title": "Create Author",
+      "subtitle": "Marble",
+      "description": "Add an author",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.marble:create-author",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-categories",
+      "title": "View Categories",
+      "subtitle": "Marble",
+      "description": "Find, edit or delete categories",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.marble:view-categories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-category",
+      "title": "Create Category",
+      "subtitle": "Marble",
+      "description": "Add a category",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.marble:create-category",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-tags",
+      "title": "View Tags",
+      "subtitle": "Marble",
+      "description": "Find, edit or delete tags",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.marble:view-tags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-tag",
+      "title": "Create Tag",
+      "subtitle": "Marble",
+      "description": "Add a tag",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.marble:create-tag",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "API key from your Marble workspace settings."
+    }
+  ],
+  "replaces": [
+    "raycast.marble",
+    "a7da6a19-e900-43ee-aa5f-08aa72eb13ee"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

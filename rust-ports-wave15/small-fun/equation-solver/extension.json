@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.equation-solver",
+  "slug": "equation-solver",
+  "name": "Equation Solver",
+  "version": "0.1.0",
+  "description": "Solves linear and quadratic equations with one unknown and shows the steps.",
+  "author": "hackettlai",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/equation-solver/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "equation-solver",
+      "title": "Equation Solver",
+      "subtitle": "Linear & quadratic, one unknown",
+      "description": "Type an equation such as x + 15 = 20 and read the answer.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.equation-solver:equation-solver",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.equation-solver",
+    "09e5e2a8-a9a9-4e6d-8c84-8e4a65347078"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bundesliga",
+  "slug": "bundesliga",
+  "name": "Bundesliga",
+  "version": "0.1.0",
+  "description": "Tables, matches, clubs and players of the Bundesliga and the second Bundesliga.",
+  "author": "anhthang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bundesliga/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "table",
+      "title": "Tables",
+      "subtitle": "Bundesliga",
+      "description": "League table with home, away and form",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bundesliga:table",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "result",
+      "title": "Fixtures & Results",
+      "subtitle": "Bundesliga",
+      "description": "Matches of a matchday with live scores and match reports",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bundesliga:result",
+        "recommendation": 0
+      },
+      "refreshMs": 60000
+    },
+    {
+      "name": "club",
+      "title": "Clubs",
+      "subtitle": "Bundesliga",
+      "description": "Clubs with their squads, players and matches",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bundesliga:club",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apikey",
+      "type": "textfield",
+      "required": false,
+      "default": "60ETUJ4j5YagIHdu-PROD",
+      "title": "API Key",
+      "description": "Key for the Bundesliga data service. The default is the one the website itself uses."
+    },
+    {
+      "name": "appstateid",
+      "type": "textfield",
+      "required": false,
+      "default": "ng-state",
+      "title": "Application State ID",
+      "description": "Name of the data block in the pages of bundesliga.com. Change it only if the website changes.",
+      "placeholder": "ng-state"
+    },
+    {
+      "name": "club",
+      "type": "dropdown",
+      "required": false,
+      "default": "all",
+      "title": "Favorite Club",
+      "description": "Your club. It is marked in lists and shown first.",
+      "data": [
+        {
+          "title": "All Clubs",
+          "value": "all"
+        },
+        {
+          "title": "1. FC Köln",
+          "value": "DFL-CLU-000008"
+        },
+        {
+          "title": "1. FC Union Berlin",
+          "value": "DFL-CLU-00000V"
+        },
+        {
+          "title": "1. FSV Mainz 05",
+          "value": "DFL-CLU-000006"
+        },
+        {
+          "title": "Bayer 04 Leverkusen",
+          "value": "DFL-CLU-00000B"
+        },
+        {
+          "title": "Borussia Dortmund",
+          "value": "DFL-CLU-000007"
+        },
+        {
+          "title": "Borussia Mönchengladbach",
+          "value": "DFL-CLU-000004"
+        },
+        {
+          "title": "Eintracht Frankfurt",
+          "value": "DFL-CLU-00000F"
+        },
+        {
+          "title": "FC Augsburg",
+          "value": "DFL-CLU-000010"
+        },
+        {
+          "title": "FC Bayern München",
+          "value": "DFL-CLU-00000G"
+        },
+        {
+          "title": "FC Schalke 04",
+          "value": "DFL-CLU-000009"
+        },
+        {
+          "title": "Hamburger SV",
+          "value": "DFL-CLU-00000C"
+        },
+        {
+          "title": "RB Leipzig",
+          "value": "DFL-CLU-000017"
+        },
+        {
+          "title": "SC Paderborn 07",
+          "value": "DFL-CLU-00000L"
+        },
+        {
+          "title": "Sport-Club Freiburg",
+          "value": "DFL-CLU-00000A"
+        },
+        {
+          "title": "SV Elversberg",
+          "value": "DFL-CLU-000N6L"
+        },
+        {
+          "title": "SV Werder Bremen",
+          "value": "DFL-CLU-00000E"
+        },
+        {
+          "title": "TSG Hoffenheim",
+          "value": "DFL-CLU-000002"
+        },
+        {
+          "title": "VfB Stuttgart",
+          "value": "DFL-CLU-00000D"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.bundesliga",
+    "3020bf7a-6640-4636-a44d-23013b360998"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

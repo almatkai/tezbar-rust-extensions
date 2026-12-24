@@ -91,7 +91,7 @@ impl Timely {
         let old = grant.iter().find(|(name, _)| *name == "refresh_token").map(|(_, value)| *value).unwrap_or_default();
         let renew = [text(&body, "refresh_token"), old].into_iter().find(|s| !s.is_empty());
         // Without a lifetime the token does not expire.
-        let expires = body["expires_in"].as_i64().map(|seconds| Utc::now().timestamp() + seconds);
+        let expires = body["expires_in"].as_i64().map(|seconds| Utc::now().timestamp().saturating_add(seconds));
         vault::save(ctx, VAULT, json!({"client": client, "token": token, "refresh": renew, "expires": expires})).await?;
         Ok(token)
     }

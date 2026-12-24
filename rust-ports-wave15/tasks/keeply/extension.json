@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.keeply",
+  "slug": "keeply",
+  "name": "Keeply",
+  "version": "0.1.0",
+  "description": "Find, save, edit and archive the bookmarks in your Keeply account, by folder, tag or words.",
+  "author": "rolfkoenders",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/keeply/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-bookmarks",
+      "title": "Search Bookmarks",
+      "subtitle": "Keeply",
+      "description": "Look through your bookmarks by folder, tag or words",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.keeply:search-bookmarks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-bookmark",
+      "title": "Add Bookmark",
+      "subtitle": "Keeply",
+      "description": "Save a link with a title, a note, a folder and tags",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.keeply:add-bookmark",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.keeply",
+    "4687a839-110d-4250-b2eb-950a6a9b9e9c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.one-dollar-stats",
+  "slug": "one-dollar-stats",
+  "name": "One Dollar Stats",
+  "version": "0.1.0",
+  "description": "See visitors, page views, visit length and bounce rate of your websites from One Dollar Stats.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/one-dollar-stats/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-websites",
+      "title": "Search Websites",
+      "description": "Add your websites and see how many people visit them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.one-dollar-stats:search-websites",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The key from your One Dollar Stats account.",
+      "placeholder": "ods_xxx...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.one-dollar-stats",
+    "a147d9a7-7ab7-4ddb-a80b-dec3e8c04586"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

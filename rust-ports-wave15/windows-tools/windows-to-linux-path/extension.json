@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.windows-to-linux-path",
+  "slug": "windows-to-linux-path",
+  "name": "Windows to Linux Path",
+  "version": "0.1.0",
+  "description": "Turn a Windows path into one for Git Bash (/c/...) or WSL (/mnt/c/...) and copy it.",
+  "author": "Showtc",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/windows-to-linux-path/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "windows-linux-path",
+      "title": "Convert Windows to Linux Path",
+      "description": "Copy a Windows path in the form that Git Bash uses, such as /c/Users.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "path",
+          "type": "text",
+          "required": true,
+          "placeholder": "C:\\..."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-to-linux-path:windows-linux-path",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "windows-linux-path-mnt",
+      "title": "Convert Windows to Linux Mount Path",
+      "description": "Copy a Windows path in the form that WSL uses, such as /mnt/c/Users.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "path",
+          "type": "text",
+          "required": true,
+          "placeholder": "C:\\..."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-to-linux-path:windows-linux-path-mnt",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.windows-to-linux-path",
+    "528be602-64bc-49e3-9d0c-ee4b982d6f5d"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

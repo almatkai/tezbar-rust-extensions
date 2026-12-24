@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.launchdarkly",
+  "slug": "launchdarkly",
+  "name": "LaunchDarkly",
+  "version": "0.1.0",
+  "description": "Find LaunchDarkly feature flags, read their targeting per environment and see who changed what.",
+  "author": "luarmr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/launchdarkly/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-feature-flags",
+      "title": "List Feature Flags",
+      "subtitle": "LaunchDarkly",
+      "description": "Find a flag and see where it is on and for whom.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.launchdarkly:list-feature-flags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-changes",
+      "title": "Recent Changes",
+      "subtitle": "LaunchDarkly",
+      "description": "See the latest changes of flags in your project.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.launchdarkly:recent-changes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "LaunchDarkly API Token",
+      "description": "A personal access token that may read."
+    },
+    {
+      "name": "projectKey",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Project Key",
+      "description": "The project shown first, until you switch to another one. Empty means: default."
+    },
+    {
+      "name": "ldApiUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "LaunchDarkly Instance URL",
+      "description": "Change it only for the EU (https://app.eu.launchdarkly.com) or your own instance."
+    }
+  ],
+  "replaces": [
+    "raycast.launchdarkly",
+    "5802815f-d988-499a-86be-36c07c993e09"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "host.quicklinks.create",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

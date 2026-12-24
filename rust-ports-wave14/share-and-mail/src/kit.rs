@@ -347,9 +347,9 @@ pub fn array(value: &Value) -> &[Value] {
 }
 
 /// The list a service answered with. Anything else means its format changed.
-pub fn rows(value: &mut Value) -> Result<Vec<Value>, Fault> {
-    match value.take() {
-        Value::Array(rows) => Ok(rows),
+pub fn rows(value: &Value) -> Result<Vec<Value>, Fault> {
+    match value {
+        Value::Array(rows) => Ok(rows.clone()),
         _ => Err("The service answered in a format this extension does not know".into()),
     }
 }
@@ -556,6 +556,14 @@ mod tests {
         assert!(answer(reply(403, r#"{"error": {"message": "Not verified"}}"#), "").unwrap_err().message.contains("Not verified"));
         assert!(answer(reply(503, r#"{"message": "x"}"#), "").unwrap_err().message.contains("HTTP 503"));
         assert!(answer(reply(429, r#"{"message": "x"}"#), "").unwrap_err().message.contains("rate limiting"));
+    }
+
+    #[test]
+    fn a_list_is_looked_for_in_any_answer() {
+        assert_eq!(rows(&json!({"data": [1]})["data"]), Ok(vec![json!(1)]));
+        for odd in [json!([1]), json!("x"), json!(null), json!({"data": {}})] {
+            assert!(rows(&odd["data"]).is_err(), "{odd}");
+        }
     }
 
     #[test]

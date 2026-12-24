@@ -1,0 +1,155 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wlthy",
+  "slug": "wlthy",
+  "name": "Wlthy",
+  "version": "0.1.0",
+  "description": "See the net worth, allocation, assets and debts of your wlthy account, also in the menu bar or system tray.",
+  "author": "alirbaba",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wlthy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "net-worth",
+      "title": "Net Worth",
+      "description": "Net worth with the change of today and of 30 days",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.wlthy:net-worth",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "allocation",
+      "title": "Allocation",
+      "description": "Wealth by asset class, currency, region or sector",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.wlthy:allocation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "by-country",
+      "title": "By Country",
+      "description": "Net worth of each country, with its debts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.wlthy:by-country",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "assets",
+      "title": "Assets",
+      "description": "All assets, the most valuable first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.wlthy:assets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "debts",
+      "title": "Debts",
+      "description": "All debts, the largest first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.wlthy:debts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "net-worth-menu-bar",
+      "title": "Net Worth in Menu Bar",
+      "description": "Keep your net worth in the menu bar or system tray, updated every hour",
+      "mode": "menu-bar",
+      "interval": "1h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.wlthy:net-worth-menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "wlthy API key",
+      "description": "Create a read-only key in wlthy under Settings, API & MCP. It starts with wlthy_rest_."
+    },
+    {
+      "name": "instanceUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://wlthy.io",
+      "title": "wlthy URL",
+      "description": "Only change this when you use your own wlthy server."
+    }
+  ],
+  "replaces": [
+    "raycast.wlthy",
+    "d16817b2-8dc7-4cad-a802-eb499fa63713"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

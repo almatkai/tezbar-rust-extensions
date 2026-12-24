@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bsr-entsorgung",
+  "slug": "bsr-entsorgung",
+  "name": "BSR Entsorgung",
+  "version": "0.1.0",
+  "description": "Tells where waste belongs in Berlin and when BSR collects it at your address.",
+  "author": "Futos",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bsr-entsorgung/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-waste",
+      "title": "Search Waste",
+      "description": "Finds the right bin for a kind of waste",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bsr-entsorgung:search-waste",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "collection-calendar",
+      "title": "Collection Calendar",
+      "description": "Lists the next collection dates at your address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bsr-entsorgung:collection-calendar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "street",
+      "type": "textfield",
+      "required": false,
+      "title": "Street",
+      "description": "Your street in Berlin",
+      "placeholder": "e.g. Karl-Marx-Allee"
+    },
+    {
+      "name": "houseNumber",
+      "type": "textfield",
+      "required": false,
+      "title": "House Number",
+      "description": "The house number in that street",
+      "placeholder": "e.g. 42"
+    }
+  ],
+  "replaces": [
+    "raycast.bsr-entsorgung",
+    "c2d6150b-3e27-453e-bca6-cb7bd326dd4f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

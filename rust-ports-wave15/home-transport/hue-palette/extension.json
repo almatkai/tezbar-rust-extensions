@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hue-palette",
+  "slug": "hue-palette",
+  "name": "Hue Palette",
+  "version": "0.1.0",
+  "description": "Browses and generates color palettes and copies them for Tailwind CSS.",
+  "author": "ridemountainpig",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hue-palette/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "hue-palette",
+      "title": "View Hue Palette",
+      "subtitle": "Hue Palette",
+      "description": "Lists the palettes of Hue Palette",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.hue-palette:hue-palette",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "hue-generator",
+      "title": "View Hue Generator",
+      "subtitle": "Hue Palette",
+      "description": "Makes a palette between two colors",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "hueName",
+          "description": "Up to 14 letters, digits and spaces",
+          "type": "text",
+          "placeholder": "Hue Name",
+          "required": true
+        },
+        {
+          "name": "hueColorOne",
+          "description": "First color, as hexadecimal digits",
+          "type": "text",
+          "placeholder": "ffffff",
+          "required": true
+        },
+        {
+          "name": "hueColorTwo",
+          "description": "Second color, as hexadecimal digits",
+          "type": "text",
+          "placeholder": "ffffff",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.hue-palette:hue-generator",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "random-hue-generator",
+      "title": "Random Hue Generator",
+      "subtitle": "Hue Palette",
+      "description": "Makes a palette from two random colors",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.hue-palette:random-hue-generator",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "hue-generate-record",
+      "title": "Search Hue Palette History",
+      "subtitle": "Hue Palette",
+      "description": "Lists the palettes you made",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.hue-palette:hue-generate-record",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.hue-palette",
+    "4e86a072-93b3-40f4-88c4-82451b884c39"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

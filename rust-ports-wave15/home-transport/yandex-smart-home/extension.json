@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.yandex-smart-home",
+  "slug": "yandex-smart-home",
+  "name": "Yandex Smart Home",
+  "version": "0.1.0",
+  "description": "Controls the devices of a Yandex smart home and runs its scenarios.",
+  "author": "devall",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/yandex-smart-home/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "devices",
+      "title": "Search Devices",
+      "subtitle": "Yandex Smart Home",
+      "description": "Lists devices by room and changes them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.yandex-smart-home:devices",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "scenarios",
+      "title": "Run Scenarios",
+      "subtitle": "Yandex Smart Home",
+      "description": "Runs one of your scenarios",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.yandex-smart-home:scenarios",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": true,
+      "title": "Yandex OAuth Client ID",
+      "description": "The ID of your own application at oauth.yandex.com",
+      "placeholder": "Paste Client ID from Yandex app settings"
+    },
+    {
+      "name": "redirectUri",
+      "type": "textfield",
+      "required": false,
+      "default": "https://oauth.yandex.ru/verification_code",
+      "title": "Callback URL",
+      "description": "The callback address set in that application",
+      "placeholder": "https://oauth.yandex.ru/verification_code"
+    },
+    {
+      "name": "debugLogs",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Debug Logs",
+      "label": "Enable Debug Logs",
+      "description": "Writes the result of each request to the log, without private data"
+    }
+  ],
+  "replaces": [
+    "raycast.yandex-smart-home",
+    "5429d400-6fe2-4d16-84b2-2226da22e556"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.paymenter",
+  "slug": "paymenter",
+  "name": "Paymenter",
+  "version": "0.1.0",
+  "description": "Invoices, tickets and users of your Paymenter billing panel.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/paymenter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "invoices",
+      "title": "Search Invoices",
+      "description": "Finds invoices by number, status or currency.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paymenter:invoices",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tickets",
+      "title": "Search Tickets",
+      "description": "Finds tickets by subject, status, priority or department.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paymenter:tickets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "users",
+      "title": "Search Users",
+      "description": "Finds users by name or email address, and creates users.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paymenter:users",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "paymenter_url",
+      "type": "textfield",
+      "required": true,
+      "title": "Paymenter URL",
+      "description": "The address of your Paymenter panel.",
+      "placeholder": "https://demo.paymenter.org/"
+    },
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "An admin API key created in Paymenter.",
+      "placeholder": "PAYM...XXX"
+    }
+  ],
+  "replaces": [
+    "raycast.paymenter",
+    "c70601a7-bb98-4256-9958-c966ef07889e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

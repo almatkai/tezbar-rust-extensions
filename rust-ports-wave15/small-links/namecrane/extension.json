@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.namecrane",
+  "slug": "namecrane",
+  "name": "NameCrane",
+  "version": "0.1.0",
+  "description": "See your NameCrane balance and manage DNS records and nameservers.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/namecrane/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-balance",
+      "title": "Get Balance",
+      "description": "Show your NameCrane balance",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.namecrane:get-balance",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-domains",
+      "title": "Manage Domains",
+      "description": "Manage the DNS records and nameservers of your domains",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.namecrane:manage-domains",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The API key of your NameCrane account",
+      "placeholder": "crane_AbCdEf1234567890..."
+    }
+  ],
+  "replaces": [
+    "raycast.namecrane",
+    "2aa16422-8eb7-4f12-b46d-c7c9cecb32fc"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

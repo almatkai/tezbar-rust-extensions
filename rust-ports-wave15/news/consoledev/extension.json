@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.consoledev",
+  "slug": "consoledev",
+  "name": "Console Dev",
+  "version": "0.1.0",
+  "description": "Developer tools, beta releases and interviews picked every week by console.dev.",
+  "author": "fedevitaledev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/consoledev/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "tools_list",
+      "title": "Tools List",
+      "subtitle": "Console Dev",
+      "description": "The developer tools console.dev reviewed last",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.consoledev:tools_list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "betas_list",
+      "title": "Betas List",
+      "subtitle": "Console Dev",
+      "description": "Beta releases of developer tools listed by console.dev",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.consoledev:betas_list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "interviews_list",
+      "title": "Interviews List",
+      "subtitle": "Console Dev",
+      "description": "Podcast interviews with the people who build developer tools",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.consoledev:interviews_list",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.consoledev",
+    "5c2a52fe-dc82-4fe1-9517-478b085aa078"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

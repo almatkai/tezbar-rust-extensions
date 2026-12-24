@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.e18e-module-replacements",
+  "slug": "e18e-module-replacements",
+  "name": "e18e Module Replacements",
+  "version": "0.1.0",
+  "description": "See what can take the place of an npm package: a built-in feature, a few lines of code, or a lighter package.",
+  "author": "tm.wrnr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/e18e-module-replacements/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-module-replacements",
+      "title": "Search Module Replacements",
+      "subtitle": "e18e Module Replacements",
+      "description": "Find lighter or built-in replacements for npm packages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.e18e-module-replacements:search-module-replacements",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.e18e-module-replacements",
+    "423a08ba-bc4c-4f51-b545-600713402841"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

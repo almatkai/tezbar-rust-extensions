@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.defuddle",
+  "slug": "defuddle",
+  "name": "Defuddle",
+  "version": "0.1.0",
+  "description": "Turn the readable part of a web page into clean Markdown to copy or save. The last 25 pages are kept.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/defuddle/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-markdown",
+      "title": "Get Markdown",
+      "description": "Get the article of a web page as Markdown",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "URL",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.defuddle:get-markdown",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-markdown",
+      "title": "Recent Markdown",
+      "description": "Copy, save or remove pages you extracted before",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.defuddle:recent-markdown",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.defuddle",
+    "049fe973-820c-4550-9cca-959bb56dc8e8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "selection.read",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

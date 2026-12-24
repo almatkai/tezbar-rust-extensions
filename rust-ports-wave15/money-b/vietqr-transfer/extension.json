@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vietqr-transfer",
+  "slug": "vietqr-transfer",
+  "name": "VietQR Transfer Generator",
+  "version": "0.1.0",
+  "description": "Make a VietQR code that fills in bank, account, amount and message in Vietnamese banking apps.",
+  "author": "annguyen",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/vietqr-transfer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "transfer-qr-generator",
+      "title": "Generate Transfer QR",
+      "description": "Make a QR code for a bank transfer",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.vietqr-transfer:transfer-qr-generator",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.vietqr-transfer",
+    "e97eb9b4-f51c-4ffd-b5dd-16eb9a0d493f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

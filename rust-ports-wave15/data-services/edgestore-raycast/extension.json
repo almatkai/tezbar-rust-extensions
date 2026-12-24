@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.edgestore-raycast",
+  "slug": "edgestore-raycast",
+  "name": "EdgeStore",
+  "version": "0.1.0",
+  "description": "Upload files to your EdgeStore buckets and copy their links.",
+  "author": "ravi_s",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/edgestore-raycast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "setup-bucket",
+      "title": "Setup Bucket",
+      "description": "Add a bucket with its keys.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.edgestore-raycast:setup-bucket",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upload-files",
+      "title": "Upload Files",
+      "description": "Upload the files you selected, or choose some.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.edgestore-raycast:upload-files",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-buckets",
+      "title": "Manage Buckets",
+      "description": "See, order and remove your buckets.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.edgestore-raycast:manage-buckets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.edgestore-raycast",
+    "15e8e8d3-38b8-4e3c-8f38-20ed2247567b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

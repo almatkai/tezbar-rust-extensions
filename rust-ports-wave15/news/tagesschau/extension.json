@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tagesschau",
+  "slug": "tagesschau",
+  "name": "Tagesschau",
+  "version": "0.1.0",
+  "description": "German headlines from tagesschau.de by section, with their summaries.",
+  "author": "cherubeam",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tagesschau/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-latest-news",
+      "title": "Show Latest News",
+      "subtitle": "Tagesschau",
+      "description": "The latest headlines of a section",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tagesschau:show-latest-news",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.tagesschau",
+    "dd8ee2ca-b700-4438-af7d-1788179613d8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

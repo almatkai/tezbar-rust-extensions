@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.memo-to-flomo",
+  "slug": "memo-to-flomo",
+  "name": "MEMO to flomo",
+  "version": "0.1.0",
+  "description": "Write a memo with tags and send it to flomo.",
+  "author": "moose_zhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/memo-to-flomo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "send-memo",
+      "title": "Send MEMO to flomo",
+      "subtitle": "flomo",
+      "description": "Write a memo in Markdown and send it to your flomo account.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.memo-to-flomo:send-memo",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api",
+      "type": "password",
+      "required": true,
+      "title": "MEMO API URL",
+      "description": "Your personal incoming address from the API page of flomo's settings."
+    }
+  ],
+  "replaces": [
+    "raycast.memo-to-flomo",
+    "a9cc06d4-d7a3-43f6-b34a-37cf512d25bc"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

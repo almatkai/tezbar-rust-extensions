@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.average-saham-indonesia",
+  "slug": "average-saham-indonesia",
+  "name": "Average Saham Indonesia",
+  "version": "0.1.0",
+  "description": "Work out the new average price of an Indonesian stock after you buy more lots.",
+  "author": "uluumbch",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/average-saham-indonesia/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "average",
+      "title": "Average Saham Indonesia",
+      "subtitle": "Kalkulator Rata-Rata Saham",
+      "description": "New average price after buying more lots",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.average-saham-indonesia:average",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.average-saham-indonesia",
+    "75eaa8f8-dabe-417b-b1f1-11d653367803"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

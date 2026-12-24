@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sendy",
+  "slug": "sendy",
+  "name": "Sendy",
+  "version": "0.1.0",
+  "description": "Browse the brands and lists of your Sendy installation and check whether someone is subscribed.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sendy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-brands",
+      "title": "Search Brands",
+      "description": "Brands and the lists in each of them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.sendy:search-brands",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "check-subscriber-status",
+      "title": "Check Subscriber Status",
+      "description": "See the status of an email address in a list",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.sendy:check-subscriber-status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "sendy_url",
+      "type": "textfield",
+      "required": true,
+      "title": "Sendy URL",
+      "description": "Address of your Sendy installation, such as https://example.com/sendy.",
+      "placeholder": "https://example.com/sendy"
+    },
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "API key from the Sendy settings page.",
+      "placeholder": "xxx...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.sendy",
+    "b18dacbf-96a7-47f1-9390-fb931ed2f7f3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

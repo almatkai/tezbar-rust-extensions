@@ -31,8 +31,8 @@ impl Inbound {
         let offset = if screen["appending"] == true { array(&screen["rows"]).len() } else { 0 };
         let sign = if path.contains('?') { '&' } else { '?' };
         let request = self.request(Method::GET, &format!("{path}{sign}limit=100&offset={offset}"))?;
-        let mut data = kit::read(request, self.secret()).await?;
-        let found = kit::rows(&mut data["data"])?;
+        let data = kit::read(request, self.secret()).await?;
+        let found = kit::rows(&data["data"])?;
         let pagination = &data["pagination"];
         let total = pagination["total"].as_u64().unwrap_or(0) as usize;
         let more = pagination["hasMore"].as_bool().unwrap_or(offset + found.len() < total);
@@ -187,8 +187,8 @@ impl App for Inbound {
             "endpoints" => self.page("endpoints", screen).await,
             "addresses" => self.page(&format!("email-addresses?domainId={domain}"), screen).await,
             "dns" => {
-                let mut data = kit::read(self.request(Method::GET, &format!("domains/{domain}/dns-records"))?, self.secret()).await?;
-                screen["rows"] = json!(kit::rows(&mut data["records"])?);
+                let data = kit::read(self.request(Method::GET, &format!("domains/{domain}/dns-records"))?, self.secret()).await?;
+                screen["rows"] = json!(kit::rows(&data["records"])?);
                 Ok(())
             }
             // The form needs no request, but a missing key should show before anything is typed.

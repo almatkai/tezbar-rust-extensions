@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.napkin",
+  "slug": "napkin",
+  "name": "Napkin",
+  "version": "0.1.0",
+  "description": "Turn a text into a diagram, chart or drawing with Napkin AI.",
+  "author": "ridemountainpig",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/napkin/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-visual",
+      "title": "Generate Visual",
+      "description": "Describe something and get a picture of it as SVG, PNG or PPT.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.napkin:generate-visual",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "napkinApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Napkin API Key",
+      "description": "The API key from your Napkin AI account."
+    },
+    {
+      "name": "savePath",
+      "type": "directory",
+      "required": false,
+      "title": "Save Path",
+      "description": "The folder for saved pictures. Without one they go to Downloads."
+    }
+  ],
+  "replaces": [
+    "raycast.napkin",
+    "9ed69bac-a039-4084-b550-b6faa0821ff1"
+  ],
+  "capabilities": [
+    "clipboard.writeFiles",
+    "clipboard.writeImage",
+    "settings.open",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

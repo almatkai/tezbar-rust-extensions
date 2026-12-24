@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fibery-quick-capture",
+  "slug": "fibery-quick-capture",
+  "name": "Fibery Quick Capture",
+  "version": "0.1.0",
+  "description": "Create entries in your Fibery databases without opening Fibery.",
+  "author": "janjezek",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fibery-quick-capture/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-task",
+      "title": "Create Fibery Task",
+      "description": "Fill in a short form and create an entry in a Fibery database.",
+      "mode": "view",
+      "keywords": [
+        "todo",
+        "capture"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fibery-quick-capture:create-task",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "workspace",
+      "type": "textfield",
+      "required": true,
+      "title": "Fibery Workspace",
+      "description": "The name of your workspace or its address, such as example.fibery.io.",
+      "placeholder": "acme or https://acme.fibery.io"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "Fibery API Token",
+      "description": "A token made under API Tokens in the menu of your workspace.",
+      "placeholder": "Paste your API token"
+    }
+  ],
+  "replaces": [
+    "raycast.fibery-quick-capture",
+    "776530d2-7dc9-40d5-8f40-2056aaaaed23"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

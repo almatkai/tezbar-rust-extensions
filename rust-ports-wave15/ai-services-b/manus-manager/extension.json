@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.manus-manager",
+  "slug": "manus-manager",
+  "name": "Manus Manager",
+  "version": "0.1.0",
+  "description": "List, create and delete tasks for the Manus AI agent, and copy task URLs.",
+  "author": "wong2",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/manus-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "recent-tasks",
+      "title": "Recent Tasks",
+      "description": "See your latest tasks, open them, copy their links or delete them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.manus-manager:recent-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "description": "Give Manus a new task and choose how it works.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.manus-manager:create-task",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Manus API Key",
+      "description": "Create it in Manus under Settings, Integrations, API."
+    }
+  ],
+  "replaces": [
+    "raycast.manus-manager",
+    "a648f5a0-dafd-4a2f-af94-ac9f5bd6ddec"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.integrations-sh",
+  "slug": "integrations-sh",
+  "name": "Integrations.sh",
+  "version": "0.1.0",
+  "description": "Find out on integrations.sh how a service can be connected: MCP, OpenAPI, GraphQL or CLI.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/integrations-sh/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-integrations",
+      "title": "Search Integrations",
+      "description": "Find services by the kind of connection they offer.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.integrations-sh:search-integrations",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "inspect-domain",
+      "title": "Inspect Integration Domain",
+      "description": "See what one domain offers and how to get access.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "domain",
+          "placeholder": "stripe.com",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.integrations-sh:inspect-domain",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.integrations-sh",
+    "1fde17cb-c960-4282-a48a-66ccb1c41c40"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

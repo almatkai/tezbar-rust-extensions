@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cl1p",
+  "slug": "cl1p",
+  "name": "cl1p.net",
+  "version": "0.1.0",
+  "description": "Publish text on cl1p.net under a name you choose and copy its address.",
+  "author": "meslva",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cl1p/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "save",
+      "title": "Save to cl1p.net",
+      "subtitle": "cl1p",
+      "description": "Publish text on cl1p.net and copy its address",
+      "mode": "view",
+      "keywords": [
+        "clip",
+        "clipboard",
+        "paste",
+        "pastebin",
+        "share"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cl1p:save",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "save-selected",
+      "title": "Save Selected Text to cl1p.net",
+      "subtitle": "cl1p",
+      "description": "Publish the selected text on cl1p.net and copy its address",
+      "mode": "no-view",
+      "keywords": [
+        "clip",
+        "clipboard",
+        "paste",
+        "pastebin",
+        "share",
+        "selected",
+        "selection"
+      ],
+      "arguments": [
+        {
+          "name": "title",
+          "placeholder": "Note Name",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cl1p:save-selected",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "The API token from the Preferences page of cl1p.net"
+    }
+  ],
+  "replaces": [
+    "raycast.cl1p",
+    "6655030e-2870-4b6a-b168-fbb882794464"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "selection.read",
+    "settings.open",
+    "dialog.confirm",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

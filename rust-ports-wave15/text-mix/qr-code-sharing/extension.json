@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.qr-code-sharing",
+  "slug": "qr-code-sharing",
+  "name": "QR Code Sharing",
+  "version": "0.1.0",
+  "description": "Shows the clipboard or typed text as a QR code, a barcode or large characters to copy by hand.",
+  "author": "Francescoparadiso",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/qr-code-sharing/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-data",
+      "title": "Show Data",
+      "subtitle": "QR Code Sharing",
+      "description": "Shows the clipboard text as a QR code, a barcode and large characters.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.qr-code-sharing:show-data",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "qrSize",
+      "type": "dropdown",
+      "required": false,
+      "default": "medium",
+      "title": "Code Size",
+      "description": "How large codes and characters are drawn.",
+      "data": [
+        {
+          "title": "Small",
+          "value": "small"
+        },
+        {
+          "title": "Medium",
+          "value": "medium"
+        },
+        {
+          "title": "Large",
+          "value": "large"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.qr-code-sharing",
+    "11d7f697-396f-4e61-ab79-6a6fbec47bf5"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.writeImage"
+  ],
+  "artifacts": {},
+  "files": {}
+}

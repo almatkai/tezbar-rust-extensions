@@ -64,8 +64,8 @@ impl MailerSend {
     async fn page(&self, path: &str, screen: &mut Value) -> Result<(), Fault> {
         let page = if screen["appending"] == true { screen["page"].as_u64().unwrap_or(1) + 1 } else { 1 };
         let sign = if path.contains('?') { '&' } else { '?' };
-        let mut data = self.get(&format!("{path}{sign}page={page}&limit=100")).await?;
-        let mut found = kit::rows(&mut data["data"])?;
+        let data = self.get(&format!("{path}{sign}page={page}&limit=100")).await?;
+        let mut found = kit::rows(&data["data"])?;
         // The signing secret of a webhook is not needed here.
         for row in &mut found {
             if let Some(row) = row.as_object_mut() {

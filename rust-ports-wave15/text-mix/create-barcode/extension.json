@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.create-barcode",
+  "slug": "create-barcode",
+  "name": "Create Barcode",
+  "version": "0.1.0",
+  "description": "Turns a typed value into EAN-13, ITF, Codabar, CODE39 and CODE128 barcodes to copy or save.",
+  "author": "togashi12",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/create-barcode/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-barcode",
+      "title": "Create Barcode",
+      "subtitle": "EAN-13 / ITF / NW-7 / CODE39 / CODE128",
+      "description": "Shows your value in every barcode type that can hold it and adds missing check digits.",
+      "mode": "view",
+      "keywords": [
+        "JAN",
+        "EAN",
+        "ITF",
+        "Codabar",
+        "NW-7",
+        "CODE39",
+        "CODE128"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.create-barcode:create-barcode",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "savePath",
+      "type": "directory",
+      "required": false,
+      "title": "Save Folder",
+      "description": "Where saved pictures go. Your Downloads folder when empty."
+    },
+    {
+      "name": "pngScale",
+      "type": "dropdown",
+      "required": false,
+      "default": "4",
+      "title": "PNG Scale",
+      "description": "Width of the thinnest bar in copied and saved PNG pictures, in pixels.",
+      "data": [
+        {
+          "title": "2x (Small)",
+          "value": "2"
+        },
+        {
+          "title": "4x (Default)",
+          "value": "4"
+        },
+        {
+          "title": "6x (Large)",
+          "value": "6"
+        },
+        {
+          "title": "8x (Print)",
+          "value": "8"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.create-barcode",
+    "e19fd760-33d7-4db2-ab4b-d2d1d4224bc5"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.writeImage",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.persian-calendar",
+  "slug": "persian-calendar",
+  "name": "Persian Calendar",
+  "version": "0.1.0",
+  "description": "Persian (Jalali) calendar by month, with today's date.",
+  "author": "mimsalavati",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/persian-calendar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "persian-calendar",
+      "title": "Persian Calendar",
+      "subtitle": "Jalali Monthly Calendar",
+      "description": "Browse the months of the Persian calendar.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.persian-calendar:persian-calendar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "today-date",
+      "title": "Today's Date",
+      "subtitle": "Persian Calendar",
+      "description": "Show today's date in the Persian calendar.",
+      "mode": "no-view",
+      "keywords": [
+        "چندمه",
+        "امروز",
+        "تاریخ امروز",
+        "today",
+        "date"
+      ],
+      "interval": "10m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.persian-calendar:today-date",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.persian-calendar",
+    "f2a5e1cb-4067-48c0-9d5e-558fad838485"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

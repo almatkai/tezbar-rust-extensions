@@ -1,0 +1,187 @@
+[
+  {
+    "slug": "opencode",
+    "storeId": "5165648a-bc64-428b-9cb1-b6152498194c",
+    "storeUrl": "https://www.raycast.com/vimtor/opencode",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/opencode/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "refresh-models": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "opencodex-usage",
+    "storeId": "519ba29a-b63d-43c1-9539-48cb87b8f1a0",
+    "storeUrl": "https://www.raycast.com/jonas_list/opencodex-usage",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/opencodex-usage/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "provider-usage": "view",
+      "usage-menu-bar": "menu-bar",
+      "usage-stats": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ai-usage-tracker",
+    "storeId": "9e369e86-0fee-42a0-b985-1b27f1243c0d",
+    "storeUrl": "https://www.raycast.com/cdeligny/ai-usage-tracker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ai-usage-tracker/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "track-ai-usage": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "commandcode-ai",
+    "storeId": "e70fba71-a981-447a-8933-dab2f1859492",
+    "storeUrl": "https://www.raycast.com/alhassanaraouf/commandcode-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/commandcode-ai/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ask-commandcode-ai": "view",
+      "refresh-models": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hermes-agent",
+    "storeId": "ea832833-371f-4312-b7f5-e35ffdc96504",
+    "storeUrl": "https://www.raycast.com/dailin4321/hermes-agent",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hermes-agent/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "ask": "view",
+      "chat": "view",
+      "clipboard": "view",
+      "selected-text": "view",
+      "status": "view",
+      "open-webchat": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "ask-hermes",
+      "process-text",
+      "check-status"
+    ]
+  },
+  {
+    "slug": "cursor-agents",
+    "storeId": "7d8f2db3-1793-4441-9316-fca194f35fa8",
+    "storeUrl": "https://www.raycast.com/anysphere/cursor-agents",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cursor-agents/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "launch-agent": "view",
+      "list-agents": "view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "launch-agent",
+      "get-repositories",
+      "add-repository"
+    ]
+  },
+  {
+    "slug": "gomander",
+    "storeId": "67b23b4c-897e-4c24-a63f-dd4fb41f7ca9",
+    "storeUrl": "https://www.raycast.com/moisesrj97/gomander",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gomander/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "manage-command-group": "view",
+      "manage-command": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ray-code",
+    "storeId": "80fc6b2a-a4a3-4628-aa63-49fd1ed485e7",
+    "storeUrl": "https://www.raycast.com/1weiho/ray-code",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ray-code/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "get-started": "view"
+    },
+    "aiToolsNotPorted": [
+      "read-file",
+      "list-dir",
+      "grep",
+      "search-files",
+      "apply-edit",
+      "delete-file",
+      "create-file",
+      "run-command",
+      "git"
+    ]
+  },
+  {
+    "slug": "is-agentic",
+    "storeId": "bea9aad4-752e-442f-a5ac-7aec495d6394",
+    "storeUrl": "https://www.raycast.com/0xdhrv/is-agentic",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/is-agentic/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "check-is-agentic": "view",
+      "view-history": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-agent-readiness",
+      "compare-agent-readiness"
+    ]
+  },
+  {
+    "slug": "backlog-md-manager",
+    "storeId": "08b6c11f-de03-44c2-bed5-8c486b321f7d",
+    "storeUrl": "https://www.raycast.com/nicholas_ferguson/backlog-md-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/backlog-md-manager/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-tasks": "view",
+      "create-task": "view",
+      "search-tasks": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

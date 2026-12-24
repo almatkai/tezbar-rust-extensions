@@ -1,0 +1,180 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.inoreader",
+  "slug": "inoreader",
+  "name": "Inoreader",
+  "version": "0.1.0",
+  "description": "Read your Inoreader feeds and saved articles, mark articles as read, put favourite sources first, and get summaries from the AI you use in Tezbar.",
+  "author": "lemikeone",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/inoreader/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "my-feed",
+      "title": "My Feed",
+      "subtitle": "Inoreader RSS Feed",
+      "description": "New articles from the sources you follow",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.inoreader:my-feed",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "saved-articles",
+      "title": "Saved Articles",
+      "subtitle": "Inoreader RSS Feed",
+      "description": "Articles you saved in Inoreader",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.inoreader:saved-articles",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sources",
+      "title": "Sources",
+      "subtitle": "Inoreader RSS Feed",
+      "description": "The sources you follow, by folder, with your VIP sources first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.inoreader:sources",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "executive-summary",
+      "title": "Executive Summary",
+      "subtitle": "Unread articles in brief",
+      "description": "A short briefing on your unread articles, written by your AI",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.inoreader:executive-summary",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": true,
+      "title": "Client ID",
+      "description": "Client ID of the app you register at inoreader.com/developers. Give that app the redirect address http://127.0.0.1:43917/callback"
+    },
+    {
+      "name": "clientSecret",
+      "type": "password",
+      "required": true,
+      "title": "Client Secret",
+      "description": "Client secret of the same app"
+    },
+    {
+      "name": "scope",
+      "type": "textfield",
+      "required": false,
+      "default": "read write",
+      "title": "OAuth Scope",
+      "description": "What the app may do. Saving and marking as read need write",
+      "placeholder": "read write"
+    },
+    {
+      "name": "unreadOnly",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Unread Filter",
+      "label": "Show unread articles only",
+      "description": "Leave out articles you have already read, also under Saved Articles"
+    },
+    {
+      "name": "itemsPerPage",
+      "type": "dropdown",
+      "required": false,
+      "default": "50",
+      "title": "Items Per Page",
+      "description": "How many articles are loaded at a time",
+      "data": [
+        {
+          "title": "20",
+          "value": "20"
+        },
+        {
+          "title": "50",
+          "value": "50"
+        },
+        {
+          "title": "100",
+          "value": "100"
+        }
+      ]
+    },
+    {
+      "name": "showSiteName",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show Site Name",
+      "label": "Show site name",
+      "description": "Show the name of the source in each row"
+    },
+    {
+      "name": "aiSummaryLanguage",
+      "type": "textfield",
+      "required": false,
+      "default": "English",
+      "title": "AI Summary Language",
+      "description": "The language summaries are written in",
+      "placeholder": "English"
+    }
+  ],
+  "replaces": [
+    "raycast.inoreader",
+    "348b70d7-3739-49b9-8df3-db468733c6e7"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "ai.ask",
+    "window.suppressBlur"
+  ],
+  "artifacts": {},
+  "files": {}
+}

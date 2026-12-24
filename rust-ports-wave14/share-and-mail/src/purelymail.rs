@@ -64,7 +64,7 @@ impl Purelymail {
     }
 
     async fn rows(&self, endpoint: &str, name: &str, body: Value) -> Result<Vec<Value>, Fault> {
-        kit::rows(&mut self.call(endpoint, body, false).await?[name])
+        kit::rows(&self.call(endpoint, body, false).await?[name])
     }
 
     async fn domains(&self, shared: bool) -> Result<Vec<Value>, Fault> {

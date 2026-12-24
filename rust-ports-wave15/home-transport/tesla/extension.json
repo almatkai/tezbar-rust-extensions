@@ -1,0 +1,427 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tesla",
+  "slug": "tesla",
+  "name": "Tesla",
+  "version": "0.1.0",
+  "description": "Shows and controls your Tesla through Tessie: climate, charging, sentry mode, lights, drives and charges.",
+  "author": "williamwelsh",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tesla/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "viewCar",
+      "title": "View Car",
+      "subtitle": "Tesla",
+      "description": "Shows your car, its battery and climate",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:viewCar",
+        "recommendation": 0
+      },
+      "refreshMs": 10000
+    },
+    {
+      "name": "carStatus",
+      "title": "Car Status",
+      "subtitle": "Tesla",
+      "description": "Lists everything known about the car right now",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:carStatus",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "turnClimateOn",
+      "title": "Turn Climate On",
+      "subtitle": "Tesla",
+      "description": "Starts the air conditioning",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:turnClimateOn",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "turnClimateOff",
+      "title": "Turn Climate Off",
+      "subtitle": "Tesla",
+      "description": "Stops the air conditioning",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:turnClimateOff",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "turnSentryOn",
+      "title": "Turn Sentry On",
+      "subtitle": "Tesla",
+      "description": "Starts sentry mode",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:turnSentryOn",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "turnSentryOff",
+      "title": "Turn Sentry Off",
+      "subtitle": "Tesla",
+      "description": "Stops sentry mode",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:turnSentryOff",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "honk",
+      "title": "Honk",
+      "subtitle": "Tesla",
+      "description": "Sounds the horn once",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:honk",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "fart",
+      "title": "Fart",
+      "subtitle": "Tesla",
+      "description": "Plays a sound on the outside speaker",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:fart",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "openChargeDoor",
+      "title": "Open Charge Door",
+      "subtitle": "Tesla",
+      "description": "Opens the charge port",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:openChargeDoor",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "closeChargeDoor",
+      "title": "Close Charge Door",
+      "subtitle": "Tesla",
+      "description": "Closes the charge port",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:closeChargeDoor",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "startCharging",
+      "title": "Start Charging",
+      "subtitle": "Tesla",
+      "description": "Starts charging the plugged-in car",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:startCharging",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stopCharging",
+      "title": "Stop Charging",
+      "subtitle": "Tesla",
+      "description": "Stops charging",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:stopCharging",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewCharges",
+      "title": "View Charges",
+      "subtitle": "Tesla",
+      "description": "Lists past charges",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:viewCharges",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewDrives",
+      "title": "View Drives",
+      "subtitle": "Tesla",
+      "description": "Lists past drives",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:viewDrives",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "changeImage",
+      "title": "Change Car Image",
+      "subtitle": "Tesla",
+      "description": "Chooses the car picture that View Car shows",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:changeImage",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "flashLights",
+      "title": "Flash Lights",
+      "subtitle": "Tesla",
+      "description": "Flashes the headlights once",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:flashLights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tires",
+      "title": "Tire Pressure",
+      "subtitle": "Tesla",
+      "description": "Shows the pressure of each tire",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:tires",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "startDefrost",
+      "title": "Start Defrosting",
+      "subtitle": "Tesla",
+      "description": "Heats the car to defrost it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:startDefrost",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stopDefrost",
+      "title": "Stop Defrosting",
+      "subtitle": "Tesla",
+      "description": "Stops defrosting",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla:stopDefrost",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "tessieApiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The access token from your Tessie account",
+      "placeholder": "Tessie API Key"
+    },
+    {
+      "name": "VIN",
+      "type": "password",
+      "required": true,
+      "title": "VIN",
+      "description": "The identification number of the car",
+      "placeholder": "VIN"
+    },
+    {
+      "name": "temperature",
+      "type": "dropdown",
+      "required": true,
+      "title": "Temperature Type",
+      "description": "The unit for temperatures",
+      "data": [
+        {
+          "title": "Fahrenheit",
+          "value": "fahrenheit"
+        },
+        {
+          "title": "Celsius",
+          "value": "celsius"
+        }
+      ]
+    },
+    {
+      "name": "distance",
+      "type": "dropdown",
+      "required": true,
+      "title": "Distance Type",
+      "description": "The unit for distances",
+      "data": [
+        {
+          "title": "Miles",
+          "value": "miles"
+        },
+        {
+          "title": "Kilometers",
+          "value": "km"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.tesla",
+    "9f18dce4-4f6b-4e56-bef7-ec333ec91c49"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,170 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hermes-agent",
+  "slug": "hermes-agent",
+  "name": "Hermes Agent",
+  "version": "0.1.0",
+  "description": "Talk to your own Hermes Agent, and let it work on copied or selected text.",
+  "author": "dailin4321",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hermes-agent/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ask",
+      "title": "Ask Hermes",
+      "description": "Ask Hermes one question.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "question",
+          "placeholder": "Ask anything...",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.hermes-agent:ask",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "chat",
+      "title": "Chat with Hermes",
+      "description": "Hold a conversation with Hermes and return to earlier ones.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.hermes-agent:chat",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clipboard",
+      "title": "Ask About Clipboard",
+      "description": "Ask Hermes about the text you copied.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.hermes-agent:clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "selected-text",
+      "title": "Process Selected Text",
+      "description": "Let Hermes summarize, explain, translate or improve the selected text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.hermes-agent:selected-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "status",
+      "title": "API Server Status",
+      "description": "See whether the Hermes server answers and which models it has.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.hermes-agent:status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-webchat",
+      "title": "Open Webchat",
+      "description": "Open the Hermes chat page in the browser, and start it first if needed.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.hermes-agent:open-webchat",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "endpoint",
+      "type": "textfield",
+      "required": true,
+      "default": "http://127.0.0.1:8642",
+      "title": "API Endpoint",
+      "description": "Where the Hermes server runs: this computer or an address of your own."
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": false,
+      "title": "API Token",
+      "description": "The API_SERVER_KEY of your Hermes server, if it asks for one."
+    },
+    {
+      "name": "modelName",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Model Name",
+      "description": "The model to use. Leave it empty to let the server's list decide."
+    }
+  ],
+  "replaces": [
+    "raycast.hermes-agent",
+    "ea832833-371f-4312-b7f5-e35ffdc96504"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "clipboard.pasteText",
+    "selection.read",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

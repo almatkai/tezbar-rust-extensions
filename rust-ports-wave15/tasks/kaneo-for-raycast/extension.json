@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kaneo-for-raycast",
+  "slug": "kaneo-for-raycast",
+  "name": "Kaneo",
+  "version": "0.1.0",
+  "description": "See the projects, tasks and notifications of a Kaneo workspace, move tasks along and add new ones.",
+  "author": "Baldy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kaneo-for-raycast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-projects",
+      "title": "List Projects",
+      "subtitle": "Kaneo",
+      "description": "Open a project to see and change its tasks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kaneo-for-raycast:list-projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "subtitle": "Kaneo",
+      "description": "Add a task to one of your projects",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kaneo-for-raycast:create-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notifications",
+      "title": "Notifications",
+      "subtitle": "Kaneo",
+      "description": "Read and clear what Kaneo has to tell you",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kaneo-for-raycast:notifications",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-tasks",
+      "title": "My Tasks",
+      "subtitle": "Kaneo",
+      "description": "See the open tasks of all projects that are assigned to you",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kaneo-for-raycast:my-tasks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "instanceUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "https://cloud.kaneo.app",
+      "title": "API URL",
+      "description": "Address of the Kaneo server that answers the API"
+    },
+    {
+      "name": "webInstanceUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "https://cloud.kaneo.app",
+      "title": "Client URL",
+      "description": "Address where you open Kaneo in the browser"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "An API key of your Kaneo account. It is sent only to the server above."
+    },
+    {
+      "name": "workspaceId",
+      "type": "textfield",
+      "required": true,
+      "title": "Workspace ID",
+      "description": "The part after /workspace/ in the address of a board"
+    },
+    {
+      "name": "sort",
+      "type": "dropdown",
+      "required": true,
+      "default": "priority",
+      "title": "Sort Tasks",
+      "description": "What decides the order of tasks",
+      "data": [
+        {
+          "value": "priority",
+          "title": "Priority"
+        },
+        {
+          "value": "dueDate",
+          "title": "Due Date"
+        }
+      ]
+    },
+    {
+      "name": "youAsAssignee",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Assigned to you",
+      "description": "Show \"You\" instead of your name on your own tasks"
+    },
+    {
+      "name": "requestTimeout",
+      "type": "dropdown",
+      "required": true,
+      "default": "2500",
+      "title": "Request Timeout",
+      "description": "How long to wait for an answer of the server, in whole seconds rounded up",
+      "data": [
+        {
+          "value": "1000",
+          "title": "1 Seconds"
+        },
+        {
+          "value": "2500",
+          "title": "2.5 Seconds"
+        },
+        {
+          "value": "5000",
+          "title": "5 Seconds"
+        },
+        {
+          "value": "10000",
+          "title": "10 Seconds"
+        },
+        {
+          "value": "30000",
+          "title": "30 Seconds"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.kaneo-for-raycast",
+    "14bd01be-ed86-4d51-bc3d-78b704652c00"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

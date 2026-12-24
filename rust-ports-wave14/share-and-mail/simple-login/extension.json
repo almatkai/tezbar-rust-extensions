@@ -34,7 +34,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.simple-login:create-random-alias",
         "recommendation": 0
@@ -58,7 +58,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.simple-login:create-custom-alias",
         "recommendation": 0
@@ -83,7 +83,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.simple-login:my-aliases",
         "recommendation": 0

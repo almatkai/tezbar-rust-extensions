@@ -22,8 +22,8 @@ async fn api(query: &str, variables: Value, fresh: bool) -> Result<Arc<Value>, S
     let body = json!({"query": query, "variables": variables});
     let load = async {
         let reply = shared::send("AniList", web::Request::post(API, body.clone())).await?;
-        let mut data = reply.json()?;
-        match data["data"].take() {
+        let data = reply.json()?;
+        match data["data"].clone() {
             Value::Object(data) => Ok(Value::Object(data)),
             _ => {
                 let reason = shared::show(&data["errors"][0]["message"]);

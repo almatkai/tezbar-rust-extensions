@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.yazio-tracker",
+  "slug": "yazio-tracker",
+  "name": "Yazio Tracker",
+  "version": "0.1.0",
+  "description": "Calories, nutrients and meals of a day from your Yazio account, and new entries for your food diary.",
+  "author": "zsombor_biro",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/yazio-tracker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-daily-goals",
+      "title": "View Daily Goals",
+      "subtitle": "Yazio",
+      "description": "Calories and nutrients of a day compared with your goals",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.yazio-tracker:view-daily-goals",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-daily-foods",
+      "title": "View Daily Foods",
+      "subtitle": "Yazio",
+      "description": "What you ate at each meal of a day",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.yazio-tracker:view-daily-foods",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "log-food",
+      "title": "Log Food",
+      "subtitle": "Yazio",
+      "description": "Search a food and add it to today's diary",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.yazio-tracker:log-food",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Yazio Username",
+      "description": "The email address of your Yazio account"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Yazio Password",
+      "description": "The password of your Yazio account"
+    },
+    {
+      "name": "useMockData",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Use Mock Data",
+      "label": "Use Mock Data",
+      "description": "Not used by this version, which shows only real data. Leave it off."
+    }
+  ],
+  "replaces": [
+    "raycast.yazio-tracker",
+    "013ba1bb-4d29-4bf1-9b2e-cc41a383c7eb"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

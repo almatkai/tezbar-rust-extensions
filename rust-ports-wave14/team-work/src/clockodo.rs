@@ -314,7 +314,7 @@ impl App for Clockodo {
                 let mut projects = self.cached(ctx, "projects").await?;
                 let customers = self.cached(ctx, "customers").await?;
                 let mut rows = projects.as_array_mut().map(std::mem::take).unwrap_or_default();
-                for row in &mut rows {
+                for row in rows.iter_mut().filter(|row| row.is_object()) {
                     row["customer"] = json!(name_of(&customers, &row["customers_id"]).unwrap_or_else(|| "Unknown customer".into()));
                 }
                 rows.sort_by_cached_key(|r| (text(r, "customer").to_lowercase(), text(r, "name").to_lowercase()));

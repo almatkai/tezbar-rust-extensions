@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.webhook-sender",
+  "slug": "webhook-sender",
+  "name": "Webhook Sender",
+  "version": "0.1.0",
+  "description": "Send a JSON webhook or API request with GET, POST, PUT, PATCH or DELETE, read the answer, and keep presets and a history.",
+  "author": "BinaryBlitz10",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/webhook-sender/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Send Webhook",
+      "subtitle": "Webhook Sender",
+      "description": "Write and send webhooks, and reuse saved and earlier ones",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.webhook-sender:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.webhook-sender",
+    "eda183fd-8e42-43ff-949e-68606817a4ae"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

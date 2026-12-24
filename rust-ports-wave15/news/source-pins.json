@@ -1,0 +1,167 @@
+[
+  {
+    "slug": "kagi-news",
+    "storeId": "bdc59c67-bdaa-4ce3-9f19-d786800f0a9e",
+    "storeUrl": "https://www.raycast.com/mickaphd/kagi-news",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kagi-news/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "kagi-news": "view",
+      "time-travel": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-category-news",
+      "search-news"
+    ]
+  },
+  {
+    "slug": "inoreader",
+    "storeId": "348b70d7-3739-49b9-8df3-db468733c6e7",
+    "storeUrl": "https://www.raycast.com/lemikeone/inoreader",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/inoreader/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "my-feed": "view",
+      "saved-articles": "view",
+      "sources": "view",
+      "executive-summary": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cyber-security-pulse",
+    "storeId": "f5fa08d7-b099-49a3-9b21-4a740390dd75",
+    "storeUrl": "https://www.raycast.com/goran_breivik/cyber-security-pulse",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cyber-security-pulse/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "latest-news": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "music-news",
+    "storeId": "edf113ec-316e-45b7-8e52-aead41585e24",
+    "storeUrl": "https://www.raycast.com/acler/music-news",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/music-news/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "orbita",
+    "storeId": "db1f430d-7d31-45f8-a4d8-c9069c21e3c1",
+    "storeUrl": "https://www.raycast.com/tcelestino/orbita",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/orbita/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "orbita": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "techmeme",
+    "storeId": "bfa0fa90-30b0-44b7-9c37-6e25c725c9a6",
+    "storeUrl": "https://www.raycast.com/Tien-Lam/techmeme",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/techmeme/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "techmeme": "view",
+      "river": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "signal-500",
+    "storeId": "85a34536-0158-4e9b-8443-109bee815285",
+    "storeUrl": "https://www.raycast.com/graeme_chard/signal-500",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/signal-500/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-signal-500": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tagesschau",
+    "storeId": "dd8ee2ca-b700-4438-af7d-1788179613d8",
+    "storeUrl": "https://www.raycast.com/cherubeam/tagesschau",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tagesschau/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "show-latest-news": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "consoledev",
+    "storeId": "5c2a52fe-dc82-4fe1-9517-478b085aa078",
+    "storeUrl": "https://www.raycast.com/fedevitaledev/consoledev",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/consoledev/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "tools_list": "view",
+      "betas_list": "view",
+      "interviews_list": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-weekly-newsletter",
+    "storeId": "f7e39acb-6792-4219-bc8c-987f11ecec90",
+    "storeUrl": "https://www.raycast.com/alexi.build/raycast-weekly-newsletter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-weekly-newsletter/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "browse-posts": "view",
+      "subscribe": "no-view",
+      "submit-content": "view"
+    },
+    "aiToolsNotPorted": [
+      "list-posts",
+      "get-post"
+    ]
+  }
+]

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.media-switcher",
+  "slug": "media-switcher",
+  "name": "Media Switcher",
+  "version": "0.1.0",
+  "description": "See everything that plays on this computer, switch between players, and control them and the volume.",
+  "author": "muhammadrizo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/media-switcher/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "switch-media",
+      "title": "Switch Media",
+      "description": "Lists the players that are open and controls them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.media-switcher:switch-media",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "prevNextTrackShortcuts",
+      "type": "dropdown",
+      "required": false,
+      "default": "squareBrackets",
+      "title": "Previous / Next Track Shortcuts",
+      "description": "Keys for the previous and the next track.",
+      "data": [
+        {
+          "title": "⌘ / Ctrl + [ and ]",
+          "value": "squareBrackets"
+        },
+        {
+          "title": "⌘ / Ctrl + ← and →",
+          "value": "arrowKeys"
+        }
+      ]
+    },
+    {
+      "name": "refreshInterval",
+      "type": "textfield",
+      "required": false,
+      "default": "5",
+      "title": "Refresh Interval",
+      "description": "Seconds between updates of the list. 0 turns updates off.",
+      "placeholder": "5"
+    },
+    {
+      "name": "volumeStep",
+      "type": "textfield",
+      "required": false,
+      "default": "5",
+      "title": "Volume Step",
+      "description": "How many percent one volume step changes.",
+      "placeholder": "5"
+    },
+    {
+      "name": "groupPlayingSessions",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Group playing sessions at the top",
+      "description": "Put what is playing into a section of its own at the top."
+    }
+  ],
+  "replaces": [
+    "raycast.media-switcher",
+    "aeb0c4ab-2a68-475e-a247-3741c2b83b7b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

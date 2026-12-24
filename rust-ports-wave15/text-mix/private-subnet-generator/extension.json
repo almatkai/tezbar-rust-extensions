@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.private-subnet-generator",
+  "slug": "private-subnet-generator",
+  "name": "Private Subnet Generator",
+  "version": "0.1.0",
+  "description": "Picks random private IPv4 and IPv6 subnets that stay clear of ranges used by routers and containers.",
+  "author": "cmdr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/private-subnet-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-private-ipv4-prefix",
+      "title": "Generate Private IPv4 Prefix",
+      "subtitle": "Address Allocation for Private Internets",
+      "description": "Picks a random subnet from the RFC 1918 ranges.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "length",
+          "placeholder": "/24",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.private-subnet-generator:generate-private-ipv4-prefix",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-private-ipv6-prefix",
+      "title": "Generate Private IPv6 Prefix",
+      "subtitle": "Unique Local IPv6 Unicast Addresses",
+      "description": "Picks a random unique local subnet (RFC 4193).",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "length",
+          "placeholder": "/48",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.private-subnet-generator:generate-private-ipv6-prefix",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "history",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "History",
+      "label": "Keep previously generated prefixes",
+      "description": "Lists earlier prefixes below the new one. Turning this off deletes them."
+    },
+    {
+      "name": "historySize",
+      "type": "textfield",
+      "required": false,
+      "default": "20",
+      "title": "History Size",
+      "description": "How many earlier prefixes each command keeps."
+    }
+  ],
+  "replaces": [
+    "raycast.private-subnet-generator",
+    "5bc0be6d-c76c-486b-b989-c0b75bde72a2"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

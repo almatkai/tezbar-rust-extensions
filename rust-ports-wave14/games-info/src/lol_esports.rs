@@ -19,8 +19,8 @@ async fn api(path: &str, query: &[(&str, &str)], fresh: bool) -> Result<Arc<Valu
     let url = shared::address(&format!("{API}/{path}"), &all);
     let load = async {
         let request = web::Request::get(&url).header("x-api-key", WEBSITE_KEY);
-        let mut data = shared::send("LoL Esports", request).await?.json()?;
-        match data["data"].take() {
+        let data = shared::send("LoL Esports", request).await?.json()?;
+        match data["data"].clone() {
             Value::Object(data) => Ok(Value::Object(data)),
             _ => Err("LoL Esports sent an answer this extension does not understand".into()),
         }

@@ -1,0 +1,203 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.laliga",
+  "slug": "laliga",
+  "name": "LaLiga",
+  "version": "0.1.0",
+  "description": "Tables, matches, clubs, squads and players of LaLiga, and the European and Spanish cups.",
+  "author": "anhthang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/laliga/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "standing",
+      "title": "Standings",
+      "description": "League table of LaLiga, the second division and the women's league",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.laliga:standing",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "result",
+      "title": "Fixtures & Results",
+      "description": "Matches of a round, this season or an earlier one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.laliga:result",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "other",
+      "title": "Other Competitions",
+      "description": "Cup matches of Spanish clubs, such as the Champions League",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.laliga:other",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "club",
+      "title": "Clubs",
+      "description": "Clubs with their matches, squads and players",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.laliga:club",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apikey",
+      "type": "textfield",
+      "required": false,
+      "default": "c13c3a8e2f6b46da9c5c425cf61fab3e",
+      "title": "API Key",
+      "description": "Key for LaLiga's data service. Only past tables, full squads and complete cup lists need one that works.",
+      "placeholder": "LaLiga API subscription key"
+    },
+    {
+      "name": "club",
+      "type": "dropdown",
+      "required": false,
+      "default": "all",
+      "title": "Favorite Club",
+      "description": "Your club. It is marked in lists and shown first.",
+      "data": [
+        {
+          "title": "All Clubs",
+          "value": "all"
+        },
+        {
+          "title": "Athletic Club",
+          "value": "athletic-club"
+        },
+        {
+          "title": "Atlético de Madrid",
+          "value": "atletico-de-madrid"
+        },
+        {
+          "title": "CA Osasuna",
+          "value": "c-a-osasuna"
+        },
+        {
+          "title": "Celta",
+          "value": "rc-celta"
+        },
+        {
+          "title": "Deportivo Alavés",
+          "value": "d-alaves"
+        },
+        {
+          "title": "Elche CF",
+          "value": "elche-c-f"
+        },
+        {
+          "title": "FC Barcelona",
+          "value": "fc-barcelona"
+        },
+        {
+          "title": "Getafe CF",
+          "value": "getafe-cf"
+        },
+        {
+          "title": "Levante UD",
+          "value": "levante-ud"
+        },
+        {
+          "title": "Málaga CF",
+          "value": "malaga-cf"
+        },
+        {
+          "title": "R. Racing Club",
+          "value": "r-racing-club"
+        },
+        {
+          "title": "Rayo Vallecano",
+          "value": "rayo-vallecano"
+        },
+        {
+          "title": "RC Deportivo",
+          "value": "rc-deportivo"
+        },
+        {
+          "title": "RCD Espanyol de Barcelona",
+          "value": "rcd-espanyol"
+        },
+        {
+          "title": "Real Betis",
+          "value": "real-betis"
+        },
+        {
+          "title": "Real Madrid",
+          "value": "real-madrid"
+        },
+        {
+          "title": "Real Sociedad",
+          "value": "real-sociedad"
+        },
+        {
+          "title": "Sevilla FC",
+          "value": "sevilla-fc"
+        },
+        {
+          "title": "Valencia CF",
+          "value": "valencia-cf"
+        },
+        {
+          "title": "Villarreal CF",
+          "value": "villarreal-cf"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.laliga",
+    "39e74ec4-23ae-48fe-accf-e916beaa49be"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

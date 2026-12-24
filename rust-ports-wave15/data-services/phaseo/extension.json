@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.phaseo",
+  "slug": "phaseo",
+  "name": "Phaseo",
+  "version": "0.1.0",
+  "description": "Search and compare AI models by name, maker or endpoint.",
+  "author": "danielbutler1",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/phaseo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "models",
+      "title": "Browse Models",
+      "description": "Find a model and compare price and size.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.phaseo:models",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your key from Phaseo.",
+      "placeholder": "phaseo_v1_sk_..."
+    },
+    {
+      "name": "apiUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://api.phaseo.app/v1",
+      "title": "API URL",
+      "description": "Change it only if you use another address.",
+      "placeholder": "https://api.phaseo.app/v1"
+    }
+  ],
+  "replaces": [
+    "raycast.phaseo",
+    "790c9770-167d-4c40-934b-6b23c9b091a0"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

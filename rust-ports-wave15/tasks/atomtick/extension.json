@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.atomtick",
+  "slug": "atomtick",
+  "name": "AtomTick",
+  "version": "0.1.0",
+  "description": "A clock set by a public time server, with hands and digits, and a command that copies the exact time.",
+  "author": "IngoJ",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/atomtick/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "analog-clock",
+      "title": "Analog Clock",
+      "description": "Watch the exact time on a clock with hands and digits",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.atomtick:analog-clock",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    },
+    {
+      "name": "copy-atomic-time",
+      "title": "Copy Atomic Time",
+      "description": "Copy the exact time as an ISO 8601 text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.atomtick:copy-atomic-time",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "timezoneOverride",
+      "type": "textfield",
+      "required": false,
+      "title": "Timezone Override",
+      "description": "Time zone of the clock by its IANA name, such as Europe/Berlin. Leave it empty to use the one of this computer.",
+      "placeholder": "System default"
+    },
+    {
+      "name": "showGmtHand",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "GMT Hand",
+      "label": "Show 24-hour GMT hand",
+      "description": "Adds a hand that goes around once a day, for a second time zone."
+    },
+    {
+      "name": "gmtTimezone",
+      "type": "textfield",
+      "required": false,
+      "title": "GMT Hand Timezone",
+      "description": "Time zone of the 24-hour hand by its IANA name, such as Asia/Kolkata. Empty means UTC.",
+      "placeholder": "UTC"
+    }
+  ],
+  "replaces": [
+    "raycast.atomtick",
+    "1687d1a2-8dfc-427e-bae8-daf7519e02e8"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

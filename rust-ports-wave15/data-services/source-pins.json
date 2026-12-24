@@ -1,0 +1,190 @@
+[
+  {
+    "slug": "posthog",
+    "storeId": "743e4f7c-fb6c-4b7d-a654-d38c831e3cbb",
+    "storeUrl": "https://www.raycast.com/posthog/posthog",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/posthog/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "feature-flags": "view",
+      "cohorts": "view",
+      "dashboards": "view",
+      "persons": "view",
+      "projects": "view"
+    },
+    "aiToolsNotPorted": [
+      "whoami",
+      "list-projects",
+      "query-hogql",
+      "get-schema",
+      "list-events",
+      "list-persons",
+      "list-insights",
+      "get-insight",
+      "list-feature-flags"
+    ]
+  },
+  {
+    "slug": "one-dollar-stats",
+    "storeId": "a147d9a7-7ab7-4ddb-a80b-dec3e8c04586",
+    "storeUrl": "https://www.raycast.com/xmok/one-dollar-stats",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/one-dollar-stats/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-websites": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "status-nerd",
+    "storeId": "556e3a37-c06e-4a20-8189-483782a52bc0",
+    "storeUrl": "https://www.raycast.com/jan_werner/status-nerd",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/status-nerd/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "set-status": "view",
+      "select-status": "view",
+      "random-status": "no-view",
+      "clear-status": "no-view",
+      "meeting-status": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "opensearch",
+    "storeId": "7b7e212b-6219-4ad9-af85-ba96a6c94b4f",
+    "storeUrl": "https://www.raycast.com/itggood2420/opensearch",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/opensearch/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "console": "view",
+      "api-explorer": "view",
+      "command-palette": "view",
+      "search": "view",
+      "query-history": "view",
+      "manage-connections": "view"
+    },
+    "aiToolsNotPorted": [
+      "run-query"
+    ]
+  },
+  {
+    "slug": "edgestore-raycast",
+    "storeId": "15e8e8d3-38b8-4e3c-8f38-20ed2247567b",
+    "storeUrl": "https://www.raycast.com/ravi_s/edgestore-raycast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/edgestore-raycast/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "setup-bucket": "view",
+      "upload-files": "view",
+      "manage-buckets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "awx-deploy",
+    "storeId": "97a70bfe-1ef7-47f2-ad24-903cf47f4808",
+    "storeUrl": "https://www.raycast.com/hmims/awx-deploy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/awx-deploy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-templates": "view",
+      "favorite-templates": "view",
+      "running-jobs": "view",
+      "workflow-history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "launchdarkly",
+    "storeId": "5802815f-d988-499a-86be-36c07c993e09",
+    "storeUrl": "https://www.raycast.com/luarmr/launchdarkly",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/launchdarkly/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-feature-flags": "view",
+      "recent-changes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pdsls",
+    "storeId": "700d27b0-b687-4f87-b393-f71deb0b10cb",
+    "storeUrl": "https://www.raycast.com/juliet_philippe/pdsls",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pdsls/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-users": "view",
+      "resolve-identity": "view",
+      "plc-operation-log": "view",
+      "view-lexicon": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "integrations-sh",
+    "storeId": "1fde17cb-c960-4282-a48a-66ccb1c41c40",
+    "storeUrl": "https://www.raycast.com/0xdhrv/integrations-sh",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/integrations-sh/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-integrations": "view",
+      "inspect-domain": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-integration-surfaces",
+      "inspect-integration-domain"
+    ]
+  },
+  {
+    "slug": "phaseo",
+    "storeId": "790c9770-167d-4c40-934b-6b23c9b091a0",
+    "storeUrl": "https://www.raycast.com/danielbutler1/phaseo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/phaseo/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "models": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

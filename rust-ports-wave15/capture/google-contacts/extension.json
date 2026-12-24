@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-contacts",
+  "slug": "google-contacts",
+  "name": "Google Contacts",
+  "version": "0.1.0",
+  "description": "Look up, add, change and delete people in your Google address book.",
+  "author": "aic",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/google-contacts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-contacts",
+      "title": "Search Contacts",
+      "subtitle": "Google Contacts",
+      "description": "Find a person, reach out to them or change their entry.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.google-contacts:search-contacts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-add-contact",
+      "title": "Quick Add Contact",
+      "subtitle": "Google Contacts",
+      "description": "Add a person with a name and an email address, without a form.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "firstName",
+          "type": "text",
+          "placeholder": "First Name",
+          "required": true
+        },
+        {
+          "name": "lastName",
+          "type": "text",
+          "placeholder": "Last Name (Optional)",
+          "required": false
+        },
+        {
+          "name": "email",
+          "type": "text",
+          "placeholder": "Email (Optional)",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.google-contacts:quick-add-contact",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-contact",
+      "title": "Create Contact",
+      "subtitle": "Google Contacts",
+      "description": "Add a person with phone, address, birthday, labels and more.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.google-contacts:create-contact",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "googleClientId",
+      "type": "textfield",
+      "required": true,
+      "title": "Google OAuth Client ID",
+      "description": "The client ID of your own Google Cloud OAuth client of the type Desktop app. It ends with .apps.googleusercontent.com. The People API has to be enabled in its project.",
+      "placeholder": "123456789.apps.googleusercontent.com"
+    },
+    {
+      "name": "defaultView",
+      "type": "dropdown",
+      "required": false,
+      "default": "detail",
+      "title": "Default View",
+      "description": "How Search Contacts shows people when it opens.",
+      "data": [
+        {
+          "title": "List",
+          "value": "list"
+        },
+        {
+          "title": "Detail",
+          "value": "detail"
+        },
+        {
+          "title": "Grid",
+          "value": "grid"
+        }
+      ]
+    },
+    {
+      "name": "sortBy",
+      "type": "dropdown",
+      "required": false,
+      "default": "first",
+      "title": "Sort Contacts By",
+      "description": "The name that decides the order when Search Contacts opens.",
+      "data": [
+        {
+          "title": "First Name",
+          "value": "first"
+        },
+        {
+          "title": "Last Name",
+          "value": "last"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.google-contacts",
+    "9bcab4d4-94cb-4063-aced-6ece821f0aa3"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "window.suppressBlur"
+  ],
+  "artifacts": {},
+  "files": {}
+}

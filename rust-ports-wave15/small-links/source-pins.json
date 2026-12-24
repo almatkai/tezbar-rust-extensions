@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "antisocials",
+    "storeId": "ce78c308-bfce-41ae-8478-7d9b88fa7e50",
+    "storeUrl": "https://www.raycast.com/danny_vogel/antisocials",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/antisocials/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "orshot",
+    "storeId": "4f6ad162-11e2-4669-8119-e069302d71d5",
+    "storeUrl": "https://www.raycast.com/rishi/orshot",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/orshot/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-tweet-screenshot": "no-view",
+      "create-website-screenshot": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rdir",
+    "storeId": "5d709019-e6f8-4a52-b033-90d37facfdb0",
+    "storeUrl": "https://www.raycast.com/krakowiak/rdir",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rdir/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-link": "view",
+      "shorten-from-clipboard": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "the-forest-link",
+    "storeId": "6d12ca50-010e-4567-b984-0df6284593b4",
+    "storeUrl": "https://www.raycast.com/0xdhrv/the-forest-link",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/the-forest-link/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "go-to-a-random-site": "no-view",
+      "view-walk-history": "view",
+      "plant-a-website": "view",
+      "open-the-forest": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "take-a-walk",
+      "get-walk-history",
+      "clear-walk-history",
+      "plant-website"
+    ]
+  },
+  {
+    "slug": "tabstack",
+    "storeId": "83066285-b92c-46eb-b0e8-0e2942903394",
+    "storeUrl": "https://www.raycast.com/tessak22/tabstack",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tabstack/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "extract": "view",
+      "generate": "view",
+      "research": "view",
+      "automate": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bj-share",
+    "storeId": "e2bffc59-79ed-4537-ab5f-12bef895bfcd",
+    "storeUrl": "https://www.raycast.com/alexandremt/bj-share",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bj-share/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-torrents": "view",
+      "manage-feeds": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "namecrane",
+    "storeId": "2aa16422-8eb7-4f12-b46d-c7c9cecb32fc",
+    "storeUrl": "https://www.raycast.com/xmok/namecrane",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/namecrane/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "get-balance": "no-view",
+      "manage-domains": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cl1p",
+    "storeId": "6655030e-2870-4b6a-b168-fbb882794464",
+    "storeUrl": "https://www.raycast.com/meslva/cl1p",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cl1p/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "save": "view",
+      "save-selected": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "u2l",
+    "storeId": "7d9471e7-dce4-47ff-a9dd-75622d0fcd56",
+    "storeUrl": "https://www.raycast.com/u2l/u2l",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/u2l/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "shorten": "no-view",
+      "search-links": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "linkpilot",
+    "storeId": "b95292cc-226f-4a62-8fde-1e6a2d96a2e6",
+    "storeUrl": "https://www.raycast.com/tetracorellc/linkpilot",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/linkpilot/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-secret": "view",
+      "shorten-link": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

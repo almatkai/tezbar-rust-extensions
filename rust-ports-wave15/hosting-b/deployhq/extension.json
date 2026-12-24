@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.deployhq",
+  "slug": "deployhq",
+  "name": "DeployHQ",
+  "version": "0.1.0",
+  "description": "Finds your DeployHQ projects and opens them or their repositories in the browser.",
+  "author": "MelvinBrem",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/deployhq/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchProjects",
+      "title": "Search Projects",
+      "description": "Shows your projects with their repository, branch and last deployment.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.deployhq:searchProjects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "deployHQAPIKey",
+      "type": "password",
+      "required": true,
+      "title": "DeployHQ API Key",
+      "description": "The API key from your DeployHQ profile."
+    },
+    {
+      "name": "deployHQAccountName",
+      "type": "textfield",
+      "required": true,
+      "title": "DeployHQ Account Name (Company Name/ Subdomain)",
+      "description": "The first part of your DeployHQ address: for acme.deployhq.com that is acme."
+    },
+    {
+      "name": "deployHQUsername",
+      "type": "textfield",
+      "required": true,
+      "title": "DeployHQ Username (Your Email Address)",
+      "description": "The email address you sign in to DeployHQ with."
+    },
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "visit-project",
+      "title": "Default Action",
+      "description": "What Enter does with the selected project.",
+      "data": [
+        {
+          "title": "Visit Project",
+          "value": "visit-project"
+        },
+        {
+          "title": "Visit Repository",
+          "value": "visit-repository"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.deployhq",
+    "c99bde8d-c1e0-46e4-9176-26a6418018e6"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

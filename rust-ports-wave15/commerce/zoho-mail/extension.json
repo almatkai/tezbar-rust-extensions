@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zoho-mail",
+  "slug": "zoho-mail",
+  "name": "Zoho Mail",
+  "version": "0.1.0",
+  "description": "Read your Zoho Mail, mark messages as read or unread, and list the domains of your organization.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zoho-mail/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "accounts",
+      "title": "View Accounts",
+      "description": "Accounts, folders and messages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zoho-mail:accounts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "domains",
+      "title": "View Domains",
+      "description": "Domains of your organization and whether they are verified",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zoho-mail:domains",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.zoho-mail",
+    "7e7618c0-db18-4f9a-ae84-8966cd74a079"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

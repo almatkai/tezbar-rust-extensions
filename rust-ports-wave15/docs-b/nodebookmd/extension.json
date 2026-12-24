@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nodebookmd",
+  "slug": "nodebookmd",
+  "name": "NodebookMD",
+  "version": "0.1.0",
+  "description": "Search the Houdini docs that the NodebookMD app keeps on this computer.",
+  "author": "john_chedeville",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nodebookmd/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Houdini Docs",
+      "description": "Search nodes, functions and all other pages. Start with v:, sop: or h: to search one part.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "box, v:point",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.nodebookmd:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.nodebookmd",
+    "0d097d36-a230-4992-8371-a4022e87a195"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

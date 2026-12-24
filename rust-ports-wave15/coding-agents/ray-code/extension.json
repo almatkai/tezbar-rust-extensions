@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ray-code",
+  "slug": "ray-code",
+  "name": "Ray Code",
+  "version": "0.1.0",
+  "description": "See which project folder is set up for coding work and what it contains.",
+  "author": "1weiho",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ray-code/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-started",
+      "title": "Get Started with Ray Code",
+      "description": "Check the chosen project folder and its settings.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.ray-code:get-started",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "workspaceRoot",
+      "type": "directory",
+      "required": true,
+      "title": "Workspace Root Directory",
+      "description": "The folder of the project you work on."
+    },
+    {
+      "name": "autoEdit",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Auto Edit",
+      "label": "Skip confirmation for file operations",
+      "description": "Allows changes to files without asking each time."
+    }
+  ],
+  "replaces": [
+    "raycast.ray-code",
+    "80fc6b2a-a4a3-4628-aa63-49fd1ed485e7"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.awx-deploy",
+  "slug": "awx-deploy",
+  "name": "AWX Deploy",
+  "version": "0.1.0",
+  "description": "Find and launch AWX templates and workflows, watch and cancel running jobs, and see how workflows did.",
+  "author": "hmims",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/awx-deploy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-templates",
+      "title": "Search Templates",
+      "subtitle": "AWX",
+      "description": "Find a job template or workflow and launch it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.awx-deploy:search-templates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite-templates",
+      "title": "Favorite Templates",
+      "subtitle": "AWX",
+      "description": "Launch one of your favorite templates.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.awx-deploy:favorite-templates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "running-jobs",
+      "title": "Running Jobs",
+      "subtitle": "AWX",
+      "description": "Watch the jobs that run now and cancel them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.awx-deploy:running-jobs",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "workflow-history",
+      "title": "Workflow History",
+      "subtitle": "AWX",
+      "description": "See runs, times and success of workflows in the last 7 days.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.awx-deploy:workflow-history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "awxUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "AWX URL",
+      "description": "The address of your AWX server.",
+      "placeholder": "https://awx.example.com"
+    },
+    {
+      "name": "awxToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "A personal access token from your AWX user page."
+    }
+  ],
+  "replaces": [
+    "raycast.awx-deploy",
+    "97a70bfe-1ef7-47f2-ad24-903cf47f4808"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

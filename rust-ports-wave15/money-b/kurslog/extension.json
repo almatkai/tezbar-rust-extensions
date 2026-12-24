@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kurslog",
+  "slug": "kurslog",
+  "name": "Kurslog",
+  "version": "0.1.0",
+  "description": "Compare what exchangers pay for crypto, bank money and cash, and keep your favorite directions close.",
+  "author": "kurslog",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kurslog/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "exchange-rates",
+      "title": "Exchange Rates",
+      "subtitle": "Kurslog",
+      "description": "Popular directions with their best rate",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.kurslog:exchange-rates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "check-rate",
+      "title": "Check Rate",
+      "subtitle": "Kurslog",
+      "description": "Choose two currencies and compare the exchangers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.kurslog:check-rate",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "exchangers",
+      "title": "Exchangers",
+      "subtitle": "Kurslog",
+      "description": "All exchangers with rating and trust level",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.kurslog:exchangers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorites",
+      "title": "My Favorites",
+      "subtitle": "Kurslog",
+      "description": "Directions and exchangers you marked",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.kurslog:favorites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-search",
+      "title": "Quick Search",
+      "subtitle": "Kurslog",
+      "description": "Find a direction by a few words, such as usdt monobank",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.kurslog:quick-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.kurslog",
+    "0ad0a5d5-b581-4175-a9cb-ab4a8f733dc4"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

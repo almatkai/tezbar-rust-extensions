@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mnemosyne",
+  "slug": "mnemosyne",
+  "name": "Mnemosyne",
+  "version": "0.1.0",
+  "description": "Send a link or a title to your Mnemosyne library, typed in or taken from the clipboard.",
+  "author": "dort",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mnemosyne/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "mneme",
+      "title": "Add Mneme",
+      "description": "Save a link, a title or both",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "URL",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "title",
+          "placeholder": "Title",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.mnemosyne:mneme",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-mneme",
+      "title": "Quick Save from Clipboard",
+      "description": "Save the link on the clipboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.mnemosyne:quick-mneme",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The API key of your Mnemosyne account"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "Your user name at Mnemosyne"
+    }
+  ],
+  "replaces": [
+    "raycast.mnemosyne",
+    "039d9102-29bb-4c9e-951a-e82a9dc8b43d"
+  ],
+  "capabilities": [
+    "clipboard.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

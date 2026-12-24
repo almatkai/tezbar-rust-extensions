@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.code-wiki",
+  "slug": "code-wiki",
+  "name": "Code Wiki",
+  "version": "0.1.0",
+  "description": "Open Google Code Wiki for a repository, or search it.",
+  "author": "alexi.build",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/code-wiki/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-page",
+      "title": "Open Page",
+      "subtitle": "Code Wiki",
+      "description": "Open the wiki of a repository address, or of the page in your browser.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "type": "text",
+          "required": false,
+          "placeholder": "github.com/alexi-build/code-wiki"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.code-wiki:open-page",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-repos",
+      "title": "Search Repos",
+      "subtitle": "Code Wiki",
+      "description": "Search Code Wiki for a repository in the browser.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "required": true,
+          "placeholder": "search query..."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.code-wiki:search-repos",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.code-wiki",
+    "f05e85c6-30be-4b33-9cc1-44bc21371729"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

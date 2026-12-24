@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.phonetic-typing",
+  "slug": "phonetic-typing",
+  "name": "Phonetic Typing",
+  "version": "0.1.0",
+  "description": "Type words the way they sound and get them in Hindi, Marathi, Tamil and 22 other languages.",
+  "author": "pgyogesh",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/phonetic-typing/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "phonetic-typing",
+      "title": "Phonetic Typing",
+      "description": "Write another script with Latin letters",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.phonetic-typing:phonetic-typing",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": true,
+      "default": "hi",
+      "title": "Default Language",
+      "description": "The language that is chosen when the command opens",
+      "data": [
+        {
+          "title": "Amharic — አማርኛ",
+          "value": "am"
+        },
+        {
+          "title": "Arabic — العربية",
+          "value": "ar"
+        },
+        {
+          "title": "Belarusian — Беларуская",
+          "value": "be"
+        },
+        {
+          "title": "Bengali — বাংলা",
+          "value": "bn"
+        },
+        {
+          "title": "Bulgarian — Български",
+          "value": "bg"
+        },
+        {
+          "title": "Greek — Ελληνικά",
+          "value": "el"
+        },
+        {
+          "title": "Gujarati — ગુજરાતી",
+          "value": "gu"
+        },
+        {
+          "title": "Hebrew — עברית",
+          "value": "he"
+        },
+        {
+          "title": "Hindi — हिन्दी",
+          "value": "hi"
+        },
+        {
+          "title": "Kannada — ಕನ್ನಡ",
+          "value": "kn"
+        },
+        {
+          "title": "Malayalam — മലയാളം",
+          "value": "ml"
+        },
+        {
+          "title": "Marathi — मराठी",
+          "value": "mr"
+        },
+        {
+          "title": "Nepali — नेपाली",
+          "value": "ne"
+        },
+        {
+          "title": "Odia — ଓଡ଼ିଆ",
+          "value": "or"
+        },
+        {
+          "title": "Persian — فارسی",
+          "value": "fa"
+        },
+        {
+          "title": "Punjabi — ਪੰਜਾਬੀ",
+          "value": "pa"
+        },
+        {
+          "title": "Russian — Русский",
+          "value": "ru"
+        },
+        {
+          "title": "Sanskrit — संस्कृतम्",
+          "value": "sa"
+        },
+        {
+          "title": "Serbian — Српски",
+          "value": "sr"
+        },
+        {
+          "title": "Sinhalese — සිංහල",
+          "value": "si"
+        },
+        {
+          "title": "Tamil — தமிழ்",
+          "value": "ta"
+        },
+        {
+          "title": "Telugu — తెలుగు",
+          "value": "te"
+        },
+        {
+          "title": "Tigrinya — ትግርኛ",
+          "value": "ti"
+        },
+        {
+          "title": "Ukrainian — Українська",
+          "value": "uk"
+        },
+        {
+          "title": "Urdu — اردو",
+          "value": "ur"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.phonetic-typing",
+    "8dba155b-b3bd-4674-9cc6-5e44bf697370"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,175 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.opensearch",
+  "slug": "opensearch",
+  "name": "OpenSearch DevTools",
+  "version": "0.1.0",
+  "description": "Send requests to OpenSearch clusters, look at their health and search their indices.",
+  "author": "itggood2420",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/opensearch/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "console",
+      "title": "Console",
+      "subtitle": "OpenSearch",
+      "description": "Type a request the way Dev Tools takes it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.opensearch:console",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "api-explorer",
+      "title": "API Explorer",
+      "subtitle": "OpenSearch",
+      "description": "Send any request and look at the answer.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.opensearch:api-explorer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "command-palette",
+      "title": "Command Palette",
+      "subtitle": "OpenSearch",
+      "description": "Run a ready-made request, such as cluster health.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.opensearch:command-palette",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search",
+      "subtitle": "OpenSearch",
+      "description": "Choose an index and search it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.opensearch:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "query-history",
+      "title": "Query History",
+      "subtitle": "OpenSearch",
+      "description": "Send an earlier request again or keep it as a favorite.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.opensearch:query-history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-connections",
+      "title": "Manage Connections",
+      "subtitle": "OpenSearch",
+      "description": "Add, change and check your clusters.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.opensearch:manage-connections",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "OpenSearch URL",
+      "description": "Used until you add a connection.",
+      "placeholder": "https://search.example.com"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": false,
+      "title": "Username",
+      "description": "User name for this address.",
+      "placeholder": "Username for the fallback connection"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": false,
+      "title": "Password",
+      "description": "Password for this address.",
+      "placeholder": "Password for the fallback connection"
+    },
+    {
+      "name": "ignoreCerts",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "TLS",
+      "label": "Ignore Certificate Errors (not recommended)",
+      "description": "Accept a certificate that nobody vouches for. Only for clusters you trust."
+    }
+  ],
+  "replaces": [
+    "raycast.opensearch",
+    "7b7e212b-6219-4ad9-af85-ba96a6c94b4f"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

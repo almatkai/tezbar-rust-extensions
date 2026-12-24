@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tasklink",
+  "slug": "tasklink",
+  "name": "Tasklink",
+  "version": "0.1.0",
+  "description": "Finds issue numbers such as ABC-123 or #123 in the selected text and links them to your tracker, or opens them.",
+  "author": "jrodalo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tasklink/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "issue_id_to_html_link",
+      "title": "Convert Issue Ids into Clickable HTML Links",
+      "description": "Replace issue numbers in the selection with clickable links",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tasklink:issue_id_to_html_link",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "issue_id_to_markdown_link",
+      "title": "Convert Issue Ids into Clickable Markdown Links",
+      "description": "Replace issue numbers in the selection with Markdown links",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tasklink:issue_id_to_markdown_link",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_selected_issues",
+      "title": "Open Selected Issues",
+      "description": "Open every issue named in the selection in the browser",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tasklink:open_selected_issues",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "url",
+      "type": "textfield",
+      "required": true,
+      "title": "Issue Details URL",
+      "description": "Address of one issue in your tracker, with $1 in place of its number",
+      "placeholder": "https://<mytracker>/issue/$1"
+    },
+    {
+      "name": "format",
+      "type": "dropdown",
+      "required": true,
+      "title": "Issue Id Format",
+      "description": "What issue numbers look like in your tracker",
+      "data": [
+        {
+          "title": "RAY-123 (eg. JIRA, YouTrack)",
+          "value": "JIRA_STYLE"
+        },
+        {
+          "title": "#1234 (eg. GitHub, Targetprocess)",
+          "value": "GITHUB_STYLE"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.tasklink",
+    "a45675cc-8d49-4ba0-a478-f2f804bfe322"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.write",
+    "clipboard.paste",
+    "clipboard.pasteText",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

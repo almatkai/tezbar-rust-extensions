@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.schemastore",
+  "slug": "schemastore",
+  "name": "JSON Schema Store",
+  "version": "0.1.0",
+  "description": "Find a JSON schema in the SchemaStore catalog by its name or by the file it describes, and copy its address.",
+  "author": "hasansezertasan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/schemastore/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-schema-store",
+      "title": "Search Schema Store",
+      "description": "Find a JSON schema and copy its address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.schemastore:search-schema-store",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.schemastore",
+    "ea0c3a64-e4ca-498a-bee1-baf8dc6c4836"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

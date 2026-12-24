@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rut-generator",
+  "slug": "rut-generator",
+  "name": "RUT Generator",
+  "version": "0.1.0",
+  "description": "Makes random Chilean RUT numbers with a valid check digit, as test data.",
+  "author": "esteban03",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rut-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-rut",
+      "title": "Generate RUT",
+      "description": "Lists ten random RUT numbers for tests.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "defaultFormat",
+          "type": "dropdown",
+          "required": true,
+          "default": "dots",
+          "title": "Default Format",
+          "description": "The form a new list starts with.",
+          "data": [
+            {
+              "title": "With dots and dash (12.345.678-5)",
+              "value": "dots"
+            },
+            {
+              "title": "Without dots, with dash (12345678-5)",
+              "value": "dash"
+            },
+            {
+              "title": "Without dots or dash (123456785)",
+              "value": "plain"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rut-generator:generate-rut",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.rut-generator",
+    "fe90ebd1-0b81-4a02-b7b8-6070376b4b28"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

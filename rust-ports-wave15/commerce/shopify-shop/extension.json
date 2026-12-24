@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shopify-shop",
+  "slug": "shopify-shop",
+  "name": "Shopify Shop",
+  "version": "0.1.0",
+  "description": "Look through the public catalog of a Shopify store: products, collections, pages and articles.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shopify-shop/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "browse-shop",
+      "title": "Browse Shop",
+      "description": "Products of the store, by collection",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.shopify-shop:browse-shop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Store",
+      "description": "Search products, collections, pages and articles",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.shopify-shop:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "storeUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "https://demostore.mock.shop",
+      "title": "Shopify Store URL",
+      "description": "Address of a Shopify store, such as https://example.myshopify.com. The store must keep its public product data turned on, which is usual.",
+      "placeholder": "https://mystore.myshopify.com"
+    }
+  ],
+  "replaces": [
+    "raycast.shopify-shop",
+    "da465d67-ab9d-4100-9b58-b7e7ed54f751"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tuneblade",
+  "slug": "tuneblade",
+  "name": "Tuneblade",
+  "version": "0.1.0",
+  "description": "Find TuneBlade in your network, connect its speakers and set their volume.",
+  "author": "kibbewater",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tuneblade/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "control-device",
+      "title": "Control Device",
+      "subtitle": "Tuneblade",
+      "description": "Searches your network for TuneBlade and controls its speakers.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tuneblade:control-device",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.tuneblade",
+    "37959729-44a4-4d79-8a30-fe8d5547b59d"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

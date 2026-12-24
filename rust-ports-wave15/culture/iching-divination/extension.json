@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.iching-divination",
+  "slug": "iching-divination",
+  "name": "I Ching Divination",
+  "version": "0.1.0",
+  "description": "Throw three coins six times and read the hexagram of the I Ching they make.",
+  "author": "gkVkJzQEErnBzmm",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/iching-divination/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "iching-divination",
+      "title": "I Ching Divination",
+      "description": "Throw the coins and read the hexagram.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.iching-divination:iching-divination",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.iching-divination",
+    "bc1ab78b-7b3d-4e7a-a31d-629cda37c9a4"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

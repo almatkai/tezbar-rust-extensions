@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.customer-io",
+  "slug": "customer-io",
+  "name": "Customer IO",
+  "version": "0.1.0",
+  "description": "See how Customer.io campaigns and broadcasts perform, look into segments, and find a customer.",
+  "author": "NathanThomassin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/customer-io/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "campaign-list",
+      "title": "Campaigns",
+      "subtitle": "Customer.io",
+      "description": "Campaigns with their state and figures; pause or resume one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.customer-io:campaign-list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "broadcast-list",
+      "title": "Broadcasts",
+      "subtitle": "Customer.io",
+      "description": "Broadcasts with their state and figures",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.customer-io:broadcast-list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "segment-list",
+      "title": "Segments",
+      "subtitle": "Customer.io",
+      "description": "Segments, their size and where they are used",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.customer-io:segment-list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "customer-search",
+      "title": "Search Customers",
+      "subtitle": "Customer.io",
+      "description": "Find a customer by exact email address or ID",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.customer-io:customer-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "site_id",
+      "type": "textfield",
+      "required": true,
+      "title": "Site ID",
+      "description": "Site ID of your workspace. The commands do not use it at the moment.",
+      "placeholder": "Enter your Site ID"
+    },
+    {
+      "name": "workspace_id",
+      "type": "textfield",
+      "required": true,
+      "title": "Workspace ID",
+      "description": "The number after /workspaces/ in the address of your Customer.io workspace. Needed to open pages in the browser.",
+      "placeholder": "Enter your Workspace ID"
+    },
+    {
+      "name": "app_api_key",
+      "type": "password",
+      "required": true,
+      "title": "App API Key",
+      "description": "App API key from Account Settings, API Credentials.",
+      "placeholder": "Enter your App API Key"
+    },
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Tracking API key. The commands do not use it at the moment.",
+      "placeholder": "Enter your API Key"
+    }
+  ],
+  "replaces": [
+    "raycast.customer-io",
+    "87b26040-e823-4510-8528-12bcdc6a47cd"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

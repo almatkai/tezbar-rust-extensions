@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.maybe",
+  "slug": "maybe",
+  "name": "Maybe",
+  "version": "0.1.0",
+  "description": "Browse accounts and transactions on your own Maybe server, add new transactions and delete wrong ones.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/maybe/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-accounts",
+      "title": "Search Accounts",
+      "description": "Find an account and see its balance",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.maybe:search-accounts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-transactions",
+      "title": "Search Transactions",
+      "description": "Find, add and delete transactions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.maybe:search-transactions",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "maybe_url",
+      "type": "textfield",
+      "required": true,
+      "title": "Maybe URL",
+      "description": "Address of your Maybe server",
+      "placeholder": "https://maybe.example.com"
+    },
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Key from the API settings of your Maybe server",
+      "placeholder": "xxx...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.maybe",
+    "dd53d463-6688-4c0e-9357-00d452041041"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.paynow",
+  "slug": "paynow",
+  "name": "Paynow.gg",
+  "version": "0.1.0",
+  "description": "Look through the products, tags, orders and webhooks of your PayNow.gg stores.",
+  "author": "maxijonson",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/paynow/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-stores",
+      "title": "Manage Stores",
+      "subtitle": "Shows configured stores",
+      "description": "Add, edit or remove stores and choose the current one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paynow:list-stores",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-products",
+      "title": "List Products",
+      "description": "Products of the current store",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paynow:list-products",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-tags",
+      "title": "List Tags",
+      "description": "Tags of the current store",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paynow:list-tags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-orders",
+      "title": "List Orders",
+      "description": "Orders of the current store",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paynow:list-orders",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-webhooks",
+      "title": "List Webhooks",
+      "description": "Webhooks of the current store and the events they sent",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paynow:list-webhooks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "currency",
+      "type": "dropdown",
+      "required": false,
+      "default": "USD",
+      "title": "Currency",
+      "description": "Currency in which amounts are shown.",
+      "data": [
+        {
+          "title": "USD",
+          "value": "USD"
+        },
+        {
+          "title": "EUR",
+          "value": "EUR"
+        },
+        {
+          "title": "GBP",
+          "value": "GBP"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.paynow",
+    "f1e114d5-fa9c-4d5d-b210-b411d8c82cb0"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

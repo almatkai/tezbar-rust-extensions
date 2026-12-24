@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kimi-for-coding",
+  "slug": "kimi-for-coding",
+  "name": "Kimi for Coding",
+  "version": "0.1.0",
+  "description": "Check your Kimi for Coding usage and see when your usage limit resets.",
+  "author": "geekdada",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kimi-for-coding/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "kimi-for-coding-usage",
+      "title": "Kimi for Coding Usage",
+      "subtitle": "Retrieve usage",
+      "description": "See how much of your limits is used and when they reset.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.kimi-for-coding:kimi-for-coding-usage",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The key of your Kimi for Coding plan, from the Kimi Code console."
+    }
+  ],
+  "replaces": [
+    "raycast.kimi-for-coding",
+    "2c6e2909-0c65-4ce6-bcd8-c43fe775b9af"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

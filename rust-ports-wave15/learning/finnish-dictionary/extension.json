@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.finnish-dictionary",
+  "slug": "finnish-dictionary",
+  "name": "Finnish Dictionary",
+  "version": "0.1.0",
+  "description": "Translate words between Finnish and English, or between any two of 42 languages, with the RedFox dictionary.",
+  "author": "albertoxamin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/finnish-dictionary/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "fe",
+      "title": "Finnish to English",
+      "subtitle": "Define a finnish word to english",
+      "description": "Look up a Finnish word in English",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.finnish-dictionary:fe",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ef",
+      "title": "English to Finnish",
+      "subtitle": "Define an english word to finnish",
+      "description": "Look up an English word in Finnish",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.finnish-dictionary:ef",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "general-lookup",
+      "title": "Language to Language",
+      "subtitle": "Define a word to from any language",
+      "description": "Choose two languages and look up a word",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.finnish-dictionary:general-lookup",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.finnish-dictionary",
+    "fe3be3e8-af92-4799-a2ba-0e2c5041c989"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

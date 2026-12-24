@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.flashcards",
+  "slug": "flashcards",
+  "name": "Flashcards",
+  "version": "0.1.0",
+  "description": "Write flashcards in Markdown, sort them with tags, test yourself, and import or export whole decks.",
+  "author": "Paul12169",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/flashcards/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-card",
+      "title": "Create",
+      "subtitle": "Flashcards",
+      "description": "Write a new flashcard",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.flashcards:create-card",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-cards",
+      "title": "List",
+      "subtitle": "Flashcards",
+      "description": "Browse, edit and delete flashcards",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.flashcards:list-cards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tags",
+      "title": "Tags",
+      "subtitle": "Flashcards",
+      "description": "Browse flashcards by tag",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.flashcards:tags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quiz",
+      "title": "Quiz",
+      "subtitle": "Flashcards",
+      "description": "Test yourself on your flashcards",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.flashcards:quiz",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import-cards",
+      "title": "Import",
+      "subtitle": "Flashcards",
+      "description": "Add flashcards from Markdown text or a file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.flashcards:import-cards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export-cards",
+      "title": "Export",
+      "subtitle": "Flashcards",
+      "description": "Copy or save all flashcards as Markdown",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.flashcards:export-cards",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.flashcards",
+    "ccbe0dd8-a23e-454e-8bf2-d6e5be901f2b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

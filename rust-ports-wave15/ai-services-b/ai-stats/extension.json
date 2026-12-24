@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ai-stats",
+  "slug": "ai-stats",
+  "name": "AI Stats",
+  "version": "0.1.0",
+  "description": "Search AI models and compare benchmark scores, prices, speed and leaderboards, using Artificial Analysis data.",
+  "author": "JonathanRReed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ai-stats/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view",
+      "title": "View AI Stats",
+      "subtitle": "AI Benchmarks & Pricing",
+      "description": "Search models, open leaderboards, and pin the models you follow.",
+      "mode": "view",
+      "keywords": [
+        "ai",
+        "models",
+        "benchmark",
+        "search",
+        "leaderboard"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-stats:view",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "SUPABASE_URL",
+      "type": "textfield",
+      "required": false,
+      "default": "https://bgbqdzmgxkwstjihgeef.supabase.co",
+      "title": "Supabase URL (optional)",
+      "description": "Only for your own copy of the data. Leave it as it is to use the public one.",
+      "placeholder": "https://YOUR-PROJECT.supabase.co"
+    },
+    {
+      "name": "SUPABASE_ANON_KEY",
+      "type": "password",
+      "required": false,
+      "default": "sb_publishable_i_viL-n7Gd7C9ijmmHtj5g_BgLbFmuf",
+      "title": "Supabase Anon Key (optional)",
+      "description": "The public read key for that address. Leave it as it is to use the public data."
+    },
+    {
+      "name": "AFTER_PIN_BEHAVIOR",
+      "type": "dropdown",
+      "required": false,
+      "default": "return_to_list",
+      "title": "After Pin/Unpin",
+      "description": "Where to go after you pin or unpin a model on its details screen.",
+      "data": [
+        {
+          "title": "Return to List",
+          "value": "return_to_list"
+        },
+        {
+          "title": "Stay on Detail",
+          "value": "stay_on_detail"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.ai-stats",
+    "4ec612c4-22e4-4696-88c9-24e0c95cc492"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

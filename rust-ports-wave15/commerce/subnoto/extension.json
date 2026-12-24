@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.subnoto",
+  "slug": "subnoto",
+  "name": "Subnoto - Confidential Electronic Signature",
+  "version": "0.1.0",
+  "description": "Send documents to Subnoto for electronic signature and look through your workspaces and envelopes.",
+  "author": "corentin_mors",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/subnoto/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "upload-document",
+      "title": "Upload Document",
+      "subtitle": "Subnoto",
+      "description": "Upload a PDF, Word, ODT or RTF document as a new draft envelope",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.subnoto:upload-document",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-workspaces",
+      "title": "List Workspaces",
+      "subtitle": "Subnoto",
+      "description": "Your workspaces",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.subnoto:list-workspaces",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-envelopes",
+      "title": "List Envelopes",
+      "subtitle": "Subnoto",
+      "description": "Envelopes with their status and signatures",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.subnoto:list-envelopes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiAccessKey",
+      "type": "password",
+      "required": true,
+      "title": "API Access Key",
+      "description": "Access key from the API settings of Subnoto."
+    },
+    {
+      "name": "apiSecretKey",
+      "type": "password",
+      "required": true,
+      "title": "API Secret Key",
+      "description": "Secret key that belongs to the access key."
+    }
+  ],
+  "replaces": [
+    "raycast.subnoto",
+    "609a5aa8-feac-4c87-af75-721303416ece"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

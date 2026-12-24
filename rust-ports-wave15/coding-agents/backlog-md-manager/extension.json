@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.backlog-md-manager",
+  "slug": "backlog-md-manager",
+  "name": "Backlog.md Manager",
+  "version": "0.1.0",
+  "description": "Manage the Backlog.md tasks of your projects through the backlog program.",
+  "author": "nicholas_ferguson",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/backlog-md-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-tasks",
+      "title": "List Tasks",
+      "subtitle": "Backlog.md",
+      "description": "Browse the tasks of a project by status and priority, and change them.",
+      "mode": "view",
+      "keywords": [
+        "tasks",
+        "backlog",
+        "list",
+        "browse",
+        "kanban"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.backlog-md-manager:list-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "subtitle": "Backlog.md",
+      "description": "Add a task with criteria, labels, links and files.",
+      "mode": "view",
+      "keywords": [
+        "new",
+        "add",
+        "task",
+        "create",
+        "backlog"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.backlog-md-manager:create-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-tasks",
+      "title": "Search Tasks",
+      "subtitle": "Backlog.md",
+      "description": "Find tasks by any word in them.",
+      "mode": "view",
+      "keywords": [
+        "find",
+        "search",
+        "query",
+        "backlog"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.backlog-md-manager:search-tasks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "projectDirectories",
+      "type": "textfield",
+      "required": true,
+      "title": "Project Directories",
+      "description": "The folders of your projects, separated by commas, such as ~/Dev/One, ~/Dev/Two."
+    },
+    {
+      "name": "backlogPath",
+      "type": "textfield",
+      "required": false,
+      "default": "/opt/homebrew/bin/backlog",
+      "title": "Backlog CLI Path",
+      "description": "Where the backlog program is. Leave it empty to find it by name."
+    }
+  ],
+  "replaces": [
+    "raycast.backlog-md-manager",
+    "08b6c11f-de03-44c2-bed5-8c486b321f7d"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

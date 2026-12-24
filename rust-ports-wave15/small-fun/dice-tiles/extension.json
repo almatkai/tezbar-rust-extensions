@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dice-tiles",
+  "slug": "dice-tiles",
+  "name": "Dice Tiles",
+  "version": "0.1.0",
+  "description": "A small game: roll two dice and clear the numbered tiles that add up to them. Wins unlock rewards.",
+  "author": "julien_minniti",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dice-tiles/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Dice Tiles",
+      "subtitle": "Tiles and Dice Challenge",
+      "description": "Clear all ten tiles before your health runs out.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dice-tiles:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.dice-tiles",
+    "6ccfbf1a-3eb3-4ac6-a0c1-efeed83dbf8c"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

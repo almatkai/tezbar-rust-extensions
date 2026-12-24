@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.redactcast",
+  "slug": "redactcast",
+  "name": "RedactCast",
+  "version": "0.1.0",
+  "description": "Swaps emails, phone numbers, IP addresses and team terms in the clipboard for placeholders, and back.",
+  "author": "Tomokisan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/redactcast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "mask-clipboard",
+      "title": "Mask Clipboard",
+      "description": "Swaps private data in the clipboard for placeholders.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.redactcast:mask-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "rehydrate-clipboard",
+      "title": "Rehydrate Clipboard",
+      "description": "Puts the original data back in place of the placeholders.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.redactcast:rehydrate-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "force-sync-rules",
+      "title": "Force Sync Team Rules",
+      "description": "Loads your team's list of terms to mask.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.redactcast:force-sync-rules",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "teamApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Team API Key",
+      "description": "Key of your RedactCast team. Needed only for team terms."
+    }
+  ],
+  "replaces": [
+    "raycast.redactcast",
+    "49c8d436-224a-4cf9-a931-c284dc07c83f"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

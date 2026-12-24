@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.microsoft-tenant-id",
+  "slug": "microsoft-tenant-id",
+  "name": "Microsoft Tenant ID",
+  "version": "0.1.0",
+  "description": "Finds the Microsoft Entra tenant behind a domain, email address or URL, and the organization behind a tenant ID.",
+  "author": "Rediwed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/microsoft-tenant-id/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "find-tenant-id",
+      "title": "Find Tenant ID",
+      "description": "Finds the tenant ID, cloud and organization of one or more domains.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "placeholder": "domain, email, or URL",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-tenant-id:find-tenant-id",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "resolve-from-clipboard",
+      "title": "Resolve Tenant ID from Clipboard",
+      "description": "Takes the domains from the selected text or the clipboard and copies their tenant IDs.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-tenant-id:resolve-from-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "lookup-by-tenant-id",
+      "title": "Find Organization by Tenant ID",
+      "description": "Shows which organization a tenant ID belongs to. Needs a Microsoft work or school sign-in, except for personal account tenants.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "placeholder": "tenant ID (GUID)",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-tenant-id:lookup-by-tenant-id",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": false,
+      "title": "Application (Client) ID",
+      "description": "Leave this empty to use the built-in app. To use your own Entra app registration, enter its application (client) ID. It must allow public client flows and have the delegated permission CrossTenantInformation.ReadBasic.All.",
+      "placeholder": "Built-in app (leave empty)"
+    }
+  ],
+  "replaces": [
+    "raycast.microsoft-tenant-id",
+    "4f57dae9-f240-4d57-b910-7ef54daab51f"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

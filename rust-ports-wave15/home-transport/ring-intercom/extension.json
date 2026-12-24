@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ring-intercom",
+  "slug": "ring-intercom",
+  "name": "Ring Intercom",
+  "version": "0.1.0",
+  "description": "Opens your door with a Ring Intercom and shows its battery and connection.",
+  "author": "stefanbd",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ring-intercom/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "unlock",
+      "title": "Unlock Door",
+      "subtitle": "Ring Intercom",
+      "description": "Asks, then unlocks the door of the default intercom",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.ring-intercom:unlock",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "select-intercom",
+      "title": "Select Default Intercom",
+      "subtitle": "Ring Intercom",
+      "description": "Lists your intercoms and sets the default one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.ring-intercom:select-intercom",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "authenticate",
+      "title": "Authenticate",
+      "subtitle": "Ring Intercom",
+      "description": "Signs in to your Ring account",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.ring-intercom:authenticate",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ring-intercom",
+    "ce229594-5196-4575-9c34-89b044ad992a"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

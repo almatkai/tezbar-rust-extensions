@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ducat",
+  "slug": "ducat",
+  "name": "Ducat",
+  "version": "0.1.0",
+  "description": "Add an expense or income to your Ducat budget by describing it in a sentence.",
+  "author": "rahulchowdhury",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ducat/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "record-transaction",
+      "title": "Record Transaction",
+      "subtitle": "Ducat",
+      "description": "Add an expense or income from one sentence",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "placeholder": "Describe transaction",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ducat:record-transaction",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "integrationKey",
+      "type": "password",
+      "required": true,
+      "title": "Integration Key",
+      "description": "Ducat shows this key in its settings under Integrations.",
+      "placeholder": "Paste your Raycast integration key from Ducat Settings"
+    }
+  ],
+  "replaces": [
+    "raycast.ducat",
+    "ea9267f2-84ad-4718-8847-a0a411d60624"
+  ],
+  "capabilities": [
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rdir",
+  "slug": "rdir",
+  "name": "Rdir",
+  "version": "0.1.0",
+  "description": "Make short links with rdir.pl from a form or from the clipboard.",
+  "author": "krakowiak",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rdir/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-link",
+      "title": "Create Short Link",
+      "description": "Type an address and get a short link",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.rdir:create-link",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shorten-from-clipboard",
+      "title": "Shorten URL from Clipboard",
+      "description": "Turn the copied address into a short link at once",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.rdir:shorten-from-clipboard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The API key of your rdir.pl account",
+      "placeholder": "Enter your API key"
+    },
+    {
+      "name": "autoFillFromClipboard",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Auto-fill from Clipboard",
+      "label": "Automatically fill URL from clipboard",
+      "description": "Fills the form with the copied address, if there is one"
+    },
+    {
+      "name": "copyToClipboard",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Auto-copy to Clipboard",
+      "label": "Automatically copy short link to clipboard",
+      "description": "Copies a new short link at once"
+    }
+  ],
+  "replaces": [
+    "raycast.rdir",
+    "5d709019-e6f8-4a52-b033-90d37facfdb0"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vanguard-backup",
+  "slug": "vanguard-backup",
+  "name": "Vanguard Backup",
+  "version": "0.1.0",
+  "description": "Backup tasks, destinations and remote servers of your own Vanguard Backup server.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/vanguard-backup/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-backup-destinations",
+      "title": "Search Backup Destinations",
+      "subtitle": "Vanguard Backup",
+      "description": "Shows where backups are stored, and adds a destination.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.vanguard-backup:search-backup-destinations",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-backup-tasks",
+      "title": "Search Backup Tasks",
+      "subtitle": "Vanguard Backup",
+      "description": "Shows backup tasks with their schedule and last run, and adds a task.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.vanguard-backup:search-backup-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-remote-servers",
+      "title": "Search Remote Servers",
+      "subtitle": "Vanguard Backup",
+      "description": "Shows the servers that are backed up, and adds a server.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.vanguard-backup:search-remote-servers",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "vanguard_url",
+      "type": "textfield",
+      "required": true,
+      "title": "Vanguard URL",
+      "description": "The address of your Vanguard server.",
+      "placeholder": "https://app.vanguardbackup.com/"
+    },
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "An API token created in the profile settings of Vanguard.",
+      "placeholder": "XXX...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.vanguard-backup",
+    "c8ebc811-71f1-4b8a-a392-d59e0ea56f10"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

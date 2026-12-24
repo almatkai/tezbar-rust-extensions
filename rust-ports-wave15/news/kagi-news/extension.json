@@ -1,0 +1,492 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kagi-news",
+  "slug": "kagi-news",
+  "name": "Kagi News",
+  "version": "0.1.0",
+  "description": "The daily Kagi News edition by category, with summaries and sources, and earlier editions by date.",
+  "author": "mickaphd",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kagi-news/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "kagi-news",
+      "title": "Daily News",
+      "subtitle": "Kagi News",
+      "description": "Today's stories by category",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 75000,
+      "launcher": {
+        "id": "extcmd:raycast.kagi-news:kagi-news",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "time-travel",
+      "title": "Time Travel",
+      "subtitle": "Kagi News",
+      "description": "Stories of an earlier day",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 75000,
+      "launcher": {
+        "id": "extcmd:raycast.kagi-news:time-travel",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": false,
+      "default": "default",
+      "title": "Language",
+      "description": "The language stories are asked for. Kagi has paused most translations, so other languages may still show the original text.",
+      "data": [
+        {
+          "title": "Default (Source Language)",
+          "value": "default"
+        },
+        {
+          "title": "English",
+          "value": "en"
+        },
+        {
+          "title": "Español",
+          "value": "es"
+        },
+        {
+          "title": "Français",
+          "value": "fr"
+        },
+        {
+          "title": "Deutsch",
+          "value": "de"
+        },
+        {
+          "title": "Italiano",
+          "value": "it"
+        },
+        {
+          "title": "Português",
+          "value": "pt"
+        },
+        {
+          "title": "Português (Brasil)",
+          "value": "pt-BR"
+        },
+        {
+          "title": "日本語",
+          "value": "ja"
+        },
+        {
+          "title": "한국어",
+          "value": "ko"
+        },
+        {
+          "title": "中文",
+          "value": "zh"
+        },
+        {
+          "title": "中文 (简体)",
+          "value": "zh-Hans"
+        },
+        {
+          "title": "中文 (繁體)",
+          "value": "zh-Hant"
+        },
+        {
+          "title": "Nederlands",
+          "value": "nl"
+        },
+        {
+          "title": "Polski",
+          "value": "pl"
+        },
+        {
+          "title": "Русский",
+          "value": "ru"
+        },
+        {
+          "title": "Svenska",
+          "value": "sv"
+        },
+        {
+          "title": "Suomi",
+          "value": "fi"
+        },
+        {
+          "title": "Norsk",
+          "value": "nb"
+        },
+        {
+          "title": "Türkçe",
+          "value": "tr"
+        },
+        {
+          "title": "ไทย",
+          "value": "th"
+        },
+        {
+          "title": "Українська",
+          "value": "uk"
+        },
+        {
+          "title": "Català",
+          "value": "ca"
+        },
+        {
+          "title": "हिन्दी",
+          "value": "hi"
+        },
+        {
+          "title": "العربية",
+          "value": "ar"
+        },
+        {
+          "title": "עברית",
+          "value": "he"
+        },
+        {
+          "title": "Lëtzebuergesch",
+          "value": "lb"
+        }
+      ]
+    },
+    {
+      "name": "showBusinessAnglePoints",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Display Sections",
+      "label": "Show Business Angle Points",
+      "description": "Business takeaways of the story, as bullet points"
+    },
+    {
+      "name": "showBusinessAngleText",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Business Angle Text",
+      "description": "Business takeaways of the story, as a short analysis"
+    },
+    {
+      "name": "showCulinarySignificance",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Culinary Significance",
+      "description": "Role of food and cuisine in the story"
+    },
+    {
+      "name": "showDesignPrinciples",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Design Principles",
+      "description": "Design ideas behind the product or project in the story"
+    },
+    {
+      "name": "showDestinationHighlights",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Destination Highlights",
+      "description": "Notable places and attractions of the destination in the story"
+    },
+    {
+      "name": "showDidYouKnow",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Did You Know",
+      "description": "A related fact about the story"
+    },
+    {
+      "name": "showDiyTips",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show DIY Tips",
+      "description": "Do-it-yourself tips and instructions related to the story"
+    },
+    {
+      "name": "showEconomicImplications",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Economic Implications",
+      "description": "Expected effects of the story on the economy"
+    },
+    {
+      "name": "showFutureOutlook",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Future Outlook",
+      "description": "What is expected to happen next"
+    },
+    {
+      "name": "showGameplayMechanics",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Gameplay Mechanics",
+      "description": "How the game in the story plays, as bullet points"
+    },
+    {
+      "name": "showGeopoliticalContext",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Geopolitical Context",
+      "description": "Political background between the countries or parties involved"
+    },
+    {
+      "name": "showTalkingPoints",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "",
+      "label": "Show Highlights",
+      "description": "Key points of the story, as bullet points"
+    },
+    {
+      "name": "showHistoricalBackground",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Historical Background",
+      "description": "Context on the events that led to the story"
+    },
+    {
+      "name": "showHumanitarianImpact",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Humanitarian Impact",
+      "description": "Effects of the story on the people affected"
+    },
+    {
+      "name": "showIndustryImpact",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Industry Impact",
+      "description": "How the story affects its industry, as bullet points"
+    },
+    {
+      "name": "showInternationalReactions",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show International Reactions",
+      "description": "How governments and organizations abroad responded"
+    },
+    {
+      "name": "showKeyPlayers",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Key Players",
+      "description": "Main people and organizations involved in the story"
+    },
+    {
+      "name": "showLeagueStandings",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show League Standings",
+      "description": "Current league or tournament rankings, for sports stories"
+    },
+    {
+      "name": "showLocation",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Location",
+      "description": "Where the story takes place"
+    },
+    {
+      "name": "showPerformanceStatistics",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Performance Statistics",
+      "description": "Key figures and results mentioned in the story"
+    },
+    {
+      "name": "showPerspectives",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "",
+      "label": "Show Perspectives",
+      "description": "How the different parties and sources see the story"
+    },
+    {
+      "name": "showOtherAngles",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "",
+      "label": "Show Other Angles",
+      "description": "The same event as covered from the angle of other categories"
+    },
+    {
+      "name": "showPreviousStory",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "",
+      "label": "Show Previous Story",
+      "description": "Link to the earlier story on the same event that this one updates"
+    },
+    {
+      "name": "showPrimaryImage",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "",
+      "label": "Show Primary Image",
+      "description": "Main image of the story, with its caption"
+    },
+    {
+      "name": "showQuote",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Quote",
+      "description": "Notable quote from the story, with its author and source"
+    },
+    {
+      "name": "showScientificSignificance",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Scientific Significance",
+      "description": "Why the story matters scientifically, with its key findings"
+    },
+    {
+      "name": "showSecondaryImage",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Secondary Image",
+      "description": "Additional image of the story, with its caption"
+    },
+    {
+      "name": "showSuggestedQna",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Quick Questions",
+      "description": "Common questions about the story, with short answers"
+    },
+    {
+      "name": "showTechnicalDetails",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Technical Details",
+      "description": "Technical facts behind the story, as bullet points"
+    },
+    {
+      "name": "showTechnicalSpecifications",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Technical Specifications",
+      "description": "Specifications of the product or technology in the story"
+    },
+    {
+      "name": "showTimeline",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Timeline of Events",
+      "description": "Dated sequence of the key events of the story"
+    },
+    {
+      "name": "showTravelAdvisory",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show Travel Advisory",
+      "description": "Travel warnings and recommendations related to the story"
+    },
+    {
+      "name": "showUserActionItems",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show User Action Items",
+      "description": "Practical steps readers can take after the story"
+    },
+    {
+      "name": "showUserExperienceImpact",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Show User Experience Impact",
+      "description": "How the story affects the user experience of a product"
+    }
+  ],
+  "replaces": [
+    "raycast.kagi-news",
+    "bdc59c67-bdaa-4ce3-9f19-d786800f0a9e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

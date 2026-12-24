@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vn-textify",
+  "slug": "vn-textify",
+  "name": "VN Textify",
+  "version": "0.1.0",
+  "description": "Turns selected Telex typing into Vietnamese letters with their accents.",
+  "author": "locnguyen1842",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/vn-textify/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "vntelex-transform",
+      "title": "Transform Vietnamese Telex",
+      "description": "Replaces the selected Telex text with accented Vietnamese.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "customSkipWords",
+          "type": "textfield",
+          "required": false,
+          "title": "Custom Skip Words",
+          "description": "Words to leave alone, separated by commas. They add to the built-in list.",
+          "placeholder": "hero, dore, chloe"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.vn-textify:vntelex-transform",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.vn-textify",
+    "2996bfd6-55e0-4db2-b051-1bbe476e3faf"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

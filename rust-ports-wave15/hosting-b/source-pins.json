@@ -1,0 +1,168 @@
+[
+  {
+    "slug": "microsoft-tenant-id",
+    "storeId": "4f57dae9-f240-4d57-b910-7ef54daab51f",
+    "storeUrl": "https://www.raycast.com/Rediwed/microsoft-tenant-id",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/microsoft-tenant-id/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "find-tenant-id": "view",
+      "resolve-from-clipboard": "no-view",
+      "lookup-by-tenant-id": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "desec",
+    "storeId": "74b8705c-2465-4ddc-8cf2-701b25ceeabb",
+    "storeUrl": "https://www.raycast.com/xmok/desec",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/desec/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "domain-management": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dreamhost",
+    "storeId": "bded4e70-ac1f-415e-ad4f-3ccd68d8bbb8",
+    "storeUrl": "https://www.raycast.com/xmok/dreamhost",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dreamhost/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "manage-dns-records": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "vanguard-backup",
+    "storeId": "c8ebc811-71f1-4b8a-a392-d59e0ea56f10",
+    "storeUrl": "https://www.raycast.com/xmok/vanguard-backup",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vanguard-backup/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-backup-destinations": "view",
+      "search-backup-tasks": "view",
+      "search-remote-servers": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "gatus-status",
+    "storeId": "c78e419b-b5a8-436f-8dcd-19f4a14479c1",
+    "storeUrl": "https://www.raycast.com/romain_lajeunesse/gatus-status",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gatus-status/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-statuses": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "uploadkit",
+    "storeId": "87b63f62-e81b-4c8e-a55f-035069fc6bde",
+    "storeUrl": "https://www.raycast.com/drumst0ck/uploadkit",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/uploadkit/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "upload-image": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "spinupwp",
+    "storeId": "5a98fe0c-c45e-4a72-b478-563f5198213e",
+    "storeUrl": "https://www.raycast.com/damiengorin/spinupwp",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/spinupwp/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "spinupwp-dashboard": "no-view",
+      "spinupwp-servers": "view",
+      "spinupwp-sites": "view",
+      "spinupwp-events": "view",
+      "spinupwp-accounts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "deployhq",
+    "storeId": "c99bde8d-c1e0-46e4-9176-26a6418018e6",
+    "storeUrl": "https://www.raycast.com/MelvinBrem/deployhq",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/deployhq/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "searchProjects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cpanel",
+    "storeId": "e385c5b7-e070-4b80-a7d5-83201da4bf50",
+    "storeUrl": "https://www.raycast.com/xmok/cpanel",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cpanel/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "email-accounts": "view",
+      "domains": "view",
+      "databases": "view",
+      "files": "view",
+      "account": "view",
+      "ftp-accounts": "view",
+      "api-tokens": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "paymenter",
+    "storeId": "c70601a7-bb98-4256-9958-c966ef07889e",
+    "storeUrl": "https://www.raycast.com/xmok/paymenter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/paymenter/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "invoices": "view",
+      "tickets": "view",
+      "users": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

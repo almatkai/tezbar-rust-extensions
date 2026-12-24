@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.techmeme",
+  "slug": "techmeme",
+  "name": "Techmeme",
+  "version": "0.1.0",
+  "description": "Tech news from the Techmeme front page and its newest-first River, with all related coverage.",
+  "author": "Tien-Lam",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/techmeme/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "techmeme",
+      "title": "Browse Techmeme",
+      "description": "The front page and the River in one place",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.techmeme:techmeme",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "river",
+      "title": "Techmeme River",
+      "description": "The newest Techmeme headlines first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.techmeme:river",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.techmeme",
+    "bfa0fa90-30b0-44b7-9c37-6e25c725c9a6"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

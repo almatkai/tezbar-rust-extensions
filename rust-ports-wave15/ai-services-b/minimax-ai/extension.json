@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.minimax-ai",
+  "slug": "minimax-ai",
+  "name": "MiniMax",
+  "version": "0.1.0",
+  "description": "Chat with MiniMax AI models (M2.7, M2.5, M2.1, M2) with streaming responses and chat history, using your own API key.",
+  "author": "monfortegg",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/minimax-ai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ask-ai",
+      "title": "Ask AI",
+      "subtitle": "Quick Question",
+      "description": "Ask one question and copy, paste or continue the answer.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.minimax-ai:ask-ai",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ai-chat",
+      "title": "AI Chat",
+      "subtitle": "Conversation",
+      "description": "Hold conversations that are saved on this computer.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.minimax-ai:ai-chat",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "minimaxApiKey",
+      "type": "password",
+      "required": true,
+      "title": "MiniMax API Key",
+      "description": "Create it on the MiniMax platform of your region.",
+      "placeholder": "Enter your MiniMax API key"
+    },
+    {
+      "name": "apiEndpoint",
+      "type": "dropdown",
+      "required": false,
+      "default": "international",
+      "title": "API Endpoint",
+      "description": "The region your MiniMax account belongs to. Each region has its own keys.",
+      "data": [
+        {
+          "title": "China (api.minimaxi.com)",
+          "value": "china"
+        },
+        {
+          "title": "International (api.minimax.io)",
+          "value": "international"
+        }
+      ]
+    },
+    {
+      "name": "model",
+      "type": "dropdown",
+      "required": false,
+      "default": "MiniMax-M2.7",
+      "title": "Model",
+      "description": "The model that answers.",
+      "data": [
+        {
+          "title": "MiniMax M2.7 (Recommended)",
+          "value": "MiniMax-M2.7"
+        },
+        {
+          "title": "MiniMax M2.7-highspeed",
+          "value": "MiniMax-M2.7-highspeed"
+        },
+        {
+          "title": "MiniMax M2.5",
+          "value": "MiniMax-M2.5"
+        },
+        {
+          "title": "MiniMax M2.5-highspeed",
+          "value": "MiniMax-M2.5-highspeed"
+        },
+        {
+          "title": "M2-her (Roleplay)",
+          "value": "M2-her"
+        },
+        {
+          "title": "MiniMax M2.1",
+          "value": "MiniMax-M2.1"
+        },
+        {
+          "title": "MiniMax M2 (200k context)",
+          "value": "MiniMax-M2"
+        }
+      ]
+    },
+    {
+      "name": "systemPrompt",
+      "type": "textfield",
+      "required": false,
+      "title": "System Prompt",
+      "description": "Instructions that go along with every question. Optional.",
+      "placeholder": "You are a helpful assistant..."
+    },
+    {
+      "name": "temperature",
+      "type": "dropdown",
+      "required": false,
+      "default": "0.7",
+      "title": "Temperature",
+      "description": "Low values give steady answers, high values more varied ones.",
+      "data": [
+        {
+          "title": "0.3 (Focused)",
+          "value": "0.3"
+        },
+        {
+          "title": "0.7 (Balanced)",
+          "value": "0.7"
+        },
+        {
+          "title": "1.0 (Creative)",
+          "value": "1.0"
+        },
+        {
+          "title": "1.5 (Very Creative)",
+          "value": "1.5"
+        }
+      ]
+    },
+    {
+      "name": "maxTokens",
+      "type": "dropdown",
+      "required": false,
+      "default": "4096",
+      "title": "Max Tokens",
+      "description": "The longest answer the model may write.",
+      "data": [
+        {
+          "title": "1024 (Short)",
+          "value": "1024"
+        },
+        {
+          "title": "2048 (Medium)",
+          "value": "2048"
+        },
+        {
+          "title": "4096 (Long)",
+          "value": "4096"
+        },
+        {
+          "title": "8192 (Very Long)",
+          "value": "8192"
+        }
+      ]
+    },
+    {
+      "name": "streamResponses",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Stream Responses",
+      "label": "Enable streaming",
+      "description": "Show the answer while it is being written."
+    },
+    {
+      "name": "conciseMode",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Concise Mode",
+      "label": "Enable concise responses",
+      "description": "Ask the model for answers of a few sentences."
+    }
+  ],
+  "replaces": [
+    "raycast.minimax-ai",
+    "66039cfe-0d3e-416a-aaef-ae5716083861"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

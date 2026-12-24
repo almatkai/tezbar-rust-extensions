@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cursor-agents",
+  "slug": "cursor-agents",
+  "name": "Grok Build Agents",
+  "version": "0.1.0",
+  "description": "Start background coding agents on your GitHub repositories, follow their work and open their pull requests.",
+  "author": "thomas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cursor-agents/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "launch-agent",
+      "title": "Launch Agent",
+      "subtitle": "Grok Build Agents",
+      "description": "Give a new agent a task in one of your repositories.",
+      "mode": "view",
+      "keywords": [
+        "cursor",
+        "grok build",
+        "launch",
+        "new agent"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cursor-agents:launch-agent",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-agents",
+      "title": "List Agents",
+      "subtitle": "Grok Build Agents",
+      "description": "Follow your agents, send them more instructions, stop or delete them.",
+      "mode": "view",
+      "keywords": [
+        "cursor",
+        "grok build",
+        "agents",
+        "status"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cursor-agents:list-agents",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Menu Bar Overview",
+      "subtitle": "Grok Build Agents",
+      "description": "Keep the state of your agents in the menu bar.",
+      "mode": "menu-bar",
+      "keywords": [
+        "cursor",
+        "grok build",
+        "agents",
+        "menu bar"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cursor-agents:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The key of your account, from the API Keys page of its dashboard.",
+      "placeholder": "key_..."
+    }
+  ],
+  "replaces": [
+    "raycast.cursor-agents",
+    "7d8f2db3-1793-4441-9316-fca194f35fa8"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "window.launchCommand",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

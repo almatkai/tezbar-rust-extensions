@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.putty-sessions",
+  "slug": "putty-sessions",
+  "name": "PuTTY Sessions",
+  "version": "0.1.0",
+  "description": "Find a saved PuTTY session on Windows and connect to it.",
+  "author": "THEN00P",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/putty-sessions/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-sessions",
+      "title": "Search Sessions",
+      "subtitle": "PuTTY",
+      "description": "Find a saved PuTTY session and open it.",
+      "mode": "view",
+      "keywords": [
+        "putty",
+        "ssh",
+        "telnet",
+        "session"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.putty-sessions:search-sessions",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "puttyExePath",
+      "type": "file",
+      "required": false,
+      "title": "PuTTY Executable",
+      "description": "Where putty.exe is. Leave it empty to look on PATH, in Scoop, in the registry and in the Start menu."
+    },
+    {
+      "name": "showOpenEntry",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Extra Entry",
+      "label": "Show an \"Open PuTTY\" entry",
+      "description": "Keep a row in the list that starts PuTTY without a session."
+    },
+    {
+      "name": "startMaximized",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Window State",
+      "label": "Start sessions maximized",
+      "description": "Open the PuTTY window maximized, whatever size the session has saved."
+    }
+  ],
+  "replaces": [
+    "raycast.putty-sessions",
+    "a18beaac-6736-4bf2-a097-2359d2ade6f0"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

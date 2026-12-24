@@ -1,0 +1,574 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.evm-toolkit",
+  "slug": "evm-toolkit",
+  "name": "EVM Toolkit",
+  "version": "0.1.0",
+  "description": "Open the address, transaction or block you copied in block explorers and other web tools for Ethereum networks.",
+  "author": "imqdee",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/evm-toolkit/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "toolkit",
+      "title": "Open Commands",
+      "description": "All tools of this extension in one list",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:toolkit",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "explorer",
+      "title": "Open Explorer",
+      "description": "Open the copied address, transaction or block in a block explorer",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "network",
+          "type": "dropdown",
+          "placeholder": "Default",
+          "required": false,
+          "data": [
+            {
+              "title": "Default",
+              "value": "default"
+            },
+            {
+              "title": "Mainnet",
+              "value": "1"
+            },
+            {
+              "title": "Base",
+              "value": "8453"
+            },
+            {
+              "title": "Arbitrum",
+              "value": "42161"
+            },
+            {
+              "title": "Polygon",
+              "value": "137"
+            },
+            {
+              "title": "Optimism",
+              "value": "10"
+            },
+            {
+              "title": "BSC",
+              "value": "56"
+            },
+            {
+              "title": "Linea",
+              "value": "59144"
+            },
+            {
+              "title": "Ink",
+              "value": "57073"
+            },
+            {
+              "title": "Arbitrum Nova",
+              "value": "42170"
+            },
+            {
+              "title": "zkSync",
+              "value": "324"
+            },
+            {
+              "title": "Avalanche",
+              "value": "43114"
+            },
+            {
+              "title": "Gnosis",
+              "value": "100"
+            },
+            {
+              "title": "Scroll",
+              "value": "534352"
+            },
+            {
+              "title": "Celo",
+              "value": "42220"
+            },
+            {
+              "title": "Mantle",
+              "value": "5000"
+            },
+            {
+              "title": "Blast",
+              "value": "81457"
+            },
+            {
+              "title": "Sonic",
+              "value": "146"
+            },
+            {
+              "title": "Unichain",
+              "value": "130"
+            },
+            {
+              "title": "Flow",
+              "value": "747"
+            },
+            {
+              "title": "World Chain",
+              "value": "480"
+            },
+            {
+              "title": "ApeChain",
+              "value": "33139"
+            },
+            {
+              "title": "Abstract",
+              "value": "2741"
+            },
+            {
+              "title": "HyperEVM",
+              "value": "999"
+            },
+            {
+              "title": "Mode",
+              "value": "34443"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:explorer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "arkham",
+      "title": "Open Arkham Intel",
+      "description": "See who is behind the copied address",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:arkham",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "metasleuth",
+      "title": "Open MetaSleuth Intel",
+      "description": "Follow the money of the copied address",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "network",
+          "type": "dropdown",
+          "placeholder": "Mainnet",
+          "required": false,
+          "data": [
+            {
+              "title": "Mainnet",
+              "value": "eth"
+            },
+            {
+              "title": "BSC",
+              "value": "bsc"
+            },
+            {
+              "title": "Arbitrum",
+              "value": "arbitrum"
+            },
+            {
+              "title": "Polygon",
+              "value": "polygon"
+            },
+            {
+              "title": "Optimism",
+              "value": "optimism"
+            },
+            {
+              "title": "Base",
+              "value": "base"
+            },
+            {
+              "title": "Linea",
+              "value": "linea"
+            },
+            {
+              "title": "Avalanche",
+              "value": "avalanche"
+            },
+            {
+              "title": "Mantle",
+              "value": "mantle"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:metasleuth",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "bubblemaps",
+      "title": "Open Bubblemaps Intel",
+      "description": "See the holders of the copied token",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "network",
+          "type": "dropdown",
+          "placeholder": "Mainnet",
+          "required": false,
+          "data": [
+            {
+              "title": "Mainnet",
+              "value": "eth"
+            },
+            {
+              "title": "Base",
+              "value": "base"
+            },
+            {
+              "title": "BSC",
+              "value": "bsc"
+            },
+            {
+              "title": "Polygon",
+              "value": "polygon"
+            },
+            {
+              "title": "Avalanche",
+              "value": "avalanche"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:bubblemaps",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "code",
+      "title": "Open Code",
+      "description": "Read the source code of the copied contract",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "network",
+          "type": "dropdown",
+          "placeholder": "Default",
+          "required": false,
+          "data": [
+            {
+              "title": "Default",
+              "value": "default"
+            },
+            {
+              "title": "Mainnet",
+              "value": "1"
+            },
+            {
+              "title": "Base",
+              "value": "8453"
+            },
+            {
+              "title": "Arbitrum",
+              "value": "42161"
+            },
+            {
+              "title": "Polygon",
+              "value": "137"
+            },
+            {
+              "title": "Optimism",
+              "value": "10"
+            },
+            {
+              "title": "BSC",
+              "value": "56"
+            },
+            {
+              "title": "Avalanche",
+              "value": "43114"
+            },
+            {
+              "title": "Gnosis",
+              "value": "100"
+            },
+            {
+              "title": "Blast",
+              "value": "81457"
+            },
+            {
+              "title": "Sonic",
+              "value": "146"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:code",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "debank",
+      "title": "Open DeBank Profile",
+      "description": "See the portfolio of the copied address",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:debank",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "zerion",
+      "title": "Open Zerion Profile",
+      "description": "See the portfolio of the copied address",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:zerion",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "eip",
+      "title": "Open EIP",
+      "description": "Open an Ethereum Improvement Proposal by number",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "eip",
+          "type": "text",
+          "placeholder": "EIP number",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:eip",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "repository",
+      "title": "Open Editor",
+      "description": "Open the copied GitHub link in a web editor",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:repository",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "simulate",
+      "title": "Simulate Transaction",
+      "description": "Try a transaction in Tenderly without sending it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evm-toolkit:simulate",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultNetwork",
+      "type": "dropdown",
+      "required": false,
+      "default": "1",
+      "title": "Default Network",
+      "description": "Used when you do not choose a network",
+      "data": [
+        {
+          "title": "Mainnet",
+          "value": "1"
+        },
+        {
+          "title": "Base",
+          "value": "8453"
+        },
+        {
+          "title": "Arbitrum",
+          "value": "42161"
+        },
+        {
+          "title": "Polygon",
+          "value": "137"
+        },
+        {
+          "title": "Optimism",
+          "value": "10"
+        },
+        {
+          "title": "BSC",
+          "value": "56"
+        },
+        {
+          "title": "Linea",
+          "value": "59144"
+        },
+        {
+          "title": "Ink",
+          "value": "57073"
+        },
+        {
+          "title": "Arbitrum Nova",
+          "value": "42170"
+        },
+        {
+          "title": "zkSync",
+          "value": "324"
+        },
+        {
+          "title": "Avalanche",
+          "value": "43114"
+        },
+        {
+          "title": "Gnosis",
+          "value": "100"
+        },
+        {
+          "title": "Scroll",
+          "value": "534352"
+        },
+        {
+          "title": "Celo",
+          "value": "42220"
+        },
+        {
+          "title": "Mantle",
+          "value": "5000"
+        },
+        {
+          "title": "Blast",
+          "value": "81457"
+        },
+        {
+          "title": "Sonic",
+          "value": "146"
+        },
+        {
+          "title": "Unichain",
+          "value": "130"
+        },
+        {
+          "title": "Flow",
+          "value": "747"
+        },
+        {
+          "title": "World Chain",
+          "value": "480"
+        },
+        {
+          "title": "ApeChain",
+          "value": "33139"
+        },
+        {
+          "title": "Abstract",
+          "value": "2741"
+        },
+        {
+          "title": "HyperEVM",
+          "value": "999"
+        },
+        {
+          "title": "Mode",
+          "value": "34443"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.evm-toolkit",
+    "e522cb17-42da-4ab1-9215-597fc458f133"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

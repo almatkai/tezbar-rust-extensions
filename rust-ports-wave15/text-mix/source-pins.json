@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "vn-textify",
+    "storeId": "2996bfd6-55e0-4db2-b051-1bbe476e3faf",
+    "storeUrl": "https://www.raycast.com/locnguyen1842/vn-textify",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vn-textify/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "vntelex-transform": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "obscurify-ai",
+    "storeId": "1019b624-9376-47c8-8314-92f5e5ba158c",
+    "storeUrl": "https://www.raycast.com/obscurify/obscurify-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/obscurify-ai/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "show-models": "view",
+      "refresh-models": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "redactcast",
+    "storeId": "49c8d436-224a-4cf9-a931-c284dc07c83f",
+    "storeUrl": "https://www.raycast.com/tomokisan/redactcast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/redactcast/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "mask-clipboard": "no-view",
+      "rehydrate-clipboard": "no-view",
+      "force-sync-rules": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fillerama",
+    "storeId": "bd1e2252-39c9-4c7e-8ce2-5b3a4ab2a2a9",
+    "storeUrl": "https://www.raycast.com/pryley/fillerama",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fillerama/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "generate-filler": "view",
+      "generate-headline": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "create-barcode",
+    "storeId": "e19fd760-33d7-4db2-ab4b-d2d1d4224bc5",
+    "storeUrl": "https://www.raycast.com/togashi12/create-barcode",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/create-barcode/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-barcode": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "qr-code-sharing",
+    "storeId": "11d7f697-396f-4e61-ab79-6a6fbec47bf5",
+    "storeUrl": "https://www.raycast.com/Francescoparadiso/qr-code-sharing",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/qr-code-sharing/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "show-data": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "number-formatter",
+    "storeId": "010f8a16-ead9-4ade-9e69-15ea6288077e",
+    "storeUrl": "https://www.raycast.com/Dydent/number-formatter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/number-formatter/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "format-number": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "private-subnet-generator",
+    "storeId": "5bc0be6d-c76c-486b-b989-c0b75bde72a2",
+    "storeUrl": "https://www.raycast.com/cmdr/private-subnet-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/private-subnet-generator/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-private-ipv4-prefix": "view",
+      "generate-private-ipv6-prefix": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rut-generator",
+    "storeId": "fe90ebd1-0b81-4a02-b7b8-6070376b4b28",
+    "storeUrl": "https://www.raycast.com/esteban03/rut-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rut-generator/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "generate-rut": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "swiss-dummy-data",
+    "storeId": "e3e3f9de-0e44-4d6f-860e-58edd6b644ac",
+    "storeUrl": "https://www.raycast.com/cmdr/swiss-dummy-data",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/swiss-dummy-data/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-ssn": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nterm-calculator",
+  "slug": "nterm-calculator",
+  "name": "N-Term Grade Calculator",
+  "version": "0.1.0",
+  "description": "Turns exam points into Dutch grades with the official N-term formula of the CvTE.",
+  "author": "maarten_boelens",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nterm-calculator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "nterm-calculator",
+      "title": "N-Term Grade Calculator",
+      "description": "Make a table of grades for an N-term or for a score.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nterm-calculator:nterm-calculator",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.nterm-calculator",
+    "e949f401-be7c-4f9e-a5de-af8149cbc46b"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.language-detector",
+  "slug": "language-detector",
+  "name": "Language Detector",
+  "version": "0.1.0",
+  "description": "Find out which language a text is written in, on your computer or with Tezbar AI.",
+  "author": "litomore",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/language-detector/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "selectedTextToDetect",
+      "title": "Selected Text to Detect",
+      "description": "Name the language of the selected text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.language-detector:selectedTextToDetect",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "textToDetect",
+      "title": "Text to Detect",
+      "description": "Name the language of a longer text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.language-detector:textToDetect",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "typeToDetect",
+      "title": "Type to Detect",
+      "description": "Name the language of a few typed words",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "type": "text",
+          "name": "content",
+          "placeholder": "Type to Detect",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.language-detector:typeToDetect",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.language-detector",
+    "2010fbb2-c104-4a8a-961c-8aa76e01896d"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "clipboard.write",
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

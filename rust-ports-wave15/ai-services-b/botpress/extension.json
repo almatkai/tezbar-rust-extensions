@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.botpress",
+  "slug": "botpress",
+  "name": "Botpress",
+  "version": "0.1.0",
+  "description": "List your Botpress chatbots and open them in Botpress Studio or the dashboard.",
+  "author": "ermek_barmashev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/botpress/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-bots",
+      "title": "List Bots",
+      "description": "Find a bot and open it in Studio or in the dashboard.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.botpress:list-bots",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "pat",
+      "type": "password",
+      "required": true,
+      "title": "Personal Access Token",
+      "description": "Create one in Botpress under your profile settings."
+    },
+    {
+      "name": "workspaceId",
+      "type": "textfield",
+      "required": true,
+      "title": "Workspace ID",
+      "description": "The id in the dashboard address, after /workspaces/."
+    }
+  ],
+  "replaces": [
+    "raycast.botpress",
+    "f4fb7a64-dc81-4219-aa2e-9ba0397c83df"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

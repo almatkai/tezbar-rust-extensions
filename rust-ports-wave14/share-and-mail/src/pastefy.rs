@@ -144,7 +144,7 @@ impl Pastefy {
         }
         let page = if screen["appending"] == true { screen["page"].as_u64().unwrap_or(1) + 1 } else { 1 };
         let path = format!("/user/pastes?page={page}&search={}", sdk::encode_component(text(screen, "query")));
-        let found = kit::rows(&mut kit::read(self.request(Method::GET, &path), self.secret()).await?)?;
+        let found = kit::rows(&kit::read(self.request(Method::GET, &path), self.secret()).await?)?;
         screen["page"] = json!(page);
         screen["more"] = json!(!found.is_empty());
         kit::collect(screen, found);

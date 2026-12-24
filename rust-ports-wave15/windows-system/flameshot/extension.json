@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.flameshot",
+  "slug": "flameshot",
+  "name": "Flameshot",
+  "version": "0.1.0",
+  "description": "Take screenshots with Flameshot: an area, one screen or all screens, at once or after a delay.",
+  "author": "muhammadrizo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/flameshot/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "capture-screen",
+      "title": "Capture Screen",
+      "subtitle": "Flameshot",
+      "description": "Saves a picture of the first screen.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "delay",
+          "placeholder": "3000",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "copyToClipboard",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Copy to Clipboard",
+          "description": "Put the saved picture on the clipboard."
+        },
+        {
+          "name": "delay",
+          "type": "textfield",
+          "required": false,
+          "default": "0",
+          "title": "Delay",
+          "description": "Time to wait before the picture, in milliseconds, up to 60000.",
+          "placeholder": "3000"
+        },
+        {
+          "name": "countdown",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Countdown",
+          "description": "Show a notice while waiting. It disappears before the picture is taken."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.flameshot:capture-screen",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "capture-selection",
+      "title": "Capture Selection",
+      "subtitle": "Flameshot",
+      "description": "Lets you mark an area, then saves or pins it.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "delay",
+          "placeholder": "3000",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "pin",
+          "placeholder": "Pin?",
+          "type": "dropdown",
+          "required": false,
+          "data": [
+            {
+              "title": "Yes",
+              "value": "yes"
+            }
+          ]
+        }
+      ],
+      "preferences": [
+        {
+          "name": "copyToClipboard",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Copy to Clipboard",
+          "description": "Put the saved picture on the clipboard."
+        },
+        {
+          "name": "delay",
+          "type": "textfield",
+          "required": false,
+          "default": "0",
+          "title": "Delay",
+          "description": "Time to wait before the picture, in milliseconds, up to 60000.",
+          "placeholder": "3000"
+        },
+        {
+          "name": "countdown",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Countdown",
+          "description": "Show a notice while waiting. It disappears before the picture is taken."
+        },
+        {
+          "name": "acceptOnSelect",
+          "type": "checkbox",
+          "required": false,
+          "label": "Accept on Select",
+          "description": "Take the picture as soon as an area is marked."
+        },
+        {
+          "name": "pin",
+          "type": "checkbox",
+          "required": false,
+          "label": "Pin",
+          "description": "Keep the picture on the screen instead of only saving it."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.flameshot:capture-selection",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "capture-all-screens",
+      "title": "Capture All Screens",
+      "subtitle": "Flameshot",
+      "description": "Saves one picture of all screens.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "delay",
+          "placeholder": "3000",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "delay",
+          "type": "textfield",
+          "required": false,
+          "default": "0",
+          "title": "Delay",
+          "description": "Time to wait before the picture, in milliseconds, up to 60000.",
+          "placeholder": "3000"
+        },
+        {
+          "name": "countdown",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Countdown",
+          "description": "Show a notice while waiting. It disappears before the picture is taken."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.flameshot:capture-all-screens",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "screenshotsFolder",
+      "type": "directory",
+      "required": true,
+      "title": "Screenshots Folder",
+      "description": "Folder where Flameshot saves the pictures."
+    },
+    {
+      "name": "cliPath",
+      "type": "file",
+      "required": false,
+      "title": "CLI Path",
+      "description": "The Flameshot command line program. Leave empty for the standard place."
+    }
+  ],
+  "replaces": [
+    "raycast.flameshot",
+    "461967ce-70b6-47e4-abcb-9d17b421d21d"
+  ],
+  "capabilities": [
+    "window.visibility",
+    "notifications.show",
+    "notifications.remove",
+    "clipboard.writeFiles"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quran-quick-insert",
+  "slug": "quran-quick-insert",
+  "name": "Quran Quick Insert",
+  "version": "0.1.0",
+  "description": "Find ayahs of the Quran by words or by number, and copy or paste them with their reference. Loads the text from Quran.com once and keeps it.",
+  "author": "yshalsager",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/quran-quick-insert/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-quran",
+      "title": "Search Quran",
+      "description": "Search the Quran, or type a range such as 2:255-257.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.quran-quick-insert:search-quran",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "text_style",
+      "type": "dropdown",
+      "required": false,
+      "default": "uthmani",
+      "title": "Text Style",
+      "description": "Script of the copied Arabic text.",
+      "data": [
+        {
+          "title": "Uthmani",
+          "value": "uthmani"
+        },
+        {
+          "title": "Imlai",
+          "value": "imlai"
+        }
+      ]
+    },
+    {
+      "name": "reference_style",
+      "type": "dropdown",
+      "required": false,
+      "default": "arabic",
+      "title": "Reference Style",
+      "description": "How the surah and ayah are written after the text.",
+      "data": [
+        {
+          "title": "[البقرة: 255]",
+          "value": "arabic"
+        },
+        {
+          "title": "(2:255)",
+          "value": "paren"
+        },
+        {
+          "title": "Quran 2:255",
+          "value": "quran"
+        },
+        {
+          "title": "None",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "name": "prefix",
+      "type": "dropdown",
+      "required": false,
+      "default": "none",
+      "title": "Text Prefix",
+      "description": "Words to put before the text.",
+      "data": [
+        {
+          "title": "None",
+          "value": "none"
+        },
+        {
+          "title": "قال تعالى",
+          "value": "qaal"
+        },
+        {
+          "title": "الاستعاذة",
+          "value": "istiadhah"
+        },
+        {
+          "title": "البسملة",
+          "value": "basmalah"
+        }
+      ]
+    },
+    {
+      "name": "simplify_words",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Simplify Search Letters",
+      "label": "Simplify Search Letters",
+      "description": "Treat letters such as ا, أ, إ and آ as the same when searching."
+    },
+    {
+      "name": "use_regex",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Regex Search",
+      "label": "Regex Search",
+      "description": "Read the search as a regular expression."
+    },
+    {
+      "name": "harakat",
+      "type": "dropdown",
+      "required": false,
+      "default": "ignore",
+      "title": "Search Harakat",
+      "description": "Whether vowel marks count when searching.",
+      "data": [
+        {
+          "title": "Ignore Harakat",
+          "value": "ignore"
+        },
+        {
+          "title": "Existing Only",
+          "value": "existing_only"
+        },
+        {
+          "title": "Exact",
+          "value": "exact"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.quran-quick-insert",
+    "03da6226-3017-4da8-a609-0f378ce2639b"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

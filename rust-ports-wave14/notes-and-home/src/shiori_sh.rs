@@ -149,7 +149,7 @@ async fn render(payload: &Value, state: &mut Value) -> Value {
     }
     if !state["links"].is_array() {
         if let Err(failure) = load(state, &key).await {
-            return shared::failed(state, NAME, &failure.text, false);
+            return shared::failed_search(state, NAME, &failure.text);
         }
     }
     let detail = state["detail"] == true;

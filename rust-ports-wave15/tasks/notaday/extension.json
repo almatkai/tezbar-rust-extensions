@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.notaday",
+  "slug": "notaday",
+  "name": "Notaday",
+  "version": "0.1.0",
+  "description": "Work with your open Notaday tasks and routines, and with the channels, tags and Spaces around them.",
+  "author": "alexander_sattler",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/notaday/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-entries",
+      "title": "Search Entries",
+      "description": "Find open tasks and routines, edit them or mark them as done",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.notaday:search-entries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-entry",
+      "title": "Create Entry",
+      "description": "Add a task or a routine, for yourself or in a Space",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.notaday:create-entry",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-tags",
+      "title": "Manage Tags",
+      "description": "Add, change and delete tags",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.notaday:manage-tags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-spaces",
+      "title": "Manage Spaces",
+      "description": "Add and change Spaces and decide who is in them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.notaday:manage-spaces",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-channels",
+      "title": "Manage Channels",
+      "description": "Add, change and delete channels",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.notaday:manage-channels",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "An API token of your Notaday account. It is sent only to api.notaday.com.",
+      "placeholder": "Paste your Notaday API token"
+    }
+  ],
+  "replaces": [
+    "raycast.notaday",
+    "da0a67b4-1e4b-42b3-8cd6-e0a0fb67305f"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

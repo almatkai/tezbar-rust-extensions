@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.united-nations",
+  "slug": "united-nations",
+  "name": "United Nations",
+  "version": "0.1.0",
+  "description": "Find UN documents, read UN News and press releases, and browse UN photos and the site index.",
+  "author": "litomore",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/united-nations/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "un-documents",
+      "title": "UN Documents",
+      "description": "Search the UN Digital Library by symbol, title, text or date.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.united-nations:un-documents",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "un-news",
+      "title": "UN News",
+      "description": "Read UN News by region or topic.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.united-nations:un-news",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "un-photos",
+      "title": "UN Photos",
+      "description": "Browse the latest UN photos.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.united-nations:un-photos",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "un-press",
+      "title": "UN Press",
+      "description": "Read press releases and meetings coverage.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.united-nations:un-press",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "un-site-index",
+      "title": "UN Site Index",
+      "description": "Find a page of the UN web site by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.united-nations:un-site-index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "newsLanguageCode",
+      "type": "dropdown",
+      "required": true,
+      "default": "en",
+      "title": "UN News Language",
+      "description": "Language of UN News.",
+      "data": [
+        {
+          "value": "ar",
+          "title": "العربية"
+        },
+        {
+          "value": "zh",
+          "title": "中文"
+        },
+        {
+          "value": "en",
+          "title": "English"
+        },
+        {
+          "value": "fr",
+          "title": "Français"
+        },
+        {
+          "value": "ru",
+          "title": "Русский"
+        },
+        {
+          "value": "es",
+          "title": "Español"
+        },
+        {
+          "value": "pt",
+          "title": "Português"
+        },
+        {
+          "value": "sw",
+          "title": "Kiswahili"
+        },
+        {
+          "value": "hi",
+          "title": "Hindi हिंदी"
+        },
+        {
+          "value": "ur",
+          "title": "Urdu اردو"
+        }
+      ]
+    },
+    {
+      "name": "siteIndexLanguageCode",
+      "type": "dropdown",
+      "required": true,
+      "default": "en",
+      "title": "Site Index Language",
+      "description": "Language of the site index.",
+      "data": [
+        {
+          "value": "ar",
+          "title": "العربية"
+        },
+        {
+          "value": "zh",
+          "title": "中文"
+        },
+        {
+          "value": "en",
+          "title": "English"
+        },
+        {
+          "value": "fr",
+          "title": "Français"
+        },
+        {
+          "value": "ru",
+          "title": "Русский"
+        },
+        {
+          "value": "es",
+          "title": "Español"
+        }
+      ]
+    },
+    {
+      "name": "newsSummerizeLength",
+      "type": "dropdown",
+      "required": false,
+      "default": "100",
+      "title": "AI Summary Length",
+      "description": "Length of an AI summary.",
+      "data": [
+        {
+          "value": "50",
+          "title": "50 words"
+        },
+        {
+          "value": "100",
+          "title": "100 words"
+        },
+        {
+          "value": "200",
+          "title": "200 words"
+        },
+        {
+          "value": "300",
+          "title": "300 words"
+        },
+        {
+          "value": "400",
+          "title": "400 words"
+        },
+        {
+          "value": "500",
+          "title": "500 words"
+        }
+      ]
+    },
+    {
+      "name": "hideUnsupportedProFeatures",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Hide AI Summaries",
+      "label": "Enable",
+      "description": "Leave out the AI action, for example when no AI provider is set up."
+    }
+  ],
+  "replaces": [
+    "raycast.united-nations",
+    "36fc8e7f-56ff-42c3-a7bb-4db1db1d66b6"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.posthog",
+  "slug": "posthog",
+  "name": "PostHog",
+  "version": "0.1.0",
+  "description": "Find feature flags, cohorts, dashboards, persons and projects in PostHog and open them in the browser.",
+  "author": "david_newell",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/posthog/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "feature-flags",
+      "title": "Feature Flags",
+      "subtitle": "PostHog",
+      "description": "Find a feature flag and see whether it is on.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.posthog:feature-flags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cohorts",
+      "title": "Cohorts",
+      "subtitle": "PostHog",
+      "description": "Find a cohort and open it in PostHog.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.posthog:cohorts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "dashboards",
+      "title": "Dashboards",
+      "subtitle": "PostHog",
+      "description": "Find a dashboard and open it in PostHog.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.posthog:dashboards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "persons",
+      "title": "Search Persons",
+      "subtitle": "PostHog",
+      "description": "Find a person by name, email or ID and open their page.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "term",
+          "placeholder": "Term...",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.posthog:persons",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "projects",
+      "title": "Projects",
+      "subtitle": "PostHog",
+      "description": "See your projects and open one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.posthog:projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "personalAPIKey",
+      "type": "password",
+      "required": false,
+      "title": "Personal API Key",
+      "description": "A personal key from PostHog. It starts with phx_, not with phc_.",
+      "placeholder": "phx_..."
+    },
+    {
+      "name": "dataRegionURL",
+      "type": "dropdown",
+      "required": false,
+      "default": "https://us.posthog.com",
+      "title": "Data Region",
+      "description": "Where your PostHog account is kept.",
+      "placeholder": "Pick a region",
+      "data": [
+        {
+          "title": "US",
+          "value": "https://us.posthog.com"
+        },
+        {
+          "title": "EU",
+          "value": "https://eu.posthog.com"
+        }
+      ]
+    },
+    {
+      "name": "defaultProjectId",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Project ID",
+      "description": "The number of the project to show first. Without it, your current project is used.",
+      "placeholder": "e.g. 62292"
+    }
+  ],
+  "replaces": [
+    "raycast.posthog",
+    "743e4f7c-fb6c-4b7d-a654-d38c831e3cbb"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

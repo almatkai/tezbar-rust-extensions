@@ -122,7 +122,7 @@ async fn load<A: App>(app: &A, ctx: &ExtensionContext, state: &mut Value) {
     put(state, screen);
 }
 
-fn fault_page(app_page: &Value, view: &mut View) -> Page {
+fn fault_page(app_page: &Value, searches: bool, view: &mut View) -> Page {
     let fault = &app_page["fault"];
     let mut ids = vec![view.action("Refresh", "refresh", Value::Null)];
     if fault["settings"] == true {
@@ -132,7 +132,13 @@ fn fault_page(app_page: &Value, view: &mut View) -> Page {
         ids.push(view.action(label, "open", url));
     }
     let (title, message) = (text(fault, "title"), text(fault, "message"));
-    let root = list(vec![ui::empty("List.EmptyView", title, message, &ids)], json!({}));
+    // The search text goes on reaching the service, so that a refused search can be corrected.
+    let props = if searches {
+        json!({"__hasServerSearch": true, "filtering": false, "searchText": text(app_page, "query")})
+    } else {
+        json!({})
+    };
+    let root = list(vec![ui::empty("List.EmptyView", title, message, &ids)], props);
     Page::new(title, root)
 }
 
@@ -141,7 +147,7 @@ fn draw<A: App>(app: &A, state: &mut Value) -> Value {
     let depth = state["stack"].as_array().map_or(0, Vec::len);
     let mut view = View::default();
     let mut page: Page = if screen["fault"].is_object() {
-        fault_page(&screen, &mut view)
+        fault_page(&screen, app.searches(&screen), &mut view)
     } else {
         app.draw(&screen, &mut view)
     };
@@ -413,8 +419,30 @@ pub fn tag(text: impl Into<String>, color: &str) -> Value {
     json!({"tag": {"value": text.into(), "color": color}})
 }
 
+/// The app draws only some of the built-in icons, and reads only the part of a name after its last
+/// dash. The others are characters here.
 pub fn icon(name: &str, tint: &str) -> Value {
-    json!({"source": format!("raycast-{name}"), "tintColor": tint})
+    let glyph = match name.trim_end_matches("-16") {
+        "app-window" => "▭",
+        "app-window-list" | "text" => "☰",
+        "bank-note" | "coins" => "¤",
+        "bell" => "🔔",
+        "box" => "▣",
+        "building" => "▥",
+        "check-circle" => "✓",
+        "circle-filled" | "dot" => "●",
+        "cog" => "⚙",
+        "globe-01" => "◎",
+        "hard-drive" => "▤",
+        "key" => "⚿",
+        "layers" => "≡",
+        "plug" => "⚡",
+        "power" => "◉",
+        "two-people" => "♙",
+        "x-mark-circle" => "×",
+        name => return json!({"source": format!("raycast-{name}"), "tintColor": tint}),
+    };
+    json!({"source": glyph, "tintColor": tint})
 }
 
 pub struct Row<'a> {
@@ -673,6 +701,20 @@ where
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn icons_the_app_cannot_draw_are_characters() {
+        assert_eq!(icon("check-circle-16", "green"), json!({"source": "✓", "tintColor": "green"}));
+        assert_eq!(icon("warning-16", "red"), json!({"source": "raycast-warning", "tintColor": "red"}));
+    }
+
+    #[test]
+    fn a_failed_search_can_be_corrected() {
+        let screen = json!({"query": "s3", "fault": {"title": "No Answer", "message": "Try later"}});
+        let page = fault_page(&screen, true, &mut View::default());
+        assert_eq!(page.root["props"], json!({"__hasServerSearch": true, "filtering": false, "searchText": "s3"}));
+        assert_eq!(fault_page(&screen, false, &mut View::default()).root["props"], json!({}));
+    }
 
     #[test]
     fn code_cannot_escape_its_fence() {

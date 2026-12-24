@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.moon-mansions",
+  "slug": "moon-mansions",
+  "name": "Moon Mansions",
+  "version": "0.1.0",
+  "description": "Moon phase, zodiac sign and the Arabic, Indian and Chinese lunar mansions, also in the menu bar.",
+  "author": "minhaaj_rehman",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/moon-mansions/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "info",
+      "title": "Show Moon Info",
+      "subtitle": "Moon Mansions",
+      "description": "Show the phase, sign and mansions of the Moon now.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.moon-mansions:info",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Moon in Menu Bar",
+      "subtitle": "Moon Mansions",
+      "description": "Keep the phase and mansion in the menu bar.",
+      "mode": "menu-bar",
+      "interval": "1h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.moon-mansions:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.moon-mansions",
+    "df1fd325-5bd2-424d-9924-e0e385f3e119"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bcassessment",
+  "slug": "bcassessment",
+  "name": "BC Assessment",
+  "version": "0.1.0",
+  "description": "Find a property in British Columbia by address and open its BC Assessment page.",
+  "author": "martins",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bcassessment/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-address",
+      "title": "Search Address",
+      "description": "Find a property by its address",
+      "mode": "view",
+      "keywords": [
+        "bcass",
+        "bca",
+        "bcassessment"
+      ],
+      "arguments": [
+        {
+          "name": "address",
+          "placeholder": "Address",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.bcassessment:search-address",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.bcassessment",
+    "1db8c0f7-19d0-41d5-acd7-849178ad2363"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pdsls",
+  "slug": "pdsls",
+  "name": "PDSls",
+  "version": "0.1.0",
+  "description": "Look up Bluesky and AT Protocol profiles, handles, DIDs, their change log and lexicons.",
+  "author": "juliet_philippe",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pdsls/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-users",
+      "title": "Search Users",
+      "description": "Find a profile and open it in PDSls.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pdsls:search-users",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "resolve-identity",
+      "title": "Resolve Identity",
+      "description": "Turn a handle into a DID, or a DID into a handle.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pdsls:resolve-identity",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "plc-operation-log",
+      "title": "PLC Operation Log",
+      "description": "See every change of an identity.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pdsls:plc-operation-log",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-lexicon",
+      "title": "View Lexicon",
+      "description": "Read what a record or call consists of.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "nsid",
+          "placeholder": "app.bsky.feed.post",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pdsls:view-lexicon",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.pdsls",
+    "700d27b0-b687-4f87-b393-f71deb0b10cb"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

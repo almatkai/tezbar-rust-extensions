@@ -1,0 +1,199 @@
+[
+  {
+    "slug": "hdr-toggle",
+    "storeId": "f885c4fe-8e45-41d4-bae8-ddc36a3a240a",
+    "storeUrl": "https://www.raycast.com/abdullah_shabib/hdr-toggle",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hdr-toggle/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "toggle-hdr": "view",
+      "toggle-hdr-1": "no-view",
+      "toggle-hdr-2": "no-view",
+      "toggle-hdr-3": "no-view",
+      "toggle-hdr-4": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "blackr",
+    "storeId": "4def9688-7bff-468e-878c-f7426366a549",
+    "storeUrl": "https://www.raycast.com/li_jin/blackr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/blackr/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "blackr": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "system-status",
+    "storeId": "e4aa967a-ba54-4c53-93bd-e7cd619a268a",
+    "storeUrl": "https://www.raycast.com/JamexCEO/system-status",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/system-status/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "system-status": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lemniscate-system-monitor",
+    "storeId": "4ad02659-88b6-4986-918e-56c884b57dc2",
+    "storeUrl": "https://www.raycast.com/zhassulan_abdrakhmanov/lemniscate-system-monitor",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lemniscate-system-monitor/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "show-information": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "printer-status",
+    "storeId": "bffc28c8-9a09-430f-8cdb-59d6ca1d904f",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/printer-status",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/printer-status/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "xerox": "view"
+    },
+    "aiToolsNotPorted": [
+      "ask-xerox"
+    ]
+  },
+  {
+    "slug": "media-switcher",
+    "storeId": "aeb0c4ab-2a68-475e-a247-3741c2b83b7b",
+    "storeUrl": "https://www.raycast.com/muhammadrizo/media-switcher",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/media-switcher/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "switch-media": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "flameshot",
+    "storeId": "461967ce-70b6-47e4-abcb-9d17b421d21d",
+    "storeUrl": "https://www.raycast.com/muhammadrizo/flameshot",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/flameshot/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "capture-screen": "no-view",
+      "capture-selection": "no-view",
+      "capture-all-screens": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sharex",
+    "storeId": "8dbe9b60-ee6f-48f7-aa4f-3f9271b7617a",
+    "storeUrl": "https://www.raycast.com/the_revolution/sharex",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sharex/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "browse-library": "view",
+      "capture-screenshot": "no-view",
+      "capture-video": "no-view",
+      "capture-gif": "no-view",
+      "capture-screenshot-delayed": "no-view",
+      "ocr": "no-view",
+      "color-picker": "no-view",
+      "image-effects": "no-view",
+      "image-splitter": "no-view",
+      "qr-code": "no-view",
+      "clipboard-upload": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tuneblade",
+    "storeId": "37959729-44a4-4d79-8a30-fe8d5547b59d",
+    "storeUrl": "https://www.raycast.com/kibbewater/tuneblade",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tuneblade/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "control-device": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "virtual-desktop-manager",
+    "storeId": "e285a955-520e-4e8c-939c-18bd52eb7c68",
+    "storeUrl": "https://www.raycast.com/sameed_majgaonkar/virtual-desktop-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/virtual-desktop-manager/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "view-shortcuts": "view",
+      "edit-keybindings": "view",
+      "run-keybindings-daemon": "no-view",
+      "stop-keybindings-daemon": "no-view",
+      "go-to-desktop-1": "no-view",
+      "go-to-desktop-2": "no-view",
+      "go-to-desktop-3": "no-view",
+      "go-to-desktop-4": "no-view",
+      "go-to-desktop-5": "no-view",
+      "go-to-next-desktop": "no-view",
+      "go-to-previous-desktop": "no-view",
+      "move-to-desktop-1": "no-view",
+      "move-to-desktop-2": "no-view",
+      "move-to-desktop-3": "no-view",
+      "move-to-desktop-4": "no-view",
+      "move-to-desktop-5": "no-view",
+      "move-window-stay-1": "no-view",
+      "move-window-stay-2": "no-view",
+      "move-window-stay-3": "no-view",
+      "move-window-next-desktop": "no-view",
+      "move-window-previous-desktop": "no-view",
+      "create-desktop": "no-view",
+      "create-desktop-stay": "no-view",
+      "remove-desktop": "no-view",
+      "ensure-desktops": "no-view",
+      "pin-window": "no-view",
+      "explicit-pin-window": "no-view",
+      "explicit-unpin-window": "no-view",
+      "check-window-pinned": "no-view",
+      "pin-app": "no-view",
+      "explicit-pin-app": "no-view",
+      "explicit-unpin-app": "no-view",
+      "check-app-pinned": "no-view",
+      "get-current-desktop": "no-view",
+      "get-desktop-count": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.word4you",
+  "slug": "word4you",
+  "name": "Word4you",
+  "version": "0.1.0",
+  "description": "Have Google Gemini or Alibaba Qwen explain English words in English and Chinese, keep them in a Markdown notebook, and practise them.",
+  "author": "gnehz972",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/word4you/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "learn-word",
+      "title": "Learn Word",
+      "subtitle": "Word4You",
+      "description": "Explain a word, phrase or sentence and save it",
+      "mode": "view",
+      "keywords": [
+        "word",
+        "phrase",
+        "sentence",
+        "query",
+        "learn",
+        "english",
+        "vocabulary",
+        "AI",
+        "gemini",
+        "study",
+        "search"
+      ],
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "word/phrase/sentence",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.word4you:learn-word",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "compose-words",
+      "title": "Compose Words",
+      "subtitle": "Word4You",
+      "description": "Write a sentence with two random saved words",
+      "mode": "view",
+      "keywords": [
+        "compose",
+        "sentence",
+        "practice",
+        "random",
+        "vocabulary",
+        "review",
+        "study",
+        "learn"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.word4you:compose-words",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "flash-cards",
+      "title": "Flash Cards",
+      "subtitle": "Word4You",
+      "description": "Practise ten random saved words",
+      "mode": "view",
+      "keywords": [
+        "flashcard",
+        "flashcards",
+        "study",
+        "review",
+        "practice",
+        "memory",
+        "remember",
+        "word",
+        "vocabulary"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.word4you:flash-cards",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "aiProvider",
+      "type": "dropdown",
+      "required": false,
+      "default": "gemini",
+      "title": "AI Provider",
+      "description": "The AI service that writes the explanations",
+      "data": [
+        {
+          "title": "Google Gemini",
+          "value": "gemini"
+        },
+        {
+          "title": "QWEN",
+          "value": "qwen"
+        }
+      ]
+    },
+    {
+      "name": "geminiApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Gemini API Key",
+      "description": "Your own key from https://aistudio.google.com/app/apikey",
+      "placeholder": "Enter your Gemini API key"
+    },
+    {
+      "name": "geminiModelName",
+      "type": "textfield",
+      "required": false,
+      "default": "gemini-2.5-flash-lite",
+      "title": "Gemini Model Name",
+      "description": "The Gemini model that is asked",
+      "placeholder": "gemini-2.5-flash-lite"
+    },
+    {
+      "name": "qwenApiKey",
+      "type": "password",
+      "required": false,
+      "title": "QWEN API Key",
+      "description": "Your own key from https://dashscope.console.aliyun.com/",
+      "placeholder": "Enter your QWEN API key"
+    },
+    {
+      "name": "qwenModelName",
+      "type": "textfield",
+      "required": false,
+      "default": "qwen-flash",
+      "title": "QWEN Model Name",
+      "description": "The Qwen model that is asked",
+      "placeholder": "qwen-flash"
+    },
+    {
+      "name": "vocabularyBaseDir",
+      "type": "directory",
+      "required": false,
+      "default": "~",
+      "title": "Vocabulary Base Directory",
+      "description": "The notebook is kept in the folder word4you inside this folder. ~ is your home folder.",
+      "placeholder": "~/Documents"
+    },
+    {
+      "name": "gitEnabled",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Enable Git Integration",
+      "label": "Enable Git integration",
+      "description": "Commit every change of the notebook with Git. Nothing is pushed until you choose Sync with Git."
+    },
+    {
+      "name": "gitRemoteUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Git Remote URL",
+      "description": "The repository that Sync with Git merges with and pushes to",
+      "placeholder": "https://github.com/username/vocabulary.git"
+    }
+  ],
+  "replaces": [
+    "raycast.word4you",
+    "56d3f944-621f-4ee2-b7c2-e72f0a8a5459"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

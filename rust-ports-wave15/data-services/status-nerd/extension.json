@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.status-nerd",
+  "slug": "status-nerd",
+  "name": "Status Nerd",
+  "version": "0.1.0",
+  "description": "Set one funny status on Slack, GitLab and GitHub: your own, a random one, one from the AI or one for your next meeting.",
+  "author": "jan_werner",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/status-nerd/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "set-status",
+      "title": "Set Status",
+      "description": "Write a status or let the AI propose some, then set it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.status-nerd:set-status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "select-status",
+      "title": "Select Status",
+      "description": "Set a status you used or saved, or a ready-made one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.status-nerd:select-status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "random-status",
+      "title": "Random Status",
+      "description": "Set a surprise status on your default services.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.status-nerd:random-status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clear-status",
+      "title": "Clear Status",
+      "description": "Remove your status everywhere.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.status-nerd:clear-status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "meeting-status",
+      "title": "Meeting Status",
+      "description": "Get a status that fits your current or next meeting.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.status-nerd:meeting-status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "slackToken",
+      "type": "password",
+      "required": false,
+      "title": "Slack User Token",
+      "description": "A user token (xoxp-) with the scope users.profile:write."
+    },
+    {
+      "name": "gitlabToken",
+      "type": "password",
+      "required": false,
+      "title": "GitLab Token",
+      "description": "A personal access token with the scope api."
+    },
+    {
+      "name": "gitlabUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://gitlab.com",
+      "title": "GitLab URL",
+      "description": "Change it if you use your own GitLab server."
+    },
+    {
+      "name": "githubToken",
+      "type": "password",
+      "required": false,
+      "title": "GitHub Token",
+      "description": "A classic token with the scope user."
+    },
+    {
+      "name": "defaultSlack",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Default Services",
+      "label": "Slack",
+      "description": "Services that are chosen for you."
+    },
+    {
+      "name": "defaultGitlab",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "",
+      "label": "GitLab",
+      "description": "Choose GitLab for me."
+    },
+    {
+      "name": "defaultGithub",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "",
+      "label": "GitHub",
+      "description": "Choose GitHub for me."
+    },
+    {
+      "name": "calendarIcsUrl",
+      "type": "password",
+      "required": false,
+      "title": "Calendar ICS URL",
+      "description": "The secret iCal address of your calendar, for Meeting Status. Whoever has it can read the calendar."
+    },
+    {
+      "name": "defaultDuration",
+      "type": "dropdown",
+      "required": false,
+      "default": "until_1730",
+      "title": "Default Status Duration",
+      "description": "When a status ends. GitLab uses the closest length it knows.",
+      "data": [
+        {
+          "title": "Until 17:30",
+          "value": "until_1730"
+        },
+        {
+          "title": "1 hour",
+          "value": "1h"
+        },
+        {
+          "title": "4 hours",
+          "value": "4h"
+        },
+        {
+          "title": "8 hours",
+          "value": "8h"
+        },
+        {
+          "title": "End of day",
+          "value": "eod"
+        },
+        {
+          "title": "Don't expire",
+          "value": "never"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.status-nerd",
+    "556e3a37-c06e-4a20-8189-483782a52bc0"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

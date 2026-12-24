@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.geforce-now",
+  "slug": "geforce-now",
+  "name": "GeForce NOW",
+  "version": "0.1.0",
+  "description": "Search your GeForce NOW library and start a game.",
+  "author": "NvIte0o0",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/geforce-now/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "launch-game",
+      "title": "Launch GeForce NOW Games",
+      "description": "Search your GeForce NOW library and start a game",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.geforce-now:launch-game",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.geforce-now",
+    "53d3e49c-d9a7-4c4a-92af-709a247d0c64"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

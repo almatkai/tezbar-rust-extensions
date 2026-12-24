@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.definitelytyped",
+  "slug": "definitelytyped",
+  "name": "DefinitelyTyped",
+  "version": "0.1.0",
+  "description": "Find @types packages on npm, copy the install command, and keep the ones you use often as favorites.",
+  "author": "tcelestino",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/definitelytyped/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-types",
+      "title": "Search @Types Packages",
+      "subtitle": "DefinitelyTyped",
+      "description": "Find TypeScript type packages on npm",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.definitelytyped:search-types",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.definitelytyped",
+    "00582c40-6895-415a-b9f2-19a7421a059f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nmbs-planner",
+  "slug": "nmbs-planner",
+  "name": "NMBS Planner",
+  "version": "0.1.0",
+  "description": "Finds train connections between two Belgian stations, with delays, platforms and changes.",
+  "author": "Samuel3865",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nmbs-planner/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "trainride",
+      "title": "Trainride",
+      "description": "Shows the next trains between two stations",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "from",
+          "placeholder": "Origin",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "to",
+          "placeholder": "Destination",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.nmbs-planner:trainride",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.nmbs-planner",
+    "ff506424-9c86-41f2-9637-73dabd70a7db"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

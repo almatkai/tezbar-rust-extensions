@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.eurovision-song-contest",
+  "slug": "eurovision-song-contest",
+  "name": "Eurovision Song Contest",
+  "version": "0.1.0",
+  "description": "Contests, entries, votes, winners and countries of the Eurovision Song Contest since 1956.",
+  "author": "jacpd",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/eurovision-song-contest/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "explore-contests",
+      "title": "Explore Contests",
+      "subtitle": "Eurovision",
+      "description": "All contests with host city and winner",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.eurovision-song-contest:explore-contests",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "explore-entries",
+      "title": "Explore Entries",
+      "subtitle": "Eurovision",
+      "description": "The entries of a year with songs, results and lyrics",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.eurovision-song-contest:explore-entries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wins-leaderboard",
+      "title": "Wins Leaderboard",
+      "subtitle": "Eurovision",
+      "description": "Winners by country or by year",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.eurovision-song-contest:wins-leaderboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "explore-countries",
+      "title": "Explore Countries",
+      "subtitle": "Eurovision",
+      "description": "Every country with its entries over the years",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.eurovision-song-contest:explore-countries",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.eurovision-song-contest",
+    "9eee6ea5-72f8-4a07-b45e-9d7181ce7bf9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

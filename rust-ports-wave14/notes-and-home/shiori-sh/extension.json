@@ -32,7 +32,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.shiori-sh:search-links",
         "recommendation": 0
@@ -68,7 +68,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.shiori-sh:save-link",
         "recommendation": 0
@@ -91,7 +91,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.shiori-sh:save-tab",
         "recommendation": 0
@@ -109,7 +109,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.shiori-sh:menu-bar",
         "recommendation": 0

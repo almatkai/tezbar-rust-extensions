@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fillerama",
+  "slug": "fillerama",
+  "name": "Fillerama",
+  "version": "0.1.0",
+  "description": "Makes filler sentences and headlines from TV and film quotes, ready to paste or copy.",
+  "author": "pryley",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fillerama/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-filler",
+      "title": "Generate Filler Text",
+      "subtitle": "Fillerama",
+      "description": "Makes up to 30 sentences from the quotes of a show.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.fillerama:generate-filler",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-headline",
+      "title": "Generate Filler Headline",
+      "subtitle": "Fillerama",
+      "description": "Makes one headline from a show.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.fillerama:generate-headline",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.fillerama",
+    "bd1e2252-39c9-4c7e-8ce2-5b3a4ab2a2a9"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

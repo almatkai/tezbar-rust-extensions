@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.manus",
+  "slug": "manus",
+  "name": "Manus",
+  "version": "0.1.0",
+  "description": "List and search your Manus AI agent tasks, filtered by status such as running, completed or failed.",
+  "author": "KthKuang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/manus/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-tasks",
+      "title": "Search Tasks",
+      "subtitle": "Manus",
+      "description": "Browse your tasks, filter them by status and open them in Manus.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.manus:list-tasks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create it in Manus under Settings, Integrations, API.",
+      "placeholder": "See https://open.manus.ai/docs/quickstart"
+    }
+  ],
+  "replaces": [
+    "raycast.manus",
+    "54949035-b286-4a4f-afad-68c0817659c4"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

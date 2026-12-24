@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.the-forest-link",
+  "slug": "the-forest-link",
+  "name": "The Forest",
+  "version": "0.1.0",
+  "description": "Visit a random website from The Forest, look back at earlier walks, or suggest a website.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/the-forest-link/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "go-to-a-random-site",
+      "title": "Go for a Walk",
+      "description": "Open a random website from The Forest",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.the-forest-link:go-to-a-random-site",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-walk-history",
+      "title": "View Walk History",
+      "description": "See the websites from earlier walks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.the-forest-link:view-walk-history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "plant-a-website",
+      "title": "Plant a Website",
+      "description": "Suggest a website for The Forest",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.the-forest-link:plant-a-website",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-the-forest",
+      "title": "Open the Forest",
+      "description": "Open theforest.link in the browser",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.the-forest-link:open-the-forest",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.the-forest-link",
+    "6d12ca50-010e-4567-b984-0df6284593b4"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

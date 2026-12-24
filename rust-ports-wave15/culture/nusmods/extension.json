@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nusmods",
+  "slug": "nusmods",
+  "name": "NUSMods",
+  "version": "0.1.0",
+  "description": "Courses of the National University of Singapore, with timetables, exams and reviews.",
+  "author": "wxiaoyun",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nusmods/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-nus-courses",
+      "title": "Search NUS Courses",
+      "description": "Find an NUS course by code or title.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.nusmods:search-nus-courses",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "disqus_api_key",
+      "type": "password",
+      "required": false,
+      "title": "Disqus API Key",
+      "description": "Needed only for reviews. Register a free application at disqus.com/api and paste its public key.",
+      "placeholder": "Enter your Disqus API Key"
+    }
+  ],
+  "replaces": [
+    "raycast.nusmods",
+    "8db6fdc0-2933-4bae-8d4a-914b4dde0311"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hdr-toggle",
+  "slug": "hdr-toggle",
+  "name": "HDR Toggle",
+  "version": "0.1.0",
+  "description": "Switch HDR on or off for each monitor, and give up to four monitors a command of their own.",
+  "author": "abdullah_shabib",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hdr-toggle/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "toggle-hdr",
+      "title": "Toggle HDR",
+      "subtitle": "Per-Monitor HDR",
+      "description": "Lists the monitors with HDR, switches them, and assigns them to the four shortcuts.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hdr-toggle:toggle-hdr",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-hdr-1",
+      "title": "Toggle HDR – Shortcut 1",
+      "subtitle": "Per-Monitor HDR",
+      "description": "Switches HDR on the monitor of Shortcut 1. Assign one in Toggle HDR, then give this command a hotkey.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hdr-toggle:toggle-hdr-1",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-hdr-2",
+      "title": "Toggle HDR – Shortcut 2",
+      "subtitle": "Per-Monitor HDR",
+      "description": "Switches HDR on the monitor of Shortcut 2. Assign one in Toggle HDR, then give this command a hotkey.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hdr-toggle:toggle-hdr-2",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-hdr-3",
+      "title": "Toggle HDR – Shortcut 3",
+      "subtitle": "Per-Monitor HDR",
+      "description": "Switches HDR on the monitor of Shortcut 3. Assign one in Toggle HDR, then give this command a hotkey.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hdr-toggle:toggle-hdr-3",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-hdr-4",
+      "title": "Toggle HDR – Shortcut 4",
+      "subtitle": "Per-Monitor HDR",
+      "description": "Switches HDR on the monitor of Shortcut 4. Assign one in Toggle HDR, then give this command a hotkey.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hdr-toggle:toggle-hdr-4",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.hdr-toggle",
+    "f885c4fe-8e45-41d4-bae8-ddc36a3a240a"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

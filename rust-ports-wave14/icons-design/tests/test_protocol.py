@@ -828,7 +828,17 @@ def test_brand_fetch_recovers(data):
     site = brandfetch()
     with web(site) as (origin, _):
         with start("brand-fetch", data, origin) as port:
-            fails_then_recovers(port, site, "index", lambda v: titles(v) == ["Nike"], preferences=BRAND, arguments={"query": "nike"})
+            site.down = 503
+            session, view = port.open("index", preferences=BRAND, arguments={"query": "nikee"})
+            assert items(view, "List.EmptyView")[0]["title"] == "Could not load the brands", view
+            assert view["root"]["props"]["__hasServerSearch"] is True and view["root"]["props"]["searchText"] == "nikee", view
+            site.down = None
+            view = port.search(session, "nike")
+            assert titles(view) == ["Nike"], view
+            site.down = 500
+            view = use(port, session, view, "Refresh")
+            site.down = None
+            assert titles(use(port, session, view, "Refresh")) == ["Nike"], "Refresh recovers"
             _, view, kept = fails_then_recovers(port, site, "index", lambda v: "Futura" in names(v), preferences=BRAND, arguments={"query": "nike.com"})
             assert "Could not load" in markdown(kept) and "TOP-SECRET" not in json.dumps(kept)
             site.down = None

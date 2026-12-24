@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "code-wiki",
+    "storeId": "f05e85c6-30be-4b33-9cc1-44bc21371729",
+    "storeUrl": "https://www.raycast.com/alexi.build/code-wiki",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/code-wiki/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "open-page": "no-view",
+      "search-repos": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "open-repo-wiki",
+      "search-repo-wikis"
+    ]
+  },
+  {
+    "slug": "zread-ai",
+    "storeId": "a0dc73dd-9920-41dd-844c-4bc49a02e5fa",
+    "storeUrl": "https://www.raycast.com/alexi.build/zread-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zread-ai/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "open-page": "no-view",
+      "trending-repositories": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "craft-cms-docs",
+    "storeId": "4413db08-eaf2-4f05-aaf7-039f3df7e6c1",
+    "storeUrl": "https://www.raycast.com/bensomething/craft-cms-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/craft-cms-docs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-docs": "view",
+      "search-plugins": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cocart-docs",
+    "storeId": "8e8e0403-f52d-4b41-8128-cb74470ac70a",
+    "storeUrl": "https://www.raycast.com/cocart_headless/cocart-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cocart-docs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-docs": "view",
+      "browse-endpoints": "view",
+      "search-hooks-filters": "view",
+      "search-error-codes": "view",
+      "recent-docs": "view",
+      "quick-links": "view",
+      "whats-new": "view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pianoman",
+    "storeId": "62c60f8b-2b85-459b-a770-3b3a6215ee52",
+    "storeUrl": "https://www.raycast.com/juhamust/pianoman",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pianoman/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "pianoman-chord": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nodebookmd",
+    "storeId": "0d097d36-a230-4992-8371-a4022e87a195",
+    "storeUrl": "https://www.raycast.com/john_chedeville/nodebookmd",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nodebookmd/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "reka-ui",
+    "storeId": "bf299db8-b9b7-4a25-bd15-e72af9fac171",
+    "storeUrl": "https://www.raycast.com/twirl/reka-ui",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/reka-ui/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-components": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "frc-programming",
+    "storeId": "aa7b7c31-0014-4ef4-916c-89c067134094",
+    "storeUrl": "https://www.raycast.com/helloGithub326/frc-programming",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/frc-programming/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "wpilib-java-documentation": "view",
+      "wpilib-cpp-documentation": "view",
+      "status-light-reference": "no-view",
+      "frc-unit-converter": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "aqua-registry-search",
+    "storeId": "add62384-ed87-40bd-a0e1-0f0afc63fcbe",
+    "storeUrl": "https://www.raycast.com/raycast_0ukl/aqua-registry-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/aqua-registry-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-aqua-registry": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pele",
+    "storeId": "460e10b6-8ef3-4b0a-beca-45ef08f536a7",
+    "storeUrl": "https://www.raycast.com/0xdhrv/pele",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pele/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "pele": "view"
+    },
+    "aiToolsNotPorted": [
+      "generate-diagram"
+    ]
+  }
+]

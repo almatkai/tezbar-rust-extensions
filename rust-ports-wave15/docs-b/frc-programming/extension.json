@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.frc-programming",
+  "slug": "frc-programming",
+  "name": "FRC Programming",
+  "version": "0.1.0",
+  "description": "Search the WPILib Java and C++ classes, open the status light reference and convert robotics units.",
+  "author": "helloGithub326",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/frc-programming/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "wpilib-java-documentation",
+      "title": "Search WPILib Java Documentation",
+      "description": "Search Java classes and their members.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.frc-programming:wpilib-java-documentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wpilib-cpp-documentation",
+      "title": "Search WPILib C++ Documentation",
+      "description": "Search C++ classes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.frc-programming:wpilib-cpp-documentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "status-light-reference",
+      "title": "FRC Status Light Reference",
+      "description": "Open the page that explains the status lights of FRC devices.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.frc-programming:status-light-reference",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "frc-unit-converter",
+      "title": "FRC Unit Converter",
+      "description": "Convert speeds, forces, torques and other units.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.frc-programming:frc-unit-converter",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.frc-programming",
+    "aa7b7c31-0014-4ef4-916c-89c067134094"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

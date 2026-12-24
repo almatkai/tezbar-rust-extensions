@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.latex-board",
+  "slug": "latex-board",
+  "name": "LaTeX Board",
+  "version": "0.1.0",
+  "description": "Keep your LaTeX equations as pictures with tags, copy or export them, and start from a library of known formulas.",
+  "author": "273",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/latex-board/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-templates",
+      "title": "Search Templates",
+      "subtitle": "LaTeX Board",
+      "description": "Find a well-known formula and copy its LaTeX",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.latex-board:search-templates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "organize-equations",
+      "title": "Organize Equations",
+      "subtitle": "LaTeX Board",
+      "description": "Browse, edit and export your saved equations",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.latex-board:organize-equations",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-equation",
+      "title": "Create Equation",
+      "subtitle": "LaTeX Board",
+      "description": "Type LaTeX, see it drawn, and save it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.latex-board:create-equation",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.latex-board",
+    "08948725-794a-4600-aacc-70870a615e3a"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

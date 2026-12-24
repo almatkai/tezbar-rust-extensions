@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.virtual-desktop-manager",
+  "slug": "virtual-desktop-manager",
+  "name": "Virtual Desktop Manager",
+  "version": "0.1.0",
+  "description": "Switch, create and remove Windows desktops, move and pin windows, and set shortcuts for all of it.",
+  "author": "sameed_majgaonkar",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/virtual-desktop-manager/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-shortcuts",
+      "title": "View Keyboard Shortcuts",
+      "description": "Shows every shortcut and whether they are active.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:view-shortcuts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "edit-keybindings",
+      "title": "Edit Keybindings",
+      "description": "Changes, turns off or resets the shortcuts.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:edit-keybindings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "run-keybindings-daemon",
+      "title": "Run Keybindings Daemon",
+      "description": "Starts the background program that listens for the shortcuts, or loads them again.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:run-keybindings-daemon",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-keybindings-daemon",
+      "title": "Stop Keybindings Daemon",
+      "description": "Stops the background program that listens for the shortcuts.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:stop-keybindings-daemon",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "go-to-desktop-1",
+      "title": "Go to Desktop 1",
+      "description": "Goes to desktop 1. Missing desktops are created.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:go-to-desktop-1",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "go-to-desktop-2",
+      "title": "Go to Desktop 2",
+      "description": "Goes to desktop 2. Missing desktops are created.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:go-to-desktop-2",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "go-to-desktop-3",
+      "title": "Go to Desktop 3",
+      "description": "Goes to desktop 3. Missing desktops are created.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:go-to-desktop-3",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "go-to-desktop-4",
+      "title": "Go to Desktop 4",
+      "description": "Goes to desktop 4. Missing desktops are created.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:go-to-desktop-4",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "go-to-desktop-5",
+      "title": "Go to Desktop 5",
+      "description": "Goes to desktop 5. Missing desktops are created.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:go-to-desktop-5",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "go-to-next-desktop",
+      "title": "Go to Next Desktop",
+      "description": "Goes to the desktop on the right, or from the last one to the first.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:go-to-next-desktop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "go-to-previous-desktop",
+      "title": "Go to Previous Desktop",
+      "description": "Goes to the desktop on the left, or from the first one to the last.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:go-to-previous-desktop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move-to-desktop-1",
+      "title": "Move Window to Desktop 1 & Follow",
+      "description": "Moves the active window to desktop 1 and goes there.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:move-to-desktop-1",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move-to-desktop-2",
+      "title": "Move Window to Desktop 2 & Follow",
+      "description": "Moves the active window to desktop 2 and goes there.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:move-to-desktop-2",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move-to-desktop-3",
+      "title": "Move Window to Desktop 3 & Follow",
+      "description": "Moves the active window to desktop 3 and goes there.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:move-to-desktop-3",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move-to-desktop-4",
+      "title": "Move Window to Desktop 4 & Follow",
+      "description": "Moves the active window to desktop 4 and goes there.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:move-to-desktop-4",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move-to-desktop-5",
+      "title": "Move Window to Desktop 5 & Follow",
+      "description": "Moves the active window to desktop 5 and goes there.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:move-to-desktop-5",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move-window-stay-1",
+      "title": "Move Window to Desktop 1 (Stay)",
+      "description": "Moves the active window to desktop 1. You stay where you are.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:move-window-stay-1",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move-window-stay-2",
+      "title": "Move Window to Desktop 2 (Stay)",
+      "description": "Moves the active window to desktop 2. You stay where you are.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:move-window-stay-2",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move-window-stay-3",
+      "title": "Move Window to Desktop 3 (Stay)",
+      "description": "Moves the active window to desktop 3. You stay where you are.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:move-window-stay-3",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move-window-next-desktop",
+      "title": "Move Window to Next Desktop",
+      "description": "Moves the active window one desktop to the right and goes there.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:move-window-next-desktop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move-window-previous-desktop",
+      "title": "Move Window to Previous Desktop",
+      "description": "Moves the active window one desktop to the left and goes there.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:move-window-previous-desktop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-desktop",
+      "title": "Create Desktop & Switch",
+      "description": "Creates a desktop and goes there.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:create-desktop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-desktop-stay",
+      "title": "Create Desktop (Stay)",
+      "description": "Creates a desktop. You stay where you are.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:create-desktop-stay",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "remove-desktop",
+      "title": "Remove Current Desktop",
+      "description": "Removes the current desktop after asking. Its windows move to the one beside it.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:remove-desktop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ensure-desktops",
+      "title": "Ensure 5 Desktops Exist",
+      "description": "Creates desktops until there are five.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:ensure-desktops",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pin-window",
+      "title": "Toggle Pin Window",
+      "description": "Shows the active window on all desktops, or stops that.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:pin-window",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "explicit-pin-window",
+      "title": "Pin Window",
+      "description": "Shows the active window on all desktops.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:explicit-pin-window",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "explicit-unpin-window",
+      "title": "Unpin Window",
+      "description": "Shows the active window on its own desktop only.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:explicit-unpin-window",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "check-window-pinned",
+      "title": "Check Window Pinned",
+      "description": "Says whether the active window is on all desktops.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:check-window-pinned",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pin-app",
+      "title": "Toggle Pin App",
+      "description": "Shows all windows of the active app on all desktops, or stops that.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:pin-app",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "explicit-pin-app",
+      "title": "Pin App",
+      "description": "Shows all windows of the active app on all desktops.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:explicit-pin-app",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "explicit-unpin-app",
+      "title": "Unpin App",
+      "description": "Shows the windows of the active app on their own desktops only.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:explicit-unpin-app",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "check-app-pinned",
+      "title": "Check App Pinned",
+      "description": "Says whether the active app is on all desktops.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:check-app-pinned",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-current-desktop",
+      "title": "Show Current Desktop",
+      "description": "Says which desktop you are on.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:get-current-desktop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-desktop-count",
+      "title": "Show Desktop Count",
+      "description": "Says how many desktops there are.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-desktop-manager:get-desktop-count",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.virtual-desktop-manager",
+    "e285a955-520e-4e8c-939c-18bd52eb7c68"
+  ],
+  "capabilities": [
+    "window.visibility",
+    "dialog.confirm",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

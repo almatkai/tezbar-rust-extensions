@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 30000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.archisteamfarm:dashboard",
         "recommendation": 0
@@ -44,7 +44,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 30000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.archisteamfarm:copy-2fa",
         "recommendation": 0

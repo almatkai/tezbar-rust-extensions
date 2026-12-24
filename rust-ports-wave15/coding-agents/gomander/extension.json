@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gomander",
+  "slug": "gomander",
+  "name": "Gomander",
+  "version": "0.1.0",
+  "description": "Start and stop the commands you keep in the Gomander app.",
+  "author": "moisesrj97",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gomander/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-command-group",
+      "title": "Manage Command Groups",
+      "description": "Start or stop whole groups of Gomander commands.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.gomander:manage-command-group",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    },
+    {
+      "name": "manage-command",
+      "title": "Manage Commands",
+      "description": "Start or stop single Gomander commands.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.gomander:manage-command",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.gomander",
+    "67b23b4c-897e-4c24-a63f-dd4fb41f7ca9"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

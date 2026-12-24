@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.system-status",
+  "slug": "system-status",
+  "name": "System Status",
+  "version": "0.1.0",
+  "description": "Network, volume, battery, time and date of this computer in one list.",
+  "author": "JamexCEO",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/system-status/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "system-status",
+      "title": "System Status",
+      "subtitle": "Windows",
+      "description": "Shows network, volume, battery, time and date.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.system-status:system-status",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "showSeconds",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show Seconds",
+      "label": "Show seconds in time display",
+      "description": "Show seconds in the time row."
+    },
+    {
+      "name": "detailViewMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "inline",
+      "title": "Detail View Mode",
+      "description": "Show details beside the list, or on a page of their own.",
+      "data": [
+        {
+          "title": "Inline Side Panel",
+          "value": "inline"
+        },
+        {
+          "title": "Open Details on Enter",
+          "value": "subpage"
+        }
+      ]
+    },
+    {
+      "name": "timeFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": "12h",
+      "title": "Time Format",
+      "description": "How the time is written.",
+      "data": [
+        {
+          "title": "12-hour",
+          "value": "12h"
+        },
+        {
+          "title": "24-hour, short",
+          "value": "24h-short"
+        },
+        {
+          "title": "24-hour, long",
+          "value": "24h-long"
+        }
+      ]
+    },
+    {
+      "name": "dateFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": "D/MM/YYYY",
+      "title": "Date Format",
+      "description": "How the date row is written.",
+      "data": [
+        {
+          "title": "D/MM/YYYY",
+          "value": "D/MM/YYYY"
+        },
+        {
+          "title": "D/MM/YY",
+          "value": "D/MM/YY"
+        },
+        {
+          "title": "D/M/YY",
+          "value": "D/M/YY"
+        },
+        {
+          "title": "D/M/YYYY",
+          "value": "D/M/YYYY"
+        },
+        {
+          "title": "DD/MM/YY",
+          "value": "DD/MM/YY"
+        },
+        {
+          "title": "DD/MM/YYYY",
+          "value": "DD/MM/YYYY"
+        },
+        {
+          "title": "DD-Mth-YY",
+          "value": "DD-Mth-YY"
+        },
+        {
+          "title": "DD-Month-YYYY",
+          "value": "DD-Month-YYYY"
+        },
+        {
+          "title": "YYYY-MM-DD",
+          "value": "YYYY-MM-DD"
+        },
+        {
+          "title": "YY/MM/DD",
+          "value": "YY/MM/DD"
+        },
+        {
+          "title": "YYYY/MM/DD",
+          "value": "YYYY/MM/DD"
+        }
+      ]
+    },
+    {
+      "name": "dateDetailFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": "Day, D Month YYYY",
+      "title": "Date Detail Format",
+      "description": "How the date is written in the details.",
+      "data": [
+        {
+          "title": "Day, D Month YYYY",
+          "value": "Day, D Month YYYY"
+        },
+        {
+          "title": "D Month YYYY",
+          "value": "D Month YYYY"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.system-status",
+    "e4aa967a-ba54-4c53-93bd-e7cd619a268a"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

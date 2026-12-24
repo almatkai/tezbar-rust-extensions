@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.reka-ui",
+  "slug": "reka-ui",
+  "name": "Reka UI",
+  "version": "0.1.0",
+  "description": "Search the Vue components of Reka UI and open their docs.",
+  "author": "twirl",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/reka-ui/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-components",
+      "title": "Search Components",
+      "description": "List all components with a short summary.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.reka-ui:search-components",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "description",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show description",
+      "description": "Show what the component is for."
+    },
+    {
+      "name": "features",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show features",
+      "description": "Show the list of features."
+    },
+    {
+      "name": "anatomy",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show anatomy",
+      "description": "Show the parts of the component as code."
+    },
+    {
+      "name": "ghPat",
+      "type": "password",
+      "required": false,
+      "title": "GitHub PAT",
+      "description": "Optional GitHub token. It raises the request limit."
+    }
+  ],
+  "replaces": [
+    "raycast.reka-ui",
+    "bf299db8-b9b7-4a25-bd15-e72af9fac171"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

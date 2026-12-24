@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "putty-sessions",
+    "storeId": "a18beaac-6736-4bf2-a097-2359d2ade6f0",
+    "storeUrl": "https://www.raycast.com/THEN00P/putty-sessions",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/putty-sessions/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-sessions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "heidisql-sessions",
+    "storeId": "da444fe5-7d51-4466-9930-9a53504f3dc7",
+    "storeUrl": "https://www.raycast.com/THEN00P/heidisql-sessions",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/heidisql-sessions/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-sessions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "winscp",
+    "storeId": "ac9ce4f6-1f92-48c9-9702-65ac8fd29cfc",
+    "storeUrl": "https://www.raycast.com/bossdaily/winscp",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/winscp/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "scp": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "windows-to-linux-path",
+    "storeId": "528be602-64bc-49e3-9d0c-ee4b982d6f5d",
+    "storeUrl": "https://www.raycast.com/Showtc/windows-to-linux-path",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/windows-to-linux-path/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "windows-linux-path": "no-view",
+      "windows-linux-path-mnt": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "unify-path-separator",
+    "storeId": "c1b964c6-eb1e-4c30-9f89-88b67ba68516",
+    "storeUrl": "https://www.raycast.com/patrick_dawson/unify-path-separator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/unify-path-separator/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "unify-path-separators-in-clipboard": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "remote-desktop",
+    "storeId": "62683bf7-4561-44a5-b6f0-af7df44fcdd4",
+    "storeUrl": "https://www.raycast.com/tonka3000/remote-desktop",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/remote-desktop/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "recent-connections": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shell-apps",
+    "storeId": "2787eb56-784c-4616-94fb-c6f67df8e185",
+    "storeUrl": "https://www.raycast.com/kxrbx/shell-apps",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shell-apps/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "shell-apps": "view",
+      "create-app": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "next-lens",
+    "storeId": "1c0c2180-8cd4-45d2-b46d-ff565af483b7",
+    "storeUrl": "https://www.raycast.com/1weiho/next-lens",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/next-lens/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-api-routes": "view",
+      "list-page-routes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "winutils",
+    "storeId": "6ed714e8-1d58-4d41-ae6b-beb31cb97753",
+    "storeUrl": "https://www.raycast.com/makhlouf_belouadah/winutils",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/winutils/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "winutils": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bcuninstaller",
+    "storeId": "e51f34f7-7a87-465b-b29e-85be50645dac",
+    "storeUrl": "https://www.raycast.com/sansaxena789/bcuninstaller",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bcuninstaller/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-applications": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

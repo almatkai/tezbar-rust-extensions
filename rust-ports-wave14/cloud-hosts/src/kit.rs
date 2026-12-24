@@ -496,8 +496,25 @@ pub fn tag(text: impl Into<String>, color: &str) -> Value {
     json!({"tag": {"value": text.into(), "color": color}})
 }
 
+/// The app draws only some of the built-in icons, and reads only the part of a name after its last
+/// dash. The others are characters here.
 pub fn icon(name: &str, tint: &str) -> Value {
-    json!({"source": format!("raycast-{name}"), "tintColor": tint})
+    let glyph = match name.trim_end_matches("-16") {
+        "airplane" => "✈",
+        "app-window-list" => "☰",
+        "at-symbol" => "＠",
+        "bolt" => "⚡",
+        "box" => "▣",
+        "coin" => "¤",
+        "harddrive" => "▤",
+        "info" => "ⓘ",
+        "key" => "⚿",
+        "lock" => "⛨",
+        "network" => "◎",
+        "repeat" => "↻",
+        name => return json!({"source": format!("raycast-{name}"), "tintColor": tint}),
+    };
+    json!({"source": glyph, "tintColor": tint})
 }
 
 pub struct Row<'a> {
@@ -673,6 +690,12 @@ pub fn invalid(screen: &mut Value, payload: &Value, errors: &[(&str, String)]) -
 #[cfg(test)]
 mod tests {
     use super::*;
+
+    #[test]
+    fn icons_the_app_cannot_draw_are_characters() {
+        assert_eq!(icon("at-symbol", "blue"), json!({"source": "＠", "tintColor": "blue"}));
+        assert_eq!(icon("folder", "red"), json!({"source": "raycast-folder", "tintColor": "red"}));
+    }
 
     #[test]
     fn code_cannot_escape_its_fence() {

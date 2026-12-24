@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.obscurify-ai",
+  "slug": "obscurify-ai",
+  "name": "Obscurify.ai",
+  "version": "0.1.0",
+  "description": "Lists the AI models of Obscurify.ai with their context windows and prices.",
+  "author": "obscurify",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/obscurify-ai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-models",
+      "title": "Show Models",
+      "subtitle": "Obscurify.ai",
+      "description": "Lists the models with context windows and prices.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.obscurify-ai:show-models",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "refresh-models",
+      "title": "Refresh Models",
+      "subtitle": "Obscurify.ai",
+      "description": "Loads the model list again and reports how many there are.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.obscurify-ai:refresh-models",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Copy it from your account page on obscurify.ai. It starts with sk-obs1_.",
+      "placeholder": "sk-obs1_..."
+    }
+  ],
+  "replaces": [
+    "raycast.obscurify-ai",
+    "1019b624-9376-47c8-8314-92f5e5ba158c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.commandcode-ai",
+  "slug": "commandcode-ai",
+  "name": "Command Code AI",
+  "version": "0.1.0",
+  "description": "Talk to the models of your Command Code subscription and keep the conversations.",
+  "author": "alhassanaraouf",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/commandcode-ai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ask-commandcode-ai",
+      "title": "Ask Command Code AI",
+      "subtitle": "Command Code",
+      "description": "Ask a Command Code model and return to earlier conversations.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.commandcode-ai:ask-commandcode-ai",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "refresh-models",
+      "title": "Refresh Models",
+      "subtitle": "Command Code",
+      "description": "Load the current list of Command Code models.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.commandcode-ai:refresh-models",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "COMMANDCODE_API_KEY",
+      "type": "password",
+      "required": false,
+      "title": "API Key",
+      "description": "Your key from Command Code Studio. Leave it empty to use the one that the cmd program saved when you signed in."
+    },
+    {
+      "name": "COMMANDCODE_MODEL",
+      "type": "textfield",
+      "required": false,
+      "default": "deepseek/deepseek-v4-flash",
+      "title": "Default Model",
+      "description": "The model chosen for new conversations, such as deepseek/deepseek-v4-flash."
+    }
+  ],
+  "replaces": [
+    "raycast.commandcode-ai",
+    "e70fba71-a981-447a-8933-dab2f1859492"
+  ],
+  "capabilities": [
+    "settings.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

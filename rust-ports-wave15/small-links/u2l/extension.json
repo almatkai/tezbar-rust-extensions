@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.u2l",
+  "slug": "u2l",
+  "name": "U2L Link Shortener",
+  "version": "0.1.0",
+  "description": "Make short links with U2L, and search, open or delete the ones you have.",
+  "author": "u2l",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/u2l/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "shorten",
+      "title": "Shorten Link",
+      "subtitle": "U2L",
+      "description": "Shorten a typed, selected or copied address and copy the result",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "https://example.com/long-page",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.u2l:shorten",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-links",
+      "title": "Search Links",
+      "subtitle": "U2L",
+      "description": "Search your short links, see their clicks, copy, open or delete them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.u2l:search-links",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create a key at u2l.ai under Settings, API",
+      "placeholder": "Paste your U2L API key"
+    }
+  ],
+  "replaces": [
+    "raycast.u2l",
+    "7d9471e7-dce4-47ff-a9dd-75622d0fcd56"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "settings.open",
+    "dialog.confirm",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

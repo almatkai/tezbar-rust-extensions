@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.paperform",
+  "slug": "paperform",
+  "name": "Paperform",
+  "version": "0.1.0",
+  "description": "Find Paperform forms, read what people submitted, and open forms in the browser.",
+  "author": "parterburn",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/paperform/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-paperforms",
+      "title": "Search Paperforms",
+      "description": "Forms and their submissions",
+      "mode": "view",
+      "keywords": [
+        "paperform",
+        "forms",
+        "submissions"
+      ],
+      "preferences": [
+        {
+          "name": "apiKey",
+          "type": "password",
+          "required": true,
+          "title": "API Key",
+          "description": "API key from https://paperform.co/account/developer.",
+          "placeholder": "Paste your Paperform API key"
+        },
+        {
+          "name": "businessApi",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Business API access",
+          "description": "Turn on if your plan includes the Business API. Adds an action that opens or closes a form for submissions."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paperform:list-paperforms",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.paperform",
+    "536c5409-9bcd-45c4-92c1-5687e8fe9155"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

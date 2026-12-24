@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.json-to-gcf-converter",
+  "slug": "json-to-gcf-converter",
+  "name": "JSON to GCF Converter",
+  "version": "0.1.0",
+  "description": "Rewrite selected or copied JSON as GCF, a compact text format that costs a language model fewer tokens.",
+  "author": "blackwell-systems",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/json-to-gcf-converter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert-json",
+      "title": "Convert JSON to GCF",
+      "subtitle": "GCF Format",
+      "description": "Turn selected or copied JSON into GCF",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.json-to-gcf-converter:convert-json",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "copy",
+      "title": "Default Action",
+      "description": "Choose whether to copy the result or paste it to the active application by default.",
+      "data": [
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        },
+        {
+          "title": "Paste to Active App",
+          "value": "paste"
+        }
+      ]
+    },
+    {
+      "name": "inputSource",
+      "type": "dropdown",
+      "required": false,
+      "default": "auto",
+      "title": "Input Source",
+      "description": "Choose whether to try selected text first or always use clipboard.",
+      "data": [
+        {
+          "title": "Auto (Selection then Clipboard)",
+          "value": "auto"
+        },
+        {
+          "title": "Clipboard Only",
+          "value": "clipboard"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.json-to-gcf-converter",
+    "843bbf03-4b2d-46a9-abfe-231cef6d6eac"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.read",
+    "selection.read",
+    "clipboard.pasteText",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

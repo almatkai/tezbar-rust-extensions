@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.manglish-keyboard",
+  "slug": "manglish-keyboard",
+  "name": "Manglish Keyboard",
+  "version": "0.1.0",
+  "description": "Type Malayalam in Latin letters and get it in Malayalam script. Recent texts are kept.",
+  "author": "mohammed_sherin_mohammed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/manglish-keyboard/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "type-in-manglish",
+      "title": "Type in Manglish",
+      "description": "Write Malayalam with Latin letters",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.manglish-keyboard:type-in-manglish",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "Browse Manglish History",
+      "description": "Browse the texts you converted last",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.manglish-keyboard:history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.manglish-keyboard",
+    "1bb53877-7760-4bb4-a4ef-617fa06da9f7"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

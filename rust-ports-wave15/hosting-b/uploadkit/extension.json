@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.uploadkit",
+  "slug": "uploadkit",
+  "name": "UploadKit Image Uploader",
+  "version": "0.1.0",
+  "description": "Uploads an image to your UploadKit project and copies its public address.",
+  "author": "drumst0ck",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/uploadkit/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "upload-image",
+      "title": "Upload Image",
+      "subtitle": "UploadKit",
+      "description": "Uploads one image and copies its public address.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.uploadkit:upload-image",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "UploadKit API Key",
+      "description": "A key from the API Keys page in the settings of your UploadKit project.",
+      "placeholder": "uk_live_…"
+    }
+  ],
+  "replaces": [
+    "raycast.uploadkit",
+    "87b63f62-e81b-4c8e-a55f-035069fc6bde"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

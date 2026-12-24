@@ -124,10 +124,10 @@ async fn inspect(domain: &str, key: &str) -> Result<Value, Fault> {
     if let (Err(fault), Err(_)) = (&whois, &traffic) {
         return Err(fault.clone());
     }
-    let (mut whois, mut traffic) = (whois.unwrap_or_default(), traffic.unwrap_or_default());
+    let (whois, traffic) = (whois.unwrap_or_default(), traffic.unwrap_or_default());
     Ok(json!({
-        "whois": whois["parsed"].take(), "whoisNote": notes.0,
-        "traffic": traffic["data"]["traffic"].take(), "trafficNote": notes.1,
+        "whois": whois["parsed"].clone(), "whoisNote": notes.0,
+        "traffic": traffic["data"]["traffic"].clone(), "trafficNote": notes.1,
     }))
 }
 

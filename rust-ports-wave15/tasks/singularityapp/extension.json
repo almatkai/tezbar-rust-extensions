@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.singularityapp",
+  "slug": "singularityapp",
+  "name": "SingularityApp",
+  "version": "0.1.0",
+  "description": "Work through your SingularityApp tasks by day or project, add new ones, or see just one at a time.",
+  "author": "alikhil",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/singularityapp/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "home",
+      "title": "My Tasks",
+      "description": "See your tasks by view or project and change them",
+      "mode": "view",
+      "keywords": [
+        "home",
+        "inbox",
+        "today",
+        "today tasks",
+        "upcoming",
+        "upcoming tasks",
+        "completed",
+        "completed tasks"
+      ],
+      "preferences": [
+        {
+          "name": "view",
+          "type": "dropdown",
+          "required": false,
+          "default": "today",
+          "title": "View",
+          "description": "The view that is shown first",
+          "data": [
+            {
+              "title": "Inbox",
+              "value": "inbox"
+            },
+            {
+              "title": "Today",
+              "value": "today"
+            },
+            {
+              "title": "Upcoming",
+              "value": "upcoming"
+            },
+            {
+              "title": "Completed",
+              "value": "completed"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.singularityapp:home",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-task",
+      "title": "Add Task",
+      "description": "Add a task with a note, a date and a project",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.singularityapp:add-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "zen-mode",
+      "title": "Zen Mode",
+      "description": "Get one random task from a list you choose",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.singularityapp:zen-mode",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create the token at me.singularity-app.com/rest-tokens."
+    }
+  ],
+  "replaces": [
+    "raycast.singularityapp",
+    "21dbf042-212a-47be-a431-ae525270745f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

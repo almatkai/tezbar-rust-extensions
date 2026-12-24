@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.keep-md",
+  "slug": "keep-md",
+  "name": "Keep.md",
+  "version": "0.1.0",
+  "description": "Find, open, change and archive your Keep.md bookmarks, and save new ones.",
+  "author": "perry",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/keep-md/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-bookmarks",
+      "title": "Search Bookmarks",
+      "subtitle": "Keep.md",
+      "description": "Find bookmarks, open them, change their details or archive them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.keep-md:search-bookmarks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "save-bookmark",
+      "title": "Save Bookmark",
+      "subtitle": "Keep.md",
+      "description": "Save a web address with a title and tags.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.keep-md:save-bookmark",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Keep API Key",
+      "description": "A key made in the connection settings of Keep.md.",
+      "placeholder": "Paste your Keep API key"
+    }
+  ],
+  "replaces": [
+    "raycast.keep-md",
+    "bdad048f-c566-4acd-82e3-5756f191d9f8"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

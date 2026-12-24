@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tesla-energy",
+  "slug": "tesla-energy",
+  "name": "Tesla Energy",
+  "version": "0.1.0",
+  "description": "Shows solar production, Powerwall charge, home use and grid exchange of a Tesla energy site.",
+  "author": "chrismessina",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tesla-energy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-solar-production",
+      "title": "Solar Production",
+      "subtitle": "Tesla Energy",
+      "description": "Charts and totals for a day, week, month or year",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla-energy:view-solar-production",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar-status",
+      "title": "Solar Status",
+      "subtitle": "Tesla Energy",
+      "description": "Keeps the current solar power in the menu bar",
+      "mode": "menu-bar",
+      "interval": "10m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.tesla-energy:menu-bar-status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "showTodaySummary",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Today Summary",
+      "label": "Show",
+      "description": "Puts a short text about the day above the charts"
+    },
+    {
+      "name": "verboseLogging",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Verbose Logging",
+      "label": "Enable verbose logging",
+      "description": "Writes the time and result of each request to the log, without private data"
+    }
+  ],
+  "replaces": [
+    "raycast.tesla-energy",
+    "5c476d5a-b440-42dc-9b4e-7bf478a162d6"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "shell.open",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.signal-500",
+  "slug": "signal-500",
+  "name": "Signal 500",
+  "version": "0.1.0",
+  "description": "Search the Signal 500, a scored list of news and expert websites by feeds.bar.",
+  "author": "graeme_chard",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/signal-500/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-signal-500",
+      "title": "Search the Signal 500",
+      "description": "Find a source, open its website or copy its feed address",
+      "mode": "view",
+      "keywords": [
+        "news",
+        "rss",
+        "feeds",
+        "feedsbar"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.signal-500:search-signal-500",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.signal-500",
+    "85a34536-0158-4e9b-8443-109bee815285"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

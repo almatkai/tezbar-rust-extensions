@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fleeting",
+  "slug": "fleeting",
+  "name": "Fleeting",
+  "version": "0.1.0",
+  "description": "Open Fleeting's made-up office meetings and put them in your calendar.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fleeting/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "start-meeting",
+      "title": "Start Meeting",
+      "subtitle": "Fleeting",
+      "description": "Choose a made-up meeting and open it in the browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fleeting:start-meeting",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "block-calendar",
+      "title": "Block Calendar",
+      "subtitle": "Fleeting",
+      "description": "Prepare a calendar event for one of the meetings.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.fleeting:block-calendar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-meeting",
+      "title": "Quick Meeting",
+      "subtitle": "Fleeting",
+      "description": "Open the preferred meeting or a random one at once.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fleeting:quick-meeting",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "preferredMeeting",
+      "type": "dropdown",
+      "required": false,
+      "default": "standup",
+      "title": "Preferred Meeting",
+      "description": "The meeting Quick Meeting opens and Block Calendar starts with.",
+      "data": [
+        {
+          "title": "Engineering Standup",
+          "value": "standup"
+        },
+        {
+          "title": "Client Sales Call",
+          "value": "sales"
+        },
+        {
+          "title": "API Design Review",
+          "value": "api"
+        },
+        {
+          "title": "AppSec Review",
+          "value": "appsec"
+        },
+        {
+          "title": "Scoping Call",
+          "value": "scoping"
+        },
+        {
+          "title": "Project Status Meeting",
+          "value": "pm"
+        },
+        {
+          "title": "Vendor Security Review",
+          "value": "vendor"
+        },
+        {
+          "title": "Quarterly All-Hands",
+          "value": "allhands"
+        },
+        {
+          "title": "IT Incident War Room",
+          "value": "incident"
+        },
+        {
+          "title": "Before the Host Joins",
+          "value": "gossip"
+        },
+        {
+          "title": "Healthy Workplace Working Group",
+          "value": "wellbeing"
+        },
+        {
+          "title": "Offsite Planning Sync",
+          "value": "flirt"
+        },
+        {
+          "title": "Ops Weekly (Flight Deck Edition)",
+          "value": "pilots"
+        },
+        {
+          "title": "Ransomware Crisis Bridge",
+          "value": "ransomware"
+        }
+      ]
+    },
+    {
+      "name": "quickLaunchMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "preferred",
+      "title": "Quick Meeting Mode",
+      "description": "Whether Quick Meeting opens your preferred meeting or any of them.",
+      "data": [
+        {
+          "title": "Preferred Meeting",
+          "value": "preferred"
+        },
+        {
+          "title": "Random Meeting",
+          "value": "random"
+        }
+      ]
+    },
+    {
+      "name": "preferredCalendar",
+      "type": "dropdown",
+      "required": false,
+      "default": "google",
+      "title": "Preferred Calendar",
+      "description": "The calendar Block Calendar offers first.",
+      "data": [
+        {
+          "title": "Google Calendar",
+          "value": "google"
+        },
+        {
+          "title": "Outlook",
+          "value": "outlook"
+        },
+        {
+          "title": "Calendar File (.ics)",
+          "value": "ics"
+        }
+      ]
+    },
+    {
+      "name": "defaultDuration",
+      "type": "dropdown",
+      "required": false,
+      "default": "30",
+      "title": "Default Duration",
+      "description": "How long a new event lasts unless you change it.",
+      "data": [
+        {
+          "title": "15 minutes",
+          "value": "15"
+        },
+        {
+          "title": "30 minutes",
+          "value": "30"
+        },
+        {
+          "title": "45 minutes",
+          "value": "45"
+        },
+        {
+          "title": "60 minutes",
+          "value": "60"
+        },
+        {
+          "title": "90 minutes",
+          "value": "90"
+        },
+        {
+          "title": "120 minutes",
+          "value": "120"
+        }
+      ]
+    },
+    {
+      "name": "defaultPrivate",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Event Visibility",
+      "label": "Private by default",
+      "description": "Asks the calendar to hide the details of the event from others."
+    },
+    {
+      "name": "includeJoinLink",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Join Link",
+      "label": "Include join link by default",
+      "description": "Puts the address of the meeting into the place and the notes of the event."
+    }
+  ],
+  "replaces": [
+    "raycast.fleeting",
+    "e794eb1c-0e73-4a2f-b8d7-b0b16ee21af2"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

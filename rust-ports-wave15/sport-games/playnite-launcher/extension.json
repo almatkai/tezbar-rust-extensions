@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.playnite-launcher",
+  "slug": "playnite-launcher",
+  "name": "Playnite Launcher",
+  "version": "0.1.0",
+  "description": "Search your Playnite library and start a game.",
+  "author": "bennettsh",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/playnite-launcher/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "play-game",
+      "title": "Play Game",
+      "subtitle": "Playnite",
+      "description": "Search your Playnite library and start a game",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "includeHidden",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Include Hidden Games",
+          "label": "Include Hidden Games",
+          "description": "Also show games that are hidden in Playnite"
+        },
+        {
+          "name": "defaultFilter",
+          "type": "dropdown",
+          "required": false,
+          "default": "installed",
+          "title": "Default Filter",
+          "label": "Default Filter",
+          "description": "Which games the command shows first",
+          "data": [
+            {
+              "title": "Installed",
+              "value": "installed"
+            },
+            {
+              "title": "Not Installed",
+              "value": "notInstalled"
+            },
+            {
+              "title": "All Games",
+              "value": "all"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.playnite-launcher:play-game",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "customPlaynitePath",
+      "type": "directory",
+      "required": false,
+      "title": "Custom Playnite Installation Folder",
+      "description": "Folder with Playnite's data. Needed only for a portable version."
+    }
+  ],
+  "replaces": [
+    "raycast.playnite-launcher",
+    "2e2e98ad-ff68-44a9-bd19-cc5e586b52f2"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

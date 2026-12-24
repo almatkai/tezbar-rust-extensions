@@ -71,6 +71,8 @@ fn result_row(view: &mut ui::View, at: usize, found: &Value) -> Option<Value> {
     Some(row)
 }
 
+const HINT: &str = "Brand name or web address";
+
 async fn search(state: &mut Value, draw: Draw) -> Value {
     let query = ui::text(shared::top(state), "q").to_owned();
     let mut found = Value::Null;
@@ -78,7 +80,12 @@ async fn search(state: &mut Value, draw: Draw) -> Value {
         let url = format!("{API}/search/{}", sdk::encode_component(query.trim()));
         found = match web::Request::get(url).json().await {
             Ok(found) => found,
-            Err(reason) => return shared::trouble(state, TITLE, &reason),
+            Err(reason) => {
+                // The field stays, so that a failed search can be corrected.
+                let empty = ui::empty("List.EmptyView", "Could not load the brands", &reason, &[]);
+                let root = ui::node("List", shared::searchable(state, HINT), vec![empty]);
+                return shared::finish(ui::View::default(), state, TITLE, root);
+            }
         };
     }
     let mut view = ui::View::default();
@@ -95,7 +102,7 @@ async fn search(state: &mut Value, draw: Draw) -> Value {
         };
         rows.push(ui::empty("List.EmptyView", title, hint, &[]));
     }
-    let props = shared::searchable(state, "Brand name or web address");
+    let props = shared::searchable(state, HINT);
     draw.reply(shared::finish(view, state, TITLE, ui::node("List", props, rows)), None)
 }
 

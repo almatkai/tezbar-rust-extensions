@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.number-to-stacks",
+  "slug": "number-to-stacks",
+  "name": "Number to Stacks",
+  "version": "0.1.0",
+  "description": "Converts Minecraft item counts to stacks and back, for stacks of 64 and 16.",
+  "author": "sergi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/number-to-stacks/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "number-to-stacks",
+      "title": "Convert Minecraft Stacks",
+      "description": "Convert items to stacks, or stacks to items.",
+      "mode": "view",
+      "keywords": [
+        "stacks",
+        "minecraft",
+        "items"
+      ],
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "placeholder": "144 to stacks or 2 stacks to items",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.number-to-stacks:number-to-stacks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.number-to-stacks",
+    "4e62f147-19ea-44d6-8163-5103d9916bbb"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

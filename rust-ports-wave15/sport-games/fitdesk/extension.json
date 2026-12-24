@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fitdesk",
+  "slug": "fitdesk",
+  "name": "FitDesk",
+  "version": "0.1.0",
+  "description": "Short exercises for a break at the desk, a history of them and a reminder in the tray.",
+  "author": "rasheed_s",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fitdesk/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "start-workout",
+      "title": "Start Workout",
+      "subtitle": "FitDesk",
+      "description": "Do one short exercise after another",
+      "mode": "view",
+      "keywords": [
+        "exercise",
+        "fitness",
+        "break",
+        "stretch",
+        "health"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fitdesk:start-workout",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    },
+    {
+      "name": "browse-exercises",
+      "title": "Browse Exercises",
+      "subtitle": "FitDesk",
+      "description": "All exercises by body part",
+      "mode": "view",
+      "keywords": [
+        "catalog",
+        "list",
+        "workouts",
+        "fitness",
+        "browse"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fitdesk:browse-exercises",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    },
+    {
+      "name": "view-statistics",
+      "title": "View Statistics",
+      "subtitle": "FitDesk",
+      "description": "What you have done, by day, week and body part",
+      "mode": "view",
+      "keywords": [
+        "stats",
+        "history",
+        "progress",
+        "streak",
+        "tracking"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fitdesk:view-statistics",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "exercise-reminder",
+      "title": "Exercise Reminder",
+      "subtitle": "FitDesk",
+      "description": "Reminds you of a break from the menu bar or tray",
+      "mode": "menu-bar",
+      "keywords": [
+        "notification",
+        "alert",
+        "timer",
+        "reminder"
+      ],
+      "preferences": [
+        {
+          "name": "reminderInterval",
+          "type": "dropdown",
+          "required": false,
+          "default": "45",
+          "title": "Reminder Interval",
+          "description": "Time between two reminders",
+          "data": [
+            {
+              "title": "Every 30 minutes",
+              "value": "30"
+            },
+            {
+              "title": "Every 45 minutes",
+              "value": "45"
+            },
+            {
+              "title": "Every 60 minutes",
+              "value": "60"
+            },
+            {
+              "title": "Every 90 minutes",
+              "value": "90"
+            },
+            {
+              "title": "Every 2 hours",
+              "value": "120"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fitdesk:exercise-reminder",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.fitdesk",
+    "76ea3d0f-518b-4464-ade1-daf710897a90"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "notifications.show"
+  ],
+  "artifacts": {},
+  "files": {}
+}

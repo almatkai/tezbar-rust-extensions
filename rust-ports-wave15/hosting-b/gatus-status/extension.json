@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gatus-status",
+  "slug": "gatus-status",
+  "name": "Gatus Status",
+  "version": "0.1.0",
+  "description": "Shows which endpoints watched by your Gatus server are up, with checks, uptime and response times.",
+  "author": "romain_lajeunesse",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gatus-status/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-statuses",
+      "title": "Gatus Statuses",
+      "subtitle": "Gatus",
+      "description": "Shows all endpoints and whether they are up. Updates every 30 seconds.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.gatus-status:list-statuses",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "gatusUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Gatus Base URL",
+      "description": "The address of your Gatus server, for example https://status.twin.sh.",
+      "placeholder": "https://status.twin.sh"
+    },
+    {
+      "name": "authToken",
+      "type": "password",
+      "required": false,
+      "title": "Bearer Token (optional)",
+      "description": "Only needed if your Gatus server asks for a bearer token."
+    }
+  ],
+  "replaces": [
+    "raycast.gatus-status",
+    "c78e419b-b5a8-436f-8dcd-19f4a14479c1"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

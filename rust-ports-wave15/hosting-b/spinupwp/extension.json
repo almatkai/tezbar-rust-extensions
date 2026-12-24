@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.spinupwp",
+  "slug": "spinupwp",
+  "name": "SpinupWP",
+  "version": "0.1.0",
+  "description": "SpinupWP servers, WordPress sites and events, for one or several accounts.",
+  "author": "damiengorin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/spinupwp/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "spinupwp-dashboard",
+      "title": "Open Dashboard",
+      "subtitle": "SpinupWP",
+      "description": "Opens SpinupWP in the browser.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.spinupwp:spinupwp-dashboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "spinupwp-servers",
+      "title": "View Servers",
+      "subtitle": "SpinupWP",
+      "description": "Shows your servers, and restarts them or their services.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spinupwp:spinupwp-servers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "spinupwp-sites",
+      "title": "View Sites",
+      "subtitle": "SpinupWP",
+      "description": "Shows your sites. Clears caches, corrects file permissions, deploys from Git and deletes sites.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spinupwp:spinupwp-sites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "spinupwp-events",
+      "title": "View Events",
+      "subtitle": "SpinupWP",
+      "description": "Shows what SpinupWP did recently, with the output.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.spinupwp:spinupwp-events",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "spinupwp-accounts",
+      "title": "Manage Accounts",
+      "subtitle": "SpinupWP",
+      "description": "Adds, changes, switches and deletes the accounts saved on this computer.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spinupwp:spinupwp-accounts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": false,
+      "title": "API Token (Default Account)",
+      "description": "Used while no account is saved with the command Manage Accounts.",
+      "placeholder": "Enter your SpinupWP API token"
+    }
+  ],
+  "replaces": [
+    "raycast.spinupwp",
+    "5a98fe0c-c45e-4a72-b478-563f5198213e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

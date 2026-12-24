@@ -1,0 +1,172 @@
+[
+  {
+    "slug": "otp-inbox",
+    "storeId": "3ec72d95-e3e1-4669-b5a6-fec57a442db3",
+    "storeUrl": "https://www.raycast.com/chroxify/otp-inbox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/otp-inbox/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "otp-inbox": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "google-contacts",
+    "storeId": "9bcab4d4-94cb-4063-aced-6ece821f0aa3",
+    "storeUrl": "https://www.raycast.com/aic/google-contacts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/google-contacts/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-contacts": "view",
+      "quick-add-contact": "no-view",
+      "create-contact": "view"
+    },
+    "aiToolsNotPorted": [
+      "google-contacts"
+    ]
+  },
+  {
+    "slug": "luma",
+    "storeId": "ce53a5c2-1161-449a-9b1a-16dd98f7f660",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/luma",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/luma/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "discover-events": "view",
+      "search-events": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-events",
+      "get-place-events"
+    ]
+  },
+  {
+    "slug": "morgen-calendar",
+    "storeId": "2f7b6e4b-1ba7-4dd6-b1cc-f34ecbe0c0d0",
+    "storeUrl": "https://www.raycast.com/ctacta621/morgen-calendar",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/morgen-calendar/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-event": "view",
+      "events": "view",
+      "create-task": "view",
+      "tasks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "keep-md",
+    "storeId": "bdad048f-c566-4acd-82e3-5756f191d9f8",
+    "storeUrl": "https://www.raycast.com/perry/keep-md",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/keep-md/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-bookmarks": "view",
+      "save-bookmark": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "memo-to-flomo",
+    "storeId": "a9cc06d4-d7a3-43f6-b34a-37cf512d25bc",
+    "storeUrl": "https://www.raycast.com/moose_zhang/memo-to-flomo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/memo-to-flomo/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "send-memo": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "napkin",
+    "storeId": "9ed69bac-a039-4084-b550-b6faa0821ff1",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/napkin",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/napkin/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "generate-visual": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fleeting",
+    "storeId": "e794eb1c-0e73-4a2f-b8d7-b0b16ee21af2",
+    "storeUrl": "https://www.raycast.com/0xdhrv/fleeting",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fleeting/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "start-meeting": "view",
+      "block-calendar": "view",
+      "quick-meeting": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "list-meetings",
+      "open-meeting",
+      "copy-meeting-link",
+      "set-favorite",
+      "block-calendar"
+    ]
+  },
+  {
+    "slug": "fibery-quick-capture",
+    "storeId": "776530d2-7dc9-40d5-8f40-2056aaaaed23",
+    "storeUrl": "https://www.raycast.com/janjezek/fibery-quick-capture",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fibery-quick-capture/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-task": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cognimemo",
+    "storeId": "1de11337-ef11-4b36-8f81-90012d641b3a",
+    "storeUrl": "https://www.raycast.com/sami_ullah_tufail/cognimemo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cognimemo/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "add-memory": "view",
+      "search-memories": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

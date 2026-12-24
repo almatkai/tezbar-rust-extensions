@@ -344,7 +344,7 @@ impl App for Infisical {
         match text(screen, "name") {
             "projects" => {
                 let organization = kit::setting(&self.preferences, "organizationId", "organization ID", ("Open Infisical", &client.site))?;
-                screen["rows"] = client.get(&format!("v2/organizations/{}/workspaces", enc(&organization))).await?["workspaces"].take();
+                screen["rows"] = client.get(&format!("v2/organizations/{}/workspaces", enc(&organization))).await?["workspaces"].clone();
             }
             "details" => {
                 let mut answer = client.get(&format!("v2/workspace/{}", enc(text(&screen["project"], "slug")))).await?;
@@ -358,9 +358,9 @@ impl App for Infisical {
                 let secrets = format!("v3/secrets/raw?{query}&secretPath={path}&expandSecretReferences=true");
                 // The first request logs in, so the second finds the token.
                 let folders = client.get(&folders).await?;
-                let mut secrets = client.get(&secrets).await?;
+                let secrets = client.get(&secrets).await?;
                 screen["folders"] = folders["folders"].clone();
-                screen["secrets"] = secrets["secrets"].take();
+                screen["secrets"] = secrets["secrets"].clone();
             }
             _ => {}
         }

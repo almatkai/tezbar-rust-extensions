@@ -1,0 +1,161 @@
+[
+  {
+    "slug": "openrouter-manager",
+    "storeId": "2d638b42-9870-4c25-8f47-7e0db7558731",
+    "storeUrl": "https://www.raycast.com/ClaPalo/openrouter-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/openrouter-manager/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "show-credits": "view",
+      "show-api-keys": "view",
+      "create-api-key": "view",
+      "update-api-key": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "models-dev",
+    "storeId": "3f8f23e0-5d96-4b31-9c90-d8772ba447f3",
+    "storeUrl": "https://www.raycast.com/carlesandres/models-dev",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/models-dev/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-models": "view",
+      "search-providers": "view"
+    },
+    "aiToolsNotPorted": [
+      "query-models"
+    ]
+  },
+  {
+    "slug": "ai-stats",
+    "storeId": "4ec612c4-22e4-4696-88c9-24e0c95cc492",
+    "storeUrl": "https://www.raycast.com/JonathanRReed/ai-stats",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ai-stats/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "view": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kimi-for-coding",
+    "storeId": "2c6e2909-0c65-4ce6-bcd8-c43fe775b9af",
+    "storeUrl": "https://www.raycast.com/geekdada/kimi-for-coding",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kimi-for-coding/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "kimi-for-coding-usage": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "botpress",
+    "storeId": "f4fb7a64-dc81-4219-aa2e-9ba0397c83df",
+    "storeUrl": "https://www.raycast.com/ermek_barmashev/botpress",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/botpress/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-bots": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chatbase",
+    "storeId": "f1857804-1e5c-4fd7-a499-aa76ab9ace76",
+    "storeUrl": "https://www.raycast.com/xmok/chatbase",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chatbase/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-agents": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "minimax-ai",
+    "storeId": "66039cfe-0d3e-416a-aaef-ae5716083861",
+    "storeUrl": "https://www.raycast.com/monfortegg/minimax-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/minimax-ai/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "ask-ai": "view",
+      "ai-chat": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cloudflare-ai",
+    "storeId": "de26b131-4762-4363-9146-fec7874c508d",
+    "storeUrl": "https://www.raycast.com/dharmin_nagar/cloudflare-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cloudflare-ai/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "query-cloudflare-ai": "view",
+      "conversations": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "manus",
+    "storeId": "54949035-b286-4a4f-afad-68c0817659c4",
+    "storeUrl": "https://www.raycast.com/KthKuang/manus",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/manus/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-tasks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "manus-manager",
+    "storeId": "a648f5a0-dafd-4a2f-af94-ac9f5bd6ddec",
+    "storeUrl": "https://www.raycast.com/wong2/manus-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/manus-manager/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "recent-tasks": "view",
+      "create-task": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

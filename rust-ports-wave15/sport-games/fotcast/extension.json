@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fotcast",
+  "slug": "fotcast",
+  "name": "Fotcast",
+  "version": "0.1.0",
+  "description": "Football matches of the day with live scores from FotMob, and the teams and leagues you follow.",
+  "author": "fcarysnyder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fotcast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "matches",
+      "title": "Matches",
+      "description": "Matches of a day in the big leagues and in the ones you follow",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fotcast:matches",
+        "recommendation": 0
+      },
+      "refreshMs": 60000
+    },
+    {
+      "name": "favorites",
+      "title": "Favorites",
+      "description": "Choose the teams and leagues you follow",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.fotcast:favorites",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.fotcast",
+    "a7f56ca0-a229-47bb-b8d9-06a05c995cc5"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

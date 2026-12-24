@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.linkpilot",
+  "slug": "linkpilot",
+  "name": "LinkPilot",
+  "version": "0.1.0",
+  "description": "Send a secret as an encrypted link that opens once, and shorten addresses.",
+  "author": "tetracorellc",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/linkpilot/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-secret",
+      "title": "Create Secret Link",
+      "subtitle": "LinkPilot",
+      "description": "Encrypt text on this computer and get a link that opens it once",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.linkpilot:create-secret",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shorten-link",
+      "title": "Shorten Link",
+      "subtitle": "LinkPilot",
+      "description": "Shorten the copied address or one you type",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.linkpilot:shorten-link",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your LinkPilot API key. It starts with lp_live_.",
+      "placeholder": "Create one at uselinkpilot.com/app/api-keys"
+    }
+  ],
+  "replaces": [
+    "raycast.linkpilot",
+    "b95292cc-226f-4a62-8fde-1e6a2d96a2e6"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

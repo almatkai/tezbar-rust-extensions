@@ -1,0 +1,181 @@
+[
+  {
+    "slug": "tasklink",
+    "storeId": "a45675cc-8d49-4ba0-a478-f2f804bfe322",
+    "storeUrl": "https://www.raycast.com/jrodalo/tasklink",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tasklink/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "issue_id_to_html_link": "no-view",
+      "issue_id_to_markdown_link": "no-view",
+      "open_selected_issues": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "atomtick",
+    "storeId": "1687d1a2-8dfc-427e-bae8-daf7519e02e8",
+    "storeUrl": "https://www.raycast.com/IngoJ/atomtick",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/atomtick/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "analog-clock": "view",
+      "copy-atomic-time": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "keeply",
+    "storeId": "4687a839-110d-4250-b2eb-950a6a9b9e9c",
+    "storeUrl": "https://www.raycast.com/RolfKoenders/keeply",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/keeply/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-bookmarks": "view",
+      "add-bookmark": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mnemosyne",
+    "storeId": "039d9102-29bb-4c9e-951a-e82a9dc8b43d",
+    "storeUrl": "https://www.raycast.com/dort/mnemosyne",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mnemosyne/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "mneme": "no-view",
+      "quick-mneme": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "notaday",
+    "storeId": "da0a67b4-1e4b-42b3-8cd6-e0a0fb67305f",
+    "storeUrl": "https://www.raycast.com/alexander_sattler/notaday",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/notaday/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-entries": "view",
+      "create-entry": "view",
+      "manage-tags": "view",
+      "manage-spaces": "view",
+      "manage-channels": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kaneo-for-raycast",
+    "storeId": "14bd01be-ed86-4d51-bc3d-78b704652c00",
+    "storeUrl": "https://www.raycast.com/Baldy/kaneo-for-raycast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kaneo-for-raycast/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-projects": "view",
+      "create-task": "view",
+      "notifications": "view",
+      "my-tasks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "habitify-raycast",
+    "storeId": "0f6e3c1d-9806-4b4c-ae66-14e1b216bfd8",
+    "storeUrl": "https://www.raycast.com/razz13/habitify-raycast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/habitify-raycast/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "current-time-of-day": "view",
+      "areas": "view",
+      "today-stats": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "workflowy",
+    "storeId": "50913ad5-2d84-4f6c-a427-ef6bafd18705",
+    "storeUrl": "https://www.raycast.com/rodolfo_lopez/workflowy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/workflowy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-nodes": "view",
+      "quick-capture": "no-view",
+      "quick-capture-advanced": "view",
+      "add-to-today": "no-view",
+      "open-bookmark": "view",
+      "view-workflowy": "view",
+      "browse-tags": "view",
+      "complete-task": "view",
+      "sync-now": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "singularityapp",
+    "storeId": "21dbf042-212a-47be-a431-ae525270745f",
+    "storeUrl": "https://www.raycast.com/alikhil/singularityapp",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/singularityapp/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "home": "view",
+      "add-task": "view",
+      "zen-mode": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dida365",
+    "storeId": "7037b2b1-013b-484e-9218-2aca6e95a4ab",
+    "storeUrl": "https://www.raycast.com/ctacta621/dida365",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dida365/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "add-task": "view",
+      "tasks": "view",
+      "today-tasks": "view",
+      "postpone-task": "view",
+      "clipboard-to-task": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

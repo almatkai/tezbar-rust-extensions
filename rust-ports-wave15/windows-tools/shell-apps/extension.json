@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shell-apps",
+  "slug": "shell-apps",
+  "name": "Shell Apps",
+  "version": "0.1.0",
+  "description": "Save shell commands under a name and start them in PowerShell, Command Prompt or Windows Terminal.",
+  "author": "Kxrbx",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shell-apps/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "shell-apps",
+      "title": "Shell Apps",
+      "description": "Start, change or delete your saved shell commands.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "app",
+          "placeholder": "App name to launch",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.shell-apps:shell-apps",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-app",
+      "title": "Create Shell App",
+      "description": "Save a shell command under a name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.shell-apps:create-app",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultTerminal",
+      "type": "dropdown",
+      "required": false,
+      "default": "powershell",
+      "title": "Default Terminal",
+      "description": "The terminal that a new shell app starts with.",
+      "data": [
+        {
+          "title": "PowerShell",
+          "value": "powershell"
+        },
+        {
+          "title": "PowerShell 7",
+          "value": "powershell7"
+        },
+        {
+          "title": "Command Prompt",
+          "value": "cmd"
+        },
+        {
+          "title": "Windows Terminal",
+          "value": "wt"
+        }
+      ]
+    },
+    {
+      "name": "defaultKeepOpen",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Keep Window Open",
+      "label": "Keep terminal window open",
+      "description": "Whether the window of a new shell app stays open when its command has ended."
+    }
+  ],
+  "replaces": [
+    "raycast.shell-apps",
+    "2787eb56-784c-4616-94fb-c6f67df8e185"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

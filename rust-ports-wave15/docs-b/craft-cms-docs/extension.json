@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.craft-cms-docs",
+  "slug": "craft-cms-docs",
+  "name": "Craft CMS",
+  "version": "0.1.0",
+  "description": "Search the Craft CMS docs, knowledge base and glossary, and browse the Craft Plugin Store.",
+  "author": "bensomething",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/craft-cms-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-docs",
+      "title": "Search Documentation",
+      "description": "Search the docs, or browse the glossary and your bookmarks.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "term",
+          "type": "text",
+          "required": false,
+          "placeholder": "Search term"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "cmsVersion",
+          "type": "dropdown",
+          "required": true,
+          "default": "5.x",
+          "title": "Craft CMS Version",
+          "description": "Version of the Craft CMS docs to search.",
+          "data": [
+            {
+              "title": "6.x",
+              "value": "6.x"
+            },
+            {
+              "title": "5.x",
+              "value": "5.x"
+            },
+            {
+              "title": "4.x",
+              "value": "4.x"
+            },
+            {
+              "title": "3.x",
+              "value": "3.x"
+            },
+            {
+              "title": "2.x",
+              "value": "2.x"
+            },
+            {
+              "title": "1.x",
+              "value": "1.x"
+            }
+          ]
+        },
+        {
+          "name": "commerceVersion",
+          "type": "dropdown",
+          "required": true,
+          "title": "Craft Commerce Version",
+          "description": "Version of the Craft Commerce docs to search.",
+          "data": [
+            {
+              "title": "5.x",
+              "value": "5.x"
+            },
+            {
+              "title": "4.x",
+              "value": "4.x"
+            },
+            {
+              "title": "3.x",
+              "value": "3.x"
+            },
+            {
+              "title": "2.x",
+              "value": "2.x"
+            },
+            {
+              "title": "1.x",
+              "value": "1.x"
+            }
+          ]
+        },
+        {
+          "name": "viewMode",
+          "type": "dropdown",
+          "required": true,
+          "title": "View Mode",
+          "description": "Expanded shows a preview beside the results.",
+          "data": [
+            {
+              "title": "Expanded",
+              "value": "rich"
+            },
+            {
+              "title": "Compact",
+              "value": "compact"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.craft-cms-docs:search-docs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-plugins",
+      "title": "Search Plugins",
+      "description": "Browse Craft plugins and copy their install commands.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "term",
+          "type": "text",
+          "required": false,
+          "placeholder": "Search term"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.craft-cms-docs:search-plugins",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.craft-cms-docs",
+    "4413db08-eaf2-4f05-aaf7-039f3df7e6c1"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

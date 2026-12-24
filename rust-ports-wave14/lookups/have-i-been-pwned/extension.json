@@ -36,7 +36,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.have-i-been-pwned:breached-account",
         "recommendation": 0
@@ -62,7 +62,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.have-i-been-pwned:pwned-password",
         "recommendation": 0
@@ -80,7 +80,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.have-i-been-pwned:history",
         "recommendation": 0

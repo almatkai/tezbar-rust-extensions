@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cognimemo",
+  "slug": "cognimemo",
+  "name": "CogniMemo",
+  "version": "0.1.0",
+  "description": "Save texts and links to CogniMemo and find them again by meaning.",
+  "author": "sami_ullah_tufail",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cognimemo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "add-memory",
+      "title": "Add Memory",
+      "subtitle": "CogniMemo",
+      "description": "Save a text or a link as a memory.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cognimemo:add-memory",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-memories",
+      "title": "Search Memories",
+      "subtitle": "CogniMemo",
+      "description": "Find saved memories with a question or a few words.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cognimemo:search-memories",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The key from the integrations page of your CogniMemo account.",
+      "placeholder": "Enter your CogniMemo API Key"
+    }
+  ],
+  "replaces": [
+    "raycast.cognimemo",
+    "1de11337-ef11-4b36-8f81-90012d641b3a"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

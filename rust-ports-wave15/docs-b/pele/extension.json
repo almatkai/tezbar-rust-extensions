@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pele",
+  "slug": "pele",
+  "name": "Pele",
+  "version": "0.1.0",
+  "description": "Draw Mermaid diagrams on this computer and copy or save them as PNG or SVG.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pele/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "pele",
+      "title": "Create Diagram",
+      "subtitle": "Pele",
+      "description": "Draw the Mermaid code you selected or copied, or write a new diagram.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pele:pele",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "theme",
+      "type": "dropdown",
+      "required": false,
+      "default": "auto",
+      "title": "Default Theme",
+      "description": "Colors for new diagrams. The form can change them.",
+      "data": [
+        {
+          "title": "Match the System",
+          "value": "auto"
+        },
+        {
+          "title": "Light",
+          "value": "light"
+        },
+        {
+          "title": "Dark",
+          "value": "dark"
+        },
+        {
+          "title": "Flexoki Light",
+          "value": "flexoki-light"
+        },
+        {
+          "title": "Flexoki Dark",
+          "value": "flexoki-dark"
+        }
+      ]
+    },
+    {
+      "name": "scale",
+      "type": "dropdown",
+      "required": false,
+      "default": "2",
+      "title": "PNG Resolution",
+      "description": "Size of PNG images. No image is larger than 8,192 pixels per side or 16 megapixels.",
+      "data": [
+        {
+          "title": "1×",
+          "value": "1"
+        },
+        {
+          "title": "2×",
+          "value": "2"
+        },
+        {
+          "title": "3×",
+          "value": "3"
+        },
+        {
+          "title": "4×",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "name": "transparent",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Transparent Background",
+      "label": "Use a transparent canvas background",
+      "description": "Shapes and labels keep the colors of the theme."
+    },
+    {
+      "name": "saveFolder",
+      "type": "directory",
+      "required": false,
+      "title": "Save Folder",
+      "description": "Where images are saved. Without a folder, Downloads/Pele is used."
+    }
+  ],
+  "replaces": [
+    "raycast.pele",
+    "460e10b6-8ef3-4b0a-beca-45ef08f536a7"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "clipboard.writeImage",
+    "selection.read",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

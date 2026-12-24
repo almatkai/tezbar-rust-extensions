@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dida365",
+  "slug": "dida365",
+  "name": "Dida365",
+  "version": "0.1.0",
+  "description": "Add tasks to Dida365, the Chinese edition of TickTick, look through open ones, complete them or move them to another day.",
+  "author": "ctacta621",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dida365/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "add-task",
+      "title": "Add Task",
+      "subtitle": "Dida365",
+      "description": "Add a task with a date, a priority, a reminder and a checklist",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.dida365:add-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tasks",
+      "title": "Tasks",
+      "subtitle": "Dida365",
+      "description": "See your open tasks and complete them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.dida365:tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "today-tasks",
+      "title": "Today Tasks",
+      "subtitle": "Dida365",
+      "description": "See and complete the tasks due today",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.dida365:today-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "postpone-task",
+      "title": "Postpone Task",
+      "subtitle": "Dida365",
+      "description": "Move a task to another day or time",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.dida365:postpone-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clipboard-to-task",
+      "title": "Clipboard to Task",
+      "subtitle": "Dida365",
+      "description": "Turn each line of the clipboard into a task",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.dida365:clipboard-to-task",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": false,
+      "title": "Dida365 API Token",
+      "description": "Create the token in Dida365 on the web, under Settings, Account & Security."
+    },
+    {
+      "name": "timeZone",
+      "type": "dropdown",
+      "required": false,
+      "default": "system",
+      "title": "Time Zone",
+      "description": "The zone that due dates are read and written in. Asia/Shanghai suits accounts in China.",
+      "data": [
+        {
+          "title": "System Default",
+          "value": "system"
+        },
+        {
+          "title": "China Standard Time",
+          "value": "Asia/Shanghai"
+        },
+        {
+          "title": "UTC",
+          "value": "UTC"
+        },
+        {
+          "title": "US Eastern",
+          "value": "America/New_York"
+        },
+        {
+          "title": "US Pacific",
+          "value": "America/Los_Angeles"
+        },
+        {
+          "title": "Central Europe",
+          "value": "Europe/Berlin"
+        },
+        {
+          "title": "United Kingdom",
+          "value": "Europe/London"
+        },
+        {
+          "title": "Japan",
+          "value": "Asia/Tokyo"
+        },
+        {
+          "title": "Singapore",
+          "value": "Asia/Singapore"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.dida365",
+    "7037b2b1-013b-484e-9218-2aca6e95a4ab"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

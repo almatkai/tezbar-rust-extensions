@@ -1,0 +1,289 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.workflowy",
+  "slug": "workflowy",
+  "name": "Workflowy",
+  "version": "0.1.0",
+  "description": "Search your Workflowy outline, add items to it, open places and tags, and check off tasks.",
+  "author": "rodolfo_lopez",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/workflowy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-nodes",
+      "title": "Search Workflowy",
+      "description": "Find any item of your outline by its words",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy:search-nodes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-capture",
+      "title": "Quick Capture",
+      "description": "Add typed or selected text to your default place",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "Task or note...",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy:quick-capture",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-capture-advanced",
+      "title": "Capture Item",
+      "description": "Add an item with a note and choose where it goes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy:quick-capture-advanced",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-to-today",
+      "title": "Add to Today",
+      "description": "Add typed or selected text as a to-do for today",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "Task or note...",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy:add-to-today",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-bookmark",
+      "title": "Open Workflowy Location",
+      "description": "Go to a shortcut of your account or to a saved place",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy:open-bookmark",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-workflowy",
+      "title": "View Workflowy",
+      "description": "Look through one place and the items inside it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy:view-workflowy",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-tags",
+      "title": "Browse Workflowy Tags",
+      "description": "See your tags and the items that have them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy:browse-tags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "complete-task",
+      "title": "Complete Workflowy Task",
+      "description": "Find an open item and check it off",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy:complete-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sync-now",
+      "title": "Sync Workflowy Cache",
+      "description": "Fetch the whole outline again now",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workflowy:sync-now",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Workflowy API Key",
+      "description": "Create the key at workflowy.com/api-key/."
+    },
+    {
+      "name": "cacheStaleMinutes",
+      "type": "textfield",
+      "required": false,
+      "default": "60",
+      "title": "Cache Refresh Interval (minutes)",
+      "description": "Search uses a copy of your outline on this computer. The copy is fetched again when it is older than this."
+    },
+    {
+      "name": "capturePosition",
+      "type": "dropdown",
+      "required": false,
+      "default": "top",
+      "title": "Capture Position",
+      "description": "Where a new item goes among the others",
+      "data": [
+        {
+          "title": "Top",
+          "value": "top"
+        },
+        {
+          "title": "Bottom",
+          "value": "bottom"
+        }
+      ]
+    },
+    {
+      "name": "quickCaptureDefaultTarget",
+      "type": "textfield",
+      "required": false,
+      "default": "inbox",
+      "title": "Quick Capture Default Destination",
+      "description": "Where Quick Capture puts items: inbox, today, a shortcut, a saved bookmark or a full node ID"
+    },
+    {
+      "name": "quickCaptureDefaultType",
+      "type": "dropdown",
+      "required": false,
+      "default": "todo",
+      "title": "Quick Capture Default Type",
+      "description": "What Quick Capture creates",
+      "data": [
+        {
+          "title": "Todo",
+          "value": "todo"
+        },
+        {
+          "title": "Bullet",
+          "value": "bullet"
+        }
+      ]
+    },
+    {
+      "name": "viewDefaultTarget",
+      "type": "textfield",
+      "required": false,
+      "default": "inbox",
+      "title": "View Workflowy Default Location",
+      "description": "What View Workflowy opens: inbox, today, a shortcut, a saved bookmark or a full node ID"
+    },
+    {
+      "name": "openWorkflowyLocationTarget",
+      "type": "dropdown",
+      "required": false,
+      "default": "app",
+      "title": "Open Workflowy Links In",
+      "description": "Where links to your outline open",
+      "data": [
+        {
+          "title": "Desktop App",
+          "value": "app"
+        },
+        {
+          "title": "Web App",
+          "value": "web"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.workflowy",
+    "50913ad5-2d84-4f6c-a427-ef6bafd18705"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "selection.read",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

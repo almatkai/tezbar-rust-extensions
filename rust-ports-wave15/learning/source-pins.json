@@ -1,0 +1,178 @@
+[
+  {
+    "slug": "vocabulary-builder",
+    "storeId": "89565512-0955-4c50-bc34-1db1d218bca7",
+    "storeUrl": "https://www.raycast.com/stefann/vocabulary-builder",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vocabulary-builder/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-words": "view",
+      "manage-languages": "view",
+      "statistics-and-overview": "view",
+      "quick-add": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "leitnerbox",
+    "storeId": "8de74877-c54e-4b47-b7bc-276264a6b553",
+    "storeUrl": "https://www.raycast.com/gzyannick/leitnerbox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/leitnerbox/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-a-question": "view",
+      "daily-question": "view",
+      "information": "view"
+    },
+    "aiToolsNotPorted": [
+      "create-flashcard",
+      "list-flashcards",
+      "list-due-flashcards"
+    ]
+  },
+  {
+    "slug": "flashcards",
+    "storeId": "ccbe0dd8-a23e-454e-8bf2-d6e5be901f2b",
+    "storeUrl": "https://www.raycast.com/Paul12169/flashcards",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/flashcards/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-card": "view",
+      "list-cards": "view",
+      "tags": "view",
+      "quiz": "view",
+      "import-cards": "view",
+      "export-cards": "view"
+    },
+    "aiToolsNotPorted": [
+      "generate-flashcards",
+      "search-flashcards",
+      "study-flashcards"
+    ]
+  },
+  {
+    "slug": "word4you",
+    "storeId": "56d3f944-621f-4ee2-b7c2-e72f0a8a5459",
+    "storeUrl": "https://www.raycast.com/gnehz972/word4you",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/word4you/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "learn-word": "view",
+      "compose-words": "view",
+      "flash-cards": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "word-research",
+    "storeId": "e5087546-0a08-4414-bb2f-f48d69d86198",
+    "storeUrl": "https://www.raycast.com/0xdhrv/word-research",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/word-research/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "discover-word": "view",
+      "view-stats": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pronounce-the-word",
+    "storeId": "f9b39362-d495-4b6e-97aa-3d6be4c49bb4",
+    "storeUrl": "https://www.raycast.com/SandeepBaskaran/pronounce-the-word",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pronounce-the-word/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "pronounce": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "language-detector",
+    "storeId": "2010fbb2-c104-4a8a-961c-8aa76e01896d",
+    "storeUrl": "https://www.raycast.com/litomore/language-detector",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/language-detector/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "selectedTextToDetect": "no-view",
+      "textToDetect": "view",
+      "typeToDetect": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "finnish-dictionary",
+    "storeId": "fe3be3e8-af92-4799-a2ba-0e2c5041c989",
+    "storeUrl": "https://www.raycast.com/albertoxamin/finnish-dictionary",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/finnish-dictionary/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "fe": "view",
+      "ef": "view",
+      "general-lookup": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "phonetic-typing",
+    "storeId": "8dba155b-b3bd-4674-9cc6-5e44bf697370",
+    "storeUrl": "https://www.raycast.com/pgyogesh/phonetic-typing",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/phonetic-typing/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "phonetic-typing": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "manglish-keyboard",
+    "storeId": "1bb53877-7760-4bb4-a4ef-617fa06da9f7",
+    "storeUrl": "https://www.raycast.com/mohammed_sherin_mohammed/manglish-keyboard",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/manglish-keyboard/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "type-in-manglish": "view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

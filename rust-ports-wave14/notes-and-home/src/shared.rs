@@ -208,6 +208,14 @@ pub fn failed(state: &mut Value, title: &str, text: &str, back: bool) -> Value {
     view.finish(state, title, root)
 }
 
+/// The same for a list that the service searches: the field stays, so a failed search can be corrected.
+pub fn failed_search(state: &mut Value, title: &str, text: &str) -> Value {
+    let mut reply = failed(state, title, text, false);
+    let props = &mut reply["root"]["props"];
+    (props["__hasServerSearch"], props["filtering"]) = (json!(true), json!(false));
+    reply
+}
+
 pub fn go_back(view: &mut View, root: &mut Value) {
     root["props"]["backActionId"] = json!(view.callback("back", Value::Null));
 }

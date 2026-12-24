@@ -1,0 +1,176 @@
+[
+  {
+    "slug": "paperform",
+    "storeId": "536c5409-9bcd-45c4-92c1-5687e8fe9155",
+    "storeUrl": "https://www.raycast.com/parterburn/paperform",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/paperform/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-paperforms": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-paperforms"
+    ]
+  },
+  {
+    "slug": "shopify-shop",
+    "storeId": "da465d67-ab9d-4100-9b58-b7e7ed54f751",
+    "storeUrl": "https://www.raycast.com/0xdhrv/shopify-shop",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shopify-shop/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "browse-shop": "view",
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "woocommerce-quicker",
+    "storeId": "672a0d84-6bd6-40d8-ae09-133bfc0769fc",
+    "storeUrl": "https://www.raycast.com/g-mai/woocommerce-quicker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/woocommerce-quicker/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "woocommerce-orders": "view",
+      "woocommerce-customers": "view",
+      "woocommerce-products": "view",
+      "manage-stores": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "customer-io",
+    "storeId": "87b26040-e823-4510-8528-12bcdc6a47cd",
+    "storeUrl": "https://www.raycast.com/NathanThomassin/customer-io",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/customer-io/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "campaign-list": "view",
+      "broadcast-list": "view",
+      "segment-list": "view",
+      "customer-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "docuseal",
+    "storeId": "29d25a35-481a-4388-8982-2269a54a1b86",
+    "storeUrl": "https://www.raycast.com/xmok/docuseal",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/docuseal/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-templates": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "subnoto",
+    "storeId": "609a5aa8-feac-4c87-af75-721303416ece",
+    "storeUrl": "https://www.raycast.com/corentin_mors/subnoto",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/subnoto/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "upload-document": "view",
+      "list-workspaces": "view",
+      "list-envelopes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "paynow",
+    "storeId": "f1e114d5-fa9c-4d5d-b210-b411d8c82cb0",
+    "storeUrl": "https://www.raycast.com/maxijonson/paynow",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/paynow/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-stores": "view",
+      "list-products": "view",
+      "list-tags": "view",
+      "list-orders": "view",
+      "list-webhooks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "marble",
+    "storeId": "a7da6a19-e900-43ee-aa5f-08aa72eb13ee",
+    "storeUrl": "https://www.raycast.com/dominikdev/marble",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/marble/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "view-posts": "view",
+      "create-post": "view",
+      "view-authors": "view",
+      "create-author": "view",
+      "view-categories": "view",
+      "create-category": "view",
+      "view-tags": "view",
+      "create-tag": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sendy",
+    "storeId": "b18dacbf-96a7-47f1-9390-fb931ed2f7f3",
+    "storeUrl": "https://www.raycast.com/xmok/sendy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sendy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-brands": "view",
+      "check-subscriber-status": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zoho-mail",
+    "storeId": "7e7618c0-db18-4f9a-ae84-8966cd74a079",
+    "storeUrl": "https://www.raycast.com/xmok/zoho-mail",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zoho-mail/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "accounts": "view",
+      "domains": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

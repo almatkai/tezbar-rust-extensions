@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lemniscate-system-monitor",
+  "slug": "lemniscate-system-monitor",
+  "name": "Lemniscate | System Monitor",
+  "version": "0.1.0",
+  "description": "Processor and memory use as it changes, with the busiest programs and a way to end them.",
+  "author": "zhassulan_abdrakhmanov",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lemniscate-system-monitor/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-information",
+      "title": "Show System Information",
+      "description": "Shows processor and memory use and the busiest programs. Search finds any other program.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.lemniscate-system-monitor:show-information",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.lemniscate-system-monitor",
+    "4ad02659-88b6-4986-918e-56c884b57dc2"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

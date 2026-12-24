@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.openrouter-manager",
+  "slug": "openrouter-manager",
+  "name": "OpenRouter Manager",
+  "version": "0.1.0",
+  "description": "Check your OpenRouter credits and usage, and list, create, update and delete OpenRouter API keys.",
+  "author": "ClaPalo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/openrouter-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-credits",
+      "title": "Show Credits",
+      "description": "See how many credits you bought, used and have left.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.openrouter-manager:show-credits",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-api-keys",
+      "title": "Show API Keys",
+      "description": "List your API keys with their limits and usage, and change or delete them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.openrouter-manager:show-api-keys",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-api-key",
+      "title": "Create API Key",
+      "description": "Make an API key with an optional spending limit and expiry date.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.openrouter-manager:create-api-key",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "update-api-key",
+      "title": "Update API Key",
+      "description": "Change the name, limit or state of one key by its hash.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "hash",
+          "type": "text",
+          "placeholder": "API Key Hash",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.openrouter-manager:update-api-key",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "management_key",
+      "type": "password",
+      "required": true,
+      "title": "Management Key",
+      "description": "A management key from your OpenRouter settings. Ordinary API keys cannot manage other keys."
+    }
+  ],
+  "replaces": [
+    "raycast.openrouter-manager",
+    "2d638b42-9870-4c25-8f47-7e0db7558731"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.party-parrot",
+  "slug": "party-parrot",
+  "name": "Party Parrot",
+  "version": "0.1.0",
+  "description": "Shows a dancing parrot made of text.",
+  "author": "thomas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/party-parrot/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Celebrate",
+      "subtitle": "Party Parrot",
+      "description": "Watch the parrot dance.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.party-parrot:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.party-parrot",
+    "aeec1dee-b388-4d46-a433-a6107024b9cb"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

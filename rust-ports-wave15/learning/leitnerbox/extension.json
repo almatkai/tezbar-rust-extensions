@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.leitnerbox",
+  "slug": "leitnerbox",
+  "name": "Leitner Box",
+  "version": "0.1.0",
+  "description": "Learn with question cards in five boxes. What you know comes back later, what you forget comes back sooner.",
+  "author": "gzyannick",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/leitnerbox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-a-question",
+      "title": "Create a Question",
+      "subtitle": "LeitnerBox",
+      "description": "Write a question and its answer",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.leitnerbox:create-a-question",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "daily-question",
+      "title": "Daily Question",
+      "subtitle": "LeitnerBox",
+      "description": "Answer the questions that are due today",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.leitnerbox:daily-question",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "information",
+      "title": "Information",
+      "subtitle": "LeitnerBox",
+      "description": "Read how the Leitner system works",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.leitnerbox:information",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.leitnerbox",
+    "8de74877-c54e-4b47-b7bc-276264a6b553"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.woocommerce-quicker",
+  "slug": "woocommerce-quicker",
+  "name": "WooCommerce Quicker",
+  "version": "0.1.0",
+  "description": "Search the orders, customers and products of one or more WooCommerce stores.",
+  "author": "g-mai",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/woocommerce-quicker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "woocommerce-orders",
+      "title": "Search Orders",
+      "subtitle": "WooCommerce",
+      "description": "Recent orders, by status",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.woocommerce-quicker:woocommerce-orders",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "woocommerce-customers",
+      "title": "Search Customers",
+      "subtitle": "WooCommerce",
+      "description": "Customers and their details",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.woocommerce-quicker:woocommerce-customers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "woocommerce-products",
+      "title": "Search Products",
+      "subtitle": "WooCommerce",
+      "description": "Products with price and stock",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.woocommerce-quicker:woocommerce-products",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-stores",
+      "title": "Manage Stores",
+      "subtitle": "WooCommerce",
+      "description": "Add, edit or remove stores",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.woocommerce-quicker:manage-stores",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.woocommerce-quicker",
+    "672a0d84-6bd6-40d8-ae09-133bfc0769fc"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cyber-security-pulse",
+  "slug": "cyber-security-pulse",
+  "name": "Cyber Security Pulse",
+  "version": "0.1.0",
+  "description": "Security news from several feeds in one list, sorted by how serious they are.",
+  "author": "goran_breivik",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cyber-security-pulse/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "latest-news",
+      "title": "Cyber Security Pulse",
+      "subtitle": "Security news at a glance",
+      "description": "Recent security news, grouped by severity",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "feeds",
+          "type": "textfield",
+          "required": false,
+          "default": "BleepingComputer|https://www.bleepingcomputer.com/feed/, The Hacker News|https://feeds.feedburner.com/TheHackersNews, Krebs on Security|https://krebsonsecurity.com/feed/, CISA Alerts|https://www.cisa.gov/cybersecurity-advisories/all.xml, Schneier on Security|https://www.schneier.com/feed/atom/, SANS ISC|https://isc.sans.edu/rssfeed_full.xml",
+          "title": "Feed Sources",
+          "description": "Feeds to read, separated by commas. Write each one as Name|address, or only the address. An empty field brings back the standard feeds."
+        },
+        {
+          "name": "watchlist",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "title": "Priority Watchlist",
+          "description": "Products to show first under “Watched”, separated by commas. Join other names with |, for example Linux|kernel. Package addresses such as pkg:npm/express work too."
+        },
+        {
+          "name": "extraCritical",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "title": "Extra Critical Keywords",
+          "description": "More words that make an item Critical, separated by commas. The title and the text are searched."
+        },
+        {
+          "name": "extraHigh",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "title": "Extra High Keywords",
+          "description": "More words that make an item High, separated by commas."
+        },
+        {
+          "name": "extraMedium",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "title": "Extra Medium Keywords",
+          "description": "More words that make an item Medium, separated by commas."
+        },
+        {
+          "name": "denylist",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "title": "Denylist",
+          "description": "Items with one of these words are hidden. Separate the words with commas, for example Android, crypto."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cyber-security-pulse:latest-news",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cyber-security-pulse",
+    "f5fa08d7-b099-49a3-9b21-4a740390dd75"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

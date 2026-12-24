@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.manifest-viewer",
+  "slug": "manifest-viewer",
+  "name": "Manifest Viewer",
+  "version": "0.1.0",
+  "description": "Read HLS, DASH and WebVTT manifests by address and follow the streams, segments and keys they link to.",
+  "author": "stonko1994",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/manifest-viewer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-manifest",
+      "title": "View Manifest",
+      "description": "Load a streaming manifest and look through its parts",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "Manifest URL",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.manifest-viewer:view-manifest",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.manifest-viewer",
+    "708188cb-1207-42ac-9dc1-f4bbf5e7875d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}
