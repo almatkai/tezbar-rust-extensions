@@ -318,7 +318,7 @@ repeat with candidate in ({front} & browsers & {"Safari"})
     end if
   end if
 end repeat"#;
-    let run = tokio::process::Command::new("/usr/bin/osascript")
+    let run = tokio::process::Command::new(tezbar_port_kit::tool::system("/usr/bin/osascript"))
         .args(["-e", SCRIPT])
         .stdin(std::process::Stdio::null())
         .kill_on_drop(true)

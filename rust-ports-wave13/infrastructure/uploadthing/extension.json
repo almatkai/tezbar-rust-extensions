@@ -81,7 +81,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.uploadthing:list-files",
         "recommendation": 0

@@ -28,7 +28,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 30000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.bitbucket:searchRepositories",
         "recommendation": 0

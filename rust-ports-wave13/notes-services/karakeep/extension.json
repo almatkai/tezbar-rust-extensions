@@ -28,7 +28,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:bookmarks",
         "recommendation": 0
@@ -46,7 +46,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:lists",
         "recommendation": 0
@@ -64,7 +64,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:tags",
         "recommendation": 0
@@ -82,7 +82,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:createBookmark",
         "recommendation": 0
@@ -100,7 +100,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:createNote",
         "recommendation": 0
@@ -118,7 +118,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:createList",
         "recommendation": 0
@@ -136,7 +136,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:notes",
         "recommendation": 0
@@ -154,7 +154,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:highlights",
         "recommendation": 0
@@ -172,7 +172,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:stats",
         "recommendation": 0
@@ -190,7 +190,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:backups",
         "recommendation": 0
@@ -208,7 +208,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 90000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.karakeep:quickBookmark",
         "recommendation": 0

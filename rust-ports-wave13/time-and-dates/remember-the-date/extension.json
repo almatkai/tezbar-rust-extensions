@@ -28,7 +28,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.remember-the-date:index",
         "recommendation": 0
@@ -46,7 +46,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.remember-the-date:list",
         "recommendation": 0
@@ -64,7 +64,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.remember-the-date:menu-bar",
         "recommendation": 0
@@ -82,7 +82,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.remember-the-date:up-next",
         "recommendation": 0

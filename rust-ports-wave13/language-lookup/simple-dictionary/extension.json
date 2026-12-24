@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.simple-dictionary:history",
         "recommendation": 0
@@ -44,7 +44,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.simple-dictionary:list",
         "recommendation": 0
@@ -325,7 +325,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.simple-dictionary:search",
         "recommendation": 0

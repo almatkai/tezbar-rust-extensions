@@ -159,7 +159,7 @@ class Port:
                     said = frame["error"]["message"] if "error" in frame else " ".join(
                         e.get("title") or "" for e in (frame["result"] or {}).get("effects") or []
                         if e.get("style") == "failure")
-                    assert error in said, frame
+                    assert error and error in said, frame  # an empty text would match anything
                     return None
                 assert "error" not in frame, frame
                 return check_view(frame["result"]) if isinstance(frame["result"], dict) else frame["result"]
@@ -251,10 +251,50 @@ def web(routes):
         server.server_close()
 
 
+def windows_only(test):
+    """For behaviour that exists only on Windows."""
+    test.platform = "win32"
+    return test
+
+
+def mac_only(test):
+    test.platform = "darwin"
+    return test
+
+
+class FakeTools:
+    """Stand-ins for the macOS programs that a test build starts, such as `osascript`.
+
+    Each value is Python source; `sys.argv` holds the arguments. Pass `env` to `Port`. Programs
+    that are not given do not exist, so nothing real can ever start."""
+
+    def __init__(self, folder, **sources):
+        self.folder, self.log = Path(folder) / "fake-tools", Path(folder) / "fake-tools.log"
+        self.folder.mkdir(parents=True, exist_ok=True)
+        self.env = {"TEZBAR_PORT_FIXTURE_TOOLS": str(self.folder)}
+        for name, source in sources.items():
+            self.put(name, source)
+
+    def put(self, name, source):
+        path = self.folder / name
+        path.write_text(f"#!{sys.executable} -IB\nimport json, sys\nwith open({str(self.log)!r}, 'a') as log:\n"
+                        f"    log.write(json.dumps([{name!r}, *sys.argv[1:]]) + '\\n')\n{source}\n", encoding="utf-8")
+        path.chmod(0o755)
+
+    def calls(self, name=None):
+        """Every start so far, as [program, argument, ...]."""
+        lines = self.log.read_text(encoding="utf-8").splitlines() if self.log.exists() else []
+        return [call for call in map(json.loads, lines) if name in (None, call[0])]
+
+
 def run(tests):
     """Runs `test_*` functions, each with a fresh data directory. Exits non-zero on failure."""
     failed = 0
     chosen = [t for name, t in sorted(tests.items()) if name.startswith("test_") and callable(t)]
+    skipped = [t.__name__ for t in chosen if getattr(t, "platform", sys.platform) != sys.platform]
+    if skipped:
+        print("skipped on this system:", ", ".join(skipped))
+    chosen = [t for t in chosen if t.__name__ not in skipped]
     for test in chosen:
         with TemporaryDirectory(prefix="tezbar-w13-", ignore_cleanup_errors=True) as folder:
             try:

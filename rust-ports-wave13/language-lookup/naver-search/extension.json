@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.naver-search:naver-search",
         "recommendation": 0
@@ -45,7 +45,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.naver-search:naver-search-selected",
         "recommendation": 0
@@ -63,7 +63,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.naver-search:naver-shopping-search",
         "recommendation": 0
@@ -81,7 +81,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.naver-search:naver-koreng-dict",
         "recommendation": 0
@@ -99,7 +99,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.naver-search:naver-korean-dict",
         "recommendation": 0
@@ -117,7 +117,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.naver-search:naver-sinokor-dict",
         "recommendation": 0

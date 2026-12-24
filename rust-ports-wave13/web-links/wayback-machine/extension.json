@@ -35,7 +35,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 45000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.wayback-machine:open",
         "recommendation": 0
@@ -52,7 +52,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 45000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.wayback-machine:browser",
         "recommendation": 0
@@ -94,7 +94,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 150000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.wayback-machine:saveMultiple",
         "recommendation": 0
@@ -111,7 +111,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.wayback-machine:search-pages",
         "recommendation": 0

@@ -50,7 +50,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.wordreference:searchTranslations",
         "recommendation": 0

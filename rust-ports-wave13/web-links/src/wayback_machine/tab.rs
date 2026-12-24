@@ -46,7 +46,7 @@ function run() {
     }
     return "";
 }"#;
-    let mut command = tokio::process::Command::new("/usr/bin/osascript");
+    let mut command = tokio::process::Command::new(tezbar_port_kit::tool::system("/usr/bin/osascript"));
     command.args(["-l", "JavaScript", "-e", SCRIPT]).stdin(std::process::Stdio::null()).kill_on_drop(true);
     let output = tokio::time::timeout(std::time::Duration::from_secs(15), command.output())
         .await
