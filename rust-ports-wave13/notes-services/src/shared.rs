@@ -734,12 +734,27 @@ pub fn object(pairs: Vec<(&str, Value)>) -> Value {
     Value::Object(pairs.into_iter().filter(|(_, v)| !v.is_null()).map(|(k, v)| (k.to_owned(), v)).collect::<Map<_, _>>())
 }
 
+/// Keeps the search field of a failed list that the service searches, so the text can be corrected.
+pub fn still_searchable(mut reply: Value) -> Value {
+    let props = &mut reply["root"]["props"];
+    (props["__hasServerSearch"], props["filtering"]) = (json!(true), json!(false));
+    reply
+}
+
 #[cfg(test)]
 mod tests {
     use super::*;
 
     fn reply(status: u16, body: &str) -> Reply {
         Reply { status, headers: Default::default(), body: body.into() }
+    }
+
+    #[test]
+    fn a_failed_search_can_be_corrected() {
+        let props = |reply: Value| reply["root"]["props"].clone();
+        assert_eq!(props(failed(&mut json!({}), "Notes", "No answer", false)), json!({}));
+        let kept = still_searchable(failed(&mut json!({}), "Notes", "No answer", false));
+        assert_eq!(props(kept), json!({"__hasServerSearch": true, "filtering": false}));
     }
 
     #[test]

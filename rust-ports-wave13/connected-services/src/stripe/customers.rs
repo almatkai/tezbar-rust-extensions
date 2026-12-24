@@ -1,5 +1,5 @@
 //! Customers with their payments and subscriptions, refunds and cancellations.
-use super::{amount, colour, date, lists, money, pair, problem, readable, reference, show_rows, Frame, Row, Session};
+use super::{amount, colour, date, lists, money, pair, problem, readable, reference, search_problem, show_rows, Frame, Row, Session};
 use crate::shared::{confirm, first, list as items, notify};
 use reqwest::Method;
 use serde_json::{json, Value};
@@ -37,6 +37,7 @@ pub async fn list(session: &Session, state: &mut Value) -> Value {
     };
     let customers = match session.api.list(&path).await {
         Ok(customers) => customers,
+        Err(reason) if !ui::text(state, "query").trim().is_empty() => return search_problem(session, state, &reason),
         Err(reason) => return problem(session, state, &reason, false),
     };
     let more = customers.len() as u64 >= limit && limit < MOST;

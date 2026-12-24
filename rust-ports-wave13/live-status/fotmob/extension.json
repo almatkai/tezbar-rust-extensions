@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.fotmob",
   "slug": "fotmob",
   "name": "Fotmob",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Football teams, players, league tables and match details from FotMob, with favorites kept on this computer.",
   "author": "iamlas",
   "icon": "resources/icon.png",

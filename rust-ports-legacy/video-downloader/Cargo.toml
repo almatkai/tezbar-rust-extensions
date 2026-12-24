@@ -5,6 +5,8 @@ edition = "2021"
 license = "MIT"
 publish = false
 
+[workspace]
+
 [[bin]]
 name = "tezbar-video-downloader"
 path = "src/main.rs"

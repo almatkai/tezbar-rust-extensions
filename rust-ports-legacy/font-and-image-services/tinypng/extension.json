@@ -122,6 +122,13 @@
   ],
   "preferences": [
     {
+      "name": "apiKey",
+      "title": "API Key",
+      "type": "password",
+      "required": false,
+      "description": "Your TinyPNG API key. You can get a free one at https://tinypng.com/developers."
+    },
+    {
       "title": "Destination Folder Path",
       "name": "destinationFolderPath",
       "description": "Set Destination Folder path. Specify an absolute path or a relative path from the target file.",

@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.karakeep",
   "slug": "karakeep",
   "name": "Karakeep",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Save and organise bookmarks, notes, lists, tags and highlights on your own Karakeep server.",
   "author": "luolei",
   "icon": "resources/icon.png",

@@ -282,7 +282,8 @@ impl App<'_> {
         }
         if let Some(text) = state["error"].as_str().map(str::to_owned) {
             view.action("Open Capacities", "app", "");
-            return s::failed_with(view, state, NAME, &text, false);
+            let reply = s::failed_with(view, state, NAME, &text, false);
+            return if self.command == "search-content" { s::still_searchable(reply) } else { reply };
         }
         if s::rows(state, "spaces").is_empty() {
             return s::failed(state, NAME, "Capacities has no spaces to show.", false);

@@ -10,7 +10,12 @@ use tezbar_extension_sdk::{self as sdk, BoxFuture, CoreResult, Extension, Extens
 use tezbar_font_and_image_service_ports::*;
 
 const API: &str = "https://api.tinify.com";
-const KEY: &str = "Tezbar TinyPNG API Key";
+const KEY: credentials::Key = credentials::Key {
+    setting: "apiKey",
+    label: "TinyPNG API key",
+    entry: "Tezbar TinyPNG API Key",
+    hint: "You can get a free one at tinypng.com/developers.",
+};
 const MAX_IMAGE: usize = 20 * 1024 * 1024;
 const MAX_SELECTION: usize = 8;
 
@@ -241,11 +246,7 @@ impl TinyPng {
 
     async fn run(&self, ctx: &ExtensionContext, command: &str, payload: &Value) -> CoreResult {
         let op = Operation::parse(command, &payload["argumentValues"])?;
-        let key = if self.0.is_fixture() {
-            "fixture-tinypng-key".into()
-        } else {
-            credentials::get(KEY)?.ok_or("Add the Tezbar TinyPNG API Key entry to your system credential store before running TinyPNG.")?
-        };
+        let key = KEY.read(&payload["preferences"])?;
         let reply = ctx
             .host("host.selection.read", json!({"kind":"files"}))
             .await

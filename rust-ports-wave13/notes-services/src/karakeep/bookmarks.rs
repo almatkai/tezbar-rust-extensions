@@ -220,7 +220,7 @@ impl App<'_> {
 
     pub fn marks_view(&self, state: &mut Value) -> Value {
         if let Some(view) = self.error_view(state) {
-            return view;
+            return s::still_searchable(view);
         }
         let mut view = View::default();
         let refresh = view.action("Refresh", "refresh", Value::Null);

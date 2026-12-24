@@ -65,10 +65,7 @@ pub fn io_error(error: std::io::Error) -> String {
 pub fn input_paths(values: &Value, limit: usize) -> Result<Vec<PathBuf>, String> {
     let list = values.as_array().ok_or("Choose a file or folder first.")?;
     if list.is_empty() || list.len() > limit {
-        return Err(match limit {
-            1 => "Choose one file.".into(),
-            _ => format!("Choose between 1 and {limit} files or folders."),
-        });
+        return Err(format!("Choose between 1 and {limit} paths."));
     }
     list.iter()
         .map(|value| {

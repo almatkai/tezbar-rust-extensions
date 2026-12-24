@@ -81,7 +81,7 @@ impl Api {
     }
 
     pub async fn get(&self, path: &str) -> Result<Value, Fault> {
-        Ok(self.page(path, &[]).await?["result"].take())
+        Ok(self.page(path, &[]).await?["result"].clone())
     }
 
     /// Like `get`, but a missing item is `None`.
@@ -91,7 +91,7 @@ impl Api {
         if reply.status == 404 {
             return Ok(None);
         }
-        Ok(Some(envelope(reply)?["result"].take()))
+        Ok(Some(envelope(reply)?["result"].clone()))
     }
 
     /// A single page, for lists where only the newest entries matter.
@@ -128,7 +128,7 @@ impl Api {
 
     /// A change. Sent once, never repeated.
     pub async fn send(&self, method: Method, path: &str, body: web::Body) -> Result<Value, Fault> {
-        Ok(envelope(kit::write(self.request(method, path, &[])?.body(body)).await?)?["result"].take())
+        Ok(envelope(kit::write(self.request(method, path, &[])?.body(body)).await?)?["result"].clone())
     }
 
     /// GraphQL reports a missing permission with status 200 and an error code.
@@ -142,7 +142,7 @@ impl Api {
         if matches!(reply.status, 401 | 403) {
             return Err(refused(""));
         }
-        let mut reply = reply.success()?.json()?;
+        let reply = reply.success()?.json()?;
         if let Some(error) = array(&reply["errors"]).first() {
             let message = text(error, "message");
             return Err(if error["extensions"]["code"] == "authz" {
@@ -151,7 +151,7 @@ impl Api {
                 Fault::titled("Cloudflare Reported a Problem", ui::clean_line(message, 300))
             });
         }
-        Ok(reply["data"].take())
+        Ok(reply["data"].clone())
     }
 
     pub async fn accounts(&self) -> Result<Vec<Value>, Fault> {

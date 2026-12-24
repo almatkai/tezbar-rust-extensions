@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.capacities",
   "slug": "capacities",
   "name": "Capacities",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find Capacities notes, open spaces, and save links, tasks and daily notes through the desktop app.",
   "author": "steffenble",
   "icon": "resources/icon.png",

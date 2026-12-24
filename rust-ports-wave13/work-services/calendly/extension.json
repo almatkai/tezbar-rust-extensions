@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.calendly",
   "slug": "calendly",
   "name": "Calendly",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Share Calendly links, see and cancel upcoming meetings, and book people into free times.",
   "author": "eluce2",
   "icon": "resources/icon.png",

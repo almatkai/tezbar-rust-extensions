@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.proxmox",
   "slug": "proxmox",
   "name": "Proxmox",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Start, stop and watch virtual machines, containers and storage on one or more Proxmox VE servers.",
   "author": "CzBiX",
   "icon": "resources/icon.png",

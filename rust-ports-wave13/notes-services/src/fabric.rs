@@ -301,7 +301,8 @@ impl App<'_> {
             return view.finish(state, NAME, root);
         }
         if let Some(text) = state["error"].as_str().map(str::to_owned) {
-            return s::failed(state, NAME, &text, false);
+            let reply = s::failed(state, NAME, &text, false);
+            return if self.command == "search-fabric" { s::still_searchable(reply) } else { reply };
         }
         if self.command == "search-fabric" {
             return self.search_view(view, state);

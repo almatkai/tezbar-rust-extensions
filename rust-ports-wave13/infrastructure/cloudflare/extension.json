@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.cloudflare",
   "slug": "cloudflare",
   "name": "Cloudflare",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Look after Cloudflare zones: DNS, DNSSEC, certificates, cache, traffic, Pages, Workers, members and the audit log.",
   "author": "destiner",
   "icon": "resources/icon.png",

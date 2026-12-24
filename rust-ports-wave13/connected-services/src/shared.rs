@@ -51,6 +51,14 @@ pub fn message(view: View, state: &mut Value, title: &str, markdown: &str, back:
     finish(view, state, title, ui::node("Detail", props, vec![]))
 }
 
+/// A failed search of a list that the service answers. The field stays, so the text can be corrected.
+pub fn search_failed(view: View, state: &mut Value, title: &str, reason: &str) -> Value {
+    let ids: Vec<String> = view.actions.iter().filter_map(|a| a["id"].as_str()).map(str::to_owned).collect();
+    let props = json!({"__hasServerSearch": true, "filtering": false, "actionIds": ids});
+    let empty = ui::empty("List.EmptyView", title, reason, &ids);
+    finish(view, state, title, ui::node("List", props, vec![empty]))
+}
+
 pub fn field(kind: &str, id: &str, title: &str, extra: Value) -> Value {
     let mut props = json!({"id": id, "title": title});
     if let (Some(props), Some(extra)) = (props.as_object_mut(), extra.as_object()) {
@@ -148,6 +156,15 @@ mod tests {
         let reply = notify(json!({"mode": "view"}), "Done", "", true);
         assert_eq!(reply["effects"][0]["title"], "Done");
         assert_eq!(reply["mode"], "view");
+    }
+
+    #[test]
+    fn a_failed_search_can_be_corrected() {
+        let mut view = View::default();
+        let refresh = view.action("Refresh", "refresh", Value::Null);
+        let reply = search_failed(view, &mut json!({}), "Not loaded", "No answer");
+        assert_eq!(reply["root"]["props"], json!({"__hasServerSearch": true, "filtering": false, "actionIds": [refresh]}));
+        assert_eq!(reply["root"]["children"][0]["props"]["description"], "No answer");
     }
 
     #[test]

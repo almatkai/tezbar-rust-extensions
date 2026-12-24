@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.supernotes",
   "slug": "supernotes",
   "name": "Supernotes",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find, write and extend Supernotes cards, and keep a daily card.",
   "author": "connebs",
   "icon": "resources/icon.png",

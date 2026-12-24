@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.miro",
   "slug": "miro",
   "name": "Miro",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Create, find and open Miro boards, and manage who can use them.",
   "author": "felixhaeberle",
   "icon": "resources/icon.png",

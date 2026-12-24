@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.fabric",
   "slug": "fabric",
   "name": "Fabric",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search your Fabric library and save notes and bookmarks to it.",
   "author": "naktinis",
   "icon": "resources/icon.png",

@@ -1101,7 +1101,7 @@ async fn game(state: &mut Value, screen: &Value, fresh: bool) -> Result<Value, S
     let data = page("match", &key, age(fresh)).await?;
     let (general, header, info) = (&data["general"], &data["header"], &data["info"]);
     let now = Utc::now();
-    let mut state_of = header["status"].clone();
+    let mut state_of = if header["status"].is_object() { header["status"].clone() } else { json!({}) };
     if ui::text(&state_of, "utcTime").is_empty() {
         state_of["utcTime"] = general["matchTimeUTCDate"].clone();
     }

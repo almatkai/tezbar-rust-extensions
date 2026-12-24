@@ -15,15 +15,17 @@ Google Fonts uses the family, category, and variant fields from all 1,428 record
 
 Iconify uses the public search API and browses collections from the upstream jsDelivr catalog. It supports SVG, SVG file, icon name, public URL, and data URI clipboard actions along with the upstream name formats and color preference. SVG export accepts basic drawing elements and local references. Color Picker cross-extension callbacks are unavailable. [Pinned Iconify source](https://github.com/raycast/extensions/tree/dccfc8877dd0e658295cb4b6d29b4a0a1b79baf8/extensions/iconify) · [Iconify search API](https://iconify.design/docs/api/search.html)
 
-## Provider credentials
+## Provider keys
 
-On Windows, add a **Generic Credential** in **Credential Manager → Windows Credentials**. Use the exact name in the table for **Internet or network address**, enter `tezbar` as the user name, and enter the provider value as the password. On macOS, create a new password item in the login keychain. Use the exact name from the table as the item name and `tezbar` as the account. To remove access from Tezbar, delete that entry. Manage provider-side revocation in the provider account.
+Enter them in the extension's settings; Tezbar keeps them as password settings.
 
-| Credential name | Value |
-| --- | --- |
-| `Tezbar TinyPNG API Key` | API key from a Tinify developer account |
-| `Tezbar Unsplash Access Key` | Unsplash developer app access key for public search and random photos |
-| `Tezbar Unsplash User Token` | A user access token issued to an app you control with `read_user` permission, for Liked Images |
+| Setting | Value | Older entry that still works |
+| --- | --- | --- |
+| TinyPNG, API Key | API key from a Tinify developer account | `Tezbar TinyPNG API Key` |
+| Unsplash, Access Key | Access key of an Unsplash developer app, for search and random photos | `Tezbar Unsplash Access Key` |
+| Unsplash, User Token | User access token with the `read_user` permission, for Liked Images | `Tezbar Unsplash User Token` |
+
+The setting comes first. Without one, the programs look for the older entry: a Generic Credential in Windows Credential Manager, or a password item with the account `tezbar` in the macOS login keychain. Builds with `fixture-network` never open either store; they take a stand-in from the environment.
 
 ## TinyPNG
 
@@ -31,7 +33,7 @@ Select PNG, JPEG, WebP, or AVIF files in Finder or File Explorer. The process ac
 
 ## Unsplash
 
-The process supports photo and collection search, orientation filtering, collection contents, and reading a signed-in account’s liked photos. Public views use the app access key. Liked Images uses the pre-provisioned user token. Browser OAuth setup, like and unlike writes, and automatic wallpaper rotation are unavailable. Set Random Wallpaper is manual and uses the configured collection IDs or the pinned defaults.
+The process supports photo and collection search, orientation filtering, collection contents, and reading a signed-in account’s liked photos. Public views use the access key. Liked Images uses the user token. Browser OAuth setup, like and unlike writes, and automatic wallpaper rotation are unavailable. Set Random Wallpaper is manual and uses the configured collection IDs or the pinned defaults.
 
 Explicit copy, download, and wallpaper actions report downloads to Unsplash. Downloads go under the extension’s data directory and are revealed through Tezbar. Wallpaper uses Windows’ all-display desktop setting or macOS System Events. macOS may require Automation permission. The Windows protocol fixture exercises the download and file staging for wallpaper without changing desktop settings. [Pinned Unsplash source](https://github.com/raycast/extensions/tree/886cbd73fe377ad1d8f0c17083e6cd4c96748a33/extensions/unsplash) · [Unsplash API](https://unsplash.com/documentation)
 

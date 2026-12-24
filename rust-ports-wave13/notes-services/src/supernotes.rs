@@ -435,7 +435,7 @@ impl App<'_> {
 
     fn search_view(&self, mut view: View, state: &mut Value) -> Value {
         if let Some(text) = state["error"].as_str().map(str::to_owned) {
-            return self.with_notice(s::failed(state, NAME, &text, false), state);
+            return self.with_notice(s::still_searchable(s::failed(state, NAME, &text, false)), state);
         }
         let searching = !ui::text(state, "query").is_empty();
         let refresh = view.action("Refresh", "refresh", Value::Null);

@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.stripe",
   "slug": "stripe",
   "name": "Stripe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "See Stripe balances, payments, events and customers, and create coupons and payment links.",
   "author": "pradeepb28",
   "icon": "resources/icon.png",

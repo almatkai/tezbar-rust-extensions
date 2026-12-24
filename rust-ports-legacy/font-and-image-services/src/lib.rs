@@ -195,6 +195,11 @@ pub async fn request(request: RequestBuilder, service: &str) -> Result<Response,
         .send()
         .await
         .map_err(|_| format!("Could not reach {service}."))?;
+    if reply.status().as_u16() == 401 {
+        return Err(format!(
+            "{service} did not accept your key. Check it in this extension's settings."
+        ));
+    }
     if !reply.status().is_success() {
         return Err(format!(
             "{service} returned HTTP {}.",

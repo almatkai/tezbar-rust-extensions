@@ -100,7 +100,7 @@ async fn collect(token: &str, first: String) -> Result<Vec<Value>, String> {
 }
 
 async fn me(token: &str) -> Result<Value, String> {
-    let user = call(token, Method::GET, &format!("{API}/users/me"), None).await?["resource"].take();
+    let user = call(token, Method::GET, &format!("{API}/users/me"), None).await?["resource"].clone();
     if ui::text(&user, "uri").is_empty() {
         return Err("Calendly sent an unexpected answer".into());
     }
@@ -531,7 +531,7 @@ async fn book(ctx: &ExtensionContext, token: &str, state: &Value) -> Result<Opti
     let uri = ui::text(form, "eventTypeUri");
     let event_type = call(token, Method::GET, &format!("{API}/event_types/{}", id_of(uri)), None)
         .await?["resource"]
-        .take();
+        .clone();
     let uri = ui::text(&event_type, "uri");
     let location = place(&event_type, ui::text(form, "locationIndex"), ui::text(form, "locationDetails"))?;
     let length = event_type["duration"].as_i64().unwrap_or(1).clamp(1, 1440);

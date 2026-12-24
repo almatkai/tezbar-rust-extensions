@@ -5,8 +5,18 @@ use tezbar_extension_sdk::{self as sdk, BoxFuture, CoreResult, Extension, Extens
 use tezbar_font_and_image_service_ports::*;
 
 const API: &str = "https://api.unsplash.com";
-const ACCESS: &str = "Tezbar Unsplash Access Key";
-const USER: &str = "Tezbar Unsplash User Token";
+const ACCESS: credentials::Key = credentials::Key {
+    setting: "accessKey",
+    label: "Unsplash access key",
+    entry: "Tezbar Unsplash Access Key",
+    hint: "You can get a free one at unsplash.com/oauth/applications.",
+};
+const USER: credentials::Key = credentials::Key {
+    setting: "userToken",
+    label: "Unsplash user token",
+    entry: "Tezbar Unsplash User Token",
+    hint: "Liked Images needs an access token of your account with the read_user permission.",
+};
 const TITLE: &str = "Unsplash";
 const PAGE: usize = 30;
 const MAX_IMAGE: usize = 25 * 1024 * 1024;
@@ -57,22 +67,6 @@ fn attribution(mut url: Url) -> Url {
 }
 
 impl Unsplash {
-    fn credential(&self, personal: bool) -> Result<String, String> {
-        if self.0.is_fixture() {
-            return Ok(if personal {
-                "fixture-unsplash-user"
-            } else {
-                "fixture-unsplash-access"
-            }
-            .into());
-        }
-        if personal {
-            credentials::get(USER)?.ok_or("Liked Images requires an Unsplash user access token with read_user permission. Store it as Tezbar Unsplash User Token.".into())
-        } else {
-            credentials::get(ACCESS)?.ok_or("Add the Tezbar Unsplash Access Key entry to your system credential store before using Unsplash.".into())
-        }
-    }
-
     fn get(&self, url: Url, key: &str, personal: bool) -> RequestBuilder {
         let get = self.0.client.get(url).header("Accept-Version", "v1");
         if personal {
@@ -85,12 +79,15 @@ impl Unsplash {
     async fn load(
         &self,
         command: &str,
+        prefs: &Value,
         state: &mut Value,
         search: &str,
         page: usize,
         orientation: &str,
     ) -> Result<(), String> {
         let personal = command == "likes";
+        // Before the empty search too, so that a missing key is reported when the command opens.
+        let key = if personal { USER } else { ACCESS }.read(prefs)?;
         let collection = text(state, "collection");
         let searching_collections = command == "collections" && collection.is_empty();
         if !personal && collection.is_empty() && search.is_empty() {
@@ -98,7 +95,6 @@ impl Unsplash {
             state["more"] = json!(false);
             return Ok(());
         }
-        let key = self.credential(personal)?;
         let mut username = text(state, "username").to_owned();
         let path = if personal {
             if username.is_empty() {
@@ -335,7 +331,7 @@ impl Unsplash {
             )
             .filter(|url| url.path() == format!("/photos/{id}/download"))
             .ok_or("Unsplash did not return a trusted download tracking URL.")?;
-        let key = self.credential(personal)?;
+        let key = if personal { USER } else { ACCESS }.read(prefs)?;
         request(self.get(target, &key, personal), TITLE).await?;
         let data = bytes(request(self.0.client.get(url), TITLE).await?, MAX_IMAGE).await?;
         let format = image_type(&data)
@@ -366,7 +362,7 @@ impl Unsplash {
         if collections.is_empty() || prefs["includeDefaults"] == "yes" {
             collections.extend(DEFAULT_COLLECTIONS);
         }
-        let key = self.credential(false)?;
+        let key = ACCESS.read(prefs)?;
         let mut url = self.0.endpoint(API, "/photos/random");
         url.query_pairs_mut()
             .append_pair("orientation", "landscape")
@@ -397,14 +393,15 @@ impl Unsplash {
                 return Err("Unknown orientation.".into());
             }
             let search = text(state, "query").to_owned();
-            self.load(command, state, &search, 1, option).await?;
+            self.load(command, prefs, state, &search, 1, option).await?;
             state["orientation"] = json!(option);
             return Ok(self.render(command, state, prefs));
         }
         if action_id == "collections" && !text(state, "collection").is_empty() {
             let query = text(state, "outerQuery").to_owned();
             let mut next = json!({"query":query,"page":1,"generation":generation(state)});
-            self.load(command, &mut next, &query, 1, "all").await?;
+            self.load(command, prefs, &mut next, &query, 1, "all")
+                .await?;
             *state = next;
             return Ok(self.render(command, state, prefs));
         }
@@ -422,7 +419,7 @@ impl Unsplash {
             };
             let query = text(state, "query").to_owned();
             let orientation = orientation(state).to_owned();
-            self.load(command, state, &query, page, &orientation)
+            self.load(command, prefs, state, &query, page, &orientation)
                 .await?;
             return Ok(self.render(command, state, prefs));
         }
@@ -437,7 +434,7 @@ impl Unsplash {
                 let title = caption(item, "title", 140);
                 let mut next = json!({"generation":generation(state),"collection":id,"collectionTitle":title,
                     "outerQuery":text(state,"query"),"query":"","page":1});
-                self.load(command, &mut next, "", 1, "all").await?;
+                self.load(command, prefs, &mut next, "", 1, "all").await?;
                 *state = next;
                 Ok(self.render(command, state, prefs))
             }
@@ -625,14 +622,15 @@ impl Extension for Unsplash {
                 "extension:run-command" => {
                     let query = query(payload)?;
                     *state = json!({"query":query,"page":1,"generation":generation(state)});
-                    self.load(command, state, query, 1, "all").await?;
+                    self.load(command, prefs, state, query, 1, "all").await?;
                     Ok(self.render(command, state, prefs))
                 }
                 "extension:search-text-changed" => {
                     let query = query(payload)?;
                     let orientation = orientation(state).to_owned();
                     if command != "likes" && text(state, "collection").is_empty() {
-                        self.load(command, state, query, 1, &orientation).await?;
+                        self.load(command, prefs, state, query, 1, &orientation)
+                            .await?;
                     }
                     state["query"] = json!(query);
                     state["detail"] = Value::Null;

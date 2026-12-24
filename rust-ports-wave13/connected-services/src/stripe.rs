@@ -8,7 +8,7 @@ mod money;
 mod profiles;
 mod typing;
 
-use crate::shared::{self, dot, finish, message, open_settings, panel, random_hex};
+use crate::shared::{self, dot, finish, message, open_settings, panel, random_hex, search_failed};
 use chrono::{DateTime, Local};
 use profiles::Session;
 use reqwest::Method;
@@ -58,7 +58,7 @@ impl Api {
 
     /// The rows of a list endpoint.
     pub async fn list(&self, path: &str) -> Result<Vec<Value>, String> {
-        match self.get(path).await?["data"].take() {
+        match self.get(path).await?["data"].clone() {
             Value::Array(rows) => Ok(rows),
             _ => Err("Stripe answered in an unexpected format.".into()),
         }
@@ -247,6 +247,15 @@ pub fn problem(session: &Session, state: &mut Value, reason: &str, back: bool) -
     );
     let back = back.then(|| view.callback("back", Value::Null));
     message(view, state, "Stripe", &text, back)
+}
+
+/// The same for a failed search, which can be corrected.
+pub fn search_problem(session: &Session, state: &mut Value, reason: &str) -> Value {
+    let mut view = ui::View::default();
+    view.action("Refresh", "refresh", Value::Null);
+    session.switches(&mut view);
+    view.action("Open Settings", "settings", Value::Null);
+    search_failed(view, state, "Could not load this from Stripe", reason)
 }
 
 /// Opens one of Stripe's short links for creating something in the dashboard.

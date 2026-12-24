@@ -1,6 +1,6 @@
 //! Miro: create boards, find and open them, and manage who can see them.
 //! Uses an access token from the settings; the original sign-in service only serves Raycast.
-use crate::shared::{choice, confirm, field, finish, first, form_clean, form_text, list, message, note, notify, open_settings, preference};
+use crate::shared::{choice, confirm, field, finish, first, form_clean, form_text, list, message, note, notify, open_settings, preference, search_failed};
 use chrono::{DateTime, Local};
 use reqwest::Method;
 use serde_json::{json, Value};
@@ -177,6 +177,12 @@ async fn boards(token: &str, state: &mut Value, more: bool) -> Value {
     match load(token, state, more).await {
         Ok(()) => show_boards(state),
         Err(reason) if more => notify(show_boards(state), "Could not load more boards", &reason, false),
+        Err(reason) if !ui::text(state, "query").trim().is_empty() => {
+            let mut view = ui::View::default();
+            view.action("Refresh", "refresh", Value::Null);
+            view.action("Open Settings", "settings", Value::Null);
+            search_failed(view, state, "Could not load your boards", &reason)
+        }
         Err(reason) => problem(state, "Could not load your boards", &reason, "refresh", Value::Null, false),
     }
 }

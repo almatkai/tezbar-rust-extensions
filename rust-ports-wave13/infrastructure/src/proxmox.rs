@@ -91,7 +91,7 @@ impl Server {
         self.request(Method::GET, path)?;
         let request = || self.request(Method::GET, path).unwrap_or_else(|_| web::Request::get(""));
         let reply = kit::read(request).await.map_err(|e| self.explain(e))?;
-        Ok(checked(reply)?["data"].take())
+        Ok(checked(reply)?["data"].clone())
     }
 
     /// Sent once, never repeated.

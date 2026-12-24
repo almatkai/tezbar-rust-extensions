@@ -20,6 +20,15 @@ import zlib
 ROOT = Path(__file__).resolve().parents[1]
 PLATFORM = "x86_64-pc-windows-msvc"
 SLUGS = ("google-fonts", "iconify", "tinypng", "unsplash")
+SECRETS = ("fixture-tinypng-key", "fixture-unsplash-access", "fixture-unsplash-user", "fixture-refused-key")
+# What a person enters in the settings. The programs always get one here, so that a production build
+# never has a reason to open the real Credential Manager or keychain.
+KEYS = {"tinypng": {"apiKey": "fixture-tinypng-key"},
+        "unsplash": {"accessKey": "fixture-unsplash-access", "userToken": "fixture-unsplash-user"}}
+# Stand-ins for entries of an older version; only builds with fixture-network look at them.
+STORED = {"tinypng": {"TEZBAR_TINYPNG_API_KEY_FIXTURE": "fixture-tinypng-key"},
+          "unsplash": {"TEZBAR_UNSPLASH_ACCESS_KEY_FIXTURE": "fixture-unsplash-access",
+                       "TEZBAR_UNSPLASH_USER_TOKEN_FIXTURE": "fixture-unsplash-user"}}
 
 
 def png(rgb):
@@ -36,10 +45,12 @@ RESIZED = png((0, 255, 0))
 
 
 class Child:
-    def __init__(self, slug, bins, data, fixture):
+    def __init__(self, slug, bins, data, fixture, keys=None, stored=None):
         self.slug = slug
         self.bins = bins
-        self.data = data / slug
+        self.data = data / f"{slug}-{uuid4().hex[:8]}"
+        self.keys = KEYS.get(slug, {}) if keys is None else keys
+        self.stored = stored or {}
         self.fixture = fixture
         self.queue = Queue()
         self.calls = []
@@ -50,6 +61,7 @@ class Child:
         self.data.mkdir()
         env = os.environ.copy()
         env["TEZBAR_FONT_IMAGE_FIXTURE"] = self.fixture
+        env.update(self.stored)
         exe = self.bins / f"{self.slug}.exe"
         self.process = subprocess.Popen([exe], stdin=subprocess.PIPE, stdout=subprocess.PIPE,
                                         stderr=subprocess.PIPE, env=env)
@@ -105,9 +117,7 @@ class Child:
         self.send(dict(type="request", id=request_id, method=method, params=params))
         while True:
             frame = self.frame()
-            assert "fixture-tinypng-key" not in json.dumps(frame)
-            assert "fixture-unsplash-access" not in json.dumps(frame)
-            assert "fixture-unsplash-user" not in json.dumps(frame)
+            assert not any(secret in json.dumps(frame) for secret in SECRETS), "a key left the process"
             if frame["type"] == "request":
                 host, fields = frame["method"], frame["params"]
                 group = host.split(".")[1]
@@ -118,7 +128,9 @@ class Child:
             elif frame["type"] == "response":
                 assert frame["id"] == request_id
                 if error:
-                    assert error in frame.get("error", {}).get("message", ""), frame
+                    # Release builds answer with a notice, because the app shows no error replies.
+                    notices = [e.get("title", "") for e in (frame.get("result") or {}).get("effects") or [] if e.get("style") == "failure"]
+                    assert any(error in message for message in [frame.get("error", {}).get("message", ""), *notices]), frame
                     return None
                 assert "error" not in frame, frame
                 return frame["result"]
@@ -126,7 +138,7 @@ class Child:
     def run(self, command, preferences=None, arguments=None, error=None):
         session = uuid4().hex
         response = self.request("session.open", sessionId=session, commandName=command,
-                                preferences=preferences or {}, argumentValues=arguments or {}, error=error)
+                                preferences={**self.keys, **(preferences or {})}, argumentValues=arguments or {}, error=error)
         expected = next(c["mode"] for c in self.manifest["commands"] if c["name"] == command)
         if error is None:
             assert response["mode"] == expected, response
@@ -230,6 +242,10 @@ def fixtures():
 
         def do_POST(self):
             hits[self.path] += 1
+            if self.headers["Authorization"] == "Basic " + base64.b64encode(b"api:fixture-refused-key").decode():
+                self.rfile.read(int(self.headers["Content-Length"]))
+                self.reply({"error": "Unauthorized"}, 401)
+                return
             assert self.headers["Authorization"] == "Basic " + base64.b64encode(b"api:fixture-tinypng-key").decode()
             data = self.rfile.read(int(self.headers["Content-Length"]))
             if self.path == "/shrink":
@@ -359,6 +375,40 @@ def unsplash(child, hits, recorded):
     assert hits["/photos/fake-photo/download"] == 3
 
 
+def keys(bins, data, origin, hits):
+    """The setting comes first, then an older entry; without either the message names the setting."""
+    def tinypng(error=None, **options):
+        with Child("tinypng", bins, data, origin, **options) as child:
+            source = child.data / "picture.png"
+            source.write_bytes(INPUT)
+            child.selection = [{"path": str(source)}]
+            child.run("compressImages", error=error)
+            assert (child.data / "picture-compressed.png").exists() == (error is None)
+
+    missing = "Add your TinyPNG API key in this extension's settings."
+    before = hits["/shrink"]
+    tinypng(error=missing, keys={})
+    tinypng(error=missing, keys={"apiKey": "  "})
+    tinypng(error="is not valid. Copy it again.", keys={"apiKey": "two words"})
+    assert hits["/shrink"] == before, "an image was sent without a key"
+    tinypng(keys={}, stored=STORED["tinypng"])
+    tinypng(stored={"TEZBAR_TINYPNG_API_KEY_FIXTURE": "fixture-refused-key"})
+    tinypng(error="did not accept your key", keys={"apiKey": "fixture-refused-key"}, stored=STORED["tinypng"])
+
+    with Child("unsplash", bins, data, origin, keys={}) as child:
+        for command in ("images", "collections", "random"):
+            child.run(command, error="Add your Unsplash access key in this extension's settings.")
+        child.run("likes", error="Add your Unsplash user token in this extension's settings.")
+    with Child("unsplash", bins, data, origin, keys={}, stored=STORED["unsplash"]) as child:
+        session, _ = child.run("images")
+        assert row(child.search(session, "ice & sky"), "Fixture Author")
+        assert row(child.run("likes")[1], "Fixture Author")
+    for slug, names in KEYS.items():
+        settings = json.loads((ROOT / slug / "extension.json").read_text(encoding="utf-8"))["preferences"]
+        found = {p["name"]: p for p in settings if p["type"] == "password"}
+        assert set(found) == set(names) and not any(p["required"] or "default" in p for p in found.values())
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--bins", required=True, type=Path)
@@ -388,6 +438,8 @@ def main():
                 with Child(slug, bins, data, origin) as child:
                     check(child)
                 print(f"{slug}: process protocol checks passed")
+            keys(bins, data, origin, hits)
+            print("keys: settings, older entries and messages passed")
 
 
 if __name__ == "__main__":

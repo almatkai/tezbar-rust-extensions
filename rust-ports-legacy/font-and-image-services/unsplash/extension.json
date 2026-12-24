@@ -65,6 +65,20 @@
   ],
   "preferences": [
     {
+      "name": "accessKey",
+      "title": "Access Key",
+      "type": "password",
+      "required": false,
+      "description": "The access key of your Unsplash application. You can get one at https://unsplash.com/oauth/applications."
+    },
+    {
+      "name": "userToken",
+      "title": "User Token",
+      "type": "password",
+      "required": false,
+      "description": "Only for Liked Images: an access token of your Unsplash account with the read_user permission."
+    },
+    {
       "name": "gridItemSize",
       "title": "Grid Item Size",
       "description": "The size of the grid items.",
