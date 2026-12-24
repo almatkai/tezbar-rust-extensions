@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.markdown-to-rich-text",
+  "slug": "markdown-to-rich-text",
+  "name": "Markdown to Rich Text",
+  "version": "0.1.0",
+  "description": "Paste the Markdown in your clipboard as formatted text.",
+  "author": "ning_cao_cabeza",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/markdown-to-rich-text/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Convert Clipboard To Rich Text",
+      "description": "Turn Markdown in the clipboard into formatted text and paste it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-to-rich-text:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.markdown-to-rich-text",
+    "fad6d52c-44aa-40d7-9b8f-98506b59cecc"
+  ],
+  "capabilities": [
+    "clipboard.paste",
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

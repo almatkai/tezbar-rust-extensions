@@ -1,0 +1,12 @@
+{
+  "productivity-01": [
+    "openai-gpt",
+    "whisper-dictation",
+    "claude",
+    "texts",
+    "browser-ai",
+    "prompt-stash",
+    "markdown-to-rich-text",
+    "unitex"
+  ]
+}

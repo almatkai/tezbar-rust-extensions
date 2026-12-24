@@ -1,0 +1,145 @@
+[
+  {
+    "slug": "openai-gpt",
+    "storeId": "75824a08-91fb-49e4-97e7-6af780ffe21b",
+    "storeUrl": "https://www.raycast.com/simicvm/openai-gpt",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/openai-gpt/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ai": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-ai-custom-providers",
+    "storeId": "80367727-21cd-4b45-9409-9007c22f0fd8",
+    "storeUrl": "https://www.raycast.com/ernest0n/raycast-ai-custom-providers",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-ai-custom-providers/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "manage-custom-providers": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "whisper-dictation",
+    "storeId": "fa65ad62-dba1-45af-897f-ec6dbcdf4aca",
+    "storeUrl": "https://www.raycast.com/finjo/whisper-dictation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/whisper-dictation/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "dictate-simple": "view",
+      "dictate": "view",
+      "download-model": "view",
+      "dictation-history": "view",
+      "configure-ai": "view",
+      "dictate-with-prompt": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "claude",
+    "storeId": "230ae7a2-cd18-4d17-9507-665fd0e11784",
+    "storeUrl": "https://www.raycast.com/florisdobber/claude",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/claude/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ask": "view",
+      "saved": "view",
+      "history": "view",
+      "conversation": "view",
+      "model": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "texts",
+    "storeId": "6899a644-b5cd-48ea-baa8-cb95b5df8d10",
+    "storeUrl": "https://www.raycast.com/zavbala/texts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/texts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "whatsapp": "no-view",
+      "telegram": "no-view",
+      "mail": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "browser-ai",
+    "storeId": "6631551a-30ad-4104-bbc4-5c3a4254e356",
+    "storeUrl": "https://www.raycast.com/lin/browser-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/browser-ai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "content": "no-view",
+      "ask": "view",
+      "inspect": "view",
+      "youtube": "view",
+      "custom": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "prompt-stash",
+    "storeId": "a7d1fad8-b36a-481d-ac4b-cfe262186c83",
+    "storeUrl": "https://www.raycast.com/renzo/prompt-stash",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/prompt-stash/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "export-prompts": "no-view",
+      "import-prompts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "markdown-to-rich-text",
+    "storeId": "fad6d52c-44aa-40d7-9b8f-98506b59cecc",
+    "storeUrl": "https://www.raycast.com/ning_cao_cabeza/markdown-to-rich-text",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/markdown-to-rich-text/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "unitex",
+    "storeId": "d028b75c-4728-4f2a-b274-41726a5b0639",
+    "storeUrl": "https://www.raycast.com/applepie/unitex",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/unitex/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

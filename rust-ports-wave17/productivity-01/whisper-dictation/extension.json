@@ -1,0 +1,283 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.whisper-dictation",
+  "slug": "whisper-dictation",
+  "name": "Whisper Dictation",
+  "version": "0.1.0",
+  "description": "Turn speech into text on your own computer with whisper.cpp and SoX, and let a model tidy the text.",
+  "author": "finjo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/whisper-dictation/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "dictate-simple",
+      "title": "Dictate",
+      "subtitle": "Whisper Dictation",
+      "description": "Record speech and get it as text, without AI",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.whisper-dictation:dictate-simple",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "dictate",
+      "title": "Dictate with AI",
+      "subtitle": "Whisper Dictation",
+      "description": "Record speech, get it as text and let a model tidy it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.whisper-dictation:dictate",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "download-model",
+      "title": "Download Whisper Model",
+      "subtitle": "Whisper Dictation",
+      "description": "Download, choose or delete Whisper models",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.whisper-dictation:download-model",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "dictation-history",
+      "title": "Dictation History",
+      "subtitle": "Whisper Dictation",
+      "description": "Find, copy or delete earlier dictations",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.whisper-dictation:dictation-history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "configure-ai",
+      "title": "Configure AI Refinement",
+      "subtitle": "Whisper Dictation",
+      "description": "Edit the prompts that tidy your dictations",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.whisper-dictation:configure-ai",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "dictate-with-prompt",
+      "title": "Dictate with AI Prompt",
+      "subtitle": "Whisper Dictation",
+      "description": "Choose a prompt first, then dictate",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.whisper-dictation:dictate-with-prompt",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "whisperExecutable",
+      "type": "textfield",
+      "required": true,
+      "default": "/opt/homebrew/bin/whisper-cli",
+      "title": "Whisper Executable Path",
+      "description": "Full path of whisper-cli. While this is the preset path, Tezbar also looks in the usual program folders.",
+      "placeholder": "/opt/homebrew/bin/whisper-cli"
+    },
+    {
+      "name": "modelPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Whisper Model Path",
+      "description": "Your own Whisper model file (.bin). Leave it empty to use a model downloaded here.",
+      "placeholder": "/path/to/your/ggml-MODEL.bin"
+    },
+    {
+      "name": "soxExecutablePath",
+      "type": "textfield",
+      "required": true,
+      "default": "/opt/homebrew/bin/sox",
+      "title": "SoX Executable Path",
+      "description": "Full path of sox, which records the sound. While this is the preset path, Tezbar also looks in the usual program folders.",
+      "placeholder": "/opt/homebrew/bin/sox"
+    },
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "none",
+      "title": "Default Action After Transcription",
+      "description": "What happens as soon as the text is ready",
+      "data": [
+        {
+          "title": "None (Show Options)",
+          "value": "none"
+        },
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        },
+        {
+          "title": "Paste Text",
+          "value": "paste"
+        },
+        {
+          "title": "Copy & Paste Text",
+          "value": "copy_paste"
+        }
+      ]
+    },
+    {
+      "name": "aiRefinementMethod",
+      "type": "dropdown",
+      "required": false,
+      "default": "disabled",
+      "title": "AI Refinement Method",
+      "description": "The service that tidies the text. Raycast AI stands for the AI of Tezbar.",
+      "data": [
+        {
+          "title": "Disabled",
+          "value": "disabled"
+        },
+        {
+          "title": "Raycast AI",
+          "value": "raycast"
+        },
+        {
+          "title": "Ollama/External API",
+          "value": "ollama"
+        }
+      ]
+    },
+    {
+      "name": "promptBeforeDictation",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Choose AI prompt before each dictation",
+      "label": "Ask for a prompt every time",
+      "description": "Asks for a prompt before each dictation when AI refinement is on"
+    },
+    {
+      "name": "aiModel",
+      "type": "dropdown",
+      "required": false,
+      "default": "OpenAI_GPT4o-mini",
+      "title": "Raycast AI Model",
+      "description": "Not used: the AI settings of Tezbar decide the model",
+      "data": [
+        {
+          "title": "GPT-4o mini",
+          "value": "OpenAI_GPT4o-mini"
+        },
+        {
+          "title": "GPT-4o",
+          "value": "OpenAI_GPT4o"
+        },
+        {
+          "title": "Claude Haiku",
+          "value": "Anthropic_Claude_Haiku"
+        }
+      ]
+    },
+    {
+      "name": "ollamaEndpoint",
+      "type": "textfield",
+      "required": false,
+      "default": "http://localhost:11434",
+      "title": "Ollama/API Endpoint",
+      "description": "Address of Ollama or of another server that works like OpenAI",
+      "placeholder": "http://localhost:11434"
+    },
+    {
+      "name": "ollamaApiKey",
+      "type": "password",
+      "required": false,
+      "title": "API Key",
+      "description": "Leave this empty when the server needs no key",
+      "placeholder": "Enter your API key"
+    },
+    {
+      "name": "ollamaModel",
+      "type": "textfield",
+      "required": false,
+      "default": "llama3.2:latest",
+      "title": "Model",
+      "description": "Name of the model on that server, for example llama3.2:latest",
+      "placeholder": "llama3.2:latest"
+    },
+    {
+      "name": "scriptCommandsPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Script Commands Path",
+      "description": "Not used: Tezbar has no Raycast script commands",
+      "placeholder": "~/raycast-scripts"
+    }
+  ],
+  "replaces": [
+    "raycast.whisper-dictation",
+    "fa65ad62-dba1-45af-897f-ec6dbcdf4aca"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "clipboard.pasteText",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

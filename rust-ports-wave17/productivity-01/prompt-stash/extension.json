@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.prompt-stash",
+  "slug": "prompt-stash",
+  "name": "Prompt Stash",
+  "version": "0.1.0",
+  "description": "Keep your AI prompts with tags and favorites, and move them as a JSON file.",
+  "author": "renzo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/prompt-stash/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Prompt Stash",
+      "subtitle": "Your AI prompt collection manager",
+      "description": "Find, copy and edit your prompts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prompt-stash:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export-prompts",
+      "title": "Export Prompts",
+      "subtitle": "Prompt Stash",
+      "description": "Save all prompts as a JSON file in your Downloads folder",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prompt-stash:export-prompts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import-prompts",
+      "title": "Import Prompts",
+      "subtitle": "Prompt Stash",
+      "description": "Add the prompts of an exported JSON file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prompt-stash:import-prompts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "autoInsertSelectedPrompt",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Auto Insert Selected Prompt",
+      "label": "Auto Insert Selected Prompt",
+      "description": "Starts a new prompt with the text that is selected in another app"
+    }
+  ],
+  "replaces": [
+    "raycast.prompt-stash",
+    "a7d1fad8-b36a-481d-ac4b-cfe262186c83"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

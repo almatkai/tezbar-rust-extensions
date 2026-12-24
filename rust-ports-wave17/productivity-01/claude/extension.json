@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.claude",
+  "slug": "claude",
+  "name": "Claude",
+  "version": "0.1.0",
+  "description": "Ask Claude with your own API key, continue conversations, keep good answers and set up your own models.",
+  "author": "florisdobber",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/claude/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ask",
+      "title": "Ask Question",
+      "subtitle": "Claude",
+      "description": "Ask Claude a question",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.claude:ask",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "saved",
+      "title": "Saved Answers",
+      "subtitle": "Claude",
+      "description": "Answers you saved",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.claude:saved",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "History",
+      "subtitle": "Claude",
+      "description": "Everything Claude answered",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.claude:history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "conversation",
+      "title": "Conversations",
+      "subtitle": "Claude",
+      "description": "Earlier conversations, to read or continue",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.claude:conversation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "model",
+      "title": "Models",
+      "subtitle": "Claude",
+      "description": "Models with your own prompt and limits",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.claude:model",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "label": "Anthropic API Key",
+      "description": "Your key from platform.claude.com"
+    },
+    {
+      "name": "useStream",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Stream Responses",
+      "label": "Enable streaming of responses",
+      "description": "Shows an answer while it is being written"
+    },
+    {
+      "name": "isAutoLoad",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Auto-load",
+      "label": "Enable auto-load selected text",
+      "description": "Starts with the text that is selected in another app"
+    },
+    {
+      "name": "isAutoFullInput",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Use Full Text Input",
+      "label": "Enable full text input initially",
+      "description": "Starts with a large text field instead of the search bar"
+    }
+  ],
+  "replaces": [
+    "raycast.claude",
+    "230ae7a2-cd18-4d17-9507-665fd0e11784"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

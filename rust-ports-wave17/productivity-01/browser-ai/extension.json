@@ -1,0 +1,215 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.browser-ai",
+  "slug": "browser-ai",
+  "name": "Browser AI Companion",
+  "version": "0.1.0",
+  "description": "Ask a model of OpenRouter, Groq or Perplexity about the page in your browser, or summarize a YouTube video.",
+  "author": "lin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/browser-ai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "content",
+      "title": "Get Browser Content",
+      "description": "Copy the text of the current page as Markdown",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.browser-ai:content",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ask",
+      "title": "Ask Website",
+      "description": "Ask a question about the current page",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "required": true,
+          "placeholder": "What is it?"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "model_ask",
+          "type": "textfield",
+          "required": false,
+          "default": "global",
+          "title": "Model Override",
+          "description": "Another model for this command, or global"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.browser-ai:ask",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "inspect",
+      "title": "Inspect Website",
+      "description": "Find out which technology the current page uses",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_inspect",
+          "type": "textfield",
+          "required": false,
+          "default": "Consider every element of a tech stack, from frameworks to APIs through tools (analytics, monitoring, etc.). Include which fonts are used. Don't make any guesses on what’s used if there’s no evidence. Describe me the tech stack used based on the following HTML document:",
+          "title": "Prompt",
+          "description": "What the model should find out from the HTML of the page"
+        },
+        {
+          "name": "model_inspect",
+          "type": "textfield",
+          "required": false,
+          "default": "global",
+          "title": "Model Override",
+          "description": "Another model for this command, or global"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.browser-ai:inspect",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "youtube",
+      "title": "Summarize YouTube Video",
+      "description": "Summarize the current YouTube video from its captions",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_youtube",
+          "type": "textfield",
+          "required": false,
+          "default": "Create a summary of a YouTube video using its transcript. You will use the following template:  \" ## Summary {Multiple sentences summarising the YouTube video}  ## Notes {Bullet points that summarize the key points or important moments from the video’s transcript with explanations}  ## Quotes {Extract the best sentences from the transcript in a list} \" Transcript:",
+          "title": "Prompt",
+          "description": "What the model should write about the captions of the video"
+        },
+        {
+          "name": "model_youtube",
+          "type": "textfield",
+          "required": false,
+          "default": "global",
+          "title": "Model Override",
+          "description": "Another model for this command, or global"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.browser-ai:youtube",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "custom",
+      "title": "Custom Action",
+      "description": "Use your own prompt on the current page",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_custom",
+          "type": "textfield",
+          "required": false,
+          "default": "Write a custom prompt here.",
+          "title": "Prompt",
+          "description": "What the model should do with the page"
+        },
+        {
+          "name": "model_custom",
+          "type": "textfield",
+          "required": false,
+          "default": "global",
+          "title": "Model Override",
+          "description": "Another model for this command, or global"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.browser-ai:custom",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apikey",
+      "type": "password",
+      "required": true,
+      "title": "Perplexity/OpenRouter/Groq API Key.",
+      "description": "Key of OpenRouter, Groq or Perplexity. Its start tells which one.",
+      "placeholder": "pplx-XXX or sk-or-v1 or gsk_"
+    },
+    {
+      "name": "model",
+      "type": "textfield",
+      "required": true,
+      "default": "meta-llama/llama-3-8b-instruct:free",
+      "title": "Global Model",
+      "description": "ID of the model for all commands"
+    },
+    {
+      "name": "enableStreaming",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Response Streaming",
+      "label": "Enabled",
+      "description": "Shows an answer while it is being written"
+    }
+  ],
+  "replaces": [
+    "raycast.browser-ai",
+    "6631551a-30ad-4104-bbc4-5c3a4254e356"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

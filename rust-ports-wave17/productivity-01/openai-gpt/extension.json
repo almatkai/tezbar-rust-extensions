@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.openai-gpt",
+  "slug": "openai-gpt",
+  "name": "OpenAI GPT",
+  "version": "0.1.0",
+  "description": "Send a prompt to an OpenAI model with your own API key and choose the model and its settings.",
+  "author": "simicvm",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/openai-gpt/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ai",
+      "title": "Query OpenAI GPT",
+      "description": "Write a prompt, choose a model and read the answer",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "openAiApiKey",
+          "type": "password",
+          "required": true,
+          "title": "OpenAI API Key",
+          "description": "Your key from platform.openai.com"
+        },
+        {
+          "name": "openAiBasePath",
+          "type": "textfield",
+          "required": false,
+          "title": "OpenAI Base Path (Optional)",
+          "description": "Only for another server that works like OpenAI, for example https://example.com/v1"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.openai-gpt:ai",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.openai-gpt",
+    "75824a08-91fb-49e4-97e7-6af780ffe21b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
