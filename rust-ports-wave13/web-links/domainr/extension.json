@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.domainr",
+  "slug": "domainr",
+  "name": "Fastly Domain Search",
+  "version": "0.1.0",
+  "description": "Finds domain names and shows which ones are free, using Fastly's Domain Research API.",
+  "author": "fedevitaledev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/domainr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "domainr",
+      "title": "Search Domain",
+      "subtitle": "Fastly Domain Search",
+      "description": "Suggests domain names and shows whether each one is available.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "rapidApiKey",
+          "type": "password",
+          "required": true,
+          "title": "Fastly API Key",
+          "description": "Fastly API token with read-only access.",
+          "placeholder": "Fastly API Key"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.domainr:domainr",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.domainr",
+    "96e1d7d3-749f-49b4-a457-aefa69d9b7e9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

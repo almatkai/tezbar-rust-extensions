@@ -1,0 +1,104 @@
+[
+  {
+    "slug": "capacities",
+    "storeId": "22d455b7-c0c7-42eb-ae7e-df04a73d2e69",
+    "storeUrl": "https://www.raycast.com/steffenble/capacities",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/capacities/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "open-spaces": "view",
+      "search-content": "view",
+      "create-weblink": "view",
+      "create-task": "view",
+      "save-to-daily-note": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "supernotes",
+    "storeId": "c3ee3d66-5281-4065-bcd2-d98b82027e49",
+    "storeUrl": "https://www.raycast.com/supernotes/supernotes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/supernotes/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "send": "view",
+      "daily": "no-view",
+      "create": "view",
+      "search": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-cards",
+      "create-card",
+      "append-card"
+    ]
+  },
+  {
+    "slug": "memos",
+    "storeId": "9958c6ac-3ce2-40d5-8f2a-4450602221a7",
+    "storeUrl": "https://www.raycast.com/JakeYu/memos",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/memos/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "sendMemo": "no-view",
+      "sendMemoForm": "view",
+      "openMemoWebsite": "no-view",
+      "memosList": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "karakeep",
+    "storeId": "fc67d734-f403-457d-ae80-9e59229676fe",
+    "storeUrl": "https://www.raycast.com/luolei/karakeep",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/karakeep/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "bookmarks": "view",
+      "lists": "view",
+      "tags": "view",
+      "createBookmark": "view",
+      "createNote": "view",
+      "createList": "view",
+      "notes": "view",
+      "highlights": "view",
+      "stats": "view",
+      "backups": "view",
+      "quickBookmark": "no-view",
+      "updateKarakeep": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fabric",
+    "storeId": "d75548f2-5817-4215-8325-4d12ac1997f4",
+    "storeUrl": "https://www.raycast.com/fbrc/fabric",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fabric/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-fabric": "view",
+      "create-notepad": "view",
+      "create-bookmark": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

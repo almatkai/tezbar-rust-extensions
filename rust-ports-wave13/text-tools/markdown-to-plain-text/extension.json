@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.markdown-to-plain-text",
+  "slug": "markdown-to-plain-text",
+  "name": "Markdown to Plain Text",
+  "version": "0.1.0",
+  "description": "Paste the Markdown on your clipboard as plain text.",
+  "author": "skyline-123",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/markdown-to-plain-text/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Markdown to Plain Text",
+      "description": "Remove the Markdown marks from the clipboard text and paste it.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-to-plain-text:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.markdown-to-plain-text",
+    "dda0cfa1-ce39-4fdd-8afa-fb56a67b7c67"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.paste",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

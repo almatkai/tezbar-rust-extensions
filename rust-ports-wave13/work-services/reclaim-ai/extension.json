@@ -1,0 +1,179 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.reclaim-ai",
+  "slug": "reclaim-ai",
+  "name": "Reclaim",
+  "version": "0.1.0",
+  "description": "Plan tasks in your calendar with Reclaim, see and join today's events, and share scheduling links.",
+  "author": "lightbody",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/reclaim-ai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "notifications",
+      "title": "Calendar Menu Bar",
+      "subtitle": "Reclaim",
+      "description": "Keep the current and next events in the menu bar or system tray.",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "preferences": [
+        {
+          "name": "showNowEvent",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Show Now Event in Menu Bar",
+          "label": "Always show now event in the menu bar",
+          "description": "Names a meeting that has just started instead of the next one."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.reclaim-ai:notifications",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-task",
+      "title": "Quick Task",
+      "description": "Describe a task in one sentence and let Reclaim plan it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.reclaim-ai:quick-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-calendar",
+      "title": "My Calendar",
+      "description": "See today and tomorrow, join a meeting, start or stop work.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.reclaim-ai:my-calendar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "task-form",
+      "title": "Create Task",
+      "description": "Create a task with its length, hours and due date.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.reclaim-ai:task-form",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "scheduling-links",
+      "title": "Scheduling Links",
+      "description": "Copy a scheduling link or make a one-off version of it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.reclaim-ai:scheduling-links",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-tasks",
+      "title": "Search Tasks",
+      "description": "Find a task, finish it, snooze it or change it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.reclaim-ai:list-tasks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "textfield",
+      "required": true,
+      "default": "",
+      "title": "Reclaim.ai API key",
+      "description": "Create one in Reclaim under Settings, Developer.",
+      "placeholder": "Ex: 1234567890-ABCDEFG-1234567890"
+    },
+    {
+      "name": "apiUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "https://api.app.reclaim.ai/api",
+      "title": "Reclaim.ai API URL",
+      "description": "Change this only if Reclaim gave you another address.",
+      "placeholder": "Ex: https://api.app.reclaim.ai/api"
+    },
+    {
+      "name": "upcomingEventsCount",
+      "type": "textfield",
+      "required": false,
+      "default": "5",
+      "title": "Number of Upcoming Events",
+      "description": "How many coming events the menu shows, up to 12.",
+      "placeholder": "Ex: 5, 10, 12, 42.."
+    }
+  ],
+  "replaces": [
+    "raycast.reclaim-ai",
+    "f644e18a-985f-43ab-81e1-38beac0a76c1"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

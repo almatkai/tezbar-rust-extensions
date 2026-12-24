@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shell",
+  "slug": "shell",
+  "name": "Shell",
+  "version": "0.1.0",
+  "description": "Run a command and read its output here, or open it in a terminal window.",
+  "author": "asubbotin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shell/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Execute Shell Command",
+      "description": "Type a command, or pick one from your history, and run it",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "command",
+          "placeholder": "Command",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.shell:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "arguments_terminal",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Arguments Settings:",
+      "label": "Use External Terminal",
+      "description": "Open a command that was typed as an argument in a terminal window instead of here."
+    },
+    {
+      "name": "arguments_terminal_type",
+      "type": "dropdown",
+      "required": false,
+      "default": "Terminal",
+      "title": "Decide which Terminal Application you want to use",
+      "description": "The terminal window to use. Windows has PowerShell, PowerShell 7 and Command Prompt; the others are for macOS.",
+      "data": [
+        {
+          "title": "Terminal",
+          "value": "Terminal"
+        },
+        {
+          "title": "iTerm",
+          "value": "iTerm"
+        },
+        {
+          "title": "kitty",
+          "value": "kitty"
+        },
+        {
+          "title": "Warp",
+          "value": "Warp"
+        },
+        {
+          "title": "Ghostty",
+          "value": "ghostty"
+        },
+        {
+          "title": "PowerShell",
+          "value": "powershell"
+        },
+        {
+          "title": "Command Prompt",
+          "value": "commandPrompt"
+        },
+        {
+          "title": "PowerShell 7",
+          "value": "powershell7"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.shell",
+    "e387a763-b755-406b-ade3-fe5add1718a0"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "window.visibility",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

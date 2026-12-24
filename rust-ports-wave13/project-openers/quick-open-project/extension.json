@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quick-open-project",
+  "slug": "quick-open-project",
+  "name": "Quick Open Project",
+  "version": "0.1.0",
+  "description": "Search your project folders and open one in an editor, a terminal or the browser. Projects you use often come first.",
+  "author": "zerowidth",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/quick-open-project/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Quick Open Project",
+      "description": "Find a project in the folders you choose and open it",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "paths",
+          "type": "textfield",
+          "required": true,
+          "default": "",
+          "title": "Paths to index",
+          "description": "Folders that hold your projects, separated by commas. ~ is your home folder; * and ** work as wildcards.",
+          "placeholder": "~/work,~/projects"
+        },
+        {
+          "name": "includeWorkspaces",
+          "type": "checkbox",
+          "required": true,
+          "default": false,
+          "label": "Include VSCode workspaces",
+          "description": "List .code-workspace files next to the folders"
+        },
+        {
+          "name": "editorApp",
+          "type": "appPicker",
+          "required": true,
+          "default": "/Applications/Visual Studio Code.app",
+          "title": "Editor",
+          "description": "Opens projects when you press Enter"
+        },
+        {
+          "name": "editorAppAlt",
+          "type": "appPicker",
+          "required": false,
+          "default": "/Applications/PhpStorm.app",
+          "title": "Alternate Editor",
+          "description": "A second editor offered for every project"
+        },
+        {
+          "name": "terminalApp",
+          "type": "appPicker",
+          "required": true,
+          "default": "/System/Applications/Utilities/Terminal.app",
+          "title": "Terminal",
+          "description": "Opens a terminal in the project folder"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-open-project:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.quick-open-project",
+    "7ea70450-5cb7-42cd-8559-502727e79641"
+  ],
+  "capabilities": [
+    "shell.openWithApp",
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "apps.list",
+    "window.visibility",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

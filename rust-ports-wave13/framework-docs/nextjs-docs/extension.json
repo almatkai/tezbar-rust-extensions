@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nextjs-docs",
+  "slug": "nextjs-docs",
+  "name": "Next.js Documentation",
+  "version": "0.1.0",
+  "description": "Find a page of the Next.js docs by App or Pages Router and read it here or in the browser.",
+  "author": "PrasadChinwal",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nextjs-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Next.js Documentation",
+      "description": "Find and read Next.js docs pages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 50000,
+      "launcher": {
+        "id": "extcmd:raycast.nextjs-docs:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.nextjs-docs",
+    "3844c7a5-9903-488e-b00d-f30865c41083"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.supermemory",
+  "slug": "supermemory",
+  "name": "Supermemory",
+  "version": "0.1.0",
+  "description": "Save notes and links to your Supermemory account and find them again.",
+  "author": "supermemory",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/supermemory/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "add-memory",
+      "title": "Add Memory",
+      "subtitle": "Supermemory",
+      "description": "Save a text or link",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.supermemory:add-memory",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-memories",
+      "title": "Search Memories",
+      "subtitle": "Supermemory",
+      "description": "Find something you saved",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.supermemory:search-memories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-projects",
+      "title": "Search Projects",
+      "subtitle": "Supermemory",
+      "description": "See your projects and create new ones",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.supermemory:search-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your key from supermemory.ai.",
+      "placeholder": "Enter your Supermemory API Key"
+    }
+  ],
+  "replaces": [
+    "raycast.supermemory",
+    "22d80bdc-7158-469c-904a-83622384a3c5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

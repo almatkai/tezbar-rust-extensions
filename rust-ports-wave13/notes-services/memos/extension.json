@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.memos",
+  "slug": "memos",
+  "name": "Memos",
+  "version": "0.1.0",
+  "description": "Write and browse memos on your own Memos server.",
+  "author": "JakeYu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/memos/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "sendMemo",
+      "title": "Send Memo",
+      "subtitle": "Memos",
+      "description": "Send one line as a private memo.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "Text",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.memos:sendMemo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sendMemoForm",
+      "title": "Send Memo Form",
+      "subtitle": "Memos",
+      "description": "Write a memo with files, tags and visibility.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.memos:sendMemoForm",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "openMemoWebsite",
+      "title": "Open Website",
+      "subtitle": "Memos",
+      "description": "Open your Memos server in the browser.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.memos:openMemoWebsite",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "memosList",
+      "title": "Memos List",
+      "subtitle": "Memos",
+      "description": "Read, search, archive and delete your memos.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.memos:memosList",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "host",
+      "type": "textfield",
+      "required": false,
+      "title": "Host (memo >= 0.22.0)",
+      "description": "Address of your server, with http:// or https://. A sub-path is fine.",
+      "placeholder": "https://demo.usememos.com"
+    },
+    {
+      "name": "token",
+      "type": "textfield",
+      "required": false,
+      "title": "Token (memo >= 0.22.0)",
+      "description": "An access token from the Memos settings.",
+      "placeholder": "eyJh*******ZNTU"
+    }
+  ],
+  "replaces": [
+    "raycast.memos",
+    "9958c6ac-3ce2-40d5-8f2a-4450602221a7"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

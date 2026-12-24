@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.adhan-time",
+  "slug": "adhan-time",
+  "name": "Adhan Time",
+  "version": "0.1.0",
+  "description": "Shows the prayer times of your city from the Aladhan service, in a list or in the menu bar.",
+  "author": "mzaien",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/adhan-time/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "adhan-search",
+      "title": "Search Prayer Time",
+      "description": "Lists the prayer times of your city and the time left.",
+      "mode": "view",
+      "interval": "24h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.adhan-time:adhan-search",
+        "recommendation": 0
+      },
+      "refreshMs": 15000
+    },
+    {
+      "name": "adhan",
+      "title": "View Prayer Time on Menu Bar",
+      "description": "Puts the next prayer and all times of the day into the menu bar.",
+      "mode": "menu-bar",
+      "interval": "24h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.adhan-time:adhan",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "country",
+      "type": "textfield",
+      "required": true,
+      "title": "Country",
+      "description": "The country your city is in"
+    },
+    {
+      "name": "city",
+      "type": "textfield",
+      "required": true,
+      "title": "City",
+      "description": "The city to show prayer times for"
+    },
+    {
+      "name": "hanfi",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Hanfi Calculation",
+      "label": "Use hanfi school calculation",
+      "description": "Use the later Asr time of the Hanafi school"
+    },
+    {
+      "name": "twelve_hours_system",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "12 hours system",
+      "label": "Activate 12 hours system",
+      "description": "Write times with AM and PM"
+    },
+    {
+      "name": "menu_bar_icon_only",
+      "type": "checkbox",
+      "required": false,
+      "default": {
+        "macOS": true,
+        "Windows": false
+      },
+      "title": "Menu Bar Display",
+      "label": "Display icon only in Menu Bar",
+      "description": "Leave out the text next to the icon. Windows never shows it."
+    },
+    {
+      "name": "calculation_methods",
+      "type": "dropdown",
+      "required": false,
+      "default": "4",
+      "title": "Calculation Methods",
+      "description": "The authority whose rules the times follow",
+      "data": [
+        {
+          "title": "MWL",
+          "value": "1"
+        },
+        {
+          "title": "ISNA",
+          "value": "2"
+        },
+        {
+          "title": "EGYPT",
+          "value": "3"
+        },
+        {
+          "title": "MAKKAH",
+          "value": "4"
+        },
+        {
+          "title": "KARACHI",
+          "value": "5"
+        },
+        {
+          "title": "TEHRAN",
+          "value": "6"
+        },
+        {
+          "title": "JAFARI",
+          "value": "7"
+        },
+        {
+          "title": "GULF",
+          "value": "8"
+        },
+        {
+          "title": "KUWAIT",
+          "value": "9"
+        },
+        {
+          "title": "QATAR",
+          "value": "10"
+        },
+        {
+          "title": "SINGAPORE",
+          "value": "11"
+        },
+        {
+          "title": "FRANCE",
+          "value": "12"
+        },
+        {
+          "title": "TURKEY",
+          "value": "13"
+        },
+        {
+          "title": "RUSSIA",
+          "value": "14"
+        },
+        {
+          "title": "MOONSIGHTING",
+          "value": "15"
+        },
+        {
+          "title": "MOROCCO",
+          "value": "21"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.adhan-time",
+    "a552ad0e-e5fc-4012-ab1f-8765327cd3b7"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

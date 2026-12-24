@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.team-time",
+  "slug": "team-time",
+  "name": "Team Time",
+  "version": "0.1.0",
+  "description": "Shows the time in your team's cities, grouped by who shares the same time, with your own labels.",
+  "author": "david_nakhapetian",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/team-time/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manageTimeZones",
+      "title": "Manage Time Zones",
+      "subtitle": "Update/Delete Cities",
+      "description": "Search for cities, add or remove them and change their order.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.team-time:manageTimeZones",
+        "recommendation": 0
+      },
+      "refreshMs": 15000
+    },
+    {
+      "name": "editTimeZoneLabel",
+      "title": "Edit Label",
+      "subtitle": "Modify Team Time Label",
+      "description": "Replace the flags of a group with your own short text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.team-time:editTimeZoneLabel",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "teamTimeOverview",
+      "title": "Team Time",
+      "description": "Shows the time of every group once.",
+      "mode": "no-view",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.team-time:teamTimeOverview",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "teamTimeMenuBar",
+      "title": "Team Time Menu Bar",
+      "subtitle": "Team Time",
+      "description": "Puts flags and times of your team into the menu bar.",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.team-time:teamTimeMenuBar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "timeFormat",
+      "type": "dropdown",
+      "required": true,
+      "default": "12h",
+      "title": "Time Format (Please refresh Team Time Label)",
+      "description": "How times are written",
+      "data": [
+        {
+          "value": "24h",
+          "title": "24-Hour (e.g. 23:05)"
+        },
+        {
+          "value": "12h",
+          "title": "12-Hour (e.g. 11:05 PM)"
+        }
+      ]
+    },
+    {
+      "name": "menuBarTitleGroupCount",
+      "type": "textfield",
+      "required": false,
+      "default": "1",
+      "title": "Number of times in menu bar title",
+      "description": "How many groups the menu bar title shows, starting with the selected one",
+      "placeholder": "1"
+    }
+  ],
+  "replaces": [
+    "raycast.team-time",
+    "e522f953-95f0-4fa0-a6f0-89bcabfb0d35"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "window.launchCommand",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

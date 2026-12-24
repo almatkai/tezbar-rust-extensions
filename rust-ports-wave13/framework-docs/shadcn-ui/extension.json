@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shadcn-ui",
+  "slug": "shadcn-ui",
+  "name": "shadcn/ui",
+  "version": "0.1.0",
+  "description": "Look up shadcn/ui docs, components, examples and community registries, and copy install commands.",
+  "author": "luisFilipePT",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shadcn-ui/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-documentation",
+      "title": "Search Documentation",
+      "subtitle": "shadcn/ui",
+      "description": "Find a shadcn/ui docs page and open it",
+      "mode": "view",
+      "keywords": [
+        "css",
+        "ui",
+        "documentation"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.shadcn-ui:search-documentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-components",
+      "title": "Search Components",
+      "subtitle": "shadcn/ui",
+      "description": "Find a component, see its details and copy its install command",
+      "mode": "view",
+      "keywords": [
+        "css",
+        "ui",
+        "components"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.shadcn-ui:search-components",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-examples",
+      "title": "Search Examples",
+      "subtitle": "shadcn/ui",
+      "description": "Open example pages or their code",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.shadcn-ui:search-examples",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-registries",
+      "title": "Search Registries",
+      "subtitle": "shadcn/ui",
+      "description": "Browse community registries and the components in them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.shadcn-ui:search-registries",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.shadcn-ui",
+    "5afb003b-b8ef-4564-8353-ff39677085a0"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

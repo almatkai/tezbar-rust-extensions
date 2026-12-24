@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dice-and-coin",
+  "slug": "dice-and-coin",
+  "name": "Dice & Coin",
+  "version": "0.1.0",
+  "description": "Toss a coin, roll a die, or draw a number from a range you set.",
+  "author": "yonbergman",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dice-and-coin/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "toss-coin",
+      "title": "Toss Coin",
+      "description": "Heads or tails",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dice-and-coin:toss-coin",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "throw-dice",
+      "title": "Throw Dice",
+      "description": "Roll one six-sided die",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dice-and-coin:throw-dice",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "throw-custom-dice",
+      "title": "Throw Custom Dice",
+      "description": "Draw a number between the Min and Max you set",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "min",
+          "type": "textfield",
+          "required": true,
+          "default": "1",
+          "title": "Min",
+          "description": "Lowest number of the die",
+          "placeholder": "1"
+        },
+        {
+          "name": "max",
+          "type": "textfield",
+          "required": true,
+          "default": "6",
+          "title": "Max",
+          "description": "Highest number of the die",
+          "placeholder": "6"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dice-and-coin:throw-custom-dice",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.dice-and-coin",
+    "0f5a5b5e-e5dd-4106-977f-3325c20808c9"
+  ],
+  "capabilities": [
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

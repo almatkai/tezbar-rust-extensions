@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.spell",
+  "slug": "spell",
+  "name": "Spell",
+  "version": "0.1.0",
+  "description": "Find the right spelling of a word from a rough guess, with the OneLook word search.",
+  "author": "Gorzog",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/spell/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Spell",
+      "description": "Type a guess and see the words that match it.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "language",
+          "type": "dropdown",
+          "required": false,
+          "title": "Language",
+          "description": "Which language to search. English is used if nothing is chosen.",
+          "data": [
+            {
+              "title": "English",
+              "value": "en"
+            },
+            {
+              "title": "Spanish",
+              "value": "es"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.spell:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.spell",
+    "3df9ba67-b2fd-4eb4-b88b-20ed11cbde0d"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.remember-the-date",
+  "slug": "remember-the-date",
+  "name": "Remember the Date",
+  "version": "0.1.0",
+  "description": "Keeps birthdays, trips and other dates, once or repeating, and counts down to them.",
+  "author": "pernielsentikaer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/remember-the-date/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Create Date",
+      "subtitle": "Remember the Date",
+      "description": "Save a new date.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.remember-the-date:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list",
+      "title": "Days List",
+      "subtitle": "Remember the Date",
+      "description": "Shows all saved dates, the next one first.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.remember-the-date:list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Menu Bar Days List",
+      "description": "Puts the coming dates into the menu bar.",
+      "mode": "menu-bar",
+      "interval": "1d",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.remember-the-date:menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "up-next",
+      "title": "Up Next",
+      "description": "Shows which saved date comes next.",
+      "mode": "no-view",
+      "interval": "1d",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.remember-the-date:up-next",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "showDate",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show the date",
+      "label": "Yes, show date in the list",
+      "description": "Also show the date itself in the list"
+    },
+    {
+      "name": "showCountdownByDay",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Countdown unit",
+      "label": "Show the countdown in days",
+      "description": "Always count in days instead of months or years"
+    }
+  ],
+  "replaces": [
+    "raycast.remember-the-date",
+    "3385ef87-8c9c-4205-bed9-f3730b17691b"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

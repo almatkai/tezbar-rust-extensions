@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.prompt-builder",
+  "slug": "prompt-builder",
+  "name": "Prompt Builder",
+  "version": "0.1.0",
+  "description": "Put an AI prompt together in a form, and keep the good ones as templates.",
+  "author": "koala1206",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/prompt-builder/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Prompt Builder",
+      "description": "Fill in a form and copy the finished prompt",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.prompt-builder:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export",
+      "title": "Export Templates",
+      "description": "Save your templates to a file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.prompt-builder:export",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import",
+      "title": "Import Templates",
+      "description": "Add templates from a file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.prompt-builder:import",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.prompt-builder",
+    "30abc759-ac74-435a-8670-3b29cdd73075"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

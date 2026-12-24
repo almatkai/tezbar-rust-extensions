@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hue",
+  "slug": "hue",
+  "name": "Hue",
+  "version": "0.1.0",
+  "description": "Control Philips Hue lights, rooms, zones and scenes on your network.",
+  "author": "pindab0ter",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hue/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "controlLights",
+      "title": "Control Lights",
+      "subtitle": "Hue",
+      "description": "Switch lights and change their brightness, color and white tone.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.hue:controlLights",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "controlGroups",
+      "title": "Control Groups",
+      "subtitle": "Hue",
+      "description": "Switch and adjust whole rooms and zones.",
+      "mode": "view",
+      "keywords": [
+        "room",
+        "zone"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.hue:controlGroups",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "setScene",
+      "title": "Set Scene",
+      "subtitle": "Hue",
+      "description": "Find a scene and turn it on.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.hue:setScene",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "toggleAllLights",
+      "title": "Toggle All Lights",
+      "subtitle": "Hue",
+      "description": "Switch all lights on or off at once.",
+      "mode": "no-view",
+      "interval": "5m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.hue:toggleAllLights",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "toggleAllLights",
+      "type": "dropdown",
+      "required": false,
+      "default": "off",
+      "title": "“Toggle All Lights” when some lights are on",
+      "description": "What Toggle All Lights does when only some lights are on.",
+      "data": [
+        {
+          "title": "Turn all lights off",
+          "value": "off"
+        },
+        {
+          "title": "Turn all lights on",
+          "value": "on"
+        }
+      ]
+    },
+    {
+      "name": "bridgeIpAddress",
+      "type": "textfield",
+      "required": false,
+      "default": {},
+      "title": "Bridge IP address (manual)",
+      "description": "Enter the address of your bridge if it is not found by itself.",
+      "placeholder": "x.x.x.x"
+    },
+    {
+      "name": "bridgeUsername",
+      "type": "textfield",
+      "required": false,
+      "default": {},
+      "title": "Bridge Username (manual, optional)",
+      "description": "Enter a bridge key you already have. Leave it empty to link with the button on the bridge.",
+      "placeholder": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.hue",
+    "1437e84a-8af7-4574-aca7-296de9ac06ea"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "random-password-generator",
+    "storeId": "cd726a93-4ac5-4523-886a-093b045c0fe1",
+    "storeUrl": "https://www.raycast.com/textnav/random-password-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/random-password-generator/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "beat-per-minute",
+    "storeId": "775e59a7-86a4-4096-ac9c-ebf878144707",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/beat-per-minute",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/beat-per-minute/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "calculate-bpm": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dice-and-coin",
+    "storeId": "0f5a5b5e-e5dd-4106-977f-3325c20808c9",
+    "storeUrl": "https://www.raycast.com/yonbergman/dice-and-coin",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dice-and-coin/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "toss-coin": "no-view",
+      "throw-dice": "no-view",
+      "throw-custom-dice": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lorem-picsum",
+    "storeId": "88950af6-a586-421f-8d33-c4f72ae7c2a0",
+    "storeUrl": "https://www.raycast.com/michaelfarquhar/lorem-picsum",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lorem-picsum/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "no-view",
+      "list": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "days-until-christmas",
+    "storeId": "244567fc-41d4-4808-a584-014b3fcee3bd",
+    "storeUrl": "https://www.raycast.com/megapixel23/days-until-christmas",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/days-until-christmas/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "no-view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  }
+]

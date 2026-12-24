@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bitbucket",
+  "slug": "bitbucket",
+  "name": "Bitbucket Search",
+  "version": "0.1.0",
+  "description": "Find Bitbucket Cloud repositories and pull requests, review them, watch pipelines, and keep notifications in the menu bar.",
+  "author": "Francois",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bitbucket/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchRepositories",
+      "title": "Search Repositories",
+      "subtitle": "Bitbucket",
+      "description": "Find repositories of your workspace, with their pull requests and pipelines",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.bitbucket:searchRepositories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchMyOpenPullRequests",
+      "title": "Search My Open Pull Requests",
+      "subtitle": "Bitbucket",
+      "description": "Open pull requests you wrote or should review",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "maxRepoAgeDays",
+          "type": "textfield",
+          "required": false,
+          "default": "0",
+          "title": "Max Repository Age (Days)",
+          "description": "Leaves out repositories that had no change for this many days. 0 searches all of them, which takes longer.",
+          "placeholder": "0 = no limit"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bitbucket:searchMyOpenPullRequests",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchAllPullRequests",
+      "title": "Search All Open Pull Requests",
+      "subtitle": "Bitbucket",
+      "description": "Every open pull request of the workspace",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "maxRepoAgeDays",
+          "type": "textfield",
+          "required": false,
+          "default": "0",
+          "title": "Max Repository Age (Days)",
+          "description": "Leaves out repositories that had no change for this many days. 0 searches all of them, which takes longer.",
+          "placeholder": "0 = no limit"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bitbucket:searchAllPullRequests",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notifications",
+      "title": "Notifications",
+      "subtitle": "Bitbucket",
+      "description": "Keeps a menu of review requests, reviews, comments, closed pull requests and failed pipelines. Run it once to turn it on.",
+      "mode": "menu-bar",
+      "interval": "30m",
+      "preferences": [
+        {
+          "name": "alwaysShow",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Always Show",
+          "description": "Keeps the item visible when nothing is new."
+        },
+        {
+          "name": "showCount",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show Notification Count",
+          "description": "Shows how many notifications there are."
+        },
+        {
+          "name": "maxRepoAgeDays",
+          "type": "textfield",
+          "required": false,
+          "default": "30",
+          "title": "Max Repository Age (Days)",
+          "description": "Leaves out repositories that had no change for this many days. 0 searches all of them, which takes longer.",
+          "placeholder": "0 = no limit"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bitbucket:notifications",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "workspace",
+      "type": "textfield",
+      "required": true,
+      "title": "Workspace",
+      "description": "The workspace ID from your Bitbucket address",
+      "placeholder": "my-organization"
+    },
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": true,
+      "title": "Account Email",
+      "description": "The email address of your Atlassian account",
+      "placeholder": "john_doe@example.com"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "An Atlassian API token with Bitbucket scopes: read for user, workspace, repository, pullrequest and pipeline, and write for pullrequest to review.",
+      "placeholder": "bXlzZWNyZXRhcGlrZXkqwd"
+    }
+  ],
+  "replaces": [
+    "raycast.bitbucket",
+    "74fc3267-7179-4623-8946-f9cbd1606465"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

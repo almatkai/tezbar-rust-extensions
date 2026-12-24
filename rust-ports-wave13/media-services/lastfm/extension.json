@@ -1,0 +1,275 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lastfm",
+  "slug": "lastfm",
+  "name": "Last.fm",
+  "version": "0.1.0",
+  "description": "See what you are listening to, your recent songs, and your top songs, artists and albums on Last.fm.",
+  "author": "eggsy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lastfm/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "menubar",
+      "title": "Menu Bar Player",
+      "subtitle": "Last.fm",
+      "description": "Keep the current song in the menu bar or system tray.",
+      "mode": "menu-bar",
+      "interval": "30s",
+      "preferences": [
+        {
+          "name": "menubarIcon",
+          "type": "dropdown",
+          "required": true,
+          "default": "album",
+          "title": "Menubar Icon",
+          "description": "Icon next to the song. Tezbar can show only the Last.fm icon there.",
+          "data": [
+            {
+              "title": "Last.fm Icon",
+              "value": "lastfm"
+            },
+            {
+              "title": "Album Art",
+              "value": "album"
+            }
+          ]
+        },
+        {
+          "name": "nowPlayingLength",
+          "type": "textfield",
+          "required": false,
+          "default": "20",
+          "title": "Now Playing Text Length",
+          "description": "Longest text next to the icon, in characters. 0 means no limit.",
+          "placeholder": "20"
+        },
+        {
+          "name": "hideArtistName",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Display",
+          "label": "Hide artist's name",
+          "description": "Show only the name of the song."
+        },
+        {
+          "name": "cleanupSongTitle",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Cleanup song title",
+          "description": "Leave out additions such as (feat. ...), (Remastered) or (Radio Edit)."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.lastfm:menubar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "now-playing",
+      "title": "Now Playing",
+      "subtitle": "Last.fm",
+      "description": "See the current song, and love it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lastfm:now-playing",
+        "recommendation": 0
+      },
+      "refreshMs": 20000
+    },
+    {
+      "name": "combined",
+      "title": "Top & Recent Songs",
+      "subtitle": "Last.fm",
+      "description": "See your top songs and your latest songs together.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lastfm:combined",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "songs",
+      "title": "Top Songs",
+      "subtitle": "Last.fm",
+      "description": "See the songs you play most.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.lastfm:songs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent",
+      "title": "Recent Songs",
+      "subtitle": "Last.fm",
+      "description": "See the songs you played last.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.lastfm:recent",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "artists",
+      "title": "Top Artists",
+      "subtitle": "Last.fm",
+      "description": "See the artists you play most.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.lastfm:artists",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "albums",
+      "title": "Top Albums",
+      "subtitle": "Last.fm",
+      "description": "See the albums you play most.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.lastfm:albums",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apikey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your key from last.fm/api. It is free.",
+      "placeholder": "Last.fm API key"
+    },
+    {
+      "name": "apiSecret",
+      "type": "password",
+      "required": false,
+      "title": "API Secret",
+      "description": "Shown next to your API key. Only needed to love songs.",
+      "placeholder": "Last.fm API secret"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "The Last.fm user whose music is shown.",
+      "placeholder": "Last.fm username"
+    },
+    {
+      "name": "limit",
+      "type": "textfield",
+      "required": true,
+      "default": "24",
+      "title": "Limit",
+      "description": "How many results to show, up to 200.",
+      "placeholder": "24"
+    },
+    {
+      "name": "period",
+      "type": "dropdown",
+      "required": true,
+      "default": "7day",
+      "title": "Period",
+      "description": "The time span that top lists cover at first.",
+      "data": [
+        {
+          "title": "7 days",
+          "value": "7day"
+        },
+        {
+          "title": "1 month",
+          "value": "1month"
+        },
+        {
+          "title": "3 months",
+          "value": "3month"
+        },
+        {
+          "title": "6 months",
+          "value": "6month"
+        },
+        {
+          "title": "12 months",
+          "value": "12month"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.lastfm",
+    "697b82aa-0f7d-4d25-9d12-dbf403865be4"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

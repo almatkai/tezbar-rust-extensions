@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.imgur",
+  "slug": "imgur",
+  "name": "Imgur",
+  "version": "0.1.0",
+  "description": "Put pictures and videos on Imgur and keep a list of what you uploaded.",
+  "author": "BalliAsghar",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/imgur/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Upload",
+      "subtitle": "Imgur",
+      "description": "Upload pictures or videos to Imgur",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.imgur:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-images",
+      "title": "View Images",
+      "subtitle": "Imgur",
+      "description": "Browse, download or delete earlier uploads",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.imgur:view-images",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientID",
+      "type": "textfield",
+      "required": false,
+      "default": "aee191b1f4042c1",
+      "title": "Client ID",
+      "description": "Imgur API client ID. Register your own at https://api.imgur.com/oauth2/addclient if the shared one is refused."
+    }
+  ],
+  "replaces": [
+    "raycast.imgur",
+    "0a88c5b8-0946-470c-a208-b5ec67bf0e68"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read",
+    "settings.open",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

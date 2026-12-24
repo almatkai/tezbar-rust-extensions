@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "mailsy",
+    "storeId": "dcb57758-c1bb-497a-ba97-614e8fada09a",
+    "storeUrl": "https://www.raycast.com/BalliAsghar/mailsy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mailsy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "mailsy": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tempmail",
+    "storeId": "8f833078-43a1-4bc9-b50a-e3fde05e611d",
+    "storeUrl": "https://www.raycast.com/Joshlucpoll/tempmail",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tempmail/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "tempmail": "view",
+      "reset": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "google-lens",
+    "storeId": "0fdaa5ce-a494-4b55-b993-8b576e9cf8c9",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/google-lens",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/google-lens/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-image-with-google-lens": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "youtube-companion",
+    "storeId": "d6d62a08-9ff7-4c47-8471-05b24ad80be2",
+    "storeUrl": "https://www.raycast.com/sasivarnan/youtube-companion",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/youtube-companion/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "play-without-playlist": "no-view",
+      "search-with-youtube": "no-view",
+      "open-subscriptions": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "imgur",
+    "storeId": "0a88c5b8-0946-470c-a208-b5ec67bf0e68",
+    "storeUrl": "https://www.raycast.com/BalliAsghar/imgur",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/imgur/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "view-images": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

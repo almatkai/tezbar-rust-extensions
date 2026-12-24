@@ -1,0 +1,335 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.localsend",
+  "slug": "localsend",
+  "name": "LocalSend",
+  "version": "0.1.0",
+  "description": "Send files, folders and text to nearby devices with LocalSend, and receive files from them.",
+  "author": "kud",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/localsend/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "send",
+      "title": "Send",
+      "subtitle": "LocalSend",
+      "description": "Choose what to send to a nearby device",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.localsend:send",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "discover-devices",
+      "title": "Discover Devices",
+      "subtitle": "LocalSend",
+      "description": "Show LocalSend devices on your network",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.localsend:discover-devices",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send-files",
+      "title": "Send Files",
+      "subtitle": "LocalSend",
+      "description": "Send files to a nearby device",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.localsend:send-files",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send-media",
+      "title": "Send Media",
+      "subtitle": "LocalSend",
+      "description": "Send pictures and videos to a nearby device",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.localsend:send-media",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send-text",
+      "title": "Send Text",
+      "subtitle": "LocalSend",
+      "description": "Send typed text to a nearby device",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.localsend:send-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send-clipboard",
+      "title": "Send Clipboard",
+      "subtitle": "LocalSend",
+      "description": "Send the copied text to a nearby device",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.localsend:send-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send-folder",
+      "title": "Send Folder",
+      "subtitle": "LocalSend",
+      "description": "Send a whole folder as a ZIP file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.localsend:send-folder",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "receive",
+      "title": "Receive",
+      "subtitle": "LocalSend",
+      "description": "Accept files from nearby devices and see what arrived",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.localsend:receive",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "localsend-status",
+      "title": "LocalSend Menu Bar",
+      "subtitle": "LocalSend",
+      "description": "Keep LocalSend at hand in the tray",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.localsend:localsend-status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "downloadPath",
+      "type": "textfield",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Download Folder",
+      "description": "The folder for received files"
+    },
+    {
+      "name": "quickSave",
+      "type": "dropdown",
+      "required": false,
+      "default": "off",
+      "title": "Quick Save",
+      "description": "Which transfers to accept without asking",
+      "data": [
+        {
+          "title": "Off - Ask for confirmation",
+          "value": "off"
+        },
+        {
+          "title": "Favorites - Auto-accept from favorites only",
+          "value": "favorites"
+        },
+        {
+          "title": "On - Auto-accept from everyone",
+          "value": "on"
+        }
+      ]
+    },
+    {
+      "name": "enableDiscovery",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable Discovery",
+      "label": "Make this device discoverable",
+      "description": "Let other devices see this one while it can receive"
+    },
+    {
+      "name": "enableReceive",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Enable Receive",
+      "label": "Enable background receive server",
+      "description": "Also receive files while only the tray menu is open"
+    },
+    {
+      "name": "deviceName",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Device Name",
+      "description": "The name other devices see. Empty means the computer name."
+    },
+    {
+      "name": "deviceType",
+      "type": "dropdown",
+      "required": false,
+      "default": "desktop",
+      "title": "Device Type",
+      "description": "The kind of device others see",
+      "data": [
+        {
+          "title": "Desktop",
+          "value": "desktop"
+        },
+        {
+          "title": "Mobile",
+          "value": "mobile"
+        },
+        {
+          "title": "Web",
+          "value": "web"
+        },
+        {
+          "title": "Headless",
+          "value": "headless"
+        }
+      ]
+    },
+    {
+      "name": "deviceModel",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Device Model",
+      "description": "The model others see"
+    },
+    {
+      "name": "httpPort",
+      "type": "textfield",
+      "required": false,
+      "default": "53318",
+      "title": "HTTP Port",
+      "description": "The port for receiving files. The LocalSend app itself uses 53317."
+    },
+    {
+      "name": "discoveryTimeout",
+      "type": "textfield",
+      "required": false,
+      "default": "5",
+      "title": "Discovery Timeout (seconds)",
+      "description": "How long to look for devices, from 1 to 30 seconds"
+    },
+    {
+      "name": "multicastAddress",
+      "type": "textfield",
+      "required": false,
+      "default": "224.0.0.167",
+      "title": "Multicast Address",
+      "description": "The address devices use to find each other. All of them need the same one."
+    },
+    {
+      "name": "networkInterface",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Network Interface",
+      "description": "The IPv4 address of the network to use. Empty means all networks."
+    },
+    {
+      "name": "enableEncryption",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Enable Encryption",
+      "label": "Enable HTTPS encryption",
+      "description": "Receive files over HTTPS"
+    }
+  ],
+  "replaces": [
+    "raycast.localsend",
+    "1bc4f5f8-6e98-43af-ac65-53752bca7b09"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "clipboard.read",
+    "selection.read",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "notifications.show"
+  ],
+  "artifacts": {},
+  "files": {}
+}

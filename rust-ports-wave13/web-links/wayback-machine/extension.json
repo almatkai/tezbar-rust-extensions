@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wayback-machine",
+  "slug": "wayback-machine",
+  "name": "Wayback Machine",
+  "version": "0.1.0",
+  "description": "Open, save and look up web pages in the Internet Archive.",
+  "author": "pernielsentikaer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wayback-machine/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open",
+      "title": "Open in Wayback Machine",
+      "description": "Opens the archived copy of an address you type or select.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "https://www.raycast.com",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.wayback-machine:open",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browser",
+      "title": "Open Current Tab in Wayback Machine",
+      "description": "Opens the archived copy of the page in your front browser window.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.wayback-machine:browser",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "save",
+      "title": "Save to Wayback Machine",
+      "description": "Asks the Internet Archive to save a page.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "https://www.raycast.com",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.wayback-machine:save",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "saveMultiple",
+      "title": "Save Multiple to Wayback Machine",
+      "description": "Saves a list of pages, one after another.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.wayback-machine:saveMultiple",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-pages",
+      "title": "Search Pages",
+      "description": "Lists archived pages below a web address.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wayback-machine:search-pages",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultView",
+      "type": "dropdown",
+      "required": false,
+      "default": "snapshot",
+      "title": "Default View",
+      "description": "Which archive page opens first.",
+      "data": [
+        {
+          "title": "Latest Snapshot",
+          "value": "snapshot"
+        },
+        {
+          "title": "Calendar",
+          "value": "web/*"
+        },
+        {
+          "title": "Collections",
+          "value": "web/collections/*"
+        },
+        {
+          "title": "Changes",
+          "value": "web/changes"
+        },
+        {
+          "title": "Summary",
+          "value": "details"
+        },
+        {
+          "title": "Site Map",
+          "value": "web/sitemap"
+        },
+        {
+          "title": "URLs",
+          "value": "web/urls"
+        }
+      ]
+    },
+    {
+      "name": "checkForSnapshots",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Check for Snapshots?",
+      "label": "Enable",
+      "description": "Look for an archived copy before opening. This takes a moment longer."
+    }
+  ],
+  "replaces": [
+    "raycast.wayback-machine",
+    "7c8336d3-922a-45b2-bc19-45653164b30a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "selection.read",
+    "dialog.confirm",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

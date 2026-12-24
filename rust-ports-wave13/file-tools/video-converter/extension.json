@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.video-converter",
+  "slug": "video-converter",
+  "name": "Video Converter",
+  "version": "0.1.0",
+  "description": "Convert videos to MP4, MOV, AVI, MKV, WebM, MPEG or GIF with FFmpeg, with your own quality settings.",
+  "author": "grosst",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/video-converter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert-video",
+      "title": "Convert Video",
+      "subtitle": "Advanced video converter",
+      "description": "Convert videos with full control over codec, size and sound",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.video-converter:convert-video",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-convert",
+      "title": "Quick Convert",
+      "subtitle": "Quickly convert video files",
+      "description": "Convert videos by choosing only a format",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.video-converter:quick-convert",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.video-converter",
+    "fc21853b-a5c3-4830-9f45-f5e5d0ebc0a1"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "selection.read",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

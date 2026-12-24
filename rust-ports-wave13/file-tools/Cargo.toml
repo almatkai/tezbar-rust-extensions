@@ -1,0 +1,65 @@
+[package]
+name = "tezbar-w13-file-tools"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+
+[workspace]
+
+[features]
+fixture-network = ["tezbar-port-kit/fixture-network"]
+
+[profile.dev]
+debug = 0
+strip = "symbols"
+incremental = false
+
+# Unoptimised image code needs minutes for one set of icons.
+[profile.dev.package.image]
+opt-level = 3
+[profile.dev.package.png]
+opt-level = 3
+[profile.dev.package.fdeflate]
+opt-level = 3
+[profile.dev.package.miniz_oxide]
+opt-level = 3
+
+[profile.test]
+debug = 0
+incremental = false
+
+[profile.release]
+debug = 0
+strip = "symbols"
+incremental = false
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_Security", "Win32_System_Threading", "Win32_UI_WindowsAndMessaging"] }
+
+[dependencies]
+tezbar-port-kit = { path = "../common" }
+tezbar-extension-sdk = { git = "https://github.com/almatkai/tezbar-extension-sdk-rust", rev = "413d0cc6923023d14188315ba405b40b49f68fd1" }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "=1.0.145"
+tokio = { version = "=1.48.0", features = ["rt-multi-thread", "macros", "sync", "time", "process", "io-util", "net", "fs"] }
+reqwest = { version = "=0.12.28", default-features = false, features = ["rustls-tls", "json", "multipart", "stream"] }
+url = "=2.5.8"
+chrono = { version = "=0.4.42", default-features = false, features = ["clock", "std"] }
+base64 = "=0.22.1"
+dirs = "=6.0.0"
+tempfile = "=3.27.0"
+# Icons and favicons: decoding, resizing and the ICO format.
+image = { version = "=0.25.10", default-features = false, features = ["png", "jpeg", "ico"] }
+# LocalSend: an HTTP(S) server, its certificate, discovery sockets and folder archives.
+hyper = { version = "1.13", features = ["server", "http1"] }
+hyper-util = { version = "0.1.21", features = ["tokio"] }
+http-body-util = "0.1.5"
+futures-util = { version = "0.3.34", default-features = false, features = ["std"] }
+socket2 = "0.6.7"
+ring = "0.17.14"
+rustls = { version = "0.23.49", default-features = false, features = ["ring", "std", "tls12"] }
+tokio-rustls = { version = "0.26.6", default-features = false, features = ["ring", "tls12"] }
+rcgen = { version = "0.14", default-features = false, features = ["ring"] }
+mime_guess = "2.0.5"
+zip = { version = "=4.6.1", default-features = false }

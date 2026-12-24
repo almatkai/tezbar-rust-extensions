@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.uploadthing",
+  "slug": "uploadthing",
+  "name": "UploadThing",
+  "version": "0.1.0",
+  "description": "Upload files from disk or the clipboard to your UploadThing app and manage what is there.",
+  "author": "juliusmarminge",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/uploadthing/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "upload-files",
+      "title": "Upload Files",
+      "description": "Choose files and upload them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.uploadthing:upload-files",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upload-from-clipboard",
+      "title": "Upload from Clipboard",
+      "description": "Upload the files you copied",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.uploadthing:upload-from-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-files",
+      "title": "List Files",
+      "description": "Open, share or delete uploaded files",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "defaultAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "open",
+          "title": "Default Action",
+          "description": "What Enter does on a file",
+          "data": [
+            {
+              "title": "Open in Browser",
+              "value": "open"
+            },
+            {
+              "title": "Copy URL to Clipboard",
+              "value": "copy"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.uploadthing:list-files",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Token",
+      "description": "The V7 token from the API Keys page of your UploadThing app",
+      "placeholder": "eyJhc...."
+    }
+  ],
+  "replaces": [
+    "raycast.uploadthing",
+    "7cc0f658-06c9-4e4a-b8a7-4f03ff842a99"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cloudflare",
+  "slug": "cloudflare",
+  "name": "Cloudflare",
+  "version": "0.1.0",
+  "description": "Look after Cloudflare zones: DNS, DNSSEC, certificates, cache, traffic, Pages, Workers, members and the audit log.",
+  "author": "destiner",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cloudflare/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-sites",
+      "title": "View Sites",
+      "subtitle": "Cloudflare",
+      "description": "Your zones and everything about them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:view-sites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-zone-analytics",
+      "title": "View Zone Analytics",
+      "subtitle": "Cloudflare",
+      "description": "Requests, bandwidth, visitors and threats of a zone",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:view-zone-analytics",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-zone-settings",
+      "title": "View Zone Settings",
+      "subtitle": "Cloudflare",
+      "description": "Encryption, protocol, security and cache settings of a zone",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:view-zone-settings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-ssl-certificates",
+      "title": "View SSL Certificates",
+      "subtitle": "Cloudflare",
+      "description": "Certificates of a zone, their expiry and problems",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:view-ssl-certificates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-dns-records",
+      "title": "Search DNS Records",
+      "subtitle": "Cloudflare",
+      "description": "Find, change and delete DNS records in all zones",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:search-dns-records",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-create-dns-record",
+      "title": "Quick Create DNS Record",
+      "subtitle": "Cloudflare",
+      "description": "Add a DNS record to one of your zones",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:quick-create-dns-record",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "dns-toolkit",
+      "title": "DNS Toolkit",
+      "subtitle": "Cloudflare",
+      "description": "Check a zone's DNS, switch DNSSEC, import, export or change many records",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:dns-toolkit",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "purge-cache",
+      "title": "Purge Cache",
+      "subtitle": "Cloudflare",
+      "description": "Remove URLs, hosts, tags, prefixes or everything from a zone's cache",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:purge-cache",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-pages",
+      "title": "View Pages",
+      "subtitle": "Cloudflare",
+      "description": "Pages projects with deployments, build logs and domains",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:view-pages",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-deployments",
+      "title": "View Deployments",
+      "subtitle": "Cloudflare",
+      "description": "The newest Pages and Workers deployments together",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:view-deployments",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-members",
+      "title": "View Members",
+      "subtitle": "Cloudflare",
+      "description": "People who can use your accounts, and their roles",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:view-members",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-audit-logs",
+      "title": "View Audit Logs",
+      "subtitle": "Cloudflare",
+      "description": "What happened in your accounts in the last seven days",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:view-audit-logs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-workers",
+      "title": "View Workers",
+      "subtitle": "Cloudflare",
+      "description": "Workers with their deployments and versions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:view-workers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-worker-routes",
+      "title": "View Worker Routes",
+      "subtitle": "Cloudflare",
+      "description": "Which Workers run on which addresses of a zone",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare:view-worker-routes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": false,
+      "title": "API Token (Optional)",
+      "description": "An API token with the permissions you want to use here. This version always needs one; there is no browser sign-in.",
+      "placeholder": "Your API token"
+    }
+  ],
+  "replaces": [
+    "raycast.cloudflare",
+    "ff6db50e-f68c-4084-a030-11ed341fe222"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

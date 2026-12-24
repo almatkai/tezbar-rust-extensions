@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.parcel",
+  "slug": "parcel",
+  "name": "Parcel",
+  "version": "0.1.0",
+  "description": "Follow the deliveries of your Parcel account and add new ones.",
+  "author": "marcmagn1",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/parcel/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "my-deliveries",
+      "title": "My Deliveries",
+      "description": "See where your packages are.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.parcel:my-deliveries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-delivery",
+      "title": "Add Delivery",
+      "description": "Add a package by its tracking number.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.parcel:add-delivery",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create one at web.parcelapp.net. It needs Parcel Premium."
+    },
+    {
+      "name": "ambiguousDotDateOrder",
+      "type": "dropdown",
+      "required": false,
+      "default": "month_day",
+      "title": "Ambiguous Dotted Dates (e.g. 06.07.2025)",
+      "description": "How to read a carrier date where both numbers could be the month.",
+      "data": [
+        {
+          "title": "MM.DD — common in US",
+          "value": "month_day"
+        },
+        {
+          "title": "DD.MM — common in EU/GB",
+          "value": "day_month"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.parcel",
+    "315eca55-2839-4110-a762-fd1f86af8685"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ports",
+  "slug": "ports",
+  "name": "Port Manager",
+  "version": "0.1.0",
+  "description": "See which program uses each TCP or UDP port, and stop it to free the port.",
+  "author": "dleteliers_",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ports/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Manage Open Ports",
+      "subtitle": "List, monitor, and kill processes by port",
+      "description": "List open TCP and UDP ports with their programs, and stop one of them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ports:index",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "kill-port",
+      "title": "Kill Port",
+      "subtitle": "Terminate process by port number",
+      "description": "Stop the program that listens on a TCP port. Asks first.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "portNumber",
+          "type": "text",
+          "placeholder": "Port number (e.g., 3000)",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ports:kill-port",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ports",
+    "5a3a5e7b-b285-43bc-8c4e-14db5e9a1157"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

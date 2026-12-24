@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.llm-stats",
+  "slug": "llm-stats",
+  "name": "LLM Stats",
+  "version": "0.1.0",
+  "description": "Compare AI models by arena results, benchmarks, size and price, with data from llm-stats.com.",
+  "author": "ernest0n",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/llm-stats/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "llm-arenas",
+      "title": "View LLM Leaderboards",
+      "description": "See which models win in each arena",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.llm-stats:llm-arenas",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "llm-benchmarks",
+      "title": "View LLM Benchmarks",
+      "description": "See the best models in each benchmark",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.llm-stats:llm-benchmarks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "llm-models",
+      "title": "View LLM Models",
+      "description": "Browse all models by size, speed or price",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.llm-stats:llm-models",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.llm-stats",
+    "f213c32f-6e36-4218-abb8-9b459091f035"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

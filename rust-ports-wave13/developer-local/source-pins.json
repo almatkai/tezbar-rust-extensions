@@ -1,0 +1,80 @@
+[
+  {
+    "slug": "docker",
+    "storeId": "6d35b3a5-ae12-48b1-b5de-616a22387eae",
+    "storeUrl": "https://www.raycast.com/priithaamer/docker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/docker/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "container_list": "view",
+      "projects_list": "view",
+      "image_list": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "get-ssh-key",
+    "storeId": "ca98c1b0-efc3-46eb-9e44-12581f4da145",
+    "storeUrl": "https://www.raycast.com/Theon/get-ssh-key",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/get-ssh-key/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "no-view",
+      "list": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cron-description",
+    "storeId": "c1e02777-bd23-4335-8f89-a705596bb753",
+    "storeUrl": "https://www.raycast.com/niall-maloney/cron-description",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cron-description/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "gitignore",
+    "storeId": "b1e8a962-6984-4a13-9fee-433025949875",
+    "storeUrl": "https://www.raycast.com/daniel-stoneuk/gitignore",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gitignore/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "gitignore": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ping",
+    "storeId": "c44c32c5-6fb9-43e2-9b6e-10ab160a58ba",
+    "storeUrl": "https://www.raycast.com/stevensd2m/ping",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ping/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

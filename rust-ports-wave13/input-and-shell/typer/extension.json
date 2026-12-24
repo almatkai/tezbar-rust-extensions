@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.typer",
+  "slug": "typer",
+  "name": "Typer - Custom Text Hotkey",
+  "version": "0.1.0",
+  "description": "Paste texts that you use often, such as an address, with one hotkey each.",
+  "author": "yaronschwimmer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/typer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "command1",
+      "title": "Text 1",
+      "description": "Paste saved text 1",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "typercommand1",
+          "type": "textfield",
+          "required": false,
+          "title": "Text 1",
+          "description": "The text to paste. It is kept in the settings as plain text."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.typer:command1",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "command2",
+      "title": "Text 2",
+      "description": "Paste saved text 2",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "typercommand2",
+          "type": "textfield",
+          "required": false,
+          "title": "Text 2",
+          "description": "The text to paste. It is kept in the settings as plain text."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.typer:command2",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "command3",
+      "title": "Text 3",
+      "description": "Paste saved text 3",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "typercommand3",
+          "type": "textfield",
+          "required": false,
+          "title": "Text 3",
+          "description": "The text to paste. It is kept in the settings as plain text."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.typer:command3",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "command4",
+      "title": "Text 4",
+      "description": "Paste saved text 4",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "typercommand4",
+          "type": "textfield",
+          "required": false,
+          "title": "Text 4",
+          "description": "The text to paste. It is kept in the settings as plain text."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.typer:command4",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "command5",
+      "title": "Text 5",
+      "description": "Paste saved text 5",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "typercommand5",
+          "type": "textfield",
+          "required": false,
+          "title": "Text 5",
+          "description": "The text to paste. It is kept in the settings as plain text."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.typer:command5",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.typer",
+    "38f73247-fc09-406a-b23a-10d198d8a7ba"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

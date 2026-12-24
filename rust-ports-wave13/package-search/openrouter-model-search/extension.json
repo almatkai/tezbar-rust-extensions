@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.openrouter-model-search",
+  "slug": "openrouter-model-search",
+  "name": "OpenRouter Model Search",
+  "version": "0.1.0",
+  "description": "Search the AI models on OpenRouter and compare prices, limits and abilities.",
+  "author": "mutewinter",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/openrouter-model-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-openrouter",
+      "title": "Search Models",
+      "subtitle": "OpenRouter Model Search",
+      "description": "Search OpenRouter's models by name or provider",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.openrouter-model-search:search-openrouter",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.openrouter-model-search",
+    "11212f4b-4282-46c5-8dd3-f5f3b5112706"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

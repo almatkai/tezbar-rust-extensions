@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.capacities",
+  "slug": "capacities",
+  "name": "Capacities",
+  "version": "0.1.0",
+  "description": "Find Capacities notes, open spaces, and save links, tasks and daily notes through the desktop app.",
+  "author": "steffenble",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/capacities/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-spaces",
+      "title": "Open Space",
+      "subtitle": "Capacities",
+      "description": "Go to one of your spaces.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.capacities:open-spaces",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-content",
+      "title": "Search Content",
+      "subtitle": "Capacities",
+      "description": "Look for words in your notes and open a result.",
+      "mode": "view",
+      "keywords": [
+        "search",
+        "capacities"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.capacities:search-content",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-weblink",
+      "title": "Save Weblink",
+      "subtitle": "Capacities",
+      "description": "Save a link with tags and notes.",
+      "mode": "view",
+      "keywords": [
+        "create",
+        "weblink",
+        "url",
+        "capacities"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.capacities:create-weblink",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "subtitle": "Capacities",
+      "description": "Add a task with a date, deadline and priority.",
+      "mode": "view",
+      "keywords": [
+        "create",
+        "task",
+        "capacities"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.capacities:create-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "save-to-daily-note",
+      "title": "Save to Daily Note",
+      "subtitle": "Capacities",
+      "description": "Add text to today's note. Markdown is allowed.",
+      "mode": "view",
+      "keywords": [
+        "save",
+        "capture",
+        "daily note",
+        "text",
+        "markdown",
+        "capacities"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.capacities:save-to-daily-note",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "communicationToken",
+      "type": "password",
+      "required": true,
+      "title": "Communication Token",
+      "description": "Shown in the Capacities desktop app, in the settings of its launcher integration.",
+      "placeholder": "Communication Token"
+    }
+  ],
+  "replaces": [
+    "raycast.capacities",
+    "22d455b7-c0c7-42eb-ae7e-df04a73d2e69"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

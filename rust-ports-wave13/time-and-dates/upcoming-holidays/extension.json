@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.upcoming-holidays",
+  "slug": "upcoming-holidays",
+  "name": "Upcoming Holidays",
+  "version": "0.1.0",
+  "description": "Lists the coming public holidays of a country with a countdown. Countries can be pinned.",
+  "author": "rodrigouroz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/upcoming-holidays/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "List Upcoming Holidays",
+      "description": "Pick a country to see its next public holidays.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.upcoming-holidays:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.upcoming-holidays",
+    "5aae05d1-cd76-4070-9a6a-76990d137553"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

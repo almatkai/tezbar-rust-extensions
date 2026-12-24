@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "timezone-buddy",
+    "storeId": "aa12a655-49d9-44f9-ab48-0b743e4fd27c",
+    "storeUrl": "https://www.raycast.com/andrebreia/timezone-buddy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/timezone-buddy/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "timezone-buddy": "view",
+      "timezone-buddy-menubar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "team-time",
+    "storeId": "e522f953-95f0-4fa0-a6f0-89bcabfb0d35",
+    "storeUrl": "https://www.raycast.com/david_nakhapetian/team-time",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/team-time/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "manageTimeZones": "view",
+      "editTimeZoneLabel": "view",
+      "teamTimeOverview": "no-view",
+      "teamTimeMenuBar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "upcoming-holidays",
+    "storeId": "5aae05d1-cd76-4070-9a6a-76990d137553",
+    "storeUrl": "https://www.raycast.com/rodrigouroz/upcoming-holidays",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/upcoming-holidays/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "adhan-time",
+    "storeId": "a552ad0e-e5fc-4012-ab1f-8765327cd3b7",
+    "storeUrl": "https://www.raycast.com/mzaien/adhan-time",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/adhan-time/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "adhan-search": "view",
+      "adhan": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "remember-the-date",
+    "storeId": "3385ef87-8c9c-4205-bed9-f3730b17691b",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/remember-the-date",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/remember-the-date/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "list": "view",
+      "menu-bar": "menu-bar",
+      "up-next": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "add-date",
+      "list-dates",
+      "delete-date",
+      "edit-date"
+    ]
+  }
+]

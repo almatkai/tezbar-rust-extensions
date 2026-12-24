@@ -1,0 +1,94 @@
+[
+  {
+    "slug": "brightness-control",
+    "storeId": "823504ce-ca15-4332-a1c8-fbb62c51b21a",
+    "storeUrl": "https://www.raycast.com/cali/brightness-control",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/brightness-control/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "up": "no-view",
+      "down": "no-view",
+      "set-brightness": "no-view",
+      "max-brightness": "no-view",
+      "min-brightness": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wifi-password-reveal",
+    "storeId": "21cfa5b2-7714-4a6f-a013-8db206ea217f",
+    "storeUrl": "https://www.raycast.com/louishuyng/wifi-password-reveal",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wifi-password-reveal/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "single-disk-eject",
+    "storeId": "80be8516-226f-4e7b-8308-0f6c3f8714d9",
+    "storeUrl": "https://www.raycast.com/johndturn/single-disk-eject",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/single-disk-eject/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ports",
+    "storeId": "5a3a5e7b-b285-43bc-8c4e-14db5e9a1157",
+    "storeUrl": "https://www.raycast.com/dleteliers_/ports",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ports/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "kill-port": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "powertoys-tool-runner",
+    "storeId": "e4e2c5f9-c662-4ae3-8da9-9d05bd8a4f62",
+    "storeUrl": "https://www.raycast.com/LostViking09/powertoys-tool-runner",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/powertoys-tool-runner/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "color-picker": "no-view",
+      "measure-tool": "no-view",
+      "shortcut-guide": "no-view",
+      "always-on-top": "no-view",
+      "extract-text": "no-view",
+      "fancy-zones": "no-view",
+      "hosts-editor": "no-view",
+      "registry-preview": "no-view",
+      "workspaces": "no-view",
+      "crop-and-lock-reparent": "no-view",
+      "crop-and-lock-thumbnail": "no-view",
+      "environment-variables": "no-view",
+      "awake": "no-view",
+      "light-switch": "no-view",
+      "keyboard-manager": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

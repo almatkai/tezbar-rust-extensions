@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.proxmox",
+  "slug": "proxmox",
+  "name": "Proxmox",
+  "version": "0.1.0",
+  "description": "Start, stop and watch virtual machines, containers and storage on one or more Proxmox VE servers.",
+  "author": "CzBiX",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/proxmox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Manage VMs",
+      "subtitle": "Proxmox",
+      "description": "Virtual machines and containers with their live status",
+      "mode": "view",
+      "keywords": [
+        "pve"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.proxmox:index",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "storage",
+      "title": "Manage Storage",
+      "subtitle": "Proxmox",
+      "description": "Storage of all nodes and what it holds",
+      "mode": "view",
+      "keywords": [
+        "pve",
+        "storage"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.proxmox:storage",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "manage-servers",
+      "title": "Manage Servers",
+      "subtitle": "Proxmox",
+      "description": "Add, check, change or remove servers",
+      "mode": "view",
+      "keywords": [
+        "pve",
+        "server",
+        "host"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.proxmox:manage-servers",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "serverUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "Server URL",
+      "description": "The address of a server. Use Manage Servers for more than one.",
+      "placeholder": "https://pve.local:8006"
+    },
+    {
+      "name": "tokenId",
+      "type": "textfield",
+      "required": false,
+      "title": "Token ID",
+      "description": "The API token's ID, with user and realm",
+      "placeholder": "root@pam!raycast"
+    },
+    {
+      "name": "tokenSecret",
+      "type": "password",
+      "required": false,
+      "title": "Token Secret",
+      "description": "The secret shown when the token was created",
+      "placeholder": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.proxmox",
+    "35103821-30db-41be-b599-b81f1f77c761"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

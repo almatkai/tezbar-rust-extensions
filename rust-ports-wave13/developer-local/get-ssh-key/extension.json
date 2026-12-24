@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.get-ssh-key",
+  "slug": "get-ssh-key",
+  "name": "Get SSH Key",
+  "version": "0.1.0",
+  "description": "Copy a public SSH key from the .ssh folder in your home folder.",
+  "author": "Theon",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/get-ssh-key/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Copy SSH Key",
+      "description": "Copy your public key, or choose one if there are several",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.get-ssh-key:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list",
+      "title": "List SSH Key",
+      "description": "Browse your public keys and copy one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.get-ssh-key:list",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.get-ssh-key",
+    "ca98c1b0-efc3-46eb-9e44-12581f4da145"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.reveal",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

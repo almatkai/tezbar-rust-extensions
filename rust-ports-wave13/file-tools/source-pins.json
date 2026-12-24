@@ -1,0 +1,88 @@
+[
+  {
+    "slug": "everything-search",
+    "storeId": "6b600d96-2484-4f5c-ba8b-b5754e3aa9ba",
+    "storeUrl": "https://www.raycast.com/anastasiy_safari/everything-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/everything-search/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-everything": "view",
+      "evy": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "video-converter",
+    "storeId": "fc21853b-a5c3-4830-9f45-f5e5d0ebc0a1",
+    "storeUrl": "https://www.raycast.com/grosst/video-converter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/video-converter/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "convert-video": "view",
+      "quick-convert": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "localsend",
+    "storeId": "1bc4f5f8-6e98-43af-ac65-53752bca7b09",
+    "storeUrl": "https://www.raycast.com/kud/localsend",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/localsend/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "send": "view",
+      "discover-devices": "view",
+      "send-files": "view",
+      "send-media": "view",
+      "send-text": "view",
+      "send-clipboard": "view",
+      "send-folder": "view",
+      "receive": "view",
+      "localsend-status": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "app-icon-generator",
+    "storeId": "df092031-0550-47c6-839d-83a7e24c2431",
+    "storeUrl": "https://www.raycast.com/HunterJi/app-icon-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/app-icon-generator/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "get-favicon",
+    "storeId": "f4ecfaae-13e3-4a22-8783-f1aa6aa19749",
+    "storeUrl": "https://www.raycast.com/vimtor/get-favicon",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/get-favicon/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "copy": "no-view",
+      "copy-url": "no-view",
+      "download": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

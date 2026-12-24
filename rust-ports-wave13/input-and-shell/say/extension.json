@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.say",
+  "slug": "say",
+  "name": "Say - Text to Speech",
+  "version": "0.1.0",
+  "description": "Read text aloud with the voices of your computer. Works without a network.",
+  "author": "litomore",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/say/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "configureSay",
+      "title": "Configure Say",
+      "description": "Choose the voice and the speed",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.say:configureSay",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "selectedTextToSay",
+      "title": "Selected Text to Say",
+      "description": "Read the text that is selected in the current application",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.say:selectedTextToSay",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stopRunningSay",
+      "title": "Stop Running Say",
+      "description": "Stop reading aloud",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.say:stopRunningSay",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "textToSay",
+      "title": "Text to Say",
+      "description": "Enter a longer text and have it read",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.say:textToSay",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    },
+    {
+      "name": "typeToSay",
+      "title": "Type to Say",
+      "description": "Type a few words and have them read",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "type": "text",
+          "name": "content",
+          "placeholder": "Type to Say",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.say:typeToSay",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.say",
+    "d8ddc81e-fc21-4a4f-9f3e-9f81f71aa25c"
+  ],
+  "capabilities": [
+    "selection.read",
+    "window.visibility",
+    "shell.open",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.windows-terminal",
+  "slug": "windows-terminal",
+  "name": "Windows Terminal",
+  "version": "0.1.0",
+  "description": "Open Windows Terminal with the profile you pick, or in the folder selected in File Explorer.",
+  "author": "lunaris",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/windows-terminal/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-profile",
+      "title": "Open Profile",
+      "subtitle": "Windows Terminal",
+      "description": "Pick a Windows Terminal profile and open it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-terminal:open-profile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-with-terminal",
+      "title": "Open with Terminal",
+      "description": "Open a terminal in the folder selected in File Explorer",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-terminal:open-with-terminal",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openProfilesInQuakeWindow",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Quake Window",
+      "label": "Open profiles in quake window",
+      "description": "Use the drop-down quake window for Enter, Open as Administrator and Open with Terminal"
+    },
+    {
+      "name": "useNewTabMenu",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "New Tab Menu",
+      "label": "Use New Tab Menu order",
+      "description": "List profiles in the order of Windows Terminal's New Tab menu"
+    },
+    {
+      "name": "windowsTerminalPath",
+      "type": "directory",
+      "required": false,
+      "title": "Windows Terminal Folder",
+      "label": "Use a portable install of Windows Terminal",
+      "description": "The folder with wt.exe of a portable copy. Leave empty for the installed one."
+    }
+  ],
+  "replaces": [
+    "raycast.windows-terminal",
+    "b31ef598-658d-4ab7-a8b0-84b1a0e3606e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "selection.read",
+    "window.visibility",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

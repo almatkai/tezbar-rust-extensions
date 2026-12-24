@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.url-unshortener",
+  "slug": "url-unshortener",
+  "name": "URL Unshortener",
+  "version": "0.1.0",
+  "description": "Shows where a short link leads without opening the page.",
+  "author": "sebdanielsson",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/url-unshortener/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "unshorten-url-quick",
+      "title": "Paste Unshortened URL",
+      "description": "Follows the selected or copied link and pastes the full address.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.url-unshortener:unshorten-url-quick",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unshorten-url-interactive",
+      "title": "Unshorten URL",
+      "description": "Lists every redirect of a link, up to the final address.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.url-unshortener:unshorten-url-interactive",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.url-unshortener",
+    "659c644f-8fe2-48a9-9eef-aef10ebf6fa4"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

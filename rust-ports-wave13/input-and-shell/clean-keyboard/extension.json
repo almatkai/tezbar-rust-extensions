@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.clean-keyboard",
+  "slug": "clean-keyboard",
+  "name": "Clean Keyboard",
+  "version": "0.1.0",
+  "description": "Switch the keyboard off for a while, so that you can clean it.",
+  "author": "ike-gg",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/clean-keyboard/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "clean-keyboard",
+      "title": "Lock Keyboard",
+      "description": "Ignore all keys for the time you choose",
+      "mode": "view",
+      "keywords": [
+        "keyboard",
+        "clean",
+        "lock",
+        "freeze",
+        "dirty"
+      ],
+      "preferences": [
+        {
+          "name": "defaultDuration",
+          "type": "dropdown",
+          "required": false,
+          "default": "always-ask",
+          "title": "Default Duration",
+          "description": "Lock at once for this long, or ask each time. Every lock ends after 24 hours at the latest.",
+          "data": [
+            {
+              "title": "Always Ask",
+              "value": "always-ask"
+            },
+            {
+              "title": "15 Seconds",
+              "value": "15"
+            },
+            {
+              "title": "30 Seconds",
+              "value": "30"
+            },
+            {
+              "title": "1 Minute",
+              "value": "60"
+            },
+            {
+              "title": "2 Minutes",
+              "value": "120"
+            },
+            {
+              "title": "5 Minutes",
+              "value": "300"
+            },
+            {
+              "title": "1 Hour",
+              "value": "3600"
+            },
+            {
+              "title": "24 Hours",
+              "value": "86400"
+            },
+            {
+              "title": "Forever",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "name": "lockFnKeys",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Lock Function Row Keys",
+          "label": "Lock Fn / function row keys (macOS Tahoe only)",
+          "description": "For macOS 26 and later only. It has no effect on Windows."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.clean-keyboard:clean-keyboard",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "lockMouse",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Lock Mouse Clicks",
+      "label": "Also lock mouse clicks (macOS, requires Touch ID)",
+      "description": "For macOS only. On Windows the mouse always works, so that it can unlock the keyboard."
+    }
+  ],
+  "replaces": [
+    "raycast.clean-keyboard",
+    "20c4bfd5-bd88-44e4-a270-815dac42e0f4"
+  ],
+  "capabilities": [
+    "window.suppressBlur"
+  ],
+  "artifacts": {},
+  "files": {}
+}

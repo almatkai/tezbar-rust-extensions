@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "simple-dictionary",
+    "storeId": "2d4fbd11-ba94-4004-a82f-ce246fee95c1",
+    "storeUrl": "https://www.raycast.com/CT-7567/simple-dictionary",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/simple-dictionary/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "history": "view",
+      "list": "view",
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dict-cc",
+    "storeId": "ba62ae99-d521-4544-aba5-412be1c2699e",
+    "storeUrl": "https://www.raycast.com/natterstefan/dict-cc",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dict-cc/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "translate": "view",
+      "translate-from-clipboard": "view",
+      "translate-from-selection": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wordreference",
+    "storeId": "7a45b520-937e-4d7e-87f9-af207f988f20",
+    "storeUrl": "https://www.raycast.com/Katatsu/wordreference",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wordreference/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "searchTranslations": "view"
+    },
+    "aiToolsNotPorted": [
+      "translate-word",
+      "search-words"
+    ]
+  },
+  {
+    "slug": "naver-search",
+    "storeId": "6d3ca6d4-b440-41bf-8ef4-b7b71731ef70",
+    "storeUrl": "https://www.raycast.com/magneto/naver-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/naver-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "naver-search": "view",
+      "naver-search-selected": "no-view",
+      "naver-shopping-search": "view",
+      "naver-koreng-dict": "view",
+      "naver-korean-dict": "view",
+      "naver-sinokor-dict": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "deepcast",
+    "storeId": "2c5e16da-6d7e-4b83-8949-aba0efc9bb75",
+    "storeUrl": "https://www.raycast.com/mooxl/deepcast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/deepcast/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "arabic": "no-view",
+      "bulgarian": "no-view",
+      "norwegian": "no-view",
+      "indonesian": "no-view",
+      "korean": "no-view",
+      "turkish": "no-view",
+      "thai": "no-view",
+      "chinese": "no-view",
+      "czech": "no-view",
+      "danish": "no-view",
+      "dutch": "no-view",
+      "englishUK": "no-view",
+      "englishUS": "no-view",
+      "estonian": "no-view",
+      "finnish": "no-view",
+      "french": "no-view",
+      "german": "no-view",
+      "greek": "no-view",
+      "hungarian": "no-view",
+      "italian": "no-view",
+      "japanese": "no-view",
+      "latvian": "no-view",
+      "lithuanian": "no-view",
+      "polish": "no-view",
+      "portuguese": "no-view",
+      "portugueseBrazil": "no-view",
+      "romanian": "no-view",
+      "russian": "no-view",
+      "slovak": "no-view",
+      "slovenian": "no-view",
+      "spanish": "no-view",
+      "swedish": "no-view",
+      "ukrainian": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

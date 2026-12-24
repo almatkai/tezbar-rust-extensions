@@ -1,0 +1,109 @@
+[
+  {
+    "slug": "premier-league",
+    "storeId": "dff1fbe3-567d-410c-b56b-6f4a0439d831",
+    "storeUrl": "https://www.raycast.com/anhthang/premier-league",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/premier-league/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "table": "view",
+      "match": "view",
+      "fixture": "view",
+      "club": "view",
+      "player": "view",
+      "award": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fotmob",
+    "storeId": "9adcae8f-639b-47d4-a6b3-3725c7b41971",
+    "storeUrl": "https://www.raycast.com/iamlas/fotmob",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fotmob/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "matchday": "view",
+      "favorite": "view",
+      "team": "view",
+      "player": "view",
+      "league-table": "view",
+      "match-detail": "view",
+      "search-players": "view",
+      "search-teams": "view",
+      "favorite-league-tables": "view",
+      "favorite-upcoming-matches": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "world-cup",
+    "storeId": "47d39af8-7fe1-41c6-96a5-12f8f6a8061e",
+    "storeUrl": "https://www.raycast.com/isma/world-cup",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/world-cup/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "menubar": "menu-bar",
+      "score-subtitle": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "search-matches",
+      "get-goal-totals"
+    ]
+  },
+  {
+    "slug": "chess-com",
+    "storeId": "925fa187-4a6f-49b9-a742-7fa79eb1f040",
+    "storeUrl": "https://www.raycast.com/joshfarrant/chess-com",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chess-com/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "play-1-min": "no-view",
+      "play-1-1": "no-view",
+      "play-2-1": "no-view",
+      "play-3-min": "no-view",
+      "play-3-2": "no-view",
+      "play-5-min": "no-view",
+      "play-10-min": "no-view",
+      "play-10-5": "no-view",
+      "play-15-10": "no-view",
+      "play-20-min": "no-view",
+      "play-30-min": "no-view",
+      "play-60-min": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "github-status",
+    "storeId": "3e258ad1-da0d-4183-90d4-36136c43079e",
+    "storeUrl": "https://www.raycast.com/FezVrasta/github-status",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/github-status/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-github-status"
+    ]
+  }
+]

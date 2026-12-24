@@ -1,0 +1,136 @@
+[
+  {
+    "slug": "calendly",
+    "storeId": "224ca469-eb77-4379-a38c-a61e6f4805ca",
+    "storeUrl": "https://www.raycast.com/eluce2/calendly",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/calendly/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "calendly": "view",
+      "upcoming-meetings": "view",
+      "event-types": "view",
+      "book-meeting": "view"
+    },
+    "aiToolsNotPorted": [
+      "list-meetings",
+      "get-meeting",
+      "list-event-types",
+      "get-available-times",
+      "create-single-use-link",
+      "book-meeting",
+      "cancel-meeting"
+    ]
+  },
+  {
+    "slug": "harvest",
+    "storeId": "d584b105-d200-4876-bc4c-c4b69a12ada8",
+    "storeUrl": "https://www.raycast.com/eluce2/harvest",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/harvest/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "new": "view",
+      "listTimeEntries": "view",
+      "listFavorites": "view",
+      "stopTimer": "no-view",
+      "toggleTimer": "no-view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "reclaim-ai",
+    "storeId": "f644e18a-985f-43ab-81e1-38beac0a76c1",
+    "storeUrl": "https://www.raycast.com/reclaim-ai/reclaim-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/reclaim-ai/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "notifications": "menu-bar",
+      "quick-task": "view",
+      "my-calendar": "view",
+      "task-form": "view",
+      "scheduling-links": "view",
+      "list-tasks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "typefully",
+    "storeId": "f962a7d4-297e-4f9c-a2f4-bc4e2e318ed5",
+    "storeUrl": "https://www.raycast.com/typefully/typefully",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/typefully/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-draft": "view",
+      "drafts": "view",
+      "view-scheduled": "view",
+      "view-posted": "view",
+      "social-sets": "view"
+    },
+    "aiToolsNotPorted": [
+      "create-draft",
+      "get-draft",
+      "update-draft",
+      "delete-draft",
+      "list-drafts",
+      "schedule-draft",
+      "publish-draft",
+      "get-current-user",
+      "get-social-set",
+      "list-social-sets",
+      "set-default-social-set",
+      "list-tags",
+      "create-tag",
+      "get-queue",
+      "get-queue-schedule",
+      "update-queue-schedule",
+      "upload-media",
+      "get-media-status",
+      "get-x-post-analytics",
+      "get-x-follower-analytics",
+      "resolve-linkedin-organization",
+      "list-comments",
+      "create-comment",
+      "reply-to-comment",
+      "resolve-comment",
+      "update-comment",
+      "delete-comment",
+      "create-x-article",
+      "update-x-article"
+    ]
+  },
+  {
+    "slug": "parcel",
+    "storeId": "315eca55-2839-4110-a762-fd1f86af8685",
+    "storeUrl": "https://www.raycast.com/marcmagn1/parcel",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/parcel/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "my-deliveries": "view",
+      "add-delivery": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-deliveries",
+      "get-delivery-details"
+    ]
+  }
+]

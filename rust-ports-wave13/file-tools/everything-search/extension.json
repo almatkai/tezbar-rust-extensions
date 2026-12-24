@@ -1,0 +1,263 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.everything-search",
+  "slug": "everything-search",
+  "name": "Everything",
+  "version": "0.1.0",
+  "description": "Find files and folders instantly with voidtools Everything, browse folders, and search Everything servers.",
+  "author": "anastasiy_safari",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/everything-search/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-everything",
+      "title": "Search Files",
+      "description": "Find files and folders on this computer",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "defaultSort",
+          "type": "dropdown",
+          "required": false,
+          "default": "-sort name-ascending",
+          "title": "Default Sorting",
+          "description": "The order of the results.",
+          "data": [
+            {
+              "title": "Name (A-Z)",
+              "value": "-sort name-ascending"
+            },
+            {
+              "title": "Name (Z-A)",
+              "value": "-sort name-descending"
+            },
+            {
+              "title": "Path (A-Z)",
+              "value": "-sort path-ascending"
+            },
+            {
+              "title": "Path (Z-A)",
+              "value": "-sort path-descending"
+            },
+            {
+              "title": "Size (Smallest First)",
+              "value": "-sort size-ascending"
+            },
+            {
+              "title": "Size (Largest First)",
+              "value": "-sort size-descending"
+            },
+            {
+              "title": "Extension (A-Z)",
+              "value": "-sort extension-ascending"
+            },
+            {
+              "title": "Extension (Z-A)",
+              "value": "-sort extension-descending"
+            },
+            {
+              "title": "Date Created (Oldest First)",
+              "value": "-sort date-created-ascending"
+            },
+            {
+              "title": "Date Created (Newest First)",
+              "value": "-sort date-created-descending"
+            },
+            {
+              "title": "Date Modified (Oldest First)",
+              "value": "-sort date-modified-ascending"
+            },
+            {
+              "title": "Date Modified (Newest First)",
+              "value": "-sort date-modified-descending"
+            },
+            {
+              "title": "Date Accessed (Oldest First)",
+              "value": "-sort date-accessed-ascending"
+            },
+            {
+              "title": "Date Accessed (Newest First)",
+              "value": "-sort date-accessed-descending"
+            },
+            {
+              "title": "Attributes (A-Z)",
+              "value": "-sort attributes-ascending"
+            },
+            {
+              "title": "Attributes (Z-A)",
+              "value": "-sort attributes-descending"
+            },
+            {
+              "title": "File List File Name (A-Z)",
+              "value": "-sort file-list-file-name-ascending"
+            },
+            {
+              "title": "File List File Name (Z-A)",
+              "value": "-sort file-list-file-name-descending"
+            },
+            {
+              "title": "Run Count (Lowest First)",
+              "value": "-sort run-count-ascending"
+            },
+            {
+              "title": "Run Count (Highest First)",
+              "value": "-sort run-count-descending"
+            },
+            {
+              "title": "Date Recently Changed (Oldest First)",
+              "value": "-sort date-recently-changed-ascending"
+            },
+            {
+              "title": "Date Recently Changed (Newest First)",
+              "value": "-sort date-recently-changed-descending"
+            },
+            {
+              "title": "Date Run (Oldest First)",
+              "value": "-sort date-run-ascending"
+            },
+            {
+              "title": "Date Run (Newest First)",
+              "value": "-sort date-run-descending"
+            }
+          ]
+        },
+        {
+          "name": "useRegex",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Use Regular Expressions",
+          "label": "Use Regular Expressions",
+          "description": "Read the search text as a regular expression."
+        },
+        {
+          "name": "minCharsToSearch",
+          "type": "textfield",
+          "required": false,
+          "default": "3",
+          "title": "Minimum Characters to Trigger Search",
+          "description": "The search starts after this many characters."
+        },
+        {
+          "name": "maxResults",
+          "type": "textfield",
+          "required": false,
+          "default": "100",
+          "title": "Maximum Results to Fetch",
+          "description": "How many results to load, at most 300."
+        },
+        {
+          "name": "openFolderAsDefault",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Open Folder as Default Action",
+          "label": "Open Folder Instead of File",
+          "description": "Return shows the file in its folder instead of opening it."
+        },
+        {
+          "name": "fileExplorerCommand",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "title": "Custom File Explorer Command",
+          "description": "A program that opens folders instead of File Explorer. %s stands for the folder.",
+          "placeholder": "\"C:\\Program Files\\Explorer\\App.exe\" -arg %s"
+        },
+        {
+          "name": "esExePath",
+          "type": "file",
+          "required": false,
+          "default": "",
+          "title": "Everything CLI Path (es.exe)",
+          "description": "Where es.exe is. Leave empty to find it automatically.",
+          "placeholder": "C:\\Program Files\\Everything\\es.exe"
+        },
+        {
+          "name": "customCliArgs",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "title": "Custom CLI Arguments",
+          "description": "More options for es.exe, such as -instance 1.5a.",
+          "placeholder": "-instance 1.5a"
+        },
+        {
+          "name": "useSdk",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Use SDK (Experimental)",
+          "label": "Use SDK (Experimental)",
+          "description": "Has no effect in Tezbar, which always searches through es.exe."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.everything-search:search-everything",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "evy",
+      "title": "Search Files on Servers",
+      "subtitle": "Everything",
+      "description": "Find files on Everything ETP servers",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "mask",
+          "placeholder": "File mask (e.g. *.jpg)",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "serversJSON",
+          "type": "textfield",
+          "required": true,
+          "title": "Everything Servers Configuration",
+          "description": "The servers to search, as a JSON list.",
+          "placeholder": "[{\"name\":\"...\",\"host\":\"...\",\"port\":21,\"user\":\"...\",\"pass\":\"...\"}]"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.everything-search:evy",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.everything-search",
+    "6b600d96-2484-4f5c-ba8b-b5754e3aa9ba"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

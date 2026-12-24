@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.python",
+  "slug": "python",
+  "name": "Python",
+  "version": "0.1.0",
+  "description": "Find packages on PyPI, read their details, and start Python in a terminal.",
+  "author": "ahmedivy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/python/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-pypi",
+      "title": "Search Python PyPi Packages",
+      "description": "Find Python packages on PyPI by name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.python:search-pypi",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "python-interpretor",
+      "title": "Launch Python Interpretor",
+      "description": "Open the installed Python interpreter in a terminal",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.python:python-interpretor",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.python",
+    "5d2b9fdf-a4be-4ce9-b0b5-951dd93f67b3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.openWithApp",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

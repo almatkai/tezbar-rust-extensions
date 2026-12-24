@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.powertoys-tool-runner",
+  "slug": "powertoys-tool-runner",
+  "name": "PowerToys Tool Runner",
+  "version": "0.1.0",
+  "description": "Open Microsoft PowerToys tools from Tezbar. PowerToys must be installed.",
+  "author": "LostViking09",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/powertoys-tool-runner/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "color-picker",
+      "title": "Color Picker",
+      "subtitle": "PowerToys",
+      "description": "Pick a color from anywhere on the screen.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:color-picker",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "measure-tool",
+      "title": "Measure Tool",
+      "subtitle": "PowerToys",
+      "description": "Measure distances on the screen with Screen Ruler.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:measure-tool",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shortcut-guide",
+      "title": "Shortcut Guide",
+      "subtitle": "PowerToys",
+      "description": "Show the Windows key shortcuts over the screen.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:shortcut-guide",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "always-on-top",
+      "title": "Pin Always on Top",
+      "subtitle": "PowerToys",
+      "description": "Keep the window in front above all others.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:always-on-top",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "extract-text",
+      "title": "Extract Text (OCR)",
+      "subtitle": "PowerToys",
+      "description": "Copy text from any part of the screen.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:extract-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "fancy-zones",
+      "title": "Fancy Zones Editor",
+      "subtitle": "PowerToys",
+      "description": "Edit the FancyZones window layouts.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:fancy-zones",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "hosts-editor",
+      "title": "Hosts File Editor",
+      "subtitle": "PowerToys",
+      "description": "Edit the hosts file.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:hosts-editor",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "registry-preview",
+      "title": "Registry Preview",
+      "subtitle": "PowerToys",
+      "description": "Look into a .reg file before importing it.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:registry-preview",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "workspaces",
+      "title": "Workspaces Editor",
+      "subtitle": "PowerToys",
+      "description": "Edit saved sets of apps and windows.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:workspaces",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "crop-and-lock-reparent",
+      "title": "Crop and Lock - Reparent",
+      "subtitle": "PowerToys",
+      "description": "Put a part of a window into a small window of its own.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:crop-and-lock-reparent",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "crop-and-lock-thumbnail",
+      "title": "Crop and Lock - Thumbnail",
+      "subtitle": "PowerToys",
+      "description": "Show a live picture of a part of a window.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:crop-and-lock-thumbnail",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "environment-variables",
+      "title": "Environment Variables",
+      "subtitle": "PowerToys",
+      "description": "Edit environment variables.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:environment-variables",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "awake",
+      "title": "Awake",
+      "subtitle": "PowerToys",
+      "description": "Open the settings that keep the computer awake.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:awake",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "light-switch",
+      "title": "Light Switch",
+      "subtitle": "PowerToys",
+      "description": "Switch between the light and dark theme.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:light-switch",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "keyboard-manager",
+      "title": "Keyboard Manager",
+      "subtitle": "PowerToys",
+      "description": "Remap keys and shortcuts in the new Keyboard Manager.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.powertoys-tool-runner:keyboard-manager",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "autoStartPowerToys",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Auto-start settings",
+      "label": "Auto-start PowerToys",
+      "description": "Start PowerToys first when it is not running."
+    }
+  ],
+  "replaces": [
+    "raycast.powertoys-tool-runner",
+    "e4e2c5f9-c662-4ae3-8da9-9d05bd8a4f62"
+  ],
+  "capabilities": [
+    "shell.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

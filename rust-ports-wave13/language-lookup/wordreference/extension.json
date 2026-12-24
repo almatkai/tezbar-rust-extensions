@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wordreference",
+  "slug": "wordreference",
+  "name": "WordReference Dictionary Translation",
+  "version": "0.1.0",
+  "description": "Find a word with suggestions and open its WordReference translation in the browser.",
+  "author": "Katatsu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wordreference/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchTranslations",
+      "title": "Translate Word",
+      "subtitle": "WordReference",
+      "description": "Find a word and open its translation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "word",
+          "placeholder": "Word",
+          "type": "text"
+        },
+        {
+          "name": "language",
+          "placeholder": "Language",
+          "type": "text"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "useSelectedText",
+          "type": "checkbox",
+          "required": false,
+          "title": "Selected text",
+          "label": "Automatically use the selected text.",
+          "description": "Start with the selected text instead of an empty search"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.wordreference:searchTranslations",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.wordreference",
+    "7a45b520-937e-4d7e-87f9-af207f988f20"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "selection.read",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

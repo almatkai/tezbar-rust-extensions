@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.miro",
+  "slug": "miro",
+  "name": "Miro",
+  "version": "0.1.0",
+  "description": "Create, find and open Miro boards, and manage who can use them.",
+  "author": "felixhaeberle",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/miro/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-board",
+      "title": "Create Board",
+      "subtitle": "Miro",
+      "description": "Create a new board in your team.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.miro:create-board",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-boards",
+      "title": "My Boards",
+      "subtitle": "Miro",
+      "description": "Find the boards of your team and manage their members.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.miro:list-boards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-recent-boards",
+      "title": "Recent Boards",
+      "subtitle": "Miro",
+      "description": "Find the boards you opened last.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.miro:list-recent-boards",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": false,
+      "title": "Access Token",
+      "description": "The access token of your own Miro app, with the boards:read and boards:write scopes.",
+      "placeholder": "Miro access token"
+    }
+  ],
+  "replaces": [
+    "raycast.miro",
+    "24451725-fa06-4e26-bc5e-9c1e322b9fb1"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

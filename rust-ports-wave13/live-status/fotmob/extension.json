@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fotmob",
+  "slug": "fotmob",
+  "name": "Fotmob",
+  "version": "0.1.0",
+  "description": "Football teams, players, league tables and match details from FotMob, with favorites kept on this computer.",
+  "author": "iamlas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fotmob/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "matchday",
+      "title": "Match Day",
+      "subtitle": "Fotmob",
+      "description": "Find matches by team name. FotMob does not let apps load its full daily calendar.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fotmob:matchday",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "favorite",
+      "title": "Favorite",
+      "subtitle": "Fotmob",
+      "description": "Your favorite teams, players and leagues, and a search to add more.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fotmob:favorite",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "team",
+      "title": "Team Detail",
+      "subtitle": "Fotmob",
+      "description": "Next match, form, squad and transfers of a team.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "teamId",
+          "type": "text",
+          "description": "Number of the team in its FotMob address",
+          "placeholder": "Enter team ID",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fotmob:team",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "player",
+      "title": "Player Detail",
+      "subtitle": "Fotmob",
+      "description": "Profile, statistics and recent matches of a player.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "playerId",
+          "type": "text",
+          "description": "Number of the player in the FotMob address",
+          "placeholder": "Enter player ID",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fotmob:player",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "league-table",
+      "title": "League Table",
+      "subtitle": "Fotmob",
+      "description": "Standings of a league or of all groups of a competition.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "leagueId",
+          "type": "text",
+          "description": "Number of the league in its FotMob address",
+          "placeholder": "Enter league ID",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fotmob:league-table",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "match-detail",
+      "title": "Match Detail",
+      "subtitle": "Fotmob",
+      "description": "Score, events and statistics of a match.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "matchId",
+          "type": "text",
+          "description": "Number of the match in its FotMob address",
+          "placeholder": "Enter match ID",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fotmob:match-detail",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "search-players",
+      "title": "Search Players",
+      "subtitle": "Fotmob",
+      "description": "Find players and coaches by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fotmob:search-players",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "search-teams",
+      "title": "Search Teams",
+      "subtitle": "Fotmob",
+      "description": "Find teams by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fotmob:search-teams",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "favorite-league-tables",
+      "title": "Favorite League Tables",
+      "subtitle": "Fotmob",
+      "description": "The top five of each favorite league.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fotmob:favorite-league-tables",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "favorite-upcoming-matches",
+      "title": "Favorite Upcoming Matches",
+      "subtitle": "Fotmob",
+      "description": "The next five matches of each favorite team.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fotmob:favorite-upcoming-matches",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.fotmob",
+    "9adcae8f-639b-47d4-a6b3-3725c7b41971"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.short-io",
+  "slug": "short-io",
+  "name": "Short.io",
+  "version": "0.1.0",
+  "description": "Create and manage short links on your own Short.io domains.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/short-io/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "shorten-link",
+      "title": "Shorten Link",
+      "subtitle": "Short.io",
+      "description": "Makes a short link on your default domain.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.short-io:shorten-link",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-links",
+      "title": "Search Links",
+      "subtitle": "Short.io",
+      "description": "Finds, edits and deletes your short links.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.short-io:search-links",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-links-menu-bar",
+      "title": "Menu Bar Links",
+      "subtitle": "Short.io",
+      "description": "Keeps your newest short links in the menu bar.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.short-io:search-links-menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shorten-link-with-domain",
+      "title": "Shorten Link with Domain",
+      "subtitle": "Short.io",
+      "description": "Lists your domains, sets the default one and makes links on any of them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.short-io:shorten-link-with-domain",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Secret Key",
+      "description": "Secret API key from your Short.io account.",
+      "placeholder": "sk_xxxxxxxxxxxxxxxx"
+    },
+    {
+      "name": "authFetchLink",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Advanced Preference",
+      "label": "Auto Fetch Link",
+      "description": "Fill in the link from the selected text or the clipboard."
+    }
+  ],
+  "replaces": [
+    "raycast.short-io",
+    "3694b2c4-9cb5-463a-91eb-2f9f6ffa674a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

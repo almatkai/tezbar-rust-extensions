@@ -1,0 +1,99 @@
+[
+  {
+    "slug": "raycast-gemini",
+    "storeId": "4d4af936-2e32-446b-a8f9-d710b41aa36d",
+    "storeUrl": "https://www.raycast.com/EvanZhouDev/raycast-gemini",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-gemini/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "history": "view",
+      "setDefaultModel": "view",
+      "askAI": "view",
+      "aiChat": "view",
+      "askAboutScreen": "no-view",
+      "askAboutSelectedScreen": "no-view",
+      "askAboutSelectedText": "view",
+      "summarize": "view",
+      "explain": "view",
+      "comment": "view",
+      "friendly": "view",
+      "professional": "view",
+      "synonym": "view",
+      "grammar": "view",
+      "longer": "view",
+      "shorter": "view",
+      "translate": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "t3-chat",
+    "storeId": "e9428e20-43b9-4b8d-8857-546355f20d9a",
+    "storeUrl": "https://www.raycast.com/Lermatroid/t3-chat",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/t3-chat/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "ask-t3-chat": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "llm-stats",
+    "storeId": "f213c32f-6e36-4218-abb8-9b459091f035",
+    "storeUrl": "https://www.raycast.com/ernest0n/llm-stats",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/llm-stats/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "llm-arenas": "view",
+      "llm-benchmarks": "view",
+      "llm-models": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "supermemory",
+    "storeId": "22d80bdc-7158-469c-904a-83622384a3c5",
+    "storeUrl": "https://www.raycast.com/supermemory/supermemory",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/supermemory/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "add-memory": "view",
+      "search-memories": "view",
+      "search-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "prompt-builder",
+    "storeId": "30abc759-ac74-435a-8670-3b29cdd73075",
+    "storeUrl": "https://www.raycast.com/koala1206/prompt-builder",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/prompt-builder/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "export": "view",
+      "import": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.discord-timestamps",
+  "slug": "discord-timestamps",
+  "name": "Discord Timestamps",
+  "version": "0.1.0",
+  "description": "Make Discord timestamp codes that show each reader their own local time.",
+  "author": "theshadowdev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/discord-timestamps/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "timestamp",
+      "title": "Generate Discord Timestamp",
+      "description": "Copy or paste a Discord timestamp for now, a date you choose, or a Discord ID.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.discord-timestamps:timestamp",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "copy",
+      "title": "Default Action",
+      "description": "What the Enter key does with a timestamp.",
+      "data": [
+        {
+          "title": "Copy",
+          "value": "copy"
+        },
+        {
+          "title": "Paste",
+          "value": "paste"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.discord-timestamps",
+    "cccd6d69-8efd-443f-8cac-61cc0742c62e"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

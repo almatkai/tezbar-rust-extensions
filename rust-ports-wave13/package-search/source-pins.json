@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "python",
+    "storeId": "5d2b9fdf-a4be-4ce9-b0b5-951dd93f67b3",
+    "storeUrl": "https://www.raycast.com/ahmedivy/python",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/python/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-pypi": "view",
+      "python-interpretor": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nixpkgs-search",
+    "storeId": "86b9573b-1c6d-4d17-97ea-2116b3d93dd4",
+    "storeUrl": "https://www.raycast.com/aiotter/nixpkgs-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nixpkgs-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "simple-icons",
+    "storeId": "7eb7b237-0422-4a78-bbb5-99c3a38beefb",
+    "storeUrl": "https://www.raycast.com/litomore/simple-icons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/simple-icons/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "phosphor-icons",
+    "storeId": "bcc1216f-0e0e-4071-a892-fbbc68bdd94c",
+    "storeUrl": "https://www.raycast.com/marinsokol/phosphor-icons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/phosphor-icons/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "openrouter-model-search",
+    "storeId": "11212f4b-4282-46c5-8dd3-f5f3b5112706",
+    "storeUrl": "https://www.raycast.com/mutewinter/openrouter-model-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/openrouter-model-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-openrouter": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

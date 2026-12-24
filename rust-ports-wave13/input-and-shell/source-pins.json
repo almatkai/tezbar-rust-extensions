@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "shell",
+    "storeId": "e387a763-b755-406b-ade3-fe5add1718a0",
+    "storeUrl": "https://www.raycast.com/asubbotin/shell",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shell/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": [
+      "execute-shell-command"
+    ]
+  },
+  {
+    "slug": "say",
+    "storeId": "d8ddc81e-fc21-4a4f-9f3e-9f81f71aa25c",
+    "storeUrl": "https://www.raycast.com/litomore/say",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/say/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "configureSay": "view",
+      "selectedTextToSay": "no-view",
+      "stopRunningSay": "no-view",
+      "textToSay": "view",
+      "typeToSay": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "say",
+      "get-voices",
+      "stop"
+    ]
+  },
+  {
+    "slug": "typer",
+    "storeId": "38f73247-fc09-406a-b23a-10d198d8a7ba",
+    "storeUrl": "https://www.raycast.com/yaronschwimmer/typer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/typer/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "command1": "no-view",
+      "command2": "no-view",
+      "command3": "no-view",
+      "command4": "no-view",
+      "command5": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "clean-keyboard",
+    "storeId": "20c4bfd5-bd88-44e4-a270-815dac42e0f4",
+    "storeUrl": "https://www.raycast.com/ike-gg/clean-keyboard",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/clean-keyboard/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "clean-keyboard": "view"
+    },
+    "aiToolsNotPorted": [
+      "lock-keyboard"
+    ]
+  },
+  {
+    "slug": "secret-browser-commands",
+    "storeId": "e9f4f54e-7d0d-4b4e-8c05-5119c6c58c01",
+    "storeUrl": "https://www.raycast.com/chrismessina/secret-browser-commands",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/secret-browser-commands/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "listCommands": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.github-status",
+  "slug": "github-status",
+  "name": "GitHub Status",
+  "version": "0.1.0",
+  "description": "See whether GitHub's services are up, with open incidents and planned maintenance.",
+  "author": "FezVrasta",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/github-status/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Summary",
+      "subtitle": "GitHub Status",
+      "description": "Show the GitHub status summary",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.github-status:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.github-status",
+    "3e258ad1-da0d-4183-90d4-36136c43079e"
+  ],
+  "capabilities": ["shell.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "toolbox",
+    "storeId": "95d34846-4c7f-4688-abf1-a3a2e7e8f7d5",
+    "storeUrl": "https://www.raycast.com/Kang/toolbox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/toolbox/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "markdown-to-plain-text",
+    "storeId": "dda0cfa1-ce39-4fdd-8afa-fb56a67b7c67",
+    "storeUrl": "https://www.raycast.com/skyline-123/markdown-to-plain-text",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/markdown-to-plain-text/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "silent-mention",
+    "storeId": "a88f2216-b02b-41bc-823b-2d5847df569a",
+    "storeUrl": "https://www.raycast.com/peduarte/silent-mention",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/silent-mention/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view",
+      "copy-zero-width-space": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "spell",
+    "storeId": "3df9ba67-b2fd-4eb4-b88b-20ed11cbde0d",
+    "storeUrl": "https://www.raycast.com/Gorzog/spell",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/spell/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "discord-timestamps",
+    "storeId": "cccd6d69-8efd-443f-8cac-61cc0742c62e",
+    "storeUrl": "https://www.raycast.com/theshadowdev/discord-timestamps",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/discord-timestamps/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "timestamp": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,293 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.youtube",
+  "slug": "youtube",
+  "name": "YouTube",
+  "version": "0.1.0",
+  "description": "Search YouTube videos, channels and live streams with your own API key, or search in the browser without one.",
+  "author": "tonka3000",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/youtube/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-videos",
+      "title": "Search Videos",
+      "subtitle": "YouTube",
+      "description": "Find videos and see their views, length and details.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search Query",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube:search-videos",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-channel",
+      "title": "Search Channels",
+      "subtitle": "YouTube",
+      "description": "Find channels and browse their videos.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search Query",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube:search-channel",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "popular-videos",
+      "title": "Popular Videos",
+      "subtitle": "YouTube",
+      "description": "See what is popular on YouTube now.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube:popular-videos",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-live",
+      "title": "Search Live Streams",
+      "subtitle": "YouTube",
+      "description": "Find streams that are live now.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search Query",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube:search-live",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-search",
+      "title": "Quick Search",
+      "subtitle": "YouTube",
+      "description": "Search YouTube in your browser. No API key needed.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search Query",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "showSuggestions",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Search Suggestions",
+          "label": "Show Google Suggestions",
+          "description": "Sends what you type to Google to get suggestions. Searching works without them."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube:quick-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-selected-text",
+      "title": "Search Selected Text",
+      "subtitle": "YouTube",
+      "description": "Search YouTube in your browser for the text you selected.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "useClipboardFallback",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Search Input",
+          "label": "Use Clipboard Fallback",
+          "description": "Use the clipboard text when nothing is selected."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube:search-selected-text",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apikey",
+      "type": "password",
+      "required": false,
+      "title": "API Key",
+      "description": "Key for YouTube Data API v3 from Google Cloud. Searching inside Tezbar needs it; browser searches do not.",
+      "placeholder": "Google API key"
+    },
+    {
+      "name": "view",
+      "type": "dropdown",
+      "required": false,
+      "default": "grid",
+      "title": "View Layout",
+      "description": "How results are laid out.",
+      "data": [
+        {
+          "title": "Grid",
+          "value": "grid"
+        },
+        {
+          "title": "List",
+          "value": "list"
+        }
+      ]
+    },
+    {
+      "name": "griditemsize",
+      "type": "dropdown",
+      "required": false,
+      "default": "5",
+      "title": "Grid Item Size",
+      "description": "Size of the pictures in the grid.",
+      "data": [
+        {
+          "title": "Small",
+          "value": "6"
+        },
+        {
+          "title": "Medium",
+          "value": "5"
+        },
+        {
+          "title": "Large",
+          "value": "4"
+        }
+      ]
+    },
+    {
+      "name": "primaryaction",
+      "type": "dropdown",
+      "required": false,
+      "default": "detail",
+      "title": "Primary Action",
+      "description": "What Enter does on a result.",
+      "data": [
+        {
+          "title": "Show Details",
+          "value": "detail"
+        },
+        {
+          "title": "Open in Browser",
+          "value": "browser"
+        }
+      ]
+    },
+    {
+      "name": "showRecentVideos",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Recent Videos and Channels",
+      "label": "Show Recent Videos",
+      "description": "List the videos you opened before you type a search."
+    },
+    {
+      "name": "showRecentChannels",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show Recent Channels",
+      "description": "List the channels you opened before you type a search."
+    },
+    {
+      "name": "rememberSearchHistory",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Browser Search",
+      "label": "Remember Search History",
+      "description": "Keep your browser searches on this computer and offer them in Quick Search."
+    }
+  ],
+  "replaces": [
+    "raycast.youtube",
+    "b3f8cbba-a0f8-4f17-a711-0194a6f2ff4d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.openWithApp",
+    "clipboard.write",
+    "clipboard.read",
+    "selection.read",
+    "dialog.confirm",
+    "window.visibility",
+    "window.launchCommand",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

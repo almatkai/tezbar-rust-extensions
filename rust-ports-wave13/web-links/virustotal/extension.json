@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.virustotal",
+  "slug": "virustotal",
+  "name": "VirusTotal",
+  "version": "0.1.0",
+  "description": "Checks files, hashes, IP addresses and web addresses with VirusTotal.",
+  "author": "sadv1r",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/virustotal/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "check",
+      "title": "Check File, IP or URL",
+      "description": "Checks the typed value, the selected file or the clipboard.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "input",
+          "placeholder": "Hash, IP address, or URL",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.virustotal:check",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "VirusTotal API Key",
+      "description": "API key from your VirusTotal profile."
+    }
+  ],
+  "replaces": [
+    "raycast.virustotal",
+    "3e876809-17a8-4f5c-aee4-ef8f3692d761"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.single-disk-eject",
+  "slug": "single-disk-eject",
+  "name": "Single Disk Eject",
+  "version": "0.1.0",
+  "description": "Safely eject one external disk, USB drive or memory card.",
+  "author": "johndturn",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/single-disk-eject/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Eject Disk",
+      "subtitle": "Choose a disk to eject",
+      "description": "Choose a connected disk and eject it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.single-disk-eject:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "ignoredVolumes",
+      "type": "textfield",
+      "required": false,
+      "title": "Ignored Volumes",
+      "description": "Disks to leave out of the list, separated by commas.",
+      "placeholder": "Macintosh HD,My Other Important Drive,USB Drive"
+    }
+  ],
+  "replaces": [
+    "raycast.single-disk-eject",
+    "80be8516-226f-4e7b-8308-0f6c3f8714d9"
+  ],
+  "capabilities": [
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.secret-browser-commands",
+  "slug": "secret-browser-commands",
+  "name": "Secret Browser Commands",
+  "version": "0.1.0",
+  "description": "Find the internal pages of Chrome, Edge, Brave and other Chromium browsers.",
+  "author": "chrismessina",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/secret-browser-commands/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "listCommands",
+      "title": "List Commands",
+      "subtitle": "Secret Browser Commands",
+      "description": "Search internal browser pages and copy their addresses",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.secret-browser-commands:listCommands",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "hideDebugUrls",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Hide Crash Commands",
+      "label": "Hide commands that crash or hang the browser",
+      "description": "Leave out pages that crash, freeze or close the browser on purpose."
+    },
+    {
+      "name": "hideUntrustedUrls",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Hide Untrusted Commands",
+      "label": "Hide chrome-untrusted:// commands",
+      "description": "Leave out chrome-untrusted:// pages, which browsers use for isolated parts of their interface."
+    },
+    {
+      "name": "hideDeprecatedUrls",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Hide Removed Commands",
+      "label": "Hide commands removed from every browser",
+      "description": "Leave out pages that no browser has any more."
+    }
+  ],
+  "replaces": [
+    "raycast.secret-browser-commands",
+    "e9f4f54e-7d0d-4b4e-8c05-5119c6c58c01"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

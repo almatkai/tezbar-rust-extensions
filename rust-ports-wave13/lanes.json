@@ -1,0 +1,22 @@
+{
+  "framework-docs": ["nextjs-docs", "react-docs", "supabase-docs", "shadcn-ui", "laravel-artisan"],
+  "package-search": ["python", "nixpkgs-search", "simple-icons", "phosphor-icons", "openrouter-model-search"],
+  "developer-local": ["docker", "get-ssh-key", "cron-description", "gitignore", "ping"],
+  "project-openers": ["quick-open-project", "repository-manager", "fork-repositories", "windows-terminal", "conventional-comments"],
+  "text-tools": ["toolbox", "markdown-to-plain-text", "silent-mention", "spell", "discord-timestamps"],
+  "small-utilities": ["random-password-generator", "beat-per-minute", "dice-and-coin", "lorem-picsum", "days-until-christmas"],
+  "time-and-dates": ["timezone-buddy", "team-time", "upcoming-holidays", "adhan-time", "remember-the-date"],
+  "system-controls": ["brightness-control", "wifi-password-reveal", "single-disk-eject", "ports", "powertoys-tool-runner"],
+  "file-tools": ["everything-search", "video-converter", "localsend", "app-icon-generator", "get-favicon"],
+  "input-and-shell": ["shell", "say", "typer", "clean-keyboard", "secret-browser-commands"],
+  "web-links": ["wayback-machine", "url-unshortener", "short-io", "domainr", "virustotal"],
+  "mail-and-images": ["mailsy", "tempmail", "google-lens", "youtube-companion", "imgur"],
+  "ai-services": ["raycast-gemini", "t3-chat", "llm-stats", "supermemory", "prompt-builder"],
+  "media-services": ["youtube", "twitch", "metube", "lastfm", "soundboard"],
+  "live-status": ["premier-league", "fotmob", "world-cup", "chess-com", "github-status"],
+  "notes-services": ["capacities", "supernotes", "memos", "karakeep", "fabric"],
+  "work-services": ["calendly", "harvest", "reclaim-ai", "typefully", "parcel"],
+  "infrastructure": ["bitbucket", "cloudflare", "laravel-forge", "proxmox", "uploadthing"],
+  "connected-services": ["discord", "hue", "stripe", "wakatime", "miro"],
+  "language-lookup": ["simple-dictionary", "dict-cc", "wordreference", "naver-search", "deepcast"]
+}

@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "nextjs-docs",
+    "storeId": "3844c7a5-9903-488e-b00d-f30865c41083",
+    "storeUrl": "https://www.raycast.com/PrasadChinwal/nextjs-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nextjs-docs/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "react-docs",
+    "storeId": "c9473dde-2af3-45fa-9973-c02a19149c6c",
+    "storeUrl": "https://www.raycast.com/webdiego/react-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/react-docs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "supabase-docs",
+    "storeId": "8d069a26-2acd-41b7-8f49-f0700c6a1655",
+    "storeUrl": "https://www.raycast.com/supabase/supabase-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/supabase-docs/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-documentation": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shadcn-ui",
+    "storeId": "5afb003b-b8ef-4564-8353-ff39677085a0",
+    "storeUrl": "https://www.raycast.com/luisFilipePT/shadcn-ui",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shadcn-ui/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-documentation": "view",
+      "search-components": "view",
+      "search-examples": "view",
+      "search-registries": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "laravel-artisan",
+    "storeId": "7e768fab-6476-4bd9-afbb-41bb64407e8e",
+    "storeUrl": "https://www.raycast.com/KevinBatdorf/laravel-artisan",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/laravel-artisan/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-artisan-commands"
+    ]
+  }
+]

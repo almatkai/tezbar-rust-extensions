@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.conventional-comments",
+  "slug": "conventional-comments",
+  "name": "Conventional Comments",
+  "version": "0.1.0",
+  "description": "Fill in a short form and paste a Conventional Comment or a Conventional Commit message where you are typing.",
+  "author": "krzysztofzuraw",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/conventional-comments/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "comment",
+      "title": "Insert Conventional Comment",
+      "description": "Write a labelled review comment and paste it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.conventional-comments:comment",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "commit",
+      "title": "Insert Conventional Commit",
+      "description": "Write a commit message with a type, scope and emoji, and paste it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.conventional-comments:commit",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.conventional-comments",
+    "5835a52f-2923-419f-a148-b7ca32f251a1"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

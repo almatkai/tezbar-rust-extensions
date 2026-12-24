@@ -1,0 +1,110 @@
+[
+  {
+    "slug": "discord",
+    "storeId": "259e948a-adf5-4235-984c-e9404dcd1f35",
+    "storeUrl": "https://www.raycast.com/Aayush9029/discord",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/discord/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "sendMessage": "view",
+      "addWebhook": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hue",
+    "storeId": "1437e84a-8af7-4574-aca7-296de9ac06ea",
+    "storeUrl": "https://www.raycast.com/pindab0ter/hue",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hue/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "controlLights": "view",
+      "controlGroups": "view",
+      "setScene": "view",
+      "toggleAllLights": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "get-lights",
+      "control-light",
+      "control-group",
+      "recall-scene"
+    ]
+  },
+  {
+    "slug": "stripe",
+    "storeId": "2ae6ce39-e3c9-4fcc-b2f5-5f17e96c0f2e",
+    "storeUrl": "https://www.raycast.com/pradeepb28/stripe",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/stripe/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "manage-profiles": "view",
+      "fill-checkout": "view",
+      "balance-transactions": "view",
+      "balance": "view",
+      "charges": "view",
+      "connected-accounts": "view",
+      "events": "view",
+      "payment-intents": "view",
+      "create-a-new-invoice": "no-view",
+      "create-a-new-payment": "no-view",
+      "create-a-new-product": "no-view",
+      "create-a-new-subscription": "no-view",
+      "manage-customers": "view",
+      "create-coupon": "view",
+      "create-coupon-quick": "no-view",
+      "create-payment-link": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wakatime",
+    "storeId": "dfd79493-5901-4045-bf15-ff3d03dd7716",
+    "storeUrl": "https://www.raycast.com/iammola/wakatime",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wakatime/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "summary": "view",
+      "coding-insights": "view",
+      "leaderboard": "view",
+      "private-leaderboards": "view",
+      "today-summary": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "get-coding-activity",
+      "get-time-breakdown"
+    ]
+  },
+  {
+    "slug": "miro",
+    "storeId": "24451725-fa06-4e26-bc5e-9c1e322b9fb1",
+    "storeUrl": "https://www.raycast.com/felixhaeberle/miro",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/miro/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-board": "view",
+      "list-boards": "view",
+      "list-recent-boards": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

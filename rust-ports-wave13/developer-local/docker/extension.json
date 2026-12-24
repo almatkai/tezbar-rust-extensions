@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.docker",
+  "slug": "docker",
+  "name": "Docker",
+  "version": "0.1.0",
+  "description": "Start, stop, inspect, create and remove Docker containers, images and Compose projects.",
+  "author": "priithaamer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/docker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "container_list",
+      "title": "Manage Containers",
+      "subtitle": "Docker",
+      "description": "See every container and start, stop or remove it",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "groupContainersByState",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Group containers by state",
+          "description": "Show running, stopped and other containers in separate sections."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.docker:container_list",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "projects_list",
+      "title": "Manage Compose Projects",
+      "subtitle": "Docker",
+      "description": "Start or stop all containers of a Compose project",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.docker:projects_list",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "image_list",
+      "title": "Manage Images",
+      "subtitle": "Docker",
+      "description": "Inspect or remove images and create containers from them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.docker:image_list",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "socketPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Socket path",
+      "description": "Where the Docker engine listens: a named pipe such as //./pipe/docker_engine, a socket path such as /var/run/docker.sock, or an address such as tcp://host:2375. When empty, the current Docker context is used, then the default for this system.",
+      "placeholder": "Leave empty to use the current Docker context"
+    }
+  ],
+  "replaces": [
+    "raycast.docker",
+    "6d35b3a5-ae12-48b1-b5de-616a22387eae"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "apps.list",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

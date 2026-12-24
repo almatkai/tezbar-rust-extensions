@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wakatime",
+  "slug": "wakatime",
+  "name": "Wakatime",
+  "version": "0.1.0",
+  "description": "See your WakaTime coding time, charts and leaderboards.",
+  "author": "iammola",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wakatime/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "summary",
+      "title": "Show Summary",
+      "subtitle": "WakaTime",
+      "description": "See your profile, recent coding time and projects.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wakatime:summary",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "coding-insights",
+      "title": "Show Coding Insights",
+      "subtitle": "WakaTime",
+      "description": "Compare coding time by day, language, project, editor and system.",
+      "mode": "view",
+      "keywords": [
+        "charts",
+        "graphs",
+        "stats",
+        "activity"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wakatime:coding-insights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "leaderboard",
+      "title": "Show Public Leaderboard",
+      "subtitle": "WakaTime",
+      "description": "See the public leaderboard and your rank.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wakatime:leaderboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "private-leaderboards",
+      "title": "Show Private Leaderboards",
+      "subtitle": "WakaTime",
+      "description": "Open the leaderboards you belong to.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wakatime:private-leaderboards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "today-summary",
+      "title": "Show Today Summary",
+      "subtitle": "WakaTime",
+      "description": "Keep today's coding time in the menu bar or tray.",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wakatime:today-summary",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "Personal Token or API Key",
+      "description": "Your WakaTime secret API key or access token. For your own server, enter its key.",
+      "placeholder": "Optional personal token or server key"
+    },
+    {
+      "name": "apiBaseUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://api.wakatime.com/api/v1",
+      "title": "WakaTime API Base URL",
+      "description": "Change this only if you use your own WakaTime-compatible server."
+    }
+  ],
+  "replaces": [
+    "raycast.wakatime",
+    "dfd79493-5901-4045-bf15-ff3d03dd7716"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

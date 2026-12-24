@@ -1,0 +1,82 @@
+[
+  {
+    "slug": "quick-open-project",
+    "storeId": "7ea70450-5cb7-42cd-8559-502727e79641",
+    "storeUrl": "https://www.raycast.com/zerowidth/quick-open-project",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/quick-open-project/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "repository-manager",
+    "storeId": "1ab6ea6b-bad2-4d96-9e17-969d405048bf",
+    "storeUrl": "https://www.raycast.com/francesco_mecchi/repository-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/repository-manager/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fork-repositories",
+    "storeId": "f32192d8-3bba-4855-b682-b8c181014983",
+    "storeUrl": "https://www.raycast.com/sxn/fork-repositories",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fork-repositories/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "fork-repositories": "view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "windows-terminal",
+    "storeId": "b31ef598-658d-4ab7-a8b0-84b1a0e3606e",
+    "storeUrl": "https://www.raycast.com/lunaris/windows-terminal",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/windows-terminal/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "open-profile": "view",
+      "open-with-terminal": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "conventional-comments",
+    "storeId": "5835a52f-2923-419f-a148-b7ca32f251a1",
+    "storeUrl": "https://www.raycast.com/krzysztofzuraw/conventional-comments",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/conventional-comments/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "comment": "view",
+      "commit": "view"
+    },
+    "aiToolsNotPorted": [
+      "generate-conventional-comment",
+      "generate-conventional-commit"
+    ]
+  }
+]

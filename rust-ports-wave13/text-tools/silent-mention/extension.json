@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.silent-mention",
+  "slug": "silent-mention",
+  "name": "Silent Mention",
+  "version": "0.1.0",
+  "description": "Write a handle, hashtag or address that does not notify anyone or turn into a link.",
+  "author": "peduarte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/silent-mention/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Silent Mention",
+      "description": "Add an invisible character after each @, # and . in the selected text, or copy the changed argument.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Handle, URL or Hashtag"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.silent-mention:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-zero-width-space",
+      "title": "Copy Zero Width Space",
+      "description": "Copy the invisible character itself.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.silent-mention:copy-zero-width-space",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.silent-mention",
+    "a88f2216-b02b-41bc-823b-2d5847df569a"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

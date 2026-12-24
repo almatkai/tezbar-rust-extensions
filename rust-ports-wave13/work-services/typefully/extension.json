@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.typefully",
+  "slug": "typefully",
+  "name": "Typefully",
+  "version": "0.1.0",
+  "description": "Write, schedule and look after posts in Typefully for X, LinkedIn, Threads, Bluesky and Mastodon.",
+  "author": "frankdilo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/typefully/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-draft",
+      "title": "New Draft",
+      "subtitle": "Typefully",
+      "description": "Write a post or thread and save, publish or schedule it.",
+      "mode": "view",
+      "keywords": [
+        "create",
+        "compose",
+        "write",
+        "post",
+        "tweet",
+        "thread"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.typefully:create-draft",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "drafts",
+      "title": "View Drafts",
+      "subtitle": "Typefully",
+      "description": "See the drafts of a social set that are not out yet.",
+      "mode": "view",
+      "keywords": [
+        "unpublished",
+        "pending",
+        "list"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.typefully:drafts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-scheduled",
+      "title": "View Scheduled",
+      "subtitle": "Typefully",
+      "description": "See what goes out next, in order.",
+      "mode": "view",
+      "keywords": [
+        "queue",
+        "upcoming",
+        "planned"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.typefully:view-scheduled",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-posted",
+      "title": "View Published",
+      "subtitle": "Typefully",
+      "description": "See what a social set has published.",
+      "mode": "view",
+      "keywords": [
+        "posted",
+        "sent",
+        "history"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.typefully:view-posted",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "social-sets",
+      "title": "Search Social Sets",
+      "subtitle": "Typefully",
+      "description": "Look through your social sets and choose the default one.",
+      "mode": "view",
+      "keywords": [
+        "accounts",
+        "profiles"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.typefully:social-sets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Typefully API Key",
+      "description": "Create one in Typefully under Settings, API.",
+      "placeholder": "From typefully.com → Settings → API"
+    }
+  ],
+  "replaces": [
+    "raycast.typefully",
+    "f962a7d4-297e-4f9c-a2f4-bc4e2e318ed5"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

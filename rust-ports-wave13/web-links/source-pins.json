@@ -1,0 +1,85 @@
+[
+  {
+    "slug": "wayback-machine",
+    "storeId": "7c8336d3-922a-45b2-bc19-45653164b30a",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/wayback-machine",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wayback-machine/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "open": "no-view",
+      "browser": "no-view",
+      "save": "no-view",
+      "saveMultiple": "view",
+      "search-pages": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "url-unshortener",
+    "storeId": "659c644f-8fe2-48a9-9eef-aef10ebf6fa4",
+    "storeUrl": "https://www.raycast.com/sebdanielsson/url-unshortener",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/url-unshortener/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "unshorten-url-quick": "no-view",
+      "unshorten-url-interactive": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "short-io",
+    "storeId": "3694b2c4-9cb5-463a-91eb-2f9f6ffa674a",
+    "storeUrl": "https://www.raycast.com/koinzhang/short-io",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/short-io/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "shorten-link": "view",
+      "search-links": "view",
+      "search-links-menu-bar": "menu-bar",
+      "shorten-link-with-domain": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "domainr",
+    "storeId": "96e1d7d3-749f-49b4-a457-aefa69d9b7e9",
+    "storeUrl": "https://www.raycast.com/fedevitaledev/domainr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/domainr/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "domainr": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "virustotal",
+    "storeId": "3e876809-17a8-4f5c-aee4-ef8f3692d761",
+    "storeUrl": "https://www.raycast.com/sadv1r/virustotal",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/virustotal/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "check": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,572 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-gemini",
+  "slug": "raycast-gemini",
+  "name": "Google Gemini",
+  "version": "0.1.0",
+  "description": "Ask Google Gemini a question, chat, or work with selected text and your screen, using your own API key.",
+  "author": "EvanZhouDev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raycast-gemini/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "history",
+      "title": "Command History",
+      "subtitle": "Google Gemini",
+      "description": "Look up earlier Gemini answers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "setDefaultModel",
+      "title": "Set Default Model",
+      "subtitle": "Google Gemini",
+      "description": "Choose the Gemini model for every command",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:setDefaultModel",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "askAI",
+      "title": "Ask AI",
+      "subtitle": "Google Gemini",
+      "description": "Ask Gemini a question, with a picture if you like",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Answer the question directly, then add the details that help.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:askAI",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "aiChat",
+      "title": "AI Chat",
+      "subtitle": "Google Gemini",
+      "description": "Talk with Gemini and keep the conversation",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Give clear, correct answers and keep them short.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:aiChat",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "askAboutScreen",
+      "title": "Ask About Screen Content",
+      "subtitle": "Google Gemini",
+      "description": "Take a screenshot and ask Gemini about it",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Answer from this screenshot. Without a question, describe what it shows, including important text.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:askAboutScreen",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "askAboutSelectedScreen",
+      "title": "Ask About Selected Screen Area",
+      "subtitle": "Google Gemini",
+      "description": "Mark a part of the screen and ask Gemini about it",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Answer from this screenshot. Without a question, describe what it shows, including important text.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:askAboutSelectedScreen",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "askAboutSelectedText",
+      "title": "Ask About Selected Text",
+      "subtitle": "Google Gemini",
+      "description": "Ask Gemini about the text you selected",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Use the given text to answer the question. Without a question, say what matters in it.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:askAboutSelectedText",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "summarize",
+      "title": "Summarize",
+      "description": "Shorten the selected text to its main points",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Give the main points of this text in a few short sentences.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:summarize",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "explain",
+      "title": "Explain",
+      "description": "Get the selected text explained in plain words",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Explain this in plain words to someone new to the subject.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:explain",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "comment",
+      "title": "Add Comments to Code",
+      "description": "Add comments to the selected code",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Return this code unchanged, with short comments where the purpose is not obvious. Output only the code.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:comment",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "friendly",
+      "title": "Change Tone to Friendly",
+      "description": "Rewrite the selected text in a friendly tone",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Rewrite this text in a warm, friendly tone and keep its meaning. Output only the new text.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:friendly",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "professional",
+      "title": "Change Tone to Professional",
+      "description": "Rewrite the selected text in a professional tone",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Rewrite this text in a clear, professional tone, about as long as before, adding no facts. Output only the new text.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:professional",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "synonym",
+      "title": "Find Synonym",
+      "description": "Find another word for the selected one",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Reply with one synonym for this word, in the same language and letter case, and nothing else.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:synonym",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "grammar",
+      "title": "Fix Spelling and Grammar",
+      "description": "Correct the selected text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Correct spelling, grammar and punctuation, and change nothing else. Output only the corrected text.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:grammar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "longer",
+      "title": "Make Longer",
+      "description": "Expand the selected text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Expand this text without adding new facts. Output only the new text.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:longer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shorter",
+      "title": "Make Shorter",
+      "description": "Shorten the selected text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Shorten this text and keep its main point. Output only the new text.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:shorter",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "translate",
+      "title": "Translate",
+      "description": "Translate the selected text",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "TranslateLanguage",
+          "placeholder": "Translate Language",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "Keep the meaning, tone and formatting. Output only the translation.",
+          "title": "System Prompt",
+          "description": "Instruction sent with every request of this command."
+        },
+        {
+          "name": "defaultTargetLanguage",
+          "type": "textfield",
+          "required": false,
+          "default": "English",
+          "title": "First Target Language",
+          "description": "Text in any other language is translated into this one."
+        },
+        {
+          "name": "secondTargetLanguage",
+          "type": "textfield",
+          "required": false,
+          "default": "Chinese",
+          "title": "Second Target Language",
+          "description": "Text in the first language is translated into this one."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-gemini:translate",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Gemini API Key",
+      "description": "Your key from Google AI Studio (aistudio.google.com)."
+    },
+    {
+      "name": "safetyThreshold",
+      "type": "dropdown",
+      "required": false,
+      "default": "BLOCK_ONLY_HIGH",
+      "title": "Safety Threshold",
+      "description": "How much possibly harmful content Gemini blocks.",
+      "data": [
+        {
+          "title": "Block None (Allow All Content)",
+          "value": "BLOCK_NONE"
+        },
+        {
+          "title": "Block Only High Risk Content",
+          "value": "BLOCK_ONLY_HIGH"
+        },
+        {
+          "title": "Block Medium and High Risk Content",
+          "value": "BLOCK_MEDIUM_AND_ABOVE"
+        },
+        {
+          "title": "Block Low, Medium and High Risk Content",
+          "value": "BLOCK_LOW_AND_ABOVE"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.raycast-gemini",
+    "4d4af936-2e32-446b-a8f9-d710b41aa36d"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "settings.open",
+    "screen.capture",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

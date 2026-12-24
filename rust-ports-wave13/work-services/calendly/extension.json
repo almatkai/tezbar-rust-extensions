@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.calendly",
+  "slug": "calendly",
+  "name": "Calendly",
+  "version": "0.1.0",
+  "description": "Share Calendly links, see and cancel upcoming meetings, and book people into free times.",
+  "author": "eluce2",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/calendly/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "calendly",
+      "title": "Share Meeting Link",
+      "subtitle": "Calendly",
+      "description": "Copy a link to your page or to one of your event types.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.calendly:calendly",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upcoming-meetings",
+      "title": "Upcoming Meetings",
+      "subtitle": "Calendly",
+      "description": "See the next 90 days, join a call, reschedule or cancel.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.calendly:upcoming-meetings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "event-types",
+      "title": "Event Types",
+      "subtitle": "Calendly",
+      "description": "Share an event type, copy its free times or book someone in.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.calendly:event-types",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "book-meeting",
+      "title": "Book Meeting",
+      "subtitle": "Calendly",
+      "description": "Book a person into a free time of an event type.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.calendly:book-meeting",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "Personal Access Token",
+      "description": "Create one in Calendly under Integrations, API and webhooks."
+    },
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "meeting",
+      "title": "Default Action",
+      "description": "What Enter does on an event type in Share Meeting Link.",
+      "data": [
+        {
+          "title": "Copy Meeting Link",
+          "value": "meeting"
+        },
+        {
+          "title": "Copy Single Use Link",
+          "value": "one-time"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.calendly",
+    "224ca469-eb77-4379-a38c-a61e6f4805ca"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

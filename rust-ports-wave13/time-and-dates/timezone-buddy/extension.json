@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.timezone-buddy",
+  "slug": "timezone-buddy",
+  "name": "Timezone Buddy",
+  "version": "0.1.0",
+  "description": "Shows what time it is for friends and colleagues in other time zones, in a list or in the menu bar.",
+  "author": "andrebreia",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/timezone-buddy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "timezone-buddy",
+      "title": "Timezone Buddy",
+      "description": "Lists people with their local time and lets you add, edit, sort and import them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.timezone-buddy:timezone-buddy",
+        "recommendation": 0
+      },
+      "refreshMs": 15000
+    },
+    {
+      "name": "timezone-buddy-menubar",
+      "title": "Timezone Buddy Menu Bar",
+      "description": "Puts everyone's local time into the menu bar.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.timezone-buddy:timezone-buddy-menubar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.timezone-buddy",
+    "aa12a655-49d9-44f9-ab48-0b743e4fd27c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

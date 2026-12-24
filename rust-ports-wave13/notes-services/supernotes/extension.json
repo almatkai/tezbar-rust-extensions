@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.supernotes",
+  "slug": "supernotes",
+  "name": "Supernotes",
+  "version": "0.1.0",
+  "description": "Find, write and extend Supernotes cards, and keep a daily card.",
+  "author": "connebs",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/supernotes/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "send",
+      "title": "Send Clipping",
+      "subtitle": "Supernotes",
+      "description": "Add the selected or copied text to a card.",
+      "mode": "view",
+      "keywords": [
+        "sn",
+        "send",
+        "clipping",
+        "selection",
+        "clipboard",
+        "card"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.supernotes:send",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "daily",
+      "title": "Quick Daily",
+      "subtitle": "Supernotes",
+      "description": "Add a line to today's card.",
+      "mode": "no-view",
+      "keywords": [
+        "sn",
+        "quick",
+        "daily",
+        "card"
+      ],
+      "arguments": [
+        {
+          "name": "content",
+          "placeholder": "Content",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.supernotes:daily",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create",
+      "title": "Create Card",
+      "subtitle": "Supernotes",
+      "description": "Write a new card.",
+      "mode": "view",
+      "keywords": [
+        "sn",
+        "card",
+        "create"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.supernotes:create",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Cards",
+      "subtitle": "Supernotes",
+      "description": "Find a card, read it or copy its text.",
+      "mode": "view",
+      "keywords": [
+        "sn",
+        "card",
+        "search"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.supernotes:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create one in Supernotes, in the API section of the settings."
+    }
+  ],
+  "replaces": [
+    "raycast.supernotes",
+    "c3ee3d66-5281-4065-bcd2-d98b82027e49"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

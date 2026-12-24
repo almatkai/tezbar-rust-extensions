@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tempmail",
+  "slug": "tempmail",
+  "name": "TempMail",
+  "version": "0.1.0",
+  "description": "Temporary Mail.tm addresses that can renew themselves, with message reading and attachment downloads.",
+  "author": "Joshlucpoll",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tempmail/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "tempmail",
+      "title": "Open Mailbox",
+      "description": "Read messages and change the temporary address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tempmail:tempmail",
+        "recommendation": 0
+      },
+      "refreshMs": 10000
+    },
+    {
+      "name": "reset",
+      "title": "Reset TempMail",
+      "description": "Forget the current address and settings, and start over",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tempmail:reset",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.tempmail",
+    "8f833078-43a1-4bc9-b50a-e3fde05e611d"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

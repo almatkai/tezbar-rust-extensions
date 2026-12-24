@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.laravel-forge",
+  "slug": "laravel-forge",
+  "name": "Laravel Forge",
+  "version": "0.1.0",
+  "description": "Manage Laravel Forge servers and sites: deploy, read logs, restart services, reboot, and watch deployments in the menu bar.",
+  "author": "KevinBatdorf",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/laravel-forge/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Manage Servers",
+      "subtitle": "Laravel Forge",
+      "description": "Servers and sites with deployments, logs and services",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "server",
+          "placeholder": "Server",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.laravel-forge:index",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "check-deploy-status",
+      "title": "Forge Deployments",
+      "description": "Keeps a menu of running deployments. Run it once to turn it on.",
+      "mode": "menu-bar",
+      "interval": "10s",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.laravel-forge:check-deploy-status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "laravel_forge_api_token",
+      "type": "password",
+      "required": true,
+      "title": "Forge API Token (v2)",
+      "description": "Create one in your Forge profile under API",
+      "placeholder": "API Token"
+    },
+    {
+      "name": "laravel_forge_ssh_user",
+      "type": "textfield",
+      "required": false,
+      "default": "forge",
+      "title": "Laravel Forge SSH User",
+      "description": "The user name for SSH connections",
+      "placeholder": "SSH User"
+    },
+    {
+      "name": "laravel_forge_api_token_two",
+      "type": "password",
+      "required": false,
+      "title": "Forge API Token 2 (optional)",
+      "description": "A token of a second Forge account",
+      "placeholder": "API Token (optional)"
+    },
+    {
+      "name": "laravel_forge_ssh_user_two",
+      "type": "textfield",
+      "required": false,
+      "default": "forge",
+      "title": "Laravel Forge SSH User 2 (optional)",
+      "description": "The user name for SSH connections of the second account",
+      "placeholder": "SSH User"
+    },
+    {
+      "name": "laravel_forge_ai_protected_values",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "AI Access",
+      "label": "Let AI read protected values",
+      "description": "Only for AI tools, which this version does not have. It changes nothing here."
+    }
+  ],
+  "replaces": [
+    "raycast.laravel-forge",
+    "6aca585e-d76f-4658-b47c-ad9c3efc5579"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "notifications.show"
+  ],
+  "artifacts": {},
+  "files": {}
+}

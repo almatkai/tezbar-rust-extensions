@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.discord",
+  "slug": "discord",
+  "name": "Discord",
+  "version": "0.1.0",
+  "description": "Send messages to Discord channels through webhooks, and keep the webhooks you use.",
+  "author": "Aayush9029",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/discord/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "sendMessage",
+      "title": "Send Message",
+      "subtitle": "Discord",
+      "description": "Write a message or an embed and send it to a channel.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.discord:sendMessage",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "addWebhook",
+      "title": "Add Webhook",
+      "subtitle": "Discord",
+      "description": "Save a channel webhook, encrypted on this computer.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.discord:addWebhook",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.discord",
+    "259e948a-adf5-4235-984c-e9404dcd1f35"
+  ],
+  "capabilities": [
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

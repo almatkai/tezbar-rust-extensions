@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.app-icon-generator",
+  "slug": "app-icon-generator",
+  "name": "App Icon Generator",
+  "version": "0.1.0",
+  "description": "Turn one image into app icons in every size for iOS, macOS, Android, Windows, watchOS, tvOS, Chrome and game stores.",
+  "author": "HunterJi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/app-icon-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Generate App Icons",
+      "description": "Make a folder of app icons from one image",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.app-icon-generator:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "ico",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Default Platforms",
+      "label": "ICO",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add ICO as default platform"
+    },
+    {
+      "name": "ios",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "iOS",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add iOS as default platform"
+    },
+    {
+      "name": "ipad",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "iPad",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add iPad as default platform"
+    },
+    {
+      "name": "macos",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "macOS",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add macOS as default platform"
+    },
+    {
+      "name": "android",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Android",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add Android as default platform"
+    },
+    {
+      "name": "watchOS",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "watchOS",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add watchOS as default platform"
+    },
+    {
+      "name": "tvOS",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "tvOS",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add tvOS as default platform"
+    },
+    {
+      "name": "chrome",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Chrome",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add Chrome as default platform"
+    },
+    {
+      "name": "microsoftStore",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Microsoft Store",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add Microsoft Store as default platform"
+    },
+    {
+      "name": "steam",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Steam",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add Steam as default platform"
+    },
+    {
+      "name": "epic",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Epic Games Store",
+      "description": "Select this platform when the form opens",
+      "placeholder": "Add Epic Games Store as default platform"
+    }
+  ],
+  "replaces": [
+    "raycast.app-icon-generator",
+    "df092031-0550-47c6-839d-83a7e24c2431"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

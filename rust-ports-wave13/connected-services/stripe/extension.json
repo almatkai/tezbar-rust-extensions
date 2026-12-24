@@ -1,0 +1,347 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.stripe",
+  "slug": "stripe",
+  "name": "Stripe",
+  "version": "0.1.0",
+  "description": "See Stripe balances, payments, events and customers, and create coupons and payment links.",
+  "author": "pradeepb28",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/stripe/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-profiles",
+      "title": "Manage Stripe Accounts",
+      "subtitle": "Stripe",
+      "description": "Add, edit and switch between Stripe accounts.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:manage-profiles",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "fill-checkout",
+      "title": "Fill Checkout",
+      "subtitle": "Stripe",
+      "description": "Type a Stripe test card into the checkout form in front.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:fill-checkout",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "balance-transactions",
+      "title": "View Balance Transactions",
+      "subtitle": "Stripe",
+      "description": "See the latest movements on your Stripe balance.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:balance-transactions",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "balance",
+      "title": "View Balance",
+      "subtitle": "Stripe",
+      "description": "See what is available and pending in each currency.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:balance",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "charges",
+      "title": "View Charges",
+      "subtitle": "Stripe",
+      "description": "See the latest charges with card and customer details.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:charges",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "connected-accounts",
+      "title": "View Connected Accounts",
+      "subtitle": "Stripe",
+      "description": "See your connected accounts and what they can do.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:connected-accounts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "events",
+      "title": "View Events",
+      "subtitle": "Stripe",
+      "description": "See what happened in your account lately.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:events",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "payment-intents",
+      "title": "View Payment Intents",
+      "subtitle": "Stripe",
+      "description": "See the latest payment intents and their status.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:payment-intents",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-a-new-invoice",
+      "title": "Create New Invoice",
+      "subtitle": "Stripe",
+      "description": "Open Stripe's page for a new invoice.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:create-a-new-invoice",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-a-new-payment",
+      "title": "Create New Payment",
+      "subtitle": "Stripe",
+      "description": "Open Stripe's page for a new payment.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:create-a-new-payment",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-a-new-product",
+      "title": "Create New Product",
+      "subtitle": "Stripe",
+      "description": "Open Stripe's page for a new product.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:create-a-new-product",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-a-new-subscription",
+      "title": "Create New Subscription",
+      "subtitle": "Stripe",
+      "description": "Open Stripe's page for a new subscription.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:create-a-new-subscription",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-customers",
+      "title": "Manage Customers & Subscriptions",
+      "subtitle": "Stripe",
+      "description": "Find customers, see and refund payments, and cancel subscriptions.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:manage-customers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-coupon",
+      "title": "Create Coupon",
+      "subtitle": "Stripe",
+      "description": "Create a discount coupon and copy its code.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:create-coupon",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-coupon-quick",
+      "title": "Create Coupon (Quick)",
+      "subtitle": "Stripe",
+      "description": "Create a percentage coupon with a random code.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "percentage",
+          "placeholder": "25",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:create-coupon-quick",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-payment-link",
+      "title": "Create Payment Link",
+      "subtitle": "Stripe",
+      "description": "Create a payment link for a product and copy it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.stripe:create-payment-link",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "stripeLiveApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Default Profile - Live API Key",
+      "description": "The live key of your default account. Add other accounts with Manage Stripe Accounts.",
+      "placeholder": "Enter the Live API Key for default profile"
+    },
+    {
+      "name": "stripeTestApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Default Profile - Test API Key",
+      "description": "The test key of your default account. Add other accounts with Manage Stripe Accounts.",
+      "placeholder": "Enter the Test API Key for default profile"
+    }
+  ],
+  "replaces": [
+    "raycast.stripe",
+    "2ae6ce39-e3c9-4fcc-b2f5-5f17e96c0f2e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gitignore",
+  "slug": "gitignore",
+  "name": "Gitignore",
+  "version": "0.1.0",
+  "description": "Build a .gitignore file from GitHub's templates for languages, frameworks and tools.",
+  "author": "daniel-stoneuk",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gitignore/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "gitignore",
+      "title": "Gitignore",
+      "description": "Choose templates and copy or paste the combined file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.gitignore:gitignore",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "listdetail",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Preview",
+      "label": "Display Preview in List",
+      "description": "Show the contents of a template next to the list."
+    },
+    {
+      "name": "autoselect",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Auto Select Favorites",
+      "label": "Auto Select Favorites",
+      "description": "Start with your favourites already selected."
+    }
+  ],
+  "replaces": [
+    "raycast.gitignore",
+    "b1e8a962-6984-4a13-9fee-433025949875"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

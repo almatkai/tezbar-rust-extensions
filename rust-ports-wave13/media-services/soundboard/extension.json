@@ -1,0 +1,260 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.soundboard",
+  "slug": "soundboard",
+  "name": "Soundboard",
+  "version": "0.1.0",
+  "description": "Play your own MP3 sounds from a board, or with ten favourite commands you can give a hotkey.",
+  "author": "pernielsentikaer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/soundboard/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Sounds",
+      "subtitle": "Soundboard",
+      "description": "Add, arrange and play your sounds.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite1",
+      "title": "Play Favourite 1",
+      "subtitle": "Soundboard",
+      "description": "Play the sound you saved as favourite 1.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:favorite1",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite2",
+      "title": "Play Favourite 2",
+      "subtitle": "Soundboard",
+      "description": "Play the sound you saved as favourite 2.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:favorite2",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite3",
+      "title": "Play Favourite 3",
+      "subtitle": "Soundboard",
+      "description": "Play the sound you saved as favourite 3.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:favorite3",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite4",
+      "title": "Play Favourite 4",
+      "subtitle": "Soundboard",
+      "description": "Play the sound you saved as favourite 4.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:favorite4",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite5",
+      "title": "Play Favourite 5",
+      "subtitle": "Soundboard",
+      "description": "Play the sound you saved as favourite 5.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:favorite5",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite6",
+      "title": "Play Favourite 6",
+      "subtitle": "Soundboard",
+      "description": "Play the sound you saved as favourite 6.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:favorite6",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite7",
+      "title": "Play Favourite 7",
+      "subtitle": "Soundboard",
+      "description": "Play the sound you saved as favourite 7.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:favorite7",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite8",
+      "title": "Play Favourite 8",
+      "subtitle": "Soundboard",
+      "description": "Play the sound you saved as favourite 8.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:favorite8",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite9",
+      "title": "Play Favourite 9",
+      "subtitle": "Soundboard",
+      "description": "Play the sound you saved as favourite 9.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:favorite9",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite10",
+      "title": "Play Favourite 10",
+      "subtitle": "Soundboard",
+      "description": "Play the sound you saved as favourite 10.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.soundboard:favorite10",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "closeOnTrigger",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Close On Trigger",
+      "label": "Close window after sound is triggered",
+      "description": "Hide the Tezbar window when a sound starts."
+    },
+    {
+      "name": "layout",
+      "type": "dropdown",
+      "required": false,
+      "default": "list",
+      "title": "Layout",
+      "label": "Layout",
+      "description": "How the sounds are laid out at first.",
+      "data": [
+        {
+          "title": "List",
+          "value": "list"
+        },
+        {
+          "title": "Grid",
+          "value": "grid"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.soundboard",
+    "b4c0e76f-9282-4947-83dc-9353e13f8194"
+  ],
+  "capabilities": [
+    "audio.play",
+    "audio.stop",
+    "dialog.confirm",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

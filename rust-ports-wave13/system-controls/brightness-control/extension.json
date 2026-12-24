@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.brightness-control",
+  "slug": "brightness-control",
+  "name": "Brightness Control",
+  "version": "0.1.0",
+  "description": "Make your displays brighter or darker, in steps or to an exact level.",
+  "author": "cali",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/brightness-control/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "up",
+      "title": "Brightness Up",
+      "description": "Make the displays brighter by one step.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "closeRaycast",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Close Raycast",
+          "description": "Hide the launcher once the brightness has changed."
+        },
+        {
+          "name": "showDisplayName",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show display name",
+          "description": "Include the display's name in the message."
+        },
+        {
+          "name": "step",
+          "type": "textfield",
+          "required": false,
+          "default": "10",
+          "title": "Step Size",
+          "description": "How many percent each press adds or removes. The default is 10."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.brightness-control:up",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "down",
+      "title": "Brightness Down",
+      "description": "Make the displays darker by one step.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "closeRaycast",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Close Raycast",
+          "description": "Hide the launcher once the brightness has changed."
+        },
+        {
+          "name": "showDisplayName",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show display name",
+          "description": "Include the display's name in the message."
+        },
+        {
+          "name": "step",
+          "type": "textfield",
+          "required": false,
+          "default": "10",
+          "title": "Step Size",
+          "description": "How many percent each press adds or removes. The default is 10."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.brightness-control:down",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "set-brightness",
+      "title": "Set Brightness",
+      "description": "Set the displays to a level from 0 to 100.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "level",
+          "placeholder": "Brightness (0-100)",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preferences": [
+        {
+          "name": "closeRaycast",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Close Raycast",
+          "description": "Hide the launcher once the brightness has changed."
+        },
+        {
+          "name": "showDisplayName",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show display name",
+          "description": "Include the display's name in the message."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.brightness-control:set-brightness",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "max-brightness",
+      "title": "Max Brightness",
+      "description": "Set the displays to 100%.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "closeRaycast",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Close Raycast",
+          "description": "Hide the launcher once the brightness has changed."
+        },
+        {
+          "name": "showDisplayName",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show display name",
+          "description": "Include the display's name in the message."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.brightness-control:max-brightness",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "min-brightness",
+      "title": "Min Brightness",
+      "description": "Set the displays to 0%.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "closeRaycast",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Close Raycast",
+          "description": "Hide the launcher once the brightness has changed."
+        },
+        {
+          "name": "showDisplayName",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show display name",
+          "description": "Include the display's name in the message."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.brightness-control:min-brightness",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.brightness-control",
+    "823504ce-ca15-4332-a1c8-fbb62c51b21a"
+  ],
+  "capabilities": [
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

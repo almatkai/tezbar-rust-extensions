@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.beat-per-minute",
+  "slug": "beat-per-minute",
+  "name": "BPM Calculator",
+  "version": "0.1.0",
+  "description": "Find the tempo of a song by pressing Enter on every beat.",
+  "author": "pernielsentikaer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/beat-per-minute/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "calculate-bpm",
+      "title": "BPM Calculator",
+      "description": "Press Enter on each beat to measure the tempo",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.beat-per-minute:calculate-bpm",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "seconds",
+      "type": "dropdown",
+      "required": false,
+      "default": "8",
+      "title": "Reset In Seconds",
+      "description": "A measurement restarts on the first beat after this time",
+      "data": [
+        {
+          "title": "2 seconds",
+          "value": "2"
+        },
+        {
+          "title": "4 seconds",
+          "value": "4"
+        },
+        {
+          "title": "8 seconds",
+          "value": "8"
+        },
+        {
+          "title": "Until manual reset",
+          "value": "9999999"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.beat-per-minute",
+    "775e59a7-86a4-4096-ac9c-ebf878144707"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

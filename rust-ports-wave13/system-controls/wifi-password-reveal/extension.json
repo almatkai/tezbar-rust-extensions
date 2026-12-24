@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wifi-password-reveal",
+  "slug": "wifi-password-reveal",
+  "name": "WiFi Password Reveal",
+  "version": "0.1.0",
+  "description": "See and copy the passwords of Wi-Fi networks saved on this computer.",
+  "author": "louishuyng",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wifi-password-reveal/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Wifi Password Reveal",
+      "description": "List saved Wi-Fi networks and show the password of one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.wifi-password-reveal:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.wifi-password-reveal",
+    "21cfa5b2-7714-4a6f-a013-8db206ea217f"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.simple-icons",
+  "slug": "simple-icons",
+  "name": "Brand Icons - simpleicons.org",
+  "version": "0.1.0",
+  "description": "Find brand logos from Simple Icons and copy, open or turn them into badges.",
+  "author": "litomore",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/simple-icons/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Brand Icons",
+      "description": "Search brand logos and copy them as SVG, color or link",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.simple-icons:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "githubToken",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "GitHub Token (optional)",
+      "description": "Used only to read release notes. Without it GitHub allows a small number of requests per hour.",
+      "placeholder": "Your GitHub token..."
+    },
+    {
+      "name": "releaseVersion",
+      "type": "textfield",
+      "required": false,
+      "default": "simple-icons",
+      "title": "Release Version",
+      "description": "The npm release to load icons from, such as simple-icons@14 or latest. Leave empty for the newest one.",
+      "placeholder": "e.g. simple-icons@latest"
+    },
+    {
+      "name": "defaultDetailAction",
+      "type": "dropdown",
+      "required": false,
+      "title": "Default detail action",
+      "description": "What Enter does on an icon's detail page",
+      "data": [
+        {
+          "value": "OpenWith",
+          "title": "Open With"
+        },
+        {
+          "value": "MakeBadge",
+          "title": "Make Badge"
+        },
+        {
+          "value": "CopySvg",
+          "title": "Copy SVG"
+        },
+        {
+          "value": "CopyColor",
+          "title": "Copy Color"
+        },
+        {
+          "value": "CopySlug",
+          "title": "Copy Slug"
+        },
+        {
+          "value": "CopyCdn",
+          "title": "Copy CDN link"
+        },
+        {
+          "value": "CopyJsdelivr",
+          "title": "Copy jsDelivr link"
+        },
+        {
+          "value": "CopyUnpkg",
+          "title": "Copy unpkg link"
+        }
+      ]
+    },
+    {
+      "name": "defaultLoadSvgAction",
+      "type": "dropdown",
+      "required": false,
+      "title": "Default action for copying/opening SVG",
+      "description": "Whether copied and opened SVG files carry the brand color",
+      "data": [
+        {
+          "value": "WithBrandColor",
+          "title": "With Brand Color"
+        },
+        {
+          "value": "PureSvg",
+          "title": "Pure SVG (no color specified)"
+        }
+      ]
+    },
+    {
+      "name": "enableAiSearch",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable AI search",
+      "label": "Enabled",
+      "description": "Offer an AI search when no brand matches"
+    },
+    {
+      "name": "displaySimpleIconsFontFeatures",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Display Simple Icons Font Features",
+      "label": "Enabled",
+      "description": "Show actions that copy the icon's character in the Simple Icons font"
+    },
+    {
+      "name": "shuffleOnStart",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Shuffle on Start",
+      "label": "Enabled",
+      "description": "Show the icons in a different order each time"
+    },
+    {
+      "name": "usePasteInsteadOfCopy",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Use Paste Instead of Copy",
+      "label": "Enabled",
+      "description": "Paste into the active window instead of copying"
+    }
+  ],
+  "replaces": [
+    "raycast.simple-icons",
+    "7eb7b237-0422-4a78-bbb5-99c3a38beefb"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "apps.list",
+    "settings.open",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

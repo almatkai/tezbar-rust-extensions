@@ -1,0 +1,269 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.harvest",
+  "slug": "harvest",
+  "name": "Harvest",
+  "version": "0.1.0",
+  "description": "Track time in Harvest: timers, the day's timesheet, favorites, and the running timer in a menu.",
+  "author": "eluce2",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/harvest/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "new",
+      "title": "New Time Entry",
+      "subtitle": "Harvest",
+      "description": "Log time or start a timer for a project and task.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.harvest:new",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "listTimeEntries",
+      "title": "Today's Timesheet",
+      "subtitle": "Harvest",
+      "description": "See, start, stop, edit and delete the entries of a day.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "sortBy",
+          "type": "dropdown",
+          "required": false,
+          "default": "updated-desc",
+          "title": "Sort By",
+          "description": "The order of the entries in the timesheet.",
+          "data": [
+            {
+              "title": "Updated Time - Newest First",
+              "value": "updated-desc"
+            },
+            {
+              "title": "Updated Time - Oldest First",
+              "value": "updated-asc"
+            },
+            {
+              "title": "Created Time - Newest First",
+              "value": "created-desc"
+            },
+            {
+              "title": "Created Time - Oldest First",
+              "value": "created-asc"
+            },
+            {
+              "title": "No Sorting",
+              "value": "none"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.harvest:listTimeEntries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "listFavorites",
+      "title": "Favorites",
+      "subtitle": "Harvest",
+      "description": "Start the projects and tasks you use most.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.harvest:listFavorites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stopTimer",
+      "title": "Stop Timer",
+      "subtitle": "Harvest",
+      "description": "Stop the timer that is running.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.harvest:stopTimer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggleTimer",
+      "title": "Toggle Timer",
+      "subtitle": "Harvest",
+      "description": "Stop the running timer, or start today's latest entry again.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.harvest:toggleTimer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Running Timer",
+      "subtitle": "Harvest",
+      "description": "Keep the running timer in the menu bar or system tray.",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "preferences": [
+        {
+          "name": "showTimerInMenuBar",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Options",
+          "label": "Show Timer in Menu Bar",
+          "description": "Shows the time next to the icon. macOS only."
+        },
+        {
+          "name": "statusFolder",
+          "type": "directory",
+          "required": false,
+          "title": "Status Folder",
+          "label": "Status Folder",
+          "description": "Writes the running entry to currentTimer.json in this folder.",
+          "placeholder": "Select a directory"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.harvest:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Personal Access Token",
+      "description": "Create one at id.getharvest.com/developers."
+    },
+    {
+      "name": "accountID",
+      "type": "textfield",
+      "required": true,
+      "title": "Harvest Account ID",
+      "description": "Shown next to the token on the same page."
+    },
+    {
+      "name": "showClient",
+      "type": "checkbox",
+      "required": false,
+      "label": "Show Client Name above selected project",
+      "description": "Shows the client in the time entry form."
+    },
+    {
+      "name": "showClientInProject",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Project Dropdown",
+      "label": "Show Client Name in Project Dropdown",
+      "description": "Puts the client in front of each project name."
+    },
+    {
+      "name": "timeFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": "company",
+      "title": "Time Format",
+      "description": "How durations are written.",
+      "data": [
+        {
+          "title": "Company Default",
+          "value": "company"
+        },
+        {
+          "title": "Hours/Minutes",
+          "value": "hours_minutes"
+        },
+        {
+          "title": "Decimal",
+          "value": "decimal"
+        }
+      ]
+    },
+    {
+      "name": "titleDisplay",
+      "type": "dropdown",
+      "required": false,
+      "default": "project",
+      "title": "Title Field",
+      "description": "What names an entry in a list. The other one stands beside it.",
+      "data": [
+        {
+          "title": "Project Name",
+          "value": "project"
+        },
+        {
+          "title": "Task Name",
+          "value": "task"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.harvest",
+    "d584b105-d200-4876-bc4c-c4b69a12ada8"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-lens",
+  "slug": "google-lens",
+  "name": "Google Lens",
+  "version": "0.1.0",
+  "description": "Look up a screenshot or a selected picture with Google Lens.",
+  "author": "ridemountainpig",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/google-lens/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-image-with-google-lens",
+      "title": "Search Image with Google Lens",
+      "description": "Search with the picture selected in your file manager, or with a part of the screen",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "turnOffUploadAlert",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Upload Image Alert",
+          "label": "Turn off upload alert",
+          "description": "Upload screenshots without asking first. A selected file is always confirmed by name."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.google-lens:search-image-with-google-lens",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.google-lens",
+    "0fdaa5ce-a494-4b55-b993-8b576e9cf8c9"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "screen.capture",
+    "selection.read",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

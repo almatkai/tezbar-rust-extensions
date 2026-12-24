@@ -1,0 +1,251 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.premier-league",
+  "slug": "premier-league",
+  "name": "Premier League",
+  "version": "0.1.0",
+  "description": "Premier League tables, fixtures, live scores, results, clubs, players and awards, for this season and earlier ones.",
+  "author": "anhthang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/premier-league/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "table",
+      "title": "Tables",
+      "description": "League table of any season with form, goals and the next match of every club.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.premier-league:table",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "match",
+      "title": "Matches",
+      "description": "Results, newest first, with line-ups, commentary and match reports.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.premier-league:match",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "fixture",
+      "title": "Fixtures",
+      "description": "Matches being played now and those still to come, in your local time.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.premier-league:fixture",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "club",
+      "title": "Clubs",
+      "description": "Clubs of a season with stadium, form, squad and links.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.premier-league:club",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "player",
+      "title": "Players",
+      "description": "Find a player by name and see profile and season statistics.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.premier-league:player",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "award",
+      "title": "Awards",
+      "description": "Winners of the monthly and season awards.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.premier-league:award",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "filter",
+      "type": "dropdown",
+      "required": false,
+      "default": "competition",
+      "title": "Search Bar Filter",
+      "description": "What the menu next to the search field of Matches and Fixtures chooses.",
+      "data": [
+        {
+          "title": "Filter by Competition",
+          "value": "competition"
+        },
+        {
+          "title": "Filter by Club",
+          "value": "club"
+        }
+      ]
+    },
+    {
+      "name": "club",
+      "type": "dropdown",
+      "required": false,
+      "default": "all",
+      "title": "Favorite Club",
+      "description": "Marked in the table, and preselected in Matches and Fixtures when the menu lists clubs.",
+      "data": [
+        {
+          "title": "All Clubs",
+          "value": "all"
+        },
+        {
+          "title": "Arsenal",
+          "value": "3"
+        },
+        {
+          "title": "Aston Villa",
+          "value": "7"
+        },
+        {
+          "title": "Bournemouth",
+          "value": "91"
+        },
+        {
+          "title": "Brentford",
+          "value": "94"
+        },
+        {
+          "title": "Brighton and Hove Albion",
+          "value": "36"
+        },
+        {
+          "title": "Chelsea",
+          "value": "8"
+        },
+        {
+          "title": "Coventry City",
+          "value": "9"
+        },
+        {
+          "title": "Crystal Palace",
+          "value": "31"
+        },
+        {
+          "title": "Everton",
+          "value": "11"
+        },
+        {
+          "title": "Fulham",
+          "value": "54"
+        },
+        {
+          "title": "Hull City",
+          "value": "88"
+        },
+        {
+          "title": "Ipswich Town",
+          "value": "40"
+        },
+        {
+          "title": "Leeds United",
+          "value": "2"
+        },
+        {
+          "title": "Liverpool",
+          "value": "14"
+        },
+        {
+          "title": "Manchester City",
+          "value": "43"
+        },
+        {
+          "title": "Manchester United",
+          "value": "1"
+        },
+        {
+          "title": "Newcastle United",
+          "value": "4"
+        },
+        {
+          "title": "Nottingham Forest",
+          "value": "17"
+        },
+        {
+          "title": "Sunderland",
+          "value": "56"
+        },
+        {
+          "title": "Tottenham Hotspur",
+          "value": "6"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.premier-league",
+    "dff1fbe3-567d-410c-b56b-6f4a0439d831"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

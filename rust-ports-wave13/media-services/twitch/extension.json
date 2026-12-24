@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.twitch",
+  "slug": "twitch",
+  "name": "Twitch",
+  "version": "0.1.0",
+  "description": "Find live Twitch streams and games, and keep an eye on the channels you follow.",
+  "author": "dieserRobin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/twitch/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Streams",
+      "description": "Find channels that are live now.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.twitch:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "game",
+      "title": "Search Games",
+      "description": "Find a game or category on Twitch.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.twitch:game",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "following",
+      "title": "Search Following Channels",
+      "description": "See the channels you follow, live ones first.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.twitch:following",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "live",
+      "title": "Display Live Followed Channels in the Menu Bar",
+      "description": "Keep the followed channels that are live in the menu bar or system tray.",
+      "mode": "menu-bar",
+      "interval": "10m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.twitch:live",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "primaryaction",
+      "type": "dropdown",
+      "required": false,
+      "default": "web",
+      "title": "Primary Action",
+      "description": "What Enter does on a stream.",
+      "data": [
+        {
+          "title": "Open via Browser",
+          "value": "web"
+        },
+        {
+          "title": "Open via Streamlink",
+          "value": "streamlink"
+        }
+      ]
+    },
+    {
+      "name": "streamlink",
+      "type": "file",
+      "required": false,
+      "default": "",
+      "title": "Location of Streamlink binary",
+      "description": "The Streamlink program. Leave empty to use the one on your PATH."
+    },
+    {
+      "name": "lowlatency",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Stream Latency",
+      "label": "Enable Low Latency",
+      "description": "Ask Streamlink for a shorter delay. Your player has to support it."
+    },
+    {
+      "name": "streamlinkConfig",
+      "type": "file",
+      "required": false,
+      "default": "",
+      "title": "Custom Streamlink Config",
+      "description": "Configuration file passed to Streamlink. Optional."
+    },
+    {
+      "name": "quality",
+      "type": "dropdown",
+      "required": false,
+      "default": "best",
+      "title": "Video Quality",
+      "description": "Picture quality requested from Streamlink.",
+      "data": [
+        {
+          "title": "Best",
+          "value": "best"
+        },
+        {
+          "title": "720p",
+          "value": "720p"
+        },
+        {
+          "title": "480p",
+          "value": "480p"
+        },
+        {
+          "title": "Worst",
+          "value": "worst"
+        },
+        {
+          "title": "Audio Only",
+          "value": "audio_only"
+        }
+      ]
+    },
+    {
+      "name": "clientId",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "Client ID",
+      "description": "Client ID of your application at dev.twitch.tv."
+    },
+    {
+      "name": "authorization",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "Access Token",
+      "description": "User access token made for that Client ID. Followed channels need the user:read:follows permission."
+    }
+  ],
+  "replaces": [
+    "raycast.twitch",
+    "e0a14afd-e8d3-4ee7-bdd9-fb59c0a0e4ff"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

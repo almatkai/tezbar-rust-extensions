@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.metube",
+  "slug": "metube",
+  "name": "MeTube",
+  "version": "0.1.0",
+  "description": "Send links to your own MeTube server, which downloads them.",
+  "author": "dot",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/metube/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "clipboard-to-metube",
+      "title": "Clipboard to MeTube",
+      "description": "Send the link in your clipboard to MeTube.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.metube:clipboard-to-metube",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-to-metube",
+      "title": "Add to MeTube",
+      "description": "Send a link and choose its quality and format.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.metube:add-to-metube",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "metubeUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "http://localhost:8081",
+      "title": "MeTube Instance",
+      "description": "Address of your MeTube server, with the port if it has one."
+    },
+    {
+      "name": "quality",
+      "type": "dropdown",
+      "required": false,
+      "default": "best",
+      "title": "Quality",
+      "description": "Quality to ask for.",
+      "data": [
+        {
+          "title": "Best",
+          "value": "best"
+        },
+        {
+          "title": "1440p",
+          "value": "1440"
+        },
+        {
+          "title": "1080p",
+          "value": "1080"
+        },
+        {
+          "title": "720p",
+          "value": "720"
+        },
+        {
+          "title": "480p",
+          "value": "480"
+        }
+      ]
+    },
+    {
+      "name": "format",
+      "type": "dropdown",
+      "required": false,
+      "default": "any",
+      "title": "Format",
+      "description": "File format to ask for.",
+      "data": [
+        {
+          "title": "Any",
+          "value": "any"
+        },
+        {
+          "title": "MP4",
+          "value": "mp4"
+        },
+        {
+          "title": "M4A",
+          "value": "m4a"
+        },
+        {
+          "title": "MP3",
+          "value": "mp3"
+        },
+        {
+          "title": "OPUS",
+          "value": "opus"
+        },
+        {
+          "title": "WAV",
+          "value": "wav"
+        },
+        {
+          "title": "FLAC",
+          "value": "flac"
+        },
+        {
+          "title": "Thumbnail",
+          "value": "thumbnail"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.metube",
+    "533d3887-5bec-4ab9-8509-68a1bb3079cd"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

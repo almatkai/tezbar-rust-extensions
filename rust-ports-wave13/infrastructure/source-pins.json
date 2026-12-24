@@ -1,0 +1,135 @@
+[
+  {
+    "slug": "bitbucket",
+    "storeId": "74fc3267-7179-4623-8946-f9cbd1606465",
+    "storeUrl": "https://www.raycast.com/Francois/bitbucket",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bitbucket/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "searchRepositories": "view",
+      "searchMyOpenPullRequests": "view",
+      "searchAllPullRequests": "view",
+      "notifications": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cloudflare",
+    "storeId": "ff6db50e-f68c-4084-a030-11ed341fe222",
+    "storeUrl": "https://www.raycast.com/destiner/cloudflare",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cloudflare/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view-sites": "view",
+      "view-zone-analytics": "view",
+      "view-zone-settings": "view",
+      "view-ssl-certificates": "view",
+      "search-dns-records": "view",
+      "quick-create-dns-record": "view",
+      "dns-toolkit": "view",
+      "purge-cache": "view",
+      "view-pages": "view",
+      "view-deployments": "view",
+      "view-members": "view",
+      "view-audit-logs": "view",
+      "view-workers": "view",
+      "view-worker-routes": "view"
+    },
+    "aiToolsNotPorted": [
+      "list-zones",
+      "find-dns-records",
+      "update-dns-record",
+      "delete-dns-record",
+      "check-dns-health",
+      "get-dnssec-status",
+      "get-zone-analytics",
+      "get-zone-settings",
+      "list-ssl-certificates",
+      "set-dnssec-status",
+      "list-pages-projects",
+      "list-deployments",
+      "get-pages-deployment-logs",
+      "list-workers",
+      "list-worker-routes",
+      "inspect-worker",
+      "list-account-members",
+      "list-audit-logs",
+      "create-dns-record",
+      "purge-zone-cache"
+    ]
+  },
+  {
+    "slug": "laravel-forge",
+    "storeId": "6aca585e-d76f-4658-b47c-ad9c3efc5579",
+    "storeUrl": "https://www.raycast.com/KevinBatdorf/laravel-forge",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/laravel-forge/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "check-deploy-status": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "list-orgs",
+      "list-servers",
+      "list-sites",
+      "get-site",
+      "get-server",
+      "deployment-status",
+      "deployment-history",
+      "deployment-log",
+      "server-events",
+      "site-online",
+      "site-config",
+      "deploy-site",
+      "restart-service",
+      "reboot-server",
+      "probe-api"
+    ]
+  },
+  {
+    "slug": "proxmox",
+    "storeId": "35103821-30db-41be-b599-b81f1f77c761",
+    "storeUrl": "https://www.raycast.com/CzBiX/proxmox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/proxmox/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "storage": "view",
+      "manage-servers": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "uploadthing",
+    "storeId": "7cc0f658-06c9-4e4a-b8a7-4f03ff842a99",
+    "storeUrl": "https://www.raycast.com/pingdotgg/uploadthing",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/uploadthing/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "upload-files": "view",
+      "upload-from-clipboard": "view",
+      "list-files": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

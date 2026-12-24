@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fabric",
+  "slug": "fabric",
+  "name": "Fabric",
+  "version": "0.1.0",
+  "description": "Search your Fabric library and save notes and bookmarks to it.",
+  "author": "naktinis",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fabric/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-fabric",
+      "title": "Search Fabric",
+      "subtitle": "Fabric",
+      "description": "Find anything in your library.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fabric:search-fabric",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-notepad",
+      "title": "Create Note",
+      "subtitle": "Fabric",
+      "description": "Write a note into a folder.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fabric:create-notepad",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-bookmark",
+      "title": "Create Bookmark",
+      "subtitle": "Fabric",
+      "description": "Save a link with a comment and tags.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.fabric:create-bookmark",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create one at fabric.so/settings/api-keys.",
+      "placeholder": "Paste your Fabric API key"
+    }
+  ],
+  "replaces": [
+    "raycast.fabric",
+    "d75548f2-5817-4215-8325-4d12ac1997f4"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

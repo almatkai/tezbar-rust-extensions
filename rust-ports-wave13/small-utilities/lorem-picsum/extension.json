@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lorem-picsum",
+  "slug": "lorem-picsum",
+  "name": "Lorem Picsum",
+  "version": "0.1.0",
+  "description": "Get placeholder photo links in any size, or browse the Lorem Picsum photos.",
+  "author": "michaelfarquhar",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lorem-picsum/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Lorem Picsum Image",
+      "subtitle": "Lorem Picsum",
+      "description": "Copy or paste a link to a random photo of the given size",
+      "mode": "no-view",
+      "keywords": [
+        "lorem",
+        "picsum",
+        "image"
+      ],
+      "arguments": [
+        {
+          "name": "width",
+          "type": "text",
+          "required": true,
+          "placeholder": "width"
+        },
+        {
+          "name": "height",
+          "type": "text",
+          "required": false,
+          "placeholder": "height"
+        },
+        {
+          "name": "grayscale",
+          "type": "dropdown",
+          "required": false,
+          "placeholder": "grayscale",
+          "data": [
+            {
+              "value": "true",
+              "title": "Yes"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lorem-picsum:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list",
+      "title": "Image List",
+      "subtitle": "Lorem Picsum",
+      "description": "Browse the photos and copy their links",
+      "mode": "view",
+      "keywords": [
+        "lorem",
+        "picsum",
+        "image",
+        "list"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lorem-picsum:list",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "action",
+      "type": "dropdown",
+      "required": false,
+      "title": "Default Action",
+      "description": "What Lorem Picsum Image does with the link",
+      "data": [
+        {
+          "value": "clipboard",
+          "title": "Copy to Clipboard"
+        },
+        {
+          "value": "paste",
+          "title": "Paste to Active App"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.lorem-picsum",
+    "88950af6-a586-421f-8d33-c4f72ae7c2a0"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

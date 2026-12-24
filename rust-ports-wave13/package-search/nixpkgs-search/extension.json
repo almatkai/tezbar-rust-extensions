@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nixpkgs-search",
+  "slug": "nixpkgs-search",
+  "name": "NixPkgs Search",
+  "version": "0.1.0",
+  "description": "Search Nix packages in any supported NixOS branch and see versions, licenses and platforms.",
+  "author": "aiotter",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nixpkgs-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search NixPkgs",
+      "description": "Search the packages of a NixOS branch",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.nixpkgs-search:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "searchSize",
+      "type": "dropdown",
+      "required": false,
+      "default": "20",
+      "title": "Search result count",
+      "description": "How many packages to load at once",
+      "data": [
+        {
+          "title": "10 results",
+          "value": "10"
+        },
+        {
+          "title": "20 results",
+          "value": "20"
+        },
+        {
+          "title": "50 results",
+          "value": "50"
+        },
+        {
+          "title": "100 results",
+          "value": "100"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.nixpkgs-search",
+    "86b9573b-1c6d-4d17-97ea-2116b3d93dd4"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fork-repositories",
+  "slug": "fork-repositories",
+  "name": "Fork Repositories",
+  "version": "0.1.0",
+  "description": "Find the repositories of your Fork Git client and open them, from the launcher or from a menu.",
+  "author": "sxn",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fork-repositories/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "fork-repositories",
+      "title": "Search Repositories",
+      "subtitle": "Fork",
+      "description": "Search the repositories known to Fork and open one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fork-repositories:fork-repositories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Show Repositories",
+      "subtitle": "Fork",
+      "description": "Keep a menu of your Fork repositories within reach",
+      "mode": "menu-bar",
+      "preferences": [
+        {
+          "name": "application",
+          "type": "appPicker",
+          "required": true,
+          "default": "Fork",
+          "title": "Open With…",
+          "description": "Opens the repository you click in the menu"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fork-repositories:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.fork-repositories",
+    "f32192d8-3bba-4855-b682-b8c181014983"
+  ],
+  "capabilities": [
+    "shell.openWithApp",
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "apps.list",
+    "window.visibility",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "notifications.show"
+  ],
+  "artifacts": {},
+  "files": {}
+}

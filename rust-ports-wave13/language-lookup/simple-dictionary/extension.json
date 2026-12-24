@@ -1,0 +1,348 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.simple-dictionary",
+  "slug": "simple-dictionary",
+  "name": "Simple Dictionary",
+  "version": "0.1.0",
+  "description": "Definitions, examples, pronunciation and word forms in 29 languages, with favorites and a history.",
+  "author": "CT-7567",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/simple-dictionary/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "history",
+      "title": "View History",
+      "description": "Words you looked up before",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.simple-dictionary:history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list",
+      "title": "View Favorites",
+      "description": "Definitions you saved",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.simple-dictionary:list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Word",
+      "description": "Look up one word",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "word",
+          "placeholder": "word",
+          "required": true,
+          "type": "text"
+        },
+        {
+          "name": "language",
+          "placeholder": "language",
+          "required": false,
+          "type": "dropdown",
+          "data": [
+            {
+              "title": "Catalan",
+              "value": "ca"
+            },
+            {
+              "title": "Chinese",
+              "value": "zh"
+            },
+            {
+              "title": "Czech",
+              "value": "cs"
+            },
+            {
+              "title": "Dutch",
+              "value": "nl"
+            },
+            {
+              "title": "English",
+              "value": "en"
+            },
+            {
+              "title": "Esperanto",
+              "value": "eo"
+            },
+            {
+              "title": "Finnish",
+              "value": "fi"
+            },
+            {
+              "title": "French",
+              "value": "fr"
+            },
+            {
+              "title": "Galician",
+              "value": "gl"
+            },
+            {
+              "title": "German",
+              "value": "de"
+            },
+            {
+              "title": "Greek",
+              "value": "el"
+            },
+            {
+              "title": "Hungarian",
+              "value": "hu"
+            },
+            {
+              "title": "Italian",
+              "value": "it"
+            },
+            {
+              "title": "Japanese",
+              "value": "ja"
+            },
+            {
+              "title": "Latin",
+              "value": "la"
+            },
+            {
+              "title": "Latvian",
+              "value": "lv"
+            },
+            {
+              "title": "Macedonian",
+              "value": "mk"
+            },
+            {
+              "title": "Mandarin",
+              "value": "cmn"
+            },
+            {
+              "title": "Norwegian Bokmål",
+              "value": "nb"
+            },
+            {
+              "title": "Norwegian Nynorsk",
+              "value": "nn"
+            },
+            {
+              "title": "Old English",
+              "value": "ang"
+            },
+            {
+              "title": "Polish",
+              "value": "pl"
+            },
+            {
+              "title": "Portuguese",
+              "value": "pt"
+            },
+            {
+              "title": "Romanian",
+              "value": "ro"
+            },
+            {
+              "title": "Russian",
+              "value": "ru"
+            },
+            {
+              "title": "Serbo-Croatian",
+              "value": "sh"
+            },
+            {
+              "title": "Spanish",
+              "value": "es"
+            },
+            {
+              "title": "Swedish",
+              "value": "sv"
+            },
+            {
+              "title": "Translingual",
+              "value": "mul"
+            }
+          ]
+        }
+      ],
+      "preferences": [
+        {
+          "name": "default_language",
+          "type": "dropdown",
+          "required": false,
+          "title": "Default Language",
+          "description": "Used when no language is chosen next to the word",
+          "placeholder": "language",
+          "data": [
+            {
+              "title": "Select a default language",
+              "value": ""
+            },
+            {
+              "title": "Catalan",
+              "value": "ca"
+            },
+            {
+              "title": "Chinese",
+              "value": "zh"
+            },
+            {
+              "title": "Czech",
+              "value": "cs"
+            },
+            {
+              "title": "Dutch",
+              "value": "nl"
+            },
+            {
+              "title": "English",
+              "value": "en"
+            },
+            {
+              "title": "Esperanto",
+              "value": "eo"
+            },
+            {
+              "title": "Finnish",
+              "value": "fi"
+            },
+            {
+              "title": "French",
+              "value": "fr"
+            },
+            {
+              "title": "Galician",
+              "value": "gl"
+            },
+            {
+              "title": "German",
+              "value": "de"
+            },
+            {
+              "title": "Greek",
+              "value": "el"
+            },
+            {
+              "title": "Hungarian",
+              "value": "hu"
+            },
+            {
+              "title": "Italian",
+              "value": "it"
+            },
+            {
+              "title": "Japanese",
+              "value": "ja"
+            },
+            {
+              "title": "Latin",
+              "value": "la"
+            },
+            {
+              "title": "Latvian",
+              "value": "lv"
+            },
+            {
+              "title": "Macedonian",
+              "value": "mk"
+            },
+            {
+              "title": "Mandarin",
+              "value": "cmn"
+            },
+            {
+              "title": "Norwegian Bokmål",
+              "value": "nb"
+            },
+            {
+              "title": "Norwegian Nynorsk",
+              "value": "nn"
+            },
+            {
+              "title": "Old English",
+              "value": "ang"
+            },
+            {
+              "title": "Polish",
+              "value": "pl"
+            },
+            {
+              "title": "Portuguese",
+              "value": "pt"
+            },
+            {
+              "title": "Romanian",
+              "value": "ro"
+            },
+            {
+              "title": "Russian",
+              "value": "ru"
+            },
+            {
+              "title": "Serbo-Croatian",
+              "value": "sh"
+            },
+            {
+              "title": "Spanish",
+              "value": "es"
+            },
+            {
+              "title": "Swedish",
+              "value": "sv"
+            },
+            {
+              "title": "Translingual",
+              "value": "mul"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.simple-dictionary:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.simple-dictionary",
+    "2d4fbd11-ba94-4004-a82f-ce246fee95c1"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,1174 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.deepcast",
+  "slug": "deepcast",
+  "name": "Deepcast",
+  "version": "0.1.0",
+  "description": "Translate text into 33 languages and variants with your own DeepL account.",
+  "author": "mooxl",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/deepcast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Translate",
+      "subtitle": "Deepcast",
+      "description": "Translate typed or selected text in a form",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "arabic",
+      "title": "Translate into Arabic",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Arabic",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:arabic",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "bulgarian",
+      "title": "Translate into Bulgarian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Bulgarian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:bulgarian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "norwegian",
+      "title": "Translate into Norwegian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Norwegian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:norwegian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "indonesian",
+      "title": "Translate into Indonesian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Indonesian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:indonesian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "korean",
+      "title": "Translate into Korean",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Korean",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:korean",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "turkish",
+      "title": "Translate into Turkish",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Turkish",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:turkish",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "thai",
+      "title": "Translate into Thai",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Thai",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:thai",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "chinese",
+      "title": "Translate into Chinese",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Chinese",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:chinese",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "czech",
+      "title": "Translate into Czech",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Czech",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:czech",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "danish",
+      "title": "Translate into Danish",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Danish",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:danish",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "dutch",
+      "title": "Translate into Dutch",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Dutch",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:dutch",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "englishUK",
+      "title": "Translate into English (UK)",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into English (UK)",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:englishUK",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "englishUS",
+      "title": "Translate into English (US)",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into English (US)",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:englishUS",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "estonian",
+      "title": "Translate into Estonian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Estonian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:estonian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "finnish",
+      "title": "Translate into Finnish",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Finnish",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:finnish",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "french",
+      "title": "Translate into French",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into French",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:french",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "german",
+      "title": "Translate into German",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into German",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:german",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "greek",
+      "title": "Translate into Greek",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Greek",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:greek",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "hungarian",
+      "title": "Translate into Hungarian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Hungarian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:hungarian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "italian",
+      "title": "Translate into Italian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Italian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:italian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "japanese",
+      "title": "Translate into Japanese",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Japanese",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:japanese",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "latvian",
+      "title": "Translate into Latvian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Latvian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:latvian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "lithuanian",
+      "title": "Translate into Lithuanian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Lithuanian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:lithuanian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "polish",
+      "title": "Translate into Polish",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Polish",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:polish",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "portuguese",
+      "title": "Translate into Portuguese",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Portuguese",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:portuguese",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "portugueseBrazil",
+      "title": "Translate into Portuguese (Brazil)",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Portuguese (Brazil)",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:portugueseBrazil",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "romanian",
+      "title": "Translate into Romanian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Romanian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:romanian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "russian",
+      "title": "Translate into Russian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Russian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:russian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "slovak",
+      "title": "Translate into Slovak",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Slovak",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:slovak",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "slovenian",
+      "title": "Translate into Slovenian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Slovenian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:slovenian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "spanish",
+      "title": "Translate into Spanish",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Spanish",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:spanish",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "swedish",
+      "title": "Translate into Swedish",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Swedish",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:swedish",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ukrainian",
+      "title": "Translate into Ukrainian",
+      "subtitle": "Deepcast",
+      "description": "Translate the text you type, select or copy into Ukrainian",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.deepcast:ukrainian",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "key",
+      "type": "password",
+      "required": true,
+      "title": "API key",
+      "description": "API key from your DeepL account. Free and Pro keys both work.",
+      "placeholder": "Enter your DeepL API key"
+    },
+    {
+      "name": "defaultTargetLanguage",
+      "type": "dropdown",
+      "required": true,
+      "default": "EN-US",
+      "title": "Default Target Language",
+      "description": "Language the translation form starts with.",
+      "data": [
+        {
+          "title": "Arabic",
+          "value": "AR"
+        },
+        {
+          "title": "Bulgarian",
+          "value": "BG"
+        },
+        {
+          "title": "Chinese",
+          "value": "ZH"
+        },
+        {
+          "title": "Czech",
+          "value": "CS"
+        },
+        {
+          "title": "Danish",
+          "value": "DA"
+        },
+        {
+          "title": "Dutch",
+          "value": "NL"
+        },
+        {
+          "title": "English (UK)",
+          "value": "EN-GB"
+        },
+        {
+          "title": "English (US)",
+          "value": "EN-US"
+        },
+        {
+          "title": "Estonian",
+          "value": "ET"
+        },
+        {
+          "title": "Finnish",
+          "value": "FI"
+        },
+        {
+          "title": "French",
+          "value": "FR"
+        },
+        {
+          "title": "German",
+          "value": "DE"
+        },
+        {
+          "title": "Greek",
+          "value": "EL"
+        },
+        {
+          "title": "Hungarian",
+          "value": "HU"
+        },
+        {
+          "title": "Italian",
+          "value": "IT"
+        },
+        {
+          "title": "Japanese",
+          "value": "JA"
+        },
+        {
+          "title": "Latvian",
+          "value": "LV"
+        },
+        {
+          "title": "Lithuanian",
+          "value": "LT"
+        },
+        {
+          "title": "Polish",
+          "value": "PL"
+        },
+        {
+          "title": "Portuguese",
+          "value": "PT-PT"
+        },
+        {
+          "title": "Portuguese (Brazil)",
+          "value": "PT-BR"
+        },
+        {
+          "title": "Romanian",
+          "value": "RO"
+        },
+        {
+          "title": "Russian",
+          "value": "RU"
+        },
+        {
+          "title": "Slovak",
+          "value": "SK"
+        },
+        {
+          "title": "Slovenian",
+          "value": "SL"
+        },
+        {
+          "title": "Spanish",
+          "value": "ES"
+        },
+        {
+          "title": "Swedish",
+          "value": "SV"
+        },
+        {
+          "title": "Ukrainian",
+          "value": "UK"
+        },
+        {
+          "title": "Indonesian",
+          "value": "ID"
+        },
+        {
+          "title": "Korean",
+          "value": "KO"
+        },
+        {
+          "title": "Norwegian (Bokmål)",
+          "value": "NB"
+        },
+        {
+          "title": "Turkish",
+          "value": "TR"
+        },
+        {
+          "title": "Thai",
+          "value": "TH"
+        }
+      ]
+    },
+    {
+      "name": "source",
+      "type": "dropdown",
+      "required": false,
+      "default": "selected",
+      "title": "Preferred Source",
+      "description": "Where to look for text first. The other place is used when it is empty.",
+      "data": [
+        {
+          "title": "Selected",
+          "value": "selected"
+        },
+        {
+          "title": "Clipboard",
+          "value": "clipboard"
+        }
+      ]
+    },
+    {
+      "name": "onTranslateAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "clipboard",
+      "title": "On Translation Action",
+      "description": "What happens with a finished translation.",
+      "data": [
+        {
+          "title": "Copy to Clipboard",
+          "value": "clipboard"
+        },
+        {
+          "title": "View in Raycast",
+          "value": "view"
+        },
+        {
+          "title": "Paste in Frontmost App",
+          "value": "paste"
+        }
+      ]
+    },
+    {
+      "name": "showTransliteration",
+      "type": "dropdown",
+      "required": false,
+      "default": "whenProvided",
+      "title": "Show Transliteration",
+      "description": "Show the translation in Latin letters.",
+      "data": [
+        {
+          "title": "Always",
+          "value": "always"
+        },
+        {
+          "title": "When Provided",
+          "value": "whenProvided"
+        },
+        {
+          "title": "Never",
+          "value": "never"
+        }
+      ]
+    },
+    {
+      "name": "showFormalityConfig",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Show Formality Configuration",
+      "description": "Let you choose formal or informal wording in the translation form."
+    },
+    {
+      "name": "closeRaycastAfterTranslation",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Close Raycast After Translation",
+      "description": "Close the launcher when a translation is done."
+    },
+    {
+      "name": "returnToRootState",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Return to Root State",
+      "description": "Go back to the first screen after a translation is copied."
+    },
+    {
+      "name": "defaultFormality",
+      "type": "dropdown",
+      "required": false,
+      "default": "default",
+      "title": "Default Formality",
+      "description": "Tone for languages that have formal and informal wording.",
+      "data": [
+        {
+          "title": "Default",
+          "value": "default"
+        },
+        {
+          "title": "More Formal",
+          "value": "prefer_more"
+        },
+        {
+          "title": "Less Formal",
+          "value": "prefer_less"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.deepcast",
+    "2c5e16da-6d7e-4b83-8949-aba0efc9bb75"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.paste",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility",
+    "window.launchCommand",
+    "settings.open",
+    "host.navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

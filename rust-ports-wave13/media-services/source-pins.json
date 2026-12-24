@@ -1,0 +1,107 @@
+[
+  {
+    "slug": "youtube",
+    "storeId": "b3f8cbba-a0f8-4f17-a711-0194a6f2ff4d",
+    "storeUrl": "https://www.raycast.com/tonka3000/youtube",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/youtube/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-videos": "view",
+      "search-channel": "view",
+      "popular-videos": "view",
+      "search-live": "view",
+      "quick-search": "view",
+      "search-selected-text": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "search-videos",
+      "search-channels",
+      "search-live-streams",
+      "get-popular-videos"
+    ]
+  },
+  {
+    "slug": "twitch",
+    "storeId": "e0a14afd-e8d3-4ee7-bdd9-fb59c0a0e4ff",
+    "storeUrl": "https://www.raycast.com/dieserRobin/twitch",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/twitch/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "game": "view",
+      "following": "view",
+      "live": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "metube",
+    "storeId": "533d3887-5bec-4ab9-8509-68a1bb3079cd",
+    "storeUrl": "https://www.raycast.com/dot/metube",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/metube/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "clipboard-to-metube": "no-view",
+      "add-to-metube": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lastfm",
+    "storeId": "697b82aa-0f7d-4d25-9d12-dbf403865be4",
+    "storeUrl": "https://www.raycast.com/eggsy/lastfm",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lastfm/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "menubar": "menu-bar",
+      "now-playing": "view",
+      "combined": "view",
+      "songs": "view",
+      "recent": "view",
+      "artists": "view",
+      "albums": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "soundboard",
+    "storeId": "b4c0e76f-9282-4947-83dc-9353e13f8194",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/soundboard",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/soundboard/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "favorite1": "no-view",
+      "favorite2": "no-view",
+      "favorite3": "no-view",
+      "favorite4": "no-view",
+      "favorite5": "no-view",
+      "favorite6": "no-view",
+      "favorite7": "no-view",
+      "favorite8": "no-view",
+      "favorite9": "no-view",
+      "favorite10": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

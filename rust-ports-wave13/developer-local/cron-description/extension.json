@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cron-description",
+  "slug": "cron-description",
+  "name": "Cron Description",
+  "version": "0.1.0",
+  "description": "Explain a cron expression in plain words and show when it runs next.",
+  "author": "niall-maloney",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cron-description/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Describe Cron",
+      "description": "Explain a cron expression and show its next runs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cron-description:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultTimezone",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Default Timezone",
+      "description": "The timezone that cron expressions use at first, for example UTC or America/New_York. When empty, your computer's timezone is used."
+    }
+  ],
+  "replaces": [
+    "raycast.cron-description",
+    "c1e02777-bd23-4335-8f89-a705596bb753"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

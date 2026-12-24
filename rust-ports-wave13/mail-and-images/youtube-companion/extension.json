@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.youtube-companion",
+  "slug": "youtube-companion",
+  "name": "YouTube Companion",
+  "version": "0.1.0",
+  "description": "Open a copied video outside its playlist, search YouTube for copied text, or go to your subscriptions.",
+  "author": "sasivarnan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/youtube-companion/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "play-without-playlist",
+      "title": "Play Without Playlist",
+      "subtitle": "YouTube",
+      "description": "Open the copied video link without its playlist",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube-companion:play-without-playlist",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-with-youtube",
+      "title": "Search",
+      "subtitle": "YouTube",
+      "description": "Search YouTube for the copied text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube-companion:search-with-youtube",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-subscriptions",
+      "title": "Open Subscriptions",
+      "subtitle": "YouTube",
+      "description": "Open your subscriptions feed on YouTube",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube-companion:open-subscriptions",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.youtube-companion",
+    "d6d62a08-9ff7-4c47-8471-05b24ad80be2"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

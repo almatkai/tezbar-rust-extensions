@@ -1,0 +1,423 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.karakeep",
+  "slug": "karakeep",
+  "name": "Karakeep",
+  "version": "0.1.0",
+  "description": "Save and organise bookmarks, notes, lists, tags and highlights on your own Karakeep server.",
+  "author": "luolei",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/karakeep/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "bookmarks",
+      "title": "Bookmarks",
+      "subtitle": "Karakeep",
+      "description": "Browse and search saved bookmarks.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:bookmarks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "lists",
+      "title": "Lists",
+      "subtitle": "Karakeep",
+      "description": "Browse, create and edit lists.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:lists",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tags",
+      "title": "Tags",
+      "subtitle": "Karakeep",
+      "description": "Browse, create and rename tags.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:tags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createBookmark",
+      "title": "Create Bookmark",
+      "subtitle": "Karakeep",
+      "description": "Save a link with a list and tags.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:createBookmark",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createNote",
+      "title": "Create Note",
+      "subtitle": "Karakeep",
+      "description": "Save a text note.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:createNote",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createList",
+      "title": "Create List",
+      "subtitle": "Karakeep",
+      "description": "Add a manual or smart list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:createList",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notes",
+      "title": "Notes",
+      "subtitle": "Karakeep",
+      "description": "Browse your text notes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "highlights",
+      "title": "Highlights",
+      "subtitle": "Karakeep",
+      "description": "Read and edit marked passages.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:highlights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stats",
+      "title": "My Stats",
+      "subtitle": "Karakeep",
+      "description": "See figures about your library.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:stats",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "backups",
+      "title": "Backups",
+      "subtitle": "Karakeep",
+      "description": "Make, download and delete backups.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:backups",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quickBookmark",
+      "title": "Quick Bookmark",
+      "subtitle": "Karakeep",
+      "description": "Save the open page, or the link you selected or copied.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:quickBookmark",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "updateKarakeep",
+      "title": "Update Karakeep",
+      "description": "Update a server that runs on this computer with Docker Compose.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.karakeep:updateKarakeep",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": false,
+      "default": "en",
+      "title": "Language",
+      "description": "Language of this extension's screens.",
+      "data": [
+        {
+          "title": "English",
+          "value": "en"
+        },
+        {
+          "title": "中文",
+          "value": "zh"
+        }
+      ]
+    },
+    {
+      "name": "apiUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "",
+      "title": "Server URL",
+      "description": "Address of your server, with http:// or https:// and the port if it has one.",
+      "placeholder": "http://localhost:3000"
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "API Key",
+      "description": "Create one in the Karakeep settings under API Keys.",
+      "placeholder": "Paste your Karakeep API key"
+    },
+    {
+      "name": "customHeaders",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "Custom Headers",
+      "description": "Extra HTTP headers for a proxy in front of the server: a JSON object, or one Name: Value per line.",
+      "placeholder": "{\"P-Access-Token-Id\": \"...\", \"P-Access-Token\": \"...\"}"
+    },
+    {
+      "name": "linkMainAction",
+      "type": "dropdown",
+      "required": false,
+      "title": "Opening a Bookmark",
+      "label": "Opening a Bookmark",
+      "description": "What Enter does on a link.",
+      "data": [
+        {
+          "title": "Open in Browser",
+          "value": "openInBrowser"
+        },
+        {
+          "title": "View Details",
+          "value": "viewDetail"
+        },
+        {
+          "title": "Edit",
+          "value": "edit"
+        }
+      ]
+    },
+    {
+      "name": "textMainAction",
+      "type": "dropdown",
+      "required": false,
+      "title": "Opening a Note",
+      "label": "Opening a Note",
+      "description": "What Enter does on a note.",
+      "data": [
+        {
+          "title": "View Details",
+          "value": "viewDetail"
+        },
+        {
+          "title": "Copy Content",
+          "value": "copy"
+        },
+        {
+          "title": "Edit",
+          "value": "edit"
+        }
+      ]
+    },
+    {
+      "name": "prefillUrlFromBrowser",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Creating Bookmarks",
+      "label": "Use the Current Browser Tab",
+      "description": "Start a new bookmark with the open browser tab on macOS, or with a copied link."
+    },
+    {
+      "name": "showWebsitePreview",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Bookmark List",
+      "label": "Website Icons",
+      "description": "Show the icon of each website."
+    },
+    {
+      "name": "displayBookmarkPreview",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Preview Images",
+      "description": "Show page pictures. They are loaded from the web."
+    },
+    {
+      "name": "displayTags",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Tags",
+      "description": "Show the tags of a bookmark."
+    },
+    {
+      "name": "displayCreatedAt",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Date Saved",
+      "description": "Show when a bookmark was saved."
+    },
+    {
+      "name": "displayDescription",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Description",
+      "description": "Show the page's description."
+    },
+    {
+      "name": "displayNote",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Notes",
+      "description": "Show your own note."
+    },
+    {
+      "name": "displayBookmarkStatus",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Favorite and Archive Status",
+      "description": "Mark favorites and archived bookmarks."
+    },
+    {
+      "name": "displaySummary",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "AI Summary",
+      "description": "Show the AI summary if there is one."
+    },
+    {
+      "name": "verboseLogging",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Troubleshooting",
+      "label": "Verbose Logging",
+      "description": "Write the path and result of each request to the extension log. Keys and texts are left out."
+    }
+  ],
+  "replaces": [
+    "raycast.karakeep",
+    "fc67d734-f403-457d-ae80-9e59229676fe"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

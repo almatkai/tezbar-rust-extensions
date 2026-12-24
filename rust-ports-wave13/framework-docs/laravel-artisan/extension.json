@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.laravel-artisan",
+  "slug": "laravel-artisan",
+  "name": "Laravel Artisan",
+  "version": "0.1.0",
+  "description": "Look up Artisan commands with their arguments and options for each Laravel version.",
+  "author": "KevinBatdorf",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/laravel-artisan/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Console Commands",
+      "subtitle": "Laravel Artisan",
+      "description": "Find an Artisan command and see how to use it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 130000,
+      "launcher": {
+        "id": "extcmd:raycast.laravel-artisan:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.laravel-artisan",
+    "7e768fab-6476-4bd9-afbb-41bb64407e8e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "ai.ask",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

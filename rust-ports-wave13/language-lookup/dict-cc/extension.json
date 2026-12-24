@@ -1,0 +1,326 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dict-cc",
+  "slug": "dict-cc",
+  "name": "dict.cc",
+  "version": "0.1.0",
+  "description": "Look up words and phrases on dict.cc and hear how they are spoken.",
+  "author": "natterstefan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dict-cc/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "translate",
+      "title": "Translate",
+      "subtitle": "Dict.cc",
+      "description": "Translate what you type",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dict-cc:translate",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "translate-from-clipboard",
+      "title": "Translate from Clipboard",
+      "subtitle": "Dict.cc",
+      "description": "Translate the text on the clipboard",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dict-cc:translate-from-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "translate-from-selection",
+      "title": "Translate from Selection",
+      "subtitle": "Dict.cc",
+      "description": "Translate the selected text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dict-cc:translate-from-selection",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "sourceLanguage",
+      "type": "dropdown",
+      "required": true,
+      "default": "de",
+      "title": "Source Language",
+      "description": "Language you usually translate from",
+      "data": [
+        {
+          "title": "Albanian (sq) 🇦🇱",
+          "value": "sq"
+        },
+        {
+          "title": "Bosnian (bs) 🇧🇦",
+          "value": "bs"
+        },
+        {
+          "title": "Bulgarian (bg) 🇧🇬",
+          "value": "bg"
+        },
+        {
+          "title": "Croatian (hr) 🇭🇷",
+          "value": "hr"
+        },
+        {
+          "title": "Czech (cs) 🇨🇿",
+          "value": "cs"
+        },
+        {
+          "title": "Danish (da) 🇩🇰",
+          "value": "da"
+        },
+        {
+          "title": "Dutch (nl) 🇳🇱",
+          "value": "nl"
+        },
+        {
+          "title": "English (en) 🇬🇧",
+          "value": "en"
+        },
+        {
+          "title": "Esperanto (eo)",
+          "value": "eo"
+        },
+        {
+          "title": "Finnish (fi) 🇫🇮",
+          "value": "fi"
+        },
+        {
+          "title": "French (fr) 🇫🇷",
+          "value": "fr"
+        },
+        {
+          "title": "German (de) 🇩🇪",
+          "value": "de"
+        },
+        {
+          "title": "Greek (el) 🇬🇷",
+          "value": "el"
+        },
+        {
+          "title": "Hungarian (hu) 🇭🇺",
+          "value": "hu"
+        },
+        {
+          "title": "Icelandic (is) 🇮🇸",
+          "value": "is"
+        },
+        {
+          "title": "Italian (it) 🇮🇹",
+          "value": "it"
+        },
+        {
+          "title": "Latin (la)",
+          "value": "la"
+        },
+        {
+          "title": "Norwegian (no) 🇳🇴",
+          "value": "no"
+        },
+        {
+          "title": "Polish (pl) 🇵🇱",
+          "value": "pl"
+        },
+        {
+          "title": "Portuguese (pt) 🇵🇹",
+          "value": "pt"
+        },
+        {
+          "title": "Romanian (ro) 🇷🇴",
+          "value": "ro"
+        },
+        {
+          "title": "Russian (ru) 🇷🇺",
+          "value": "ru"
+        },
+        {
+          "title": "Serbian (sr) 🇷🇸",
+          "value": "sr"
+        },
+        {
+          "title": "Slovakian (sk) 🇸🇰",
+          "value": "sk"
+        },
+        {
+          "title": "Spanish (es) 🇪🇸",
+          "value": "es"
+        },
+        {
+          "title": "Swedish (sv) 🇸🇪",
+          "value": "sv"
+        },
+        {
+          "title": "Turkish (tr) 🇹🇷",
+          "value": "tr"
+        }
+      ]
+    },
+    {
+      "name": "targetLanguage",
+      "type": "dropdown",
+      "required": true,
+      "default": "en",
+      "title": "Target Language",
+      "description": "Language you usually translate into",
+      "data": [
+        {
+          "title": "Albanian (sq) 🇦🇱",
+          "value": "sq"
+        },
+        {
+          "title": "Bosnian (bs) 🇧🇦",
+          "value": "bs"
+        },
+        {
+          "title": "Bulgarian (bg) 🇧🇬",
+          "value": "bg"
+        },
+        {
+          "title": "Croatian (hr) 🇭🇷",
+          "value": "hr"
+        },
+        {
+          "title": "Czech (cs) 🇨🇿",
+          "value": "cs"
+        },
+        {
+          "title": "Danish (da) 🇩🇰",
+          "value": "da"
+        },
+        {
+          "title": "Dutch (nl) 🇳🇱",
+          "value": "nl"
+        },
+        {
+          "title": "English (en) 🇬🇧",
+          "value": "en"
+        },
+        {
+          "title": "Esperanto (eo)",
+          "value": "eo"
+        },
+        {
+          "title": "Finnish (fi) 🇫🇮",
+          "value": "fi"
+        },
+        {
+          "title": "French (fr) 🇫🇷",
+          "value": "fr"
+        },
+        {
+          "title": "German (de) 🇩🇪",
+          "value": "de"
+        },
+        {
+          "title": "Greek (el) 🇬🇷",
+          "value": "el"
+        },
+        {
+          "title": "Hungarian (hu) 🇭🇺",
+          "value": "hu"
+        },
+        {
+          "title": "Icelandic (is) 🇮🇸",
+          "value": "is"
+        },
+        {
+          "title": "Italian (it) 🇮🇹",
+          "value": "it"
+        },
+        {
+          "title": "Latin (la)",
+          "value": "la"
+        },
+        {
+          "title": "Norwegian (no) 🇳🇴",
+          "value": "no"
+        },
+        {
+          "title": "Polish (pl) 🇵🇱",
+          "value": "pl"
+        },
+        {
+          "title": "Portuguese (pt) 🇵🇹",
+          "value": "pt"
+        },
+        {
+          "title": "Romanian (ro) 🇷🇴",
+          "value": "ro"
+        },
+        {
+          "title": "Russian (ru) 🇷🇺",
+          "value": "ru"
+        },
+        {
+          "title": "Serbian (sr) 🇷🇸",
+          "value": "sr"
+        },
+        {
+          "title": "Slovakian (sk) 🇸🇰",
+          "value": "sk"
+        },
+        {
+          "title": "Spanish (es) 🇪🇸",
+          "value": "es"
+        },
+        {
+          "title": "Swedish (sv) 🇸🇪",
+          "value": "sv"
+        },
+        {
+          "title": "Turkish (tr) 🇹🇷",
+          "value": "tr"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.dict-cc",
+    "ba62ae99-d521-4544-aba5-412be1c2699e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "settings.open",
+    "host.audio.play"
+  ],
+  "artifacts": {},
+  "files": {}
+}

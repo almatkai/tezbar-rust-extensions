@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.toolbox",
+  "slug": "toolbox",
+  "name": "ToolBox",
+  "version": "0.1.0",
+  "description": "42 small text tools: JSON, YAML, SQL, CSS and XML, letter case, dates, colours, Base64, URLs, JWTs, counting and more.",
+  "author": "Kang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/toolbox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "ToolBox",
+      "subtitle": "Tools",
+      "description": "Pick a tool, then type text or convert the clipboard.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.toolbox:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "copy",
+      "type": "dropdown",
+      "required": false,
+      "default": "none",
+      "title": "Action after copy",
+      "description": "What to show after a result is copied.",
+      "data": [
+        {
+          "title": "None",
+          "value": "none"
+        },
+        {
+          "title": "Pop to list",
+          "value": "back"
+        },
+        {
+          "title": "Pop to root",
+          "value": "exit"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.toolbox",
+    "95d34846-4c7f-4688-abf1-a3a2e7e8f7d5"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "host.navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

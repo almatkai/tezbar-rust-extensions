@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.naver-search",
+  "slug": "naver-search",
+  "name": "Naver Search",
+  "version": "0.1.0",
+  "description": "Search Naver, Naver Shopping and three Naver dictionaries, with suggestions and a history.",
+  "author": "magneto",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/naver-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "naver-search",
+      "title": "Naver Search",
+      "description": "Search Naver with suggestions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.naver-search:naver-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "naver-search-selected",
+      "title": "Naver Search Selected Text",
+      "subtitle": "Naver Search",
+      "description": "Search Naver for the selected text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.naver-search:naver-search-selected",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "naver-shopping-search",
+      "title": "Naver Shopping Search",
+      "subtitle": "Naver Search",
+      "description": "Search products on Naver Shopping",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.naver-search:naver-shopping-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "naver-koreng-dict",
+      "title": "Naver Korean-English Dictionary Search",
+      "subtitle": "Naver Search",
+      "description": "Look up a word in Korean or English",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.naver-search:naver-koreng-dict",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "naver-korean-dict",
+      "title": "Naver Korean Dictionary Search",
+      "subtitle": "Naver Search",
+      "description": "Look up a Korean word",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.naver-search:naver-korean-dict",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "naver-sinokor-dict",
+      "title": "Naver Sino-Korean (Hanja) Dictionary Search",
+      "subtitle": "Naver Search",
+      "description": "Look up Chinese characters used in Korean",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.naver-search:naver-sinokor-dict",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "rememberSearchHistory",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Remember Search History",
+      "description": "Keep opened searches on this computer."
+    },
+    {
+      "name": "useClipboardFallback",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Use Clipboard Fallback",
+      "description": "Search for the clipboard text when nothing is selected."
+    },
+    {
+      "name": "dictionaryPrimaryAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "openInBrowser",
+      "title": "Dictionary Primary Action",
+      "description": "What Enter does on a dictionary result.",
+      "data": [
+        {
+          "title": "Open in Browser",
+          "value": "openInBrowser"
+        },
+        {
+          "title": "Copy Word to Clipboard",
+          "value": "copyWord"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.naver-search",
+    "6d3ca6d4-b440-41bf-8ef4-b7b71731ef70"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "dialog.confirm",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

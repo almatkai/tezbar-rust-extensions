@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.get-favicon",
+  "slug": "get-favicon",
+  "name": "Get Favicon",
+  "version": "0.1.0",
+  "description": "Copy a website's icon, copy the link to it, or download it.",
+  "author": "vimtor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/get-favicon/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "copy",
+      "title": "Copy Favicon",
+      "description": "Copy a website's icon as an image",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "required": true,
+          "placeholder": "raycast.com",
+          "name": "url",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.get-favicon:copy",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-url",
+      "title": "Copy Favicon URL",
+      "description": "Copy the link to a website's icon",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "required": true,
+          "placeholder": "raycast.com",
+          "name": "url",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.get-favicon:copy-url",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "download",
+      "title": "Download Favicon",
+      "description": "Save a website's icon as a PNG file",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "required": true,
+          "placeholder": "raycast.com",
+          "name": "url",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.get-favicon:download",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "downloadDirectory",
+      "type": "directory",
+      "required": true,
+      "default": "~/Downloads",
+      "title": "Download Directory",
+      "description": "The folder for downloaded icons"
+    },
+    {
+      "name": "defaultIconSize",
+      "type": "dropdown",
+      "required": false,
+      "default": "32",
+      "title": "Default Icon Size",
+      "description": "The icon size in pixels",
+      "data": [
+        {
+          "value": "32",
+          "title": "32x32"
+        },
+        {
+          "value": "64",
+          "title": "64x64"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.get-favicon",
+    "f4ecfaae-13e3-4a22-8783-f1aa6aa19749"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.writeImage",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

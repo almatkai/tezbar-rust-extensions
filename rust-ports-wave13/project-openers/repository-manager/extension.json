@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.repository-manager",
+  "slug": "repository-manager",
+  "name": "Repository Manager",
+  "version": "0.1.0",
+  "description": "See the Git repositories in your projects folder, spot unfinished work, and open them in your editor, terminal or browser.",
+  "author": "francesco_mecchi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/repository-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list",
+      "title": "List Repositories",
+      "description": "Browse, filter and open the repositories in your projects folder",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.repository-manager:list",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "projectsPath",
+      "type": "directory",
+      "required": true,
+      "default": {
+        "macOS": "~/dev",
+        "Windows": "~\\dev"
+      },
+      "title": "Projects Path",
+      "description": "The folder that is searched for Git repositories",
+      "placeholder": "Choose your projects folder"
+    },
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "open-in-editor",
+      "title": "Primary Action",
+      "description": "What Enter does in the list",
+      "placeholder": "open-in-editor",
+      "data": [
+        {
+          "title": "Open in Editor",
+          "value": "open-in-editor"
+        },
+        {
+          "title": "Open in Terminal",
+          "value": "open-in-terminal"
+        },
+        {
+          "title": "Start Development",
+          "value": "start-development"
+        },
+        {
+          "title": "Open in Browser",
+          "value": "open-url"
+        },
+        {
+          "title": "Open Git Remotes",
+          "value": "open-git-remotes"
+        }
+      ]
+    },
+    {
+      "name": "maxScanningLevels",
+      "type": "textfield",
+      "required": false,
+      "default": "3",
+      "title": "Max Scanning Levels (folder recursion)",
+      "description": "How many folders deep to search, from 1 to 10",
+      "placeholder": "3"
+    },
+    {
+      "name": "enableProjectsCaching",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "label": "Enable Projects Caching",
+      "description": "Remember the repositories found, so the list opens at once. Refresh searches again."
+    },
+    {
+      "name": "enableProjectsGrouping",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "label": "Group projects by folder",
+      "description": "Show repositories under the name of the folder they are in"
+    },
+    {
+      "name": "showRecentlyOpenedInList",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show Recently Opened",
+      "description": "Show up to eight recently opened repositories at the top"
+    },
+    {
+      "name": "showGitInfoInList",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show Git Info",
+      "description": "Show changes, commits ahead or behind, and missing upstream branches in the list"
+    },
+    {
+      "name": "editorApp",
+      "type": "appPicker",
+      "required": true,
+      "default": "Visual Studio Code",
+      "title": "Editor App",
+      "description": "Opens repositories and settings files"
+    },
+    {
+      "name": "terminalApp",
+      "type": "appPicker",
+      "required": true,
+      "default": {
+        "macOS": "Terminale",
+        "Windows": "Windows Terminal"
+      },
+      "title": "Terminal App",
+      "description": "Opens in the repository's folder. Windows Terminal, PowerShell and Command Prompt start there directly."
+    },
+    {
+      "name": "browserApp",
+      "type": "appPicker",
+      "required": true,
+      "default": {
+        "macOS": "Google Chrome",
+        "Windows": "Microsoft Edge"
+      },
+      "title": "Browser App",
+      "description": "Opens project addresses and remote pages"
+    },
+    {
+      "name": "localProjectUrlTemplate",
+      "type": "textfield",
+      "required": false,
+      "default": "{project}.test",
+      "title": "Local Project URL Template",
+      "description": "Local web address of a project. {project} is its name; placeholders from the project's settings file work too.",
+      "placeholder": "{project}.test | local{dynamicPlaceholder}.{project}"
+    },
+    {
+      "name": "resizeEditorWindowAfterLaunch",
+      "type": "checkbox",
+      "required": false,
+      "label": "Resize Editor Window After Launch",
+      "description": "Not available in Tezbar: it needs Raycast's window management"
+    },
+    {
+      "name": "windowResizeMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "almost-maximize",
+      "title": "Resize Mode",
+      "description": "Not available in Tezbar: it needs Raycast's window management",
+      "placeholder": "almost-maximize",
+      "data": [
+        {
+          "title": "Reasonable Size",
+          "value": "reasonable-size"
+        },
+        {
+          "title": "Almost Maximize",
+          "value": "almost-maximize"
+        },
+        {
+          "title": "Toggle Fullscreen",
+          "value": "toggle-fullscreen"
+        },
+        {
+          "title": "Maximize",
+          "value": "maximize"
+        },
+        {
+          "title": "Left Half",
+          "value": "left-half"
+        },
+        {
+          "title": "Center Half",
+          "value": "center-half"
+        },
+        {
+          "title": "Right Half",
+          "value": "right-half"
+        },
+        {
+          "title": "Top Half",
+          "value": "top-half"
+        },
+        {
+          "title": "Bottom Half",
+          "value": "bottom-half"
+        },
+        {
+          "title": "Previous Display",
+          "value": "previous-display"
+        },
+        {
+          "title": "Next Display",
+          "value": "next-display"
+        },
+        {
+          "title": "Previous Desktop",
+          "value": "previous-desktop"
+        },
+        {
+          "title": "Next Desktop",
+          "value": "next-desktop"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.repository-manager",
+    "1ab6ea6b-bad2-4d96-9e17-969d405048bf"
+  ],
+  "capabilities": [
+    "shell.openWithApp",
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "apps.list",
+    "window.visibility",
+    "settings.open",
+    "dialog.confirm",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}
