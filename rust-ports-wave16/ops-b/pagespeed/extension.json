@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pagespeed",
+  "slug": "pagespeed",
+  "name": "Pagespeed",
+  "version": "0.1.0",
+  "description": "Test how fast a website is with page-speed.dev and keep the last ten reports.",
+  "author": "vorillaz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pagespeed/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "form",
+      "title": "Run Pagespeed Report",
+      "description": "Enter a domain and test its start page.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pagespeed:form",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pagespeed",
+      "title": "View and Manage Pagespeed Reports",
+      "description": "Look at your last reports, run them again or remove them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.pagespeed:pagespeed",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.pagespeed",
+    "09675fd2-3c1b-4554-addd-62a580d60a20"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

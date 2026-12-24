@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dynamic-font-size",
+  "slug": "dynamic-font-size",
+  "name": "Dynamic Font Size",
+  "version": "0.1.0",
+  "description": "Create a CSS clamp() font size that grows with the viewport.",
+  "author": "nils_hoenson",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dynamic-font-size/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Generate Font-Size Using Clamp",
+      "description": "Create a fluid CSS font size and copy it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dynamic-font-size:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.dynamic-font-size",
+    "fe2562c1-aed3-4d51-a470-3ae8000d1885"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

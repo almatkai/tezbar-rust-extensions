@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.scira",
+  "slug": "scira",
+  "name": "Scira",
+  "version": "0.1.0",
+  "description": "Ask the Scira search engine about the web or X (Twitter). Scira now wants a sign-in, so questions open on its website.",
+  "author": "zaidmukaddam",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/scira/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-scira",
+      "title": "Search Scira",
+      "subtitle": "Scira",
+      "description": "Ask Scira a question.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.scira:search-scira",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.scira",
+    "b9d348e1-4c32-4e67-a5fb-441c7076b341"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

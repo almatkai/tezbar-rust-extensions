@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.useless-facts",
+  "slug": "useless-facts",
+  "name": "Useless Facts",
+  "version": "0.1.0",
+  "description": "Shows a random useless fact or the fact of the day.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/useless-facts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "random-useless-fact",
+      "title": "Random Useless Fact",
+      "description": "Shows a random fact",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.useless-facts:random-useless-fact",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "today-s-useless-fact",
+      "title": "Today's Useless Fact",
+      "description": "Shows the fact of the day",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.useless-facts:today-s-useless-fact",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.useless-facts",
+    "c07ce415-fe3f-4842-af63-c5632446bbf3"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

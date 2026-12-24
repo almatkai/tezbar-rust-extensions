@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.guerrilla-mail",
+  "slug": "guerrilla-mail",
+  "name": "Guerrilla Mail",
+  "version": "0.1.0",
+  "description": "Create throwaway email addresses with Guerrilla Mail and read the mail that arrives there.",
+  "author": "krsntn",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/guerrilla-mail/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate_random_email_address",
+      "title": "Generate Random Email Address",
+      "description": "Create a random throwaway address and copy it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.guerrilla-mail:generate_random_email_address",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create_email_address",
+      "title": "Create Email Address",
+      "description": "Create a throwaway address with your own user name and copy it",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "email",
+          "placeholder": "Username",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.guerrilla-mail:create_email_address",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "email_accounts",
+      "title": "Email Inbox",
+      "description": "Read the mail of your throwaway addresses",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.guerrilla-mail:email_accounts",
+        "recommendation": 0
+      },
+      "refreshMs": 20000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.guerrilla-mail",
+    "e4899a36-d0f1-481c-bd7e-db1b42927597"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

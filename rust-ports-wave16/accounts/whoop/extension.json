@@ -1,0 +1,239 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.whoop",
+  "slug": "whoop",
+  "name": "WHOOP",
+  "version": "0.1.0",
+  "description": "See your WHOOP recovery, sleep, strain and workouts.",
+  "author": "josha1len",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/whoop/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "overview",
+      "title": "Overview",
+      "subtitle": "WHOOP",
+      "description": "Show today's recovery, strain and sleep in one line",
+      "mode": "no-view",
+      "interval": "1h",
+      "preferences": [
+        {
+          "name": "recovery",
+          "type": "dropdown",
+          "required": false,
+          "default": "show",
+          "title": "Recovery",
+          "description": "Show or hide the recovery score in the line",
+          "data": [
+            {
+              "value": "show",
+              "title": "Show"
+            },
+            {
+              "value": "hide",
+              "title": "Hide"
+            }
+          ]
+        },
+        {
+          "name": "strain",
+          "type": "dropdown",
+          "required": false,
+          "default": "show",
+          "title": "Strain",
+          "description": "Show or hide strain in the line",
+          "data": [
+            {
+              "value": "show",
+              "title": "Show"
+            },
+            {
+              "value": "hide",
+              "title": "Hide"
+            }
+          ]
+        },
+        {
+          "name": "sleepPerformance",
+          "type": "dropdown",
+          "required": false,
+          "default": "show",
+          "title": "Sleep Performance",
+          "description": "Show or hide sleep performance in the line",
+          "data": [
+            {
+              "value": "show",
+              "title": "Show"
+            },
+            {
+              "value": "hide",
+              "title": "Hide"
+            }
+          ]
+        },
+        {
+          "name": "calories",
+          "type": "dropdown",
+          "required": false,
+          "default": "show",
+          "title": "Calories",
+          "description": "Show or hide calories in the line",
+          "data": [
+            {
+              "value": "show",
+              "title": "Show"
+            },
+            {
+              "value": "hide",
+              "title": "Hide"
+            }
+          ]
+        },
+        {
+          "name": "rhr",
+          "type": "dropdown",
+          "required": false,
+          "default": "show",
+          "title": "Resting Heart Rate",
+          "description": "Show or hide the resting heart rate in the line",
+          "data": [
+            {
+              "value": "show",
+              "title": "Show"
+            },
+            {
+              "value": "hide",
+              "title": "Hide"
+            }
+          ]
+        },
+        {
+          "name": "hrv",
+          "type": "dropdown",
+          "required": false,
+          "default": "hide",
+          "title": "Heart Rate Variability",
+          "description": "Show or hide the heart rate variability in the line",
+          "data": [
+            {
+              "value": "show",
+              "title": "Show"
+            },
+            {
+              "value": "hide",
+              "title": "Hide"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.whoop:overview",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "biometrics",
+      "title": "Biometrics",
+      "subtitle": "WHOOP",
+      "description": "Show recovery, strain and sleep day by day, and connect your WHOOP account",
+      "mode": "view",
+      "keywords": [
+        "sleep",
+        "recovery",
+        "strain",
+        "performance",
+        "health",
+        "fitness",
+        "today",
+        "history",
+        "metrics",
+        "calories",
+        "hrv",
+        "rhr"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.whoop:biometrics",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "workouts",
+      "title": "Workouts",
+      "subtitle": "WHOOP",
+      "description": "Show your last workouts with heart rate zones",
+      "mode": "view",
+      "keywords": [
+        "sessions",
+        "run",
+        "running",
+        "cycle",
+        "cycling",
+        "swim",
+        "swimming",
+        "gym"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.whoop:workouts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "units",
+      "type": "dropdown",
+      "required": false,
+      "default": "metric",
+      "title": "Units",
+      "description": "Units for distance and height",
+      "data": [
+        {
+          "value": "metric",
+          "title": "Metric"
+        },
+        {
+          "value": "imperial",
+          "title": "Imperial"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.whoop",
+    "86ca3e99-8714-40ff-817c-0d17221dd5ad"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

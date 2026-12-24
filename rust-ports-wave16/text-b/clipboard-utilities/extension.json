@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.clipboard-utilities",
+  "slug": "clipboard-utilities",
+  "name": "Clipboard Utilities",
+  "version": "0.1.0",
+  "description": "Collect copied numbers or texts and add, multiply, average or combine them with JavaScript.",
+  "author": "csharp",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/clipboard-utilities/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "perform-action-on-last-n-clipboard-items",
+      "title": "Perform Action on Last N Clipboard Items",
+      "description": "Collects what you copy while it is open, then calculates with the newest items.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.clipboard-utilities:perform-action-on-last-n-clipboard-items",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.clipboard-utilities",
+    "27eeafcc-81f7-452e-8d92-fc04253502c7"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.brave-search",
+  "slug": "brave-search",
+  "name": "Brave Search",
+  "version": "0.1.0",
+  "description": "Search Brave with suggestions and your earlier searches, and choose the browser that opens the result.",
+  "author": "VishwasShashidhar",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/brave-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Brave Search",
+      "subtitle": "Brave Search",
+      "description": "Type a search, pick a suggestion and open it on Brave Search.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.brave-search:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "rememberSearchHistory",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Remember Search History",
+      "description": "Keep your searches in a file on this computer and show them again."
+    },
+    {
+      "name": "enableSearchForURLs",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Enable URL search",
+      "description": "Search for a typed web address. When this is off, the address opens directly."
+    }
+  ],
+  "replaces": [
+    "raycast.brave-search",
+    "dfaafa3e-9a5e-4df8-98be-ea0f9d01295b"
+  ],
+  "capabilities": [
+    "apps.list",
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open",
+    "shell.openWithApp"
+  ],
+  "artifacts": {},
+  "files": {}
+}

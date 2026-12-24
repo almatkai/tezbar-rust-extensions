@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.package-tracker",
+  "slug": "package-tracker",
+  "name": "Parcel Tracker - 17track",
+  "version": "0.1.0",
+  "description": "Status and history of a parcel at any carrier that 17TRACK knows. Needs an API key from 17TRACK.",
+  "author": "cojmeister",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/package-tracker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "trackParcel",
+      "title": "Track Parcel",
+      "subtitle": "17track",
+      "description": "Show where a parcel is and what happened on its way",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "packageNumber",
+          "placeholder": "e.g. \"RR123465789CN\"",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.package-tracker:trackParcel",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "17Track API Token",
+      "description": "Security key from api.17track.net. Every new number uses the quota of your account"
+    }
+  ],
+  "replaces": [
+    "raycast.package-tracker",
+    "fff9a73a-f3aa-4498-8089-a86161aba9b2"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

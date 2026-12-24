@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.social-network-trends",
+  "slug": "social-network-trends",
+  "name": "Social Network Trends",
+  "version": "0.1.0",
+  "description": "Shows trending topics on Weibo, Zhihu, Douyin, Baidu, Toutiao and Bilibili, also in the menu bar.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/social-network-trends/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-trends-of-social-network",
+      "title": "Search Trends",
+      "subtitle": "Social Network Trends",
+      "description": "Lists the trends of the chosen networks",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "rememberTag",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Advanced",
+          "label": "Remember Filter Tag",
+          "description": "Opens with the network that was chosen last."
+        },
+        {
+          "name": "trendsNumber",
+          "type": "dropdown",
+          "required": false,
+          "default": "20",
+          "title": "Trends Number",
+          "description": "How many trends to list for each network.",
+          "data": [
+            {
+              "title": "10",
+              "value": "10"
+            },
+            {
+              "title": "20",
+              "value": "20"
+            },
+            {
+              "title": "30",
+              "value": "30"
+            },
+            {
+              "title": "40",
+              "value": "40"
+            },
+            {
+              "title": "50",
+              "value": "50"
+            }
+          ]
+        },
+        {
+          "name": "showWeibo",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Social Trends",
+          "label": "Show Weibo",
+          "description": "Includes the trends of Weibo."
+        },
+        {
+          "name": "showZhiHu",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show ZhiHu",
+          "description": "Includes the trends of ZhiHu."
+        },
+        {
+          "name": "showBaiDu",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show BaiDu",
+          "description": "Includes the trends of BaiDu."
+        },
+        {
+          "name": "showDouYin",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show DouYin",
+          "description": "Includes the trends of DouYin."
+        },
+        {
+          "name": "showTouTiao",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show TouTiao",
+          "description": "Includes the trends of TouTiao."
+        },
+        {
+          "name": "showBiliBili",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show BiliBili",
+          "description": "Includes the trends of BiliBili."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.social-network-trends:search-trends-of-social-network",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-trends-of-social-network-menu-bar",
+      "title": "Menubar Trends",
+      "subtitle": "Social Network Trends",
+      "description": "Keeps the trends of the chosen networks in the menu bar",
+      "mode": "menu-bar",
+      "interval": "10m",
+      "preferences": [
+        {
+          "name": "showTrendsTitle",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Menubar Title",
+          "label": "Show Trend",
+          "description": "Shows the first trend next to the icon. macOS only."
+        },
+        {
+          "name": "showWeibo",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Social Trends",
+          "label": "Show Weibo",
+          "description": "Includes the trends of Weibo."
+        },
+        {
+          "name": "showZhiHu",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show ZhiHu",
+          "description": "Includes the trends of ZhiHu."
+        },
+        {
+          "name": "showBaiDu",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show BaiDu",
+          "description": "Includes the trends of BaiDu."
+        },
+        {
+          "name": "showDouYin",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show DouYin",
+          "description": "Includes the trends of DouYin."
+        },
+        {
+          "name": "showTouTiao",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show TouTiao",
+          "description": "Includes the trends of TouTiao."
+        },
+        {
+          "name": "showBiliBili",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Show BiliBili",
+          "description": "Includes the trends of BiliBili."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.social-network-trends:search-trends-of-social-network-menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.social-network-trends",
+    "9fa5ad18-ad97-43c0-b520-b5afbe1e6992"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

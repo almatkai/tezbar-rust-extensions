@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.time-converter",
+  "slug": "time-converter",
+  "name": "Time Zone Converter",
+  "version": "0.1.0",
+  "description": "Writes one time or time span for several places at once and pastes the result into another app.",
+  "author": "alex_jones",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/time-converter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert",
+      "title": "Convert Time",
+      "description": "Converts a time such as 3pm or next Friday 2pm - 4pm for the places you list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.time-converter:convert",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultLocations",
+      "type": "textfield",
+      "required": false,
+      "default": "Austin, London, Tokyo",
+      "title": "Default Locations",
+      "description": "Places used when you leave the field empty, separated by commas."
+    },
+    {
+      "name": "defaultFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": "inline",
+      "title": "Default Format",
+      "description": "How the result is laid out unless you choose otherwise.",
+      "data": [
+        {
+          "title": "Inline",
+          "value": "inline"
+        },
+        {
+          "title": "List",
+          "value": "list"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.time-converter",
+    "6e5ab568-028c-4256-9c3d-7504f08baef9"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

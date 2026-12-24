@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.new-york-times",
+  "slug": "new-york-times",
+  "name": "New York Times",
+  "version": "0.1.0",
+  "description": "Top stories, most read articles and search of The New York Times. Needs a free API key.",
+  "author": "Antonwy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/new-york-times/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "nyt-popular-posts",
+      "title": "View Popular Posts",
+      "subtitle": "New York Times",
+      "description": "Lists what was read most in the last day, week or month.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.new-york-times:nyt-popular-posts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "nyt-search-posts",
+      "title": "Search Posts",
+      "subtitle": "New York Times",
+      "description": "Searches the archive of articles.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.new-york-times:nyt-search-posts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "nyt-top-posts",
+      "title": "View Top Posts",
+      "subtitle": "New York Times",
+      "description": "Lists the current top stories of a section.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.new-york-times:nyt-top-posts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "NYT API Key",
+      "description": "A key from the developer site of The New York Times.",
+      "placeholder": "Ny...xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.new-york-times",
+    "b72a5717-2fe6-478a-b10f-11d285e9cef2"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.commit-message-generator",
+  "slug": "commit-message-generator",
+  "name": "Commit Message Generator",
+  "version": "0.1.0",
+  "description": "Copy a random joke commit message from whatthecommit.com.",
+  "author": "rokartur",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/commit-message-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-random-commit-message",
+      "title": "Generate Random Commit Message",
+      "description": "Copy a random joke commit message",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.commit-message-generator:generate-random-commit-message",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.commit-message-generator",
+    "d9d4a99b-88ad-4047-804d-9bb96aac23e7"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

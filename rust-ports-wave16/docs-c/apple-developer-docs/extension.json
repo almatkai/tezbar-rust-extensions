@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.apple-developer-docs",
+  "slug": "apple-developer-docs",
+  "name": "Apple Developer Docs",
+  "version": "0.1.0",
+  "description": "Find pages, sample code and videos on developer.apple.com and open them in the browser.",
+  "author": "cali",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/apple-developer-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Documentation",
+      "subtitle": "Apple Developer",
+      "description": "Search developer.apple.com and return to the pages you opened before.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.apple-developer-docs:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.apple-developer-docs",
+    "8d8d8357-3193-478c-8a53-068c339fccc1"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

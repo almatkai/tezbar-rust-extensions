@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fix-link-embeds",
+  "slug": "fix-link-embeds",
+  "name": "Fix Link Embeds",
+  "version": "0.1.0",
+  "description": "Change links to X, TikTok, Instagram, Reddit and Bluesky posts so that Discord and Telegram show a preview.",
+  "author": "eggsy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fix-link-embeds/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "selected",
+      "title": "Fix Selected",
+      "description": "Changes the links in the selected text and copies it.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fix-link-embeds:selected",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clipboard",
+      "title": "Fix Clipboard",
+      "description": "Changes the links in the copied text.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fix-link-embeds:clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "args",
+      "title": "Fix Argument",
+      "description": "Changes the link you type and copies it.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "link",
+          "placeholder": "Paste URL",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fix-link-embeds:args",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "enabled",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Services to Replace",
+      "label": "Enable",
+      "description": "Switch all three commands on or off."
+    },
+    {
+      "name": "replaceInstagram",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Instagram Links",
+      "description": "Use fxig.seria.moe for posts and reels."
+    },
+    {
+      "name": "replaceTwitter",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Twitter Links",
+      "description": "Use fxtwitter.com for posts on X and Twitter."
+    },
+    {
+      "name": "replaceReddit",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Reddit Links",
+      "description": "Use vxreddit.com for posts."
+    },
+    {
+      "name": "replaceTiktok",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "TikTok Links",
+      "description": "Use tnktok.com for videos."
+    },
+    {
+      "name": "replaceBluesky",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Bluesky Links",
+      "description": "Use fxbsky.app for posts."
+    }
+  ],
+  "replaces": [
+    "raycast.fix-link-embeds",
+    "0842c360-3e36-4386-b7dd-e01ed6d63095"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

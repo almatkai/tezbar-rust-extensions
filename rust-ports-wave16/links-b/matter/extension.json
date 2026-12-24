@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.matter",
+  "slug": "matter",
+  "name": "Matter",
+  "version": "0.1.0",
+  "description": "Read your Matter queue and favorites, and save the copied address to Matter.",
+  "author": "zan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/matter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "List saved articles",
+      "subtitle": "Matter",
+      "description": "Browse the articles in your queue and favorites.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.matter:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "bookmark-url",
+      "title": "Bookmark URL",
+      "subtitle": "Matter",
+      "description": "Save the address in your clipboard to Matter.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.matter:bookmark-url",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "matterToken",
+      "type": "textfield",
+      "required": true,
+      "title": "Matter Token",
+      "description": "Access token of web.getmatter.com while you are signed in.",
+      "placeholder": "eyXXX...XXX"
+    }
+  ],
+  "replaces": [
+    "raycast.matter",
+    "3b6a94fb-b42a-4494-9216-7f8498b262e8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

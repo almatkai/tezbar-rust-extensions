@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ai-humanizer",
+  "slug": "ai-humanizer",
+  "name": "Humanize AI Text",
+  "version": "0.1.0",
+  "description": "Rewrite AI-written text with Rephrasy so that it reads more like a person wrote it.",
+  "author": "frolik",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ai-humanizer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "AI Humanizer",
+      "description": "Rewrite a text in a more human style",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-humanizer:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your API key from rephrasy.ai"
+    }
+  ],
+  "replaces": [
+    "raycast.ai-humanizer",
+    "a1ddb86a-eccf-4c7b-a9b3-e8517c44dd66"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

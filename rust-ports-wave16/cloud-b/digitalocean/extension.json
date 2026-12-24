@@ -1,0 +1,167 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.digitalocean",
+  "slug": "digitalocean",
+  "name": "DigitalOcean",
+  "version": "0.1.0",
+  "description": "Look up droplets, databases, DNS records, clusters, images, apps and projects of a DigitalOcean account.",
+  "author": "shukantpal",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/digitalocean/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-container-registry",
+      "title": "Search Container Registry",
+      "subtitle": "DigitalOcean",
+      "description": "Browse images of your container registry and copy their tags.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.digitalocean:search-container-registry",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-databases",
+      "title": "Search Databases",
+      "subtitle": "DigitalOcean",
+      "description": "Find database clusters, their details and connection addresses.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.digitalocean:search-databases",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-domains",
+      "title": "Search Domains",
+      "subtitle": "DigitalOcean",
+      "description": "Find domains, copy their DNS records and add new ones.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.digitalocean:search-domains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-droplets",
+      "title": "Search Droplets",
+      "subtitle": "DigitalOcean",
+      "description": "Find droplets with their addresses, size and state.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.digitalocean:search-droplets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-kubernetes-clusters",
+      "title": "Search Kubernetes Clusters",
+      "subtitle": "DigitalOcean",
+      "description": "Find Kubernetes clusters and copy the command that connects to them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.digitalocean:search-kubernetes-clusters",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-projects",
+      "title": "Search Projects",
+      "subtitle": "DigitalOcean",
+      "description": "Find projects and open them in the control panel.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.digitalocean:search-projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-app-platform",
+      "title": "Search App Platform",
+      "subtitle": "DigitalOcean",
+      "description": "Find apps, their deployments and variables.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.digitalocean:search-app-platform",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Personal Access Token",
+      "description": "Personal access token from API, Tokens in the control panel. New DNS records need write access.",
+      "placeholder": "dop_v1_xxx..xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.digitalocean",
+    "8570bfb6-25a8-47ad-8ce6-af8ddf763677"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

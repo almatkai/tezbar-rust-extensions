@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cidr",
+  "slug": "cidr",
+  "name": "CIDR Conversion",
+  "version": "0.1.0",
+  "description": "Show the first and last address, netmask and size of an IPv4 block, or find the blocks that cover an address range.",
+  "author": "Gnosnay",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cidr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "cidr-to-ip-range",
+      "title": "Convert CIDR to IP Range",
+      "description": "Show the addresses and the netmask of an IPv4 block",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "cidrStr",
+          "placeholder": "One valid CIDR string",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cidr:cidr-to-ip-range",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ip-range-to-cidr",
+      "title": "Convert IP Range to CIDR",
+      "description": "Find the blocks that cover a range of IPv4 addresses",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cidr:ip-range-to-cidr",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cidr",
+    "0432da65-add7-457f-bf0b-39107fc04405"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

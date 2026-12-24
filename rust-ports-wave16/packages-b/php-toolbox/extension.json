@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.php-toolbox",
+  "slug": "php-toolbox",
+  "name": "PHP Toolbox",
+  "version": "0.1.0",
+  "description": "Copy Unix timestamps of common moments or typed dates, and build PHP date formats.",
+  "author": "inxilpro",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/php-toolbox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "timestamps",
+      "title": "Get/Parse Unix Timestamps",
+      "description": "Turn a typed date, or a timestamp on the clipboard, into both forms",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.php-toolbox:timestamps",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "php-date-formats",
+      "title": "Find PHP Date Formats",
+      "description": "Look up the characters of PHP's date() and try out a format",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.php-toolbox:php-date-formats",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.php-toolbox",
+    "e11a032d-0d0f-4e10-8eaf-7d698bafd42f"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

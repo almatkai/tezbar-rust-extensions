@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.just-delete-me",
+  "slug": "just-delete-me",
+  "name": "Just Delete Me",
+  "version": "0.1.0",
+  "description": "How to close your account at thousands of web services: the right page, notes and how hard it is, from the JustDeleteMe list.",
+  "author": "andreaselia",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/just-delete-me/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "List Deleteable Sites",
+      "description": "Search web services and open the page where an account is deleted",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.just-delete-me:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.just-delete-me",
+    "22c2ad87-8b27-4308-8331-771beb8debee"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

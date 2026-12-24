@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.postman",
+  "slug": "postman",
+  "name": "Postman",
+  "version": "0.1.0",
+  "description": "Send the GET requests of your Postman collections and read the answers.",
+  "author": "tarikyildizci",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/postman/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "sendRequest",
+      "title": "Send Request",
+      "subtitle": "Postman",
+      "description": "Choose a GET request, fill in its values and send it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.postman:sendRequest",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "Access Token",
+      "description": "Your Postman API key, from your account settings",
+      "placeholder": "Go to your Postman profile to get one."
+    }
+  ],
+  "replaces": [
+    "raycast.postman",
+    "dffa9ebf-bc07-4dd0-9e57-cc58a7428a9f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

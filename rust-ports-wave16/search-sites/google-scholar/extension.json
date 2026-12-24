@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-scholar",
+  "slug": "google-scholar",
+  "name": "Google Scholar",
+  "version": "0.1.0",
+  "description": "Search Google Scholar by words, author, publication and year.",
+  "author": "leandro.maia",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/google-scholar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-articles",
+      "title": "Search Articles",
+      "subtitle": "Google Scholar",
+      "description": "Fill in a form and open the articles found in your browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.google-scholar:search-articles",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.google-scholar",
+    "70a49db9-ea24-4385-8810-dfd7669ef5f4"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

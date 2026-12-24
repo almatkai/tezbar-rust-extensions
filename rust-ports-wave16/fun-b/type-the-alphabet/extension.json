@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.type-the-alphabet",
+  "slug": "type-the-alphabet",
+  "name": "Type the Alphabet",
+  "version": "0.1.0",
+  "description": "A typing game that times how fast you type the alphabet.",
+  "author": "Visual-Studio-Coder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/type-the-alphabet/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "typethealphabet",
+      "title": "Type the Alphabet",
+      "description": "Times how fast you type from A to Z",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.type-the-alphabet:typethealphabet",
+        "recommendation": 0
+      },
+      "refreshMs": 500
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.type-the-alphabet",
+    "b9ab3908-8da2-4112-ae24-d8008baca4b2"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

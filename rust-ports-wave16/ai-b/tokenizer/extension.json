@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tokenizer",
+  "slug": "tokenizer",
+  "name": "Tokenizer",
+  "version": "0.1.0",
+  "description": "Count how many tokens a text has for OpenAI models. The token lists are downloaded once.",
+  "author": "ashleymavericks",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tokenizer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "tokenizeSelected",
+      "title": "Count Tokens in Selection",
+      "description": "Count the tokens of the selected text",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "tokenizer",
+          "type": "dropdown",
+          "required": true,
+          "default": "o200k_base",
+          "title": "Tokenizer Encoding",
+          "description": "The encoding of the model you use",
+          "data": [
+            {
+              "title": "GPT-4o (o200k_base)",
+              "value": "o200k_base"
+            },
+            {
+              "title": "GPT-3.5/4 (cl100k_base)",
+              "value": "cl100k_base"
+            },
+            {
+              "title": "GPT-3 (p50k_base)",
+              "value": "p50k_base"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tokenizer:tokenizeSelected",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tokenizeClipboard",
+      "title": "Count Tokens from Clipboard",
+      "description": "Count the tokens of the clipboard text",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "tokenizer",
+          "type": "dropdown",
+          "required": true,
+          "default": "o200k_base",
+          "title": "Tokenizer Encoding",
+          "description": "The encoding of the model you use",
+          "data": [
+            {
+              "title": "GPT-4o (o200k_base)",
+              "value": "o200k_base"
+            },
+            {
+              "title": "GPT-3.5/4 (cl100k_base)",
+              "value": "cl100k_base"
+            },
+            {
+              "title": "GPT-3 (p50k_base)",
+              "value": "p50k_base"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tokenizer:tokenizeClipboard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.tokenizer",
+    "36201a42-aa49-40bb-bf1c-71de2b992ba8"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

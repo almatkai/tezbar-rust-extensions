@@ -1,0 +1,192 @@
+[
+  {
+    "slug": "helm-docs",
+    "storeId": "453b3564-c845-47da-9e81-3a53e5c5e266",
+    "storeUrl": "https://www.raycast.com/tiagomichaelsousa/helm-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/helm-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "laravel-nova",
+    "storeId": "c2e3a272-00cb-435a-bc50-83d5a4bbe893",
+    "storeUrl": "https://www.raycast.com/plank-dev/laravel-nova",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/laravel-nova/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "nova": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "inertiajs-documentation",
+    "storeId": "87b134ae-b1d8-4dc0-a8c6-a4a0df47edf7",
+    "storeUrl": "https://www.raycast.com/danyelkeddah/inertiajs-documentation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/inertiajs-documentation/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "inertiajs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "laracasts",
+    "storeId": "fbe2edbf-412b-41bb-89ef-21c044852666",
+    "storeUrl": "https://www.raycast.com/danyelkeddah/laracasts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/laracasts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "laracasts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shopify-developer-changelog",
+    "storeId": "e3210ca0-ba3e-48ba-802e-4e2d20eb6c7d",
+    "storeUrl": "https://www.raycast.com/sandypockets/shopify-developer-changelog",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shopify-developer-changelog/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "shopify-changelog": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pestphp-documentation",
+    "storeId": "e957f0ac-b8cf-4000-b2a8-edd76500870f",
+    "storeUrl": "https://www.raycast.com/danyelkeddah/pestphp-documentation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pestphp-documentation/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "pestphp": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chakra-ui-docs",
+    "storeId": "2050d4a2-b87d-42f3-826a-606b03dcbd2d",
+    "storeUrl": "https://www.raycast.com/pgvr/chakra-ui-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chakra-ui-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-started": "view",
+      "styled-system": "view",
+      "components": "view",
+      "hooks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "radix",
+    "storeId": "801b01a3-9db9-4e02-8b58-33d07c44c791",
+    "storeUrl": "https://www.raycast.com/peduarte/radix",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/radix/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "colors": "view",
+      "primitives": "view",
+      "themes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "antd-open-browser",
+    "storeId": "d2fc4202-244c-47a0-89c5-ce0b1e1aaf9d",
+    "storeUrl": "https://www.raycast.com/crazyair/antd-open-browser",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/antd-open-browser/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "framer-motion",
+    "storeId": "2df2cef6-4bec-4588-ae7d-1233fc106a77",
+    "storeUrl": "https://www.raycast.com/madebyankur/framer-motion",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/framer-motion/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "utilities": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "terraform-doc",
+    "storeId": "1c142f78-8fe1-413a-9655-78fc7a164750",
+    "storeUrl": "https://www.raycast.com/shopping-jaws/terraform-doc",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/terraform-doc/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list_providers": "view",
+      "list_history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "linux-command",
+    "storeId": "0ddcc2bd-db8c-4842-b3e5-037a8322ba19",
+    "storeUrl": "https://www.raycast.com/jaywcjlove/linux-command",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/linux-command/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "figma-learn-companion",
+    "storeId": "381b6bc8-d0e0-4466-9c8c-48693e8854bf",
+    "storeUrl": "https://www.raycast.com/madmaxmckinney/figma-learn-companion",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/figma-learn-companion/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "updates": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

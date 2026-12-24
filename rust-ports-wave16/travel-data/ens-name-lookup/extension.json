@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ens-name-lookup",
+  "slug": "ens-name-lookup",
+  "name": "ENS Name Lookup",
+  "version": "0.1.0",
+  "description": "Turn an ENS name into its Ethereum address, or an address into its name. Reads the chain through public servers and needs no key.",
+  "author": "Yukai",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ens-name-lookup/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Lookup ENS or Address",
+      "subtitle": "ENS Name Lookup",
+      "description": "Look up a name such as vitalik.eth, or a 0x address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.ens-name-lookup:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ens-name-lookup",
+    "233ea4bd-d7c8-4386-9be5-e292a980d9dc"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

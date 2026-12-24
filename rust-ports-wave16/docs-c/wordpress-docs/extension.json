@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wordpress-docs",
+  "slug": "wordpress-docs",
+  "name": "WordPress Docs",
+  "version": "0.1.0",
+  "description": "Search the WordPress developer docs and let Tezbar AI summarize a function, hook or class.",
+  "author": "tillkruss",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wordpress-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Code Reference",
+      "description": "Search functions, hooks, classes and handbooks for WordPress developers.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 130000,
+      "launcher": {
+        "id": "extcmd:raycast.wordpress-docs:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.wordpress-docs",
+    "761dea61-814b-476f-9883-6c32bbb42387"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "ai.ask",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

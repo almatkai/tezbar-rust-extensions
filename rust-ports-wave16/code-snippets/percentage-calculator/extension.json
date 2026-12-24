@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.percentage-calculator",
+  "slug": "percentage-calculator",
+  "name": "Percentage Calculator",
+  "version": "0.1.0",
+  "description": "Enter two numbers and see their percentages, ratios, difference and change in both directions.",
+  "author": "theapache64",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/percentage-calculator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "percentage-calculator",
+      "title": "Percentage Calculator",
+      "description": "See two numbers compared in percent in seven ways",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "value1",
+          "placeholder": "First value",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "value2",
+          "placeholder": "Second value",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.percentage-calculator:percentage-calculator",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.percentage-calculator",
+    "5dfe1379-1c5b-4f85-a1ba-cef36297266a"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

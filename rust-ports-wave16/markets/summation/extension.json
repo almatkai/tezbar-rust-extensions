@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.summation",
+  "slug": "summation",
+  "name": "Summation - Sum Calculator",
+  "version": "0.1.0",
+  "description": "Add up the numbers in the selected text or in the clipboard.",
+  "author": "monvelasquez",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/summation/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Summation",
+      "subtitle": "Calculate Total",
+      "description": "Sum of the numbers in the selected text, or in the clipboard",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.summation:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.summation",
+    "23a318b1-0d61-4421-834e-eba881fd5e76"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

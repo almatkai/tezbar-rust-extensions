@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.time-teller",
+  "slug": "time-teller",
+  "name": "Time Teller",
+  "version": "0.1.0",
+  "description": "Turns a period in plain words, such as last week, into two dates and its length in several units. Unusual phrases can be sent to AI.",
+  "author": "ickas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/time-teller/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Time Teller",
+      "subtitle": "Convert time frames to different units",
+      "description": "Reads a date or a period and shows its start, end and length.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.time-teller:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.time-teller",
+    "0b8d2bb2-33bb-4aee-af7a-9e87e4e4f449"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dev-to",
+  "slug": "dev-to",
+  "name": "DEV Community",
+  "version": "0.1.0",
+  "description": "Find, write and edit your articles on DEV Community, and look through your reading list.",
+  "author": "lin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dev-to/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-article",
+      "title": "Search Article",
+      "description": "Lists your own articles and drafts to open, copy, paste or edit.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "primary-action",
+          "type": "dropdown",
+          "required": true,
+          "default": "paste",
+          "title": "Primary Action",
+          "description": "Which of the two comes first in the action list of an article.",
+          "data": [
+            {
+              "title": "Copy",
+              "value": "copy"
+            },
+            {
+              "title": "Paste",
+              "value": "paste"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.dev-to:search-article",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-article",
+      "title": "Create Article",
+      "description": "Write an article in Markdown and save it as a draft or publish it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.dev-to:create-article",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-reading-list",
+      "title": "Search Reading List",
+      "description": "Lists the articles you saved on DEV and shows their full text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.dev-to:search-reading-list",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "access-token",
+      "type": "password",
+      "required": true,
+      "title": "Personal Access Token",
+      "description": "An API key from the Extensions page of your DEV settings.",
+      "placeholder": "xxxxxxxxxxxxxxxxxxxxxxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.dev-to",
+    "b5ebb82d-4acc-4dc7-9fe4-b42ba87b91b7"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

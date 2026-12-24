@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ratio-calculator",
+  "slug": "ratio-calculator",
+  "name": "Ratio Calculator",
+  "version": "0.1.0",
+  "description": "Finds the missing number in a ratio, compares two ratios and simplifies one.",
+  "author": "justiniscoding",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ratio-calculator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "calculate-ratio",
+      "title": "Calculate Ratio",
+      "description": "Solves, compares and simplifies ratios",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ratio-calculator:calculate-ratio",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ratio-calculator",
+    "9d7a2f57-7920-459b-8f0f-03e39282f542"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

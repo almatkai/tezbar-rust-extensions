@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.save-to-cubox",
+  "slug": "save-to-cubox",
+  "name": "Save to Cubox",
+  "version": "0.1.0",
+  "description": "Save a web address or a note to Cubox.",
+  "author": "xyxc0673",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/save-to-cubox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "save-to-cubox",
+      "title": "Save to Cubox",
+      "description": "Save a web address or a note to Cubox.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.save-to-cubox:save-to-cubox",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api",
+      "type": "textfield",
+      "required": true,
+      "title": "Cubox API",
+      "description": "Your personal API address, for example https://cubox.pro/c/api/save/xxxx",
+      "placeholder": "Example: https://cubox.pro/c/api/save/xxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.save-to-cubox",
+    "46b0b267-548d-4b88-bc27-ea90ae426869"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

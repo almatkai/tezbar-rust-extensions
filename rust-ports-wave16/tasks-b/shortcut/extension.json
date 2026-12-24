@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shortcut",
+  "slug": "shortcut",
+  "name": "Shortcut",
+  "version": "0.1.0",
+  "description": "Your Shortcut stories, iterations and epics: search, create and edit.",
+  "author": "Yukai",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shortcut/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "assigned-stories",
+      "title": "Assigned Stories",
+      "subtitle": "Shortcut",
+      "description": "Stories you own, by status",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.shortcut:assigned-stories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-iterations",
+      "title": "Show Iterations",
+      "subtitle": "Shortcut",
+      "description": "Iterations with their progress and stories",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.shortcut:show-iterations",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-epics",
+      "title": "Show Epics",
+      "subtitle": "Shortcut",
+      "description": "Epics with their progress and stories",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.shortcut:show-epics",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-story",
+      "title": "Create Story",
+      "subtitle": "Shortcut",
+      "description": "Add a story to the workspace",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.shortcut:create-story",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-stories",
+      "title": "Search Stories",
+      "subtitle": "Shortcut",
+      "description": "Find stories and epics",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.shortcut:search-stories",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "API token from the account settings of Shortcut"
+    }
+  ],
+  "replaces": [
+    "raycast.shortcut",
+    "5a56d9d1-a9d4-4fd6-bd2c-8d6631f2ccff"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

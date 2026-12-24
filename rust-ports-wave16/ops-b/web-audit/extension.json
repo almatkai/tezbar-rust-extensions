@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.web-audit",
+  "slug": "web-audit",
+  "name": "Web Audit",
+  "version": "0.1.0",
+  "description": "Check a web page for common SEO problems and see general facts about it.",
+  "author": "flornkm",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/web-audit/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "analyze",
+      "title": "Analyze Website",
+      "description": "Score a page on headings, images, meta tags, speed and robots rules.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "https://raycast.com",
+          "type": "text",
+          "identifier": "url",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.web-audit:analyze",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "info",
+      "title": "Get Website Info",
+      "description": "Preview image, title, description and number of elements of a page.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "https://raycast.com",
+          "type": "text",
+          "identifier": "url",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.web-audit:info",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.web-audit",
+    "3faf5472-7cf3-4233-855e-298e7844f645"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.unix-timestamp-converter",
+  "slug": "unix-timestamp-converter",
+  "name": "Unix Timestamp Converter",
+  "version": "0.1.0",
+  "description": "Turns Unix timestamps into dates as they are written in several countries, and dates into Unix timestamps.",
+  "author": "ride-space",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/unix-timestamp-converter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert-timestamp",
+      "title": "Convert Timestamp",
+      "subtitle": "Unix Time Converter",
+      "description": "Writes a Unix timestamp as a date in the country and format you choose.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.unix-timestamp-converter:convert-timestamp",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-timestamp",
+      "title": "Generate Timestamp",
+      "subtitle": "Unix Time Generator",
+      "description": "Works out the Unix timestamp of a date and time in the country you choose.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.unix-timestamp-converter:generate-timestamp",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.unix-timestamp-converter",
+    "8b221695-4970-4e8d-9339-10144a75872a"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

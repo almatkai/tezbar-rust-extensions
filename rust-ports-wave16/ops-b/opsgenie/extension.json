@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.opsgenie",
+  "slug": "opsgenie",
+  "name": "Opsgenie",
+  "version": "0.1.0",
+  "description": "See Opsgenie alerts and incidents, and acknowledge, snooze or close alerts.",
+  "author": "ricoberger",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/opsgenie/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "alerts",
+      "title": "Alerts",
+      "subtitle": "Opsgenie",
+      "description": "Search alerts and work on them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.opsgenie:alerts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "incidents",
+      "title": "Incidents",
+      "subtitle": "Opsgenie",
+      "description": "Search incidents and open them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.opsgenie:incidents",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiUrl",
+      "type": "dropdown",
+      "required": true,
+      "default": "https://api.eu.opsgenie.com",
+      "title": "API URL",
+      "description": "The region of your account.",
+      "data": [
+        {
+          "title": "api.eu.opsgenie.com",
+          "value": "https://api.eu.opsgenie.com"
+        },
+        {
+          "title": "api.opsgenie.com",
+          "value": "https://api.opsgenie.com"
+        }
+      ]
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "An API key with the right to read, and to change alerts.",
+      "placeholder": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "Your changes are recorded under this name.",
+      "placeholder": "user"
+    },
+    {
+      "name": "url",
+      "type": "textfield",
+      "required": true,
+      "title": "URL",
+      "description": "Address of your Opsgenie account. Links open there.",
+      "placeholder": "https://<NAME>.app.opsgenie.com"
+    },
+    {
+      "name": "alertsQuery",
+      "type": "textfield",
+      "required": false,
+      "default": "status: open",
+      "title": "Alerts Query",
+      "description": "The search that Alerts starts with."
+    },
+    {
+      "name": "incidentsQuery",
+      "type": "textfield",
+      "required": false,
+      "default": "status: open",
+      "title": "Incidents Query",
+      "description": "The search that Incidents starts with."
+    }
+  ],
+  "replaces": [
+    "raycast.opsgenie",
+    "ce58ab1f-ed9c-40a9-92c4-bc419c333703"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

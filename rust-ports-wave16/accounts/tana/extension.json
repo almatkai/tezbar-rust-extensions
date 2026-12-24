@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tana",
+  "slug": "tana",
+  "name": "Tana",
+  "version": "0.1.0",
+  "description": "Send notes to your Tana inbox or to saved nodes, with supertags.",
+  "author": "cheslip",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tana/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "quickAddCommand",
+      "title": "Quick Add",
+      "subtitle": "Tana",
+      "description": "Add a note to Tana",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.tana:quickAddCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manageTargetNodesCommand",
+      "title": "Manage Target Nodes",
+      "subtitle": "Tana",
+      "description": "Save the nodes that can receive notes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.tana:manageTargetNodesCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manageSupertagsCommand",
+      "title": "Manage Supertags",
+      "subtitle": "Tana",
+      "description": "Save the supertags you want to put on notes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.tana:manageSupertagsCommand",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "workspaceApiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "An API token of your Tana workspace"
+    }
+  ],
+  "replaces": [
+    "raycast.tana",
+    "acf103d2-edfa-4836-b881-fd56d317d322"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

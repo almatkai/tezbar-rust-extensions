@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.minecraft-crafting-recipes",
+  "slug": "minecraft-crafting-recipes",
+  "name": "Minecraft Crafting Recipes",
+  "version": "0.1.0",
+  "description": "Shows how to craft Minecraft items and what each material is used for.",
+  "author": "luisafk",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/minecraft-crafting-recipes/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-recipes",
+      "title": "Search Recipes",
+      "description": "Searches crafting recipes by item or material",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.minecraft-crafting-recipes:search-recipes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.minecraft-crafting-recipes",
+    "f59ac49b-c838-4cf6-8566-a7f5e196f004"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

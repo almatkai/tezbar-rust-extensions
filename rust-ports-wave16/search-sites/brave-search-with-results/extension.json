@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.brave-search-with-results",
+  "slug": "brave-search-with-results",
+  "name": "Brave Search with Results",
+  "version": "0.1.0",
+  "description": "See web and image results from Brave Search in Tezbar. Needs your own Brave Search API keys.",
+  "author": "electerious",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/brave-search-with-results/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Web",
+      "subtitle": "Brave",
+      "description": "Search the web and browse the results in a list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.brave-search-with-results:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "imageSearch",
+      "title": "Search Images",
+      "subtitle": "Brave",
+      "description": "Search for images and browse them in a grid.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.brave-search-with-results:imageSearch",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "suggest_api_key",
+      "type": "password",
+      "required": true,
+      "title": "Suggest API Key",
+      "description": "Key of the Suggest plan, from api-dashboard.search.brave.com."
+    },
+    {
+      "name": "data_for_search_api_key",
+      "type": "password",
+      "required": true,
+      "title": "Data for Search API Key",
+      "description": "Key of the Data for Search plan, from api-dashboard.search.brave.com."
+    }
+  ],
+  "replaces": [
+    "raycast.brave-search-with-results",
+    "489317da-ed78-4789-b69b-6f32d4baa18e"
+  ],
+  "capabilities": [
+    "apps.list",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "shell.openWithApp"
+  ],
+  "artifacts": {},
+  "files": {}
+}

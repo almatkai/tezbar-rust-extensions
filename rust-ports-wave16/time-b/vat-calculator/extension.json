@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vat-calculator",
+  "slug": "vat-calculator",
+  "name": "VAT Calculator",
+  "version": "0.1.0",
+  "description": "Adds VAT to an amount or takes it out. The amount can be a calculation.",
+  "author": "justiniscoding",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/vat-calculator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "vat",
+      "title": "Calculate VAT",
+      "description": "Shows the gross value, the VAT and the net price of an amount.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.vat-calculator:vat",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "noview",
+      "title": "Quick Calculate VAT",
+      "description": "Adds VAT to an amount and copies the result.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "number",
+          "placeholder": "Number or Equation",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.vat-calculator:noview",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "noviewnet",
+      "title": "Quick Calculate NET",
+      "description": "Takes the VAT out of an amount and copies the result.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "number",
+          "placeholder": "Number or Equation",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.vat-calculator:noviewnet",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "vat",
+      "type": "textfield",
+      "required": true,
+      "default": "16",
+      "title": "VAT Percentage",
+      "description": "The VAT rate in percent."
+    },
+    {
+      "name": "autopaste",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Paste to Active App",
+      "description": "The two quick commands paste the result into the app in front instead of copying it."
+    }
+  ],
+  "replaces": [
+    "raycast.vat-calculator",
+    "ca887149-f9cf-404f-8f65-a29c6b493c87"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

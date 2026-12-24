@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.oura",
+  "slug": "oura",
+  "name": "Oura",
+  "version": "0.1.0",
+  "description": "See the sleep, readiness, activity, stress, resilience and workouts your Oura ring measured.",
+  "author": "Rob",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/oura/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Get Oura Personal Info",
+      "description": "Show your age, weight and height, and connect your Oura account",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.oura:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "summary",
+      "title": "Oura Summary",
+      "description": "Show today's readiness, sleep and activity scores in one line",
+      "mode": "no-view",
+      "interval": "10m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.oura:summary",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "workouts",
+      "title": "Latest Oura Workouts",
+      "description": "Show the workouts of today or of the last days",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "days",
+          "placeholder": "Days ago",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.oura:workouts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "readiness",
+      "title": "Oura Readiness",
+      "description": "Show today's readiness score and what it is made of",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.oura:readiness",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sleep",
+      "title": "Oura Sleep",
+      "description": "Show last night's sleep score and what it is made of",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.oura:sleep",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "activity",
+      "title": "Oura Activity",
+      "description": "Show today's steps, calories, distance and activity score",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.oura:activity",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "resilience",
+      "title": "Oura Resilience",
+      "description": "Show your resilience over the last two weeks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.oura:resilience",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stress",
+      "title": "Oura Stress",
+      "description": "Show your stress and recovery times over the last two weeks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.oura:stress",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Oura Menu Bar",
+      "description": "Keep today's Oura scores in the menu bar or notification area",
+      "mode": "menu-bar",
+      "interval": "10m",
+      "preferences": [
+        {
+          "name": "showScoresInTitle",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Display",
+          "label": "Show Scores in Menu Bar",
+          "description": "Show the scores next to the icon. Windows shows them when you point at the icon"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.oura:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "client_id",
+      "type": "password",
+      "required": true,
+      "title": "Oura Client ID",
+      "description": "The client ID of your own application in the Oura cloud"
+    },
+    {
+      "name": "client_secret",
+      "type": "password",
+      "required": true,
+      "title": "Oura Client Secret",
+      "description": "The client secret of the same application"
+    },
+    {
+      "name": "unit_measurement",
+      "type": "dropdown",
+      "required": false,
+      "title": "Unit of Measurement",
+      "description": "Units for distance, weight, height and temperature",
+      "data": [
+        {
+          "title": "Metric",
+          "value": "metric"
+        },
+        {
+          "title": "Imperial",
+          "value": "imperial"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.oura",
+    "bdd625bb-5778-4e22-9a20-0d60b6c12ccc"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

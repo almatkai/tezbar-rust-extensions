@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sentry",
+  "slug": "sentry",
+  "name": "Sentry",
+  "version": "0.1.0",
+  "description": "Go through unresolved Sentry issues, assign them, and check the health of releases.",
+  "author": "thomas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sentry/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Unresolved Issues",
+      "subtitle": "Sentry",
+      "description": "Unresolved issues of a project, with the last event.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.sentry:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "releases",
+      "title": "List Latest Releases",
+      "subtitle": "Sentry",
+      "description": "Releases of a project with new issues and crash-free sessions.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sentry:releases",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Auth Token",
+      "description": "Needs the scopes event:write, project:read and org:read."
+    },
+    {
+      "name": "url",
+      "type": "textfield",
+      "required": false,
+      "default": "https://sentry.io",
+      "title": "Sentry URL",
+      "description": "Change it only if you run your own Sentry.",
+      "placeholder": "https://sentry.io"
+    }
+  ],
+  "replaces": [
+    "raycast.sentry",
+    "96955228-ccea-435d-bd84-eb02c43eb904"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

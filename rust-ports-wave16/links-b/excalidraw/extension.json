@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.excalidraw",
+  "slug": "excalidraw",
+  "name": "Excalidraw",
+  "version": "0.1.0",
+  "description": "Keep a list of links to your Excalidraw canvases and open them from it.",
+  "author": "slyguy5646",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/excalidraw/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "import-new",
+      "title": "Import Canvas",
+      "description": "Save the link of a canvas, or give a saved canvas a new link.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.excalidraw:import-new",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-saved",
+      "title": "Open Canvas",
+      "description": "Open a canvas from your list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.excalidraw:open-saved",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "remove-saved",
+      "title": "Remove Canvas",
+      "description": "Take a canvas off your list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.excalidraw:remove-saved",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open",
+      "title": "Launch Excalidraw",
+      "description": "Open the Excalidraw website.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.excalidraw:open",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.excalidraw",
+    "e6f75712-b312-4fae-afe0-9a69e6bf4348"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

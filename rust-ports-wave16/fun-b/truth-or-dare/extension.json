@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.truth-or-dare",
+  "slug": "truth-or-dare",
+  "name": "Truth or Dare",
+  "version": "0.1.0",
+  "description": "Party questions: Truth or Dare, Would You Rather, Never Have I Ever and Most Likely To.",
+  "author": "coding",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/truth-or-dare/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "play",
+      "title": "Play Game",
+      "subtitle": "Truth or Dare",
+      "description": "Gets random party questions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.truth-or-dare:play",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "rating_pg",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enabled Ratings",
+      "label": "Enable PG Questions",
+      "description": "General questions."
+    },
+    {
+      "name": "rating_pg13",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Enable PG13 Questions",
+      "description": "Questions about relationships."
+    },
+    {
+      "name": "rating_r",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Enable 18+ Questions",
+      "description": "Questions for adults."
+    }
+  ],
+  "replaces": [
+    "raycast.truth-or-dare",
+    "d1f0bec1-72fa-42d9-9fcf-730528348bd5"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

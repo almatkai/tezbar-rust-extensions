@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.share-my-code",
+  "slug": "share-my-code",
+  "name": "Share My Code",
+  "version": "0.1.0",
+  "description": "Share text or code on a public page of sharemycode.fr, and read pages by their name.",
+  "author": "jairaume",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/share-my-code/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create",
+      "title": "Create ShareMyCode",
+      "description": "Put text or code on a public page and copy its link.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "slug",
+          "type": "text",
+          "placeholder": "Slug",
+          "defaultValue": ""
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.share-my-code:create",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get",
+      "title": "Get ShareMyCode",
+      "description": "Show the text of a page.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "slug",
+          "type": "text",
+          "placeholder": "Slug",
+          "defaultValue": "",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.share-my-code:get",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent",
+      "title": "Recent ShareMyCode Created",
+      "description": "Show the pages you shared lately.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.share-my-code:recent",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openAfterCreation",
+      "type": "checkbox",
+      "required": false,
+      "title": "On ShareMyCode Creation",
+      "label": "Open After Creation",
+      "description": "Show a page right after you made it."
+    }
+  ],
+  "replaces": [
+    "raycast.share-my-code",
+    "d1e12387-b591-47c1-a03c-c5dbe0b2c9c8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

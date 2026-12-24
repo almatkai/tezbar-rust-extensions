@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.coda-bookmarks-search",
+  "slug": "coda-bookmarks-search",
+  "name": "Coda Bookmarks Search",
+  "version": "0.1.0",
+  "description": "Find and open web addresses that you keep in a Coda table.",
+  "author": "allienx",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/coda-bookmarks-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Bookmarks",
+      "subtitle": "Coda",
+      "description": "Search the bookmarks in your Coda table.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "apiToken",
+          "type": "password",
+          "required": true,
+          "title": "API Token",
+          "description": "API token from your Coda account settings."
+        },
+        {
+          "name": "docId",
+          "type": "textfield",
+          "required": true,
+          "title": "Document ID",
+          "description": "ID of the Coda document with the bookmarks."
+        },
+        {
+          "name": "tableId",
+          "type": "textfield",
+          "required": true,
+          "title": "Table ID",
+          "description": "ID of the table. It needs the columns name and url."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.coda-bookmarks-search:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.coda-bookmarks-search",
+    "2c58967b-dc12-4e97-98c9-776a87440f0f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

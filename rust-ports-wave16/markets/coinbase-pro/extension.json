@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.coinbase-pro",
+  "slug": "coinbase-pro",
+  "name": "Coinbase Pro",
+  "version": "0.1.0",
+  "description": "See the balances of your Coinbase Exchange account and what they are worth.",
+  "author": "farisaziz12",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/coinbase-pro/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "View Portfolio",
+      "subtitle": "Coinbase Pro",
+      "description": "Balances of your account and their value",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.coinbase-pro:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "coinbasePassphrase",
+      "type": "password",
+      "required": true,
+      "title": "Coinbase Passphrase",
+      "description": "The passphrase you chose for the key",
+      "placeholder": "Enter your Coinbase Passphrase"
+    },
+    {
+      "name": "coinbaseSecret",
+      "type": "password",
+      "required": true,
+      "title": "Coinbase Secret",
+      "description": "The secret shown once when you create the key",
+      "placeholder": "Enter your Coinbase Secret"
+    },
+    {
+      "name": "coinbaseApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Coinbase API Key",
+      "description": "API key of Coinbase Exchange with the View permission only",
+      "placeholder": "Enter your Coinbase API Key"
+    }
+  ],
+  "replaces": [
+    "raycast.coinbase-pro",
+    "e22473c4-a09a-47ae-9dd0-a4075dcae170"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.work-time-countdown",
+  "slug": "work-time-countdown",
+  "name": "Work Time Countdown",
+  "version": "0.1.0",
+  "description": "Counts down to the end of your workday in the menu bar or notification area.",
+  "author": "thomas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/work-time-countdown/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Work Time Countdown",
+      "description": "Keeps the time left until the end of the workday in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "preferences": [
+        {
+          "name": "startHour",
+          "type": "dropdown",
+          "required": false,
+          "default": "9",
+          "title": "Start of Workday",
+          "description": "When your workday begins.",
+          "data": [
+            {
+              "title": "6:00",
+              "value": "6"
+            },
+            {
+              "title": "6:30",
+              "value": "6:30"
+            },
+            {
+              "title": "7:00",
+              "value": "7"
+            },
+            {
+              "title": "7:30",
+              "value": "7:30"
+            },
+            {
+              "title": "8:00",
+              "value": "8"
+            },
+            {
+              "title": "8:30",
+              "value": "8:30"
+            },
+            {
+              "title": "9:00",
+              "value": "9"
+            },
+            {
+              "title": "9:30",
+              "value": "9:30"
+            },
+            {
+              "title": "10:00",
+              "value": "10"
+            },
+            {
+              "title": "10:30",
+              "value": "10:30"
+            },
+            {
+              "title": "11:00",
+              "value": "11"
+            }
+          ]
+        },
+        {
+          "name": "endHour",
+          "type": "dropdown",
+          "required": false,
+          "default": "19",
+          "title": "End of Workday",
+          "description": "When your workday ends.",
+          "data": [
+            {
+              "title": "15:00",
+              "value": "15"
+            },
+            {
+              "title": "15:30",
+              "value": "15:30"
+            },
+            {
+              "title": "16:00",
+              "value": "16"
+            },
+            {
+              "title": "16:30",
+              "value": "16:30"
+            },
+            {
+              "title": "17:00",
+              "value": "17"
+            },
+            {
+              "title": "17:30",
+              "value": "17:30"
+            },
+            {
+              "title": "18:00",
+              "value": "18"
+            },
+            {
+              "title": "18:30",
+              "value": "18:30"
+            },
+            {
+              "title": "19:00",
+              "value": "19"
+            },
+            {
+              "title": "19:30",
+              "value": "19:30"
+            },
+            {
+              "title": "20:00",
+              "value": "20"
+            },
+            {
+              "title": "20:30",
+              "value": "20:30"
+            },
+            {
+              "title": "21:00",
+              "value": "21"
+            }
+          ]
+        },
+        {
+          "name": "includeWeekends",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Include Weekends",
+          "description": "Count down on Saturdays and Sundays too."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.work-time-countdown:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.work-time-countdown",
+    "67396f88-2f86-4d63-8d74-3f69619070e8"
+  ],
+  "capabilities": [
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

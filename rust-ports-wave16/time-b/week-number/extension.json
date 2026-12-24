@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.week-number",
+  "slug": "week-number",
+  "name": "Week Number",
+  "version": "0.1.0",
+  "description": "Shows the number of the present week in the menu bar or notification area, and the week of any date.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/week-number/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "week-number",
+      "title": "Week Number Menu Bar",
+      "description": "Keeps the week number in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "interval": "1h",
+      "preferences": [
+        {
+          "name": "icon",
+          "type": "dropdown",
+          "required": false,
+          "default": "progress",
+          "title": "Icon",
+          "description": "The icon next to the text. Number shows the week itself, which also works on Windows, where the text is only a tooltip.",
+          "data": [
+            {
+              "title": "None",
+              "value": ""
+            },
+            {
+              "title": "Progress",
+              "value": "progress"
+            },
+            {
+              "title": "Number",
+              "value": "number-16"
+            },
+            {
+              "title": "Calendar",
+              "value": "calendar-16"
+            },
+            {
+              "title": "Clock",
+              "value": "clock-16"
+            },
+            {
+              "title": "Square",
+              "value": "app-window-grid-3x3-16"
+            },
+            {
+              "title": "Circle",
+              "value": "cd-16"
+            }
+          ]
+        },
+        {
+          "name": "prefix",
+          "type": "textfield",
+          "required": false,
+          "default": "Week ",
+          "title": "Prefix",
+          "description": "Text in front of the number."
+        },
+        {
+          "name": "weekNumberText",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Week Number",
+          "label": "Show week number",
+          "description": "Show the number itself."
+        },
+        {
+          "name": "suffix",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "title": "Suffix",
+          "description": "Text after the number."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.week-number:week-number",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "find-week-number",
+      "title": "Find Week Number",
+      "description": "Tells the week number of a date.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.week-number:find-week-number",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "weekStart",
+      "type": "dropdown",
+      "required": false,
+      "title": "Week Start",
+      "description": "The first day of a week. Weeks from Monday are numbered as in ISO 8601.",
+      "data": [
+        {
+          "title": "Monday",
+          "value": "Monday"
+        },
+        {
+          "title": "Sunday",
+          "value": "Sunday"
+        },
+        {
+          "title": "Saturday",
+          "value": "Saturday"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.week-number",
+    "65ce895e-d596-4d2e-a3c7-0253f270042f"
+  ],
+  "capabilities": [
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

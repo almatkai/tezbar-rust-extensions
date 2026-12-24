@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.chords-and-tabs",
+  "slug": "chords-and-tabs",
+  "name": "Chords and Tabs",
+  "version": "0.1.0",
+  "description": "Find guitar tabs and chords for a song on Guitaretab and Songsterr and open them in the browser.",
+  "author": "BossElijah",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/chords-and-tabs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "guitaretab",
+      "title": "Search Music from Guitaretab",
+      "description": "Find tabs on Guitaretab by song or artist.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chords-and-tabs:guitaretab",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "songsterr",
+      "title": "Search Music from Songsterr",
+      "description": "Find interactive tabs and chords on Songsterr by song or artist.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chords-and-tabs:songsterr",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.chords-and-tabs",
+    "3c77379a-3866-4cd3-b98b-476d1c0b3b41"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

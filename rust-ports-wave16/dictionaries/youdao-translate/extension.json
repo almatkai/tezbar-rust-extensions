@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.youdao-translate",
+  "slug": "youdao-translate",
+  "name": "Youdao Translate",
+  "version": "0.1.0",
+  "description": "Translate typed or selected text between more than 100 languages with your own Youdao application.",
+  "author": "tiancheng92",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/youdao-translate/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "youdao_translate",
+      "title": "Translate",
+      "subtitle": "Youdao",
+      "description": "Translates typed or selected text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.youdao-translate:youdao_translate",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "app_key",
+      "type": "textfield",
+      "required": true,
+      "title": "APP Key",
+      "description": "The app key of your application at ai.youdao.com.",
+      "placeholder": "Youdao Translate APP code"
+    },
+    {
+      "name": "app_secret",
+      "type": "password",
+      "required": true,
+      "title": "APP Secret",
+      "description": "The app secret of the same application.",
+      "placeholder": "Youdao Translate APP Secret"
+    },
+    {
+      "name": "handle_annotation",
+      "type": "checkbox",
+      "required": false,
+      "title": "Handle Annotation",
+      "label": "Allow Handle Annotation",
+      "description": "Remove comment marks, such as // and /*, before translating.",
+      "placeholder": "Handle Annotation"
+    }
+  ],
+  "replaces": [
+    "raycast.youdao-translate",
+    "4fd7a3bb-7d39-41f8-920a-282e0b2b16c3"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "selection.read",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

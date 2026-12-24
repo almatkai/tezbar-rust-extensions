@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.helm-docs",
+  "slug": "helm-docs",
+  "name": "Helm Documentation",
+  "version": "0.1.0",
+  "description": "Search the documentation of Helm, the package manager for Kubernetes, and open its pages.",
+  "author": "tiagomichaelsousa",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/helm-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Documentation",
+      "subtitle": "Helm Docs",
+      "description": "Find a page of the Helm documentation.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "version",
+          "type": "dropdown",
+          "required": true,
+          "default": "master",
+          "title": "Helm Version",
+          "description": "The Helm version whose documentation is searched.",
+          "data": [
+            {
+              "title": "v3.8.0",
+              "value": "v3.8.0"
+            },
+            {
+              "title": "v2.16.7",
+              "value": "v2.16.7"
+            },
+            {
+              "title": "v2.14.0",
+              "value": "v2.14.0"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.helm-docs:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.helm-docs",
+    "453b3564-c845-47da-9e81-3a53e5c5e266"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

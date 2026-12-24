@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wise-quotes",
+  "slug": "wise-quotes",
+  "name": "Wise Quotes",
+  "version": "0.1.0",
+  "description": "See what a transfer from US dollars costs with Wise and when it arrives, and keep the rate in the menu bar.",
+  "author": "hugoliconv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wise-quotes/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-wise-quote",
+      "title": "Get Wise Quote",
+      "description": "Fees, rate and arrival of a transfer from US dollars",
+      "mode": "view",
+      "keywords": [
+        "wise",
+        "currency",
+        "exchange",
+        "rate",
+        "quote"
+      ],
+      "arguments": [
+        {
+          "name": "amount",
+          "placeholder": "1.00 USD",
+          "type": "text"
+        },
+        {
+          "name": "targetCurrency",
+          "placeholder": "To MXN",
+          "type": "text"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "defaultAmount",
+          "type": "textfield",
+          "required": false,
+          "title": "Default amount",
+          "description": "Amount in US dollars when you enter none"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wise-quotes:get-wise-quote",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "current-rate",
+      "title": "Show Current Rate",
+      "description": "Keep the rate of the US dollar in the menu bar or notification area",
+      "mode": "menu-bar",
+      "keywords": [
+        "wise",
+        "currency",
+        "exchange",
+        "rate",
+        "quote"
+      ],
+      "interval": "30m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wise-quotes:current-rate",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultTargetCurrency",
+      "type": "textfield",
+      "required": true,
+      "title": "Default target currency",
+      "description": "Currency the money arrives in, as a code of three letters",
+      "placeholder": "A valid ISO-4217 currency code (like GBP, MXN or EUR)"
+    }
+  ],
+  "replaces": [
+    "raycast.wise-quotes",
+    "de9320e3-4ab4-4b87-98e8-1b3c1f075a99"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

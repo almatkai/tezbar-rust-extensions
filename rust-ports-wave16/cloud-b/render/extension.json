@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.render",
+  "slug": "render",
+  "name": "Render",
+  "version": "0.1.0",
+  "description": "See Render services, their deploys, variables and domains, and pin the ones you use most.",
+  "author": "destiner",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/render/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-services",
+      "title": "View Services",
+      "subtitle": "Render",
+      "description": "Find a service and look at its deploys, variables and domains.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.render:view-services",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "API key from the Render account settings.",
+      "placeholder": "rnd_xxxx..xxx"
+    },
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "showDetails",
+      "title": "Default Action",
+      "description": "What Enter does on a service.",
+      "data": [
+        {
+          "title": "Show Details",
+          "value": "showDetails"
+        },
+        {
+          "title": "Show Deploys",
+          "value": "showDeploys"
+        },
+        {
+          "title": "Open in Render",
+          "value": "openInRender"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.render",
+    "3c6e0b95-2977-40e3-9ca2-161e8f8fc07d"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

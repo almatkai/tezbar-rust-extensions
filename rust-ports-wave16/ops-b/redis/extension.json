@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.redis",
+  "slug": "redis",
+  "name": "Redis",
+  "version": "0.1.0",
+  "description": "Read the Redis command reference and run commands on your server.",
+  "author": "k8scat",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/redis/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Commands",
+      "subtitle": "Redis",
+      "description": "Search all commands and read their documentation.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.redis:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "run-command",
+      "title": "Run Command",
+      "subtitle": "Redis",
+      "description": "Send one command to your Redis server and see the answer.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "host",
+          "type": "textfield",
+          "required": false,
+          "default": "localhost",
+          "title": "Host",
+          "description": "Name or address of the server."
+        },
+        {
+          "name": "port",
+          "type": "textfield",
+          "required": false,
+          "default": "6379",
+          "title": "Port",
+          "description": "Usually 6379."
+        },
+        {
+          "name": "database",
+          "type": "textfield",
+          "required": false,
+          "title": "Database",
+          "description": "Number of the database. Empty means 0."
+        },
+        {
+          "name": "username",
+          "type": "textfield",
+          "required": false,
+          "title": "Username",
+          "description": "Only if the server uses ACL users."
+        },
+        {
+          "name": "password",
+          "type": "textfield",
+          "required": false,
+          "title": "Password",
+          "description": "Leave empty if the server needs none."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.redis:run-command",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.redis",
+    "501ddad8-fb70-4854-a269-11521c682b37"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

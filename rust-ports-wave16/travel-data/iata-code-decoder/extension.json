@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.iata-code-decoder",
+  "slug": "iata-code-decoder",
+  "name": "IATA Code Decoder",
+  "version": "0.1.0",
+  "description": "Find out which airport, airline or aircraft an IATA code stands for, from the lists of the original author.",
+  "author": "timrogers",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/iata-code-decoder/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "airports",
+      "title": "Decode IATA Airport Code",
+      "description": "What an airport code such as SFO stands for",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.iata-code-decoder:airports",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "airlines",
+      "title": "Decode IATA Airline Code",
+      "description": "What an airline code such as B6 stands for",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.iata-code-decoder:airlines",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "aircraft",
+      "title": "Decode IATA Aircraft Code",
+      "description": "What an aircraft code such as 738 stands for",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.iata-code-decoder:aircraft",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.iata-code-decoder",
+    "2f8180e0-d794-42d8-aa6b-3c268669fb8c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

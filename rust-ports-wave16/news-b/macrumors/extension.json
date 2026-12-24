@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.macrumors",
+  "slug": "macrumors",
+  "name": "MacRumors",
+  "version": "0.1.0",
+  "description": "The newest Apple news and rumours from MacRumors, with a summary of each post.",
+  "author": "hughmcmillanv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/macrumors/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "macrumors",
+      "title": "Show Latest MacRumors",
+      "description": "Lists the newest posts with their summaries.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.macrumors:macrumors",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.macrumors",
+    "480a8eb3-24ca-4993-b9d7-78a5ef893784"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.better-deal",
+  "slug": "better-deal",
+  "name": "Better Deal",
+  "version": "0.1.0",
+  "description": "Compares products by price per item and per unit, and keeps the last five for comparison.",
+  "author": "juxtdesigncc",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/better-deal/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Calculate Better Deal",
+      "description": "Adds a product and shows its price per item and per unit",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "price",
+          "type": "text",
+          "placeholder": "Cost",
+          "required": true
+        },
+        {
+          "name": "quantity",
+          "type": "text",
+          "placeholder": "Quantity",
+          "required": true
+        },
+        {
+          "name": "unitSize",
+          "type": "text",
+          "placeholder": "Unit Size",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.better-deal:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view",
+      "title": "View Better Deal History",
+      "description": "Shows the last five products and the best deal among them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.better-deal:view",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.better-deal",
+    "228740e1-c967-44b5-9e03-150d29b7cb7e"
+  ],
+  "capabilities": [
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

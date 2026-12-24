@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.golden-ratio",
+  "slug": "golden-ratio",
+  "name": "Golden Ratio",
+  "version": "0.1.0",
+  "description": "Divide or extend a length by the golden or the silver ratio.",
+  "author": "yang_monch",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/golden-ratio/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "golden-ratio",
+      "title": "Golden Ratio",
+      "description": "Get the sides and parts of a length in the golden ratio.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.golden-ratio:golden-ratio",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "silver-ratio",
+      "title": "Silver Ratio",
+      "description": "Get the sides and parts of a length in the silver ratio.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.golden-ratio:silver-ratio",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.golden-ratio",
+    "92431495-bf30-4e47-bd9d-85f2e76a078a"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

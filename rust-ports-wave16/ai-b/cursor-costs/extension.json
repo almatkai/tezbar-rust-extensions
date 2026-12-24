@@ -1,0 +1,313 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cursor-costs",
+  "slug": "cursor-costs",
+  "name": "Cursor Costs",
+  "version": "0.1.0",
+  "description": "See what your Cursor subscription costs, in a list by model or in the menu bar or tray.",
+  "author": "shadeov",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cursor-costs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "cursor-costs-menu",
+      "title": "Show Cursor Costs on Menu Bar",
+      "description": "Keep your Cursor costs in the menu bar or tray",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "preferences": [
+        {
+          "name": "menuBarDisplay",
+          "type": "dropdown",
+          "required": false,
+          "default": "percent",
+          "title": "Title Display",
+          "description": "Text beside the menu bar icon. Windows shows it in the tooltip and the menu instead.",
+          "data": [
+            {
+              "title": "Percent (60%)",
+              "value": "percent"
+            },
+            {
+              "title": "Cost ($12.07)",
+              "value": "cost"
+            },
+            {
+              "title": "Usage ($12.07/$20.00)",
+              "value": "usage"
+            },
+            {
+              "title": "Cost + Percent ($12.07 • 60%)",
+              "value": "both"
+            }
+          ]
+        },
+        {
+          "name": "menuBarIcon",
+          "type": "dropdown",
+          "required": false,
+          "default": "cursor",
+          "title": "Icon",
+          "description": "Picture in the menu bar or tray",
+          "data": [
+            {
+              "title": "Cursor Logo",
+              "value": "cursor"
+            },
+            {
+              "title": "Progress Circle",
+              "value": "progress"
+            }
+          ]
+        },
+        {
+          "name": "displayFormat",
+          "type": "dropdown",
+          "required": false,
+          "default": "2",
+          "title": "Cost Format",
+          "description": "Decimals of the amount in the menu bar title",
+          "data": [
+            {
+              "title": "$12 (no decimals)",
+              "value": "0"
+            },
+            {
+              "title": "$12.0 (one decimal)",
+              "value": "1"
+            },
+            {
+              "title": "$12.07 (two decimals)",
+              "value": "2"
+            }
+          ]
+        },
+        {
+          "name": "showDollarSign",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Dollar Sign",
+          "label": "Show dollar sign ($)",
+          "description": "Put $ before the amount in the menu bar title"
+        },
+        {
+          "name": "showSubscriptionSection",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Subscription Section",
+          "label": "Show subscription section",
+          "description": "Period, plan and limit in the menu"
+        },
+        {
+          "name": "showCostSection",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Cost Section",
+          "label": "Show cost section",
+          "description": "Total cost in the menu"
+        },
+        {
+          "name": "showModelsSection",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Models Section",
+          "label": "Show models section",
+          "description": "Every model with its cost in the menu"
+        },
+        {
+          "name": "modelInfoDisplay",
+          "type": "dropdown",
+          "required": false,
+          "default": "both",
+          "title": "Model Info",
+          "description": "Numbers beside the name of a model",
+          "data": [
+            {
+              "title": "Cost + Tokens ($12.07 • 15.8m)",
+              "value": "both"
+            },
+            {
+              "title": "Only Cost ($12.07)",
+              "value": "cost"
+            },
+            {
+              "title": "Only Tokens (15.8m)",
+              "value": "tokens"
+            },
+            {
+              "title": "None",
+              "value": "none"
+            }
+          ]
+        },
+        {
+          "name": "showModelPercent",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "",
+          "label": "Show percent in model info",
+          "description": "The share of a model in the total cost"
+        },
+        {
+          "name": "showTokensSection",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Tokens Section",
+          "label": "Show tokens section",
+          "description": "All tokens by kind in the menu"
+        },
+        {
+          "name": "tokenFormat",
+          "type": "dropdown",
+          "required": false,
+          "default": "short",
+          "title": "Token Format",
+          "description": "How token counts are written",
+          "data": [
+            {
+              "title": "Short (15.8m)",
+              "value": "short"
+            },
+            {
+              "title": "Full (15,800,000)",
+              "value": "full"
+            }
+          ]
+        },
+        {
+          "name": "showRefreshButton",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Refresh Button",
+          "label": "Show refresh button",
+          "description": "A menu item that loads the numbers again"
+        },
+        {
+          "name": "showSettingsButton",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Settings Button",
+          "label": "Show settings button",
+          "description": "A menu item that opens the settings"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cursor-costs:cursor-costs-menu",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cursor-costs-list",
+      "title": "Cursor Costs",
+      "description": "Costs, limits and tokens of your Cursor account",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cursor-costs:cursor-costs-list",
+        "recommendation": 0
+      },
+      "refreshMs": 60000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "workosSessionToken",
+      "type": "password",
+      "required": true,
+      "title": "WorkOS Session Token",
+      "description": "Value of the WorkosCursorSessionToken cookie. Sign in at cursor.com, press F12, open Application, Cookies, and copy it completely.",
+      "placeholder": "user_xxxxx::eyJhbGciOiJ..."
+    },
+    {
+      "name": "revalidationIntervalMinutes",
+      "type": "dropdown",
+      "required": false,
+      "default": "1",
+      "title": "Refresh Interval",
+      "description": "How often the numbers are loaded again",
+      "data": [
+        {
+          "title": "1 minute",
+          "value": "1"
+        },
+        {
+          "title": "2 minutes",
+          "value": "2"
+        },
+        {
+          "title": "5 minutes",
+          "value": "5"
+        },
+        {
+          "title": "10 minutes",
+          "value": "10"
+        },
+        {
+          "title": "30 minutes",
+          "value": "30"
+        }
+      ]
+    },
+    {
+      "name": "dateRangeSource",
+      "type": "dropdown",
+      "required": false,
+      "default": "billing",
+      "title": "Date Range",
+      "description": "The period the costs are added up for",
+      "data": [
+        {
+          "title": "Billing Cycle (e.g., Nov 21 - Dec 21)",
+          "value": "billing"
+        },
+        {
+          "title": "Calendar Month (e.g., Dec 1 - Dec 31)",
+          "value": "month"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.cursor-costs",
+    "8fb0ec88-669f-4405-ae37-67cd9a922873"
+  ],
+  "capabilities": [
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "clipboard.write",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

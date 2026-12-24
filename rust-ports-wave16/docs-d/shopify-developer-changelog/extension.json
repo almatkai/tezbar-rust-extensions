@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shopify-developer-changelog",
+  "slug": "shopify-developer-changelog",
+  "name": "Shopify Developer Changelog",
+  "version": "0.1.0",
+  "description": "Read what changed on the Shopify developer platform.",
+  "author": "sandypockets",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shopify-developer-changelog/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "shopify-changelog",
+      "title": "View Shopify Changelog",
+      "subtitle": "shopify.dev",
+      "description": "Browse and read the changes to Shopify APIs, tools and themes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.shopify-developer-changelog:shopify-changelog",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.shopify-developer-changelog",
+    "e3210ca0-ba3e-48ba-802e-4e2d20eb6c7d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

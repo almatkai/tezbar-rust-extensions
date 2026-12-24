@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ratingsdb",
+  "slug": "ratingsdb",
+  "name": "RatingsDB",
+  "version": "0.1.0",
+  "description": "See IMDb, Rotten Tomatoes and Metacritic ratings of films and series, where to stream them, and keep a watchlist.",
+  "author": "krod12",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ratingsdb/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-ratings",
+      "title": "Search Ratings",
+      "subtitle": "RatingsDB",
+      "description": "Find a film or a series and see its ratings, episodes and streaming offers.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "type": "text",
+          "required": false,
+          "description": "Title of a film or a series",
+          "placeholder": "Search by title..."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.ratingsdb:search-ratings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-watchlist",
+      "title": "View Watchlist",
+      "subtitle": "RatingsDB",
+      "description": "See the titles you saved for later.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.ratingsdb:view-watchlist",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "omdbToken",
+      "type": "password",
+      "required": true,
+      "title": "OMDb API Token",
+      "description": "A free key from https://www.omdbapi.com. Ratings and episodes come from there.",
+      "placeholder": "Your OMDb key"
+    },
+    {
+      "name": "watchModeApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Watch Mode API Key",
+      "description": "A free key from https://api.watchmode.com. It is used for “Where to Watch”.",
+      "placeholder": "Your WatchMode key"
+    },
+    {
+      "name": "region",
+      "type": "dropdown",
+      "required": false,
+      "default": "US",
+      "title": "Choose your region",
+      "description": "The country whose streaming offers are shown.",
+      "data": [
+        {
+          "title": "United States",
+          "value": "US"
+        },
+        {
+          "title": "Canada",
+          "value": "CA"
+        },
+        {
+          "title": "Great Britain",
+          "value": "GB"
+        },
+        {
+          "title": "Australia",
+          "value": "AU"
+        },
+        {
+          "title": "Brazil",
+          "value": "BR"
+        },
+        {
+          "title": "Spain",
+          "value": "ES"
+        },
+        {
+          "title": "India",
+          "value": "IN"
+        },
+        {
+          "title": "United Arab Emirates",
+          "value": "AE"
+        },
+        {
+          "title": "Austria",
+          "value": "AT"
+        },
+        {
+          "title": "Italy",
+          "value": "IT"
+        },
+        {
+          "title": "Argentina",
+          "value": "AR"
+        },
+        {
+          "title": "Belgium",
+          "value": "BE"
+        },
+        {
+          "title": "Bulgaria",
+          "value": "BG"
+        },
+        {
+          "title": "Chile",
+          "value": "CL"
+        },
+        {
+          "title": "Colombia",
+          "value": "CO"
+        },
+        {
+          "title": "Croatia",
+          "value": "HR"
+        },
+        {
+          "title": "Czech Republic",
+          "value": "CZ"
+        },
+        {
+          "title": "Denmark",
+          "value": "DK"
+        },
+        {
+          "title": "Ecuador",
+          "value": "EC"
+        },
+        {
+          "title": "Estonia",
+          "value": "EE"
+        },
+        {
+          "title": "Finland",
+          "value": "FI"
+        },
+        {
+          "title": "France",
+          "value": "FR"
+        },
+        {
+          "title": "Germany",
+          "value": "DE"
+        },
+        {
+          "title": "Greece",
+          "value": "GR"
+        },
+        {
+          "title": "Hong Kong",
+          "value": "HK"
+        },
+        {
+          "title": "Hungary",
+          "value": "HU"
+        },
+        {
+          "title": "Iceland",
+          "value": "IS"
+        },
+        {
+          "title": "Indonesia",
+          "value": "ID"
+        },
+        {
+          "title": "Ireland",
+          "value": "IE"
+        },
+        {
+          "title": "Israel",
+          "value": "IL"
+        },
+        {
+          "title": "Japan",
+          "value": "JP"
+        },
+        {
+          "title": "Lithuania",
+          "value": "LT"
+        },
+        {
+          "title": "Malaysia",
+          "value": "MY"
+        },
+        {
+          "title": "Mexico",
+          "value": "MX"
+        },
+        {
+          "title": "Netherlands",
+          "value": "NL"
+        },
+        {
+          "title": "New Zealand",
+          "value": "NZ"
+        },
+        {
+          "title": "Norway",
+          "value": "NO"
+        },
+        {
+          "title": "Panama",
+          "value": "PA"
+        },
+        {
+          "title": "Peru",
+          "value": "PE"
+        },
+        {
+          "title": "Philippines",
+          "value": "PH"
+        },
+        {
+          "title": "Poland",
+          "value": "PL"
+        },
+        {
+          "title": "Portugal",
+          "value": "PT"
+        },
+        {
+          "title": "Romania",
+          "value": "RO"
+        },
+        {
+          "title": "Russia",
+          "value": "RU"
+        },
+        {
+          "title": "Serbia",
+          "value": "RS"
+        },
+        {
+          "title": "Singapore",
+          "value": "SG"
+        },
+        {
+          "title": "South Africa",
+          "value": "ZA"
+        },
+        {
+          "title": "South Korea",
+          "value": "KR"
+        },
+        {
+          "title": "Sweden",
+          "value": "SE"
+        },
+        {
+          "title": "Switzerland",
+          "value": "CH"
+        },
+        {
+          "title": "Thailand",
+          "value": "TH"
+        },
+        {
+          "title": "Turkey",
+          "value": "TR"
+        },
+        {
+          "title": "Ukraine",
+          "value": "UA"
+        },
+        {
+          "title": "Vietnam",
+          "value": "VN"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.ratingsdb",
+    "c66385e5-699f-4618-89e0-cae5c758953b"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

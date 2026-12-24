@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.laravel-nova",
+  "slug": "laravel-nova",
+  "name": "Laravel Nova",
+  "version": "0.1.0",
+  "description": "Search the documentation of Laravel Nova and open its pages.",
+  "author": "plank-dev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/laravel-nova/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "nova",
+      "title": "Search Documentation",
+      "subtitle": "Laravel Nova",
+      "description": "Find a page of the Laravel Nova documentation.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "novaVersion",
+          "type": "dropdown",
+          "required": false,
+          "default": "3.0.0",
+          "title": "Default Nova Version",
+          "description": "The version that is searched until you pick another one in the list.",
+          "data": [
+            {
+              "title": "4.0",
+              "value": "4.0.0"
+            },
+            {
+              "title": "3.0",
+              "value": "3.0.0"
+            },
+            {
+              "title": "2.0",
+              "value": "2.0.0"
+            },
+            {
+              "title": "1.0",
+              "value": "1.0.0"
+            }
+          ]
+        },
+        {
+          "name": "hitLimit",
+          "type": "textfield",
+          "required": false,
+          "default": "20",
+          "title": "Number of results to display (1–100)",
+          "description": "How many results a search shows, from 1 to 100."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.laravel-nova:nova",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.laravel-nova",
+    "c2e3a272-00cb-435a-bc50-83d5a4bbe893"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

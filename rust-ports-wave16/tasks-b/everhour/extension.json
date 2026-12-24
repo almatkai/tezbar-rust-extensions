@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.everhour",
+  "slug": "everhour",
+  "name": "Everhour Time Tracking",
+  "version": "0.1.0",
+  "description": "Everhour projects and recent tasks: start and stop timers and log time.",
+  "author": "farisaziz12",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/everhour/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Active Projects",
+      "subtitle": "Everhour",
+      "description": "Projects and their open tasks, to track time on",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.everhour:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recentTasks",
+      "title": "Recent Tasks",
+      "subtitle": "Everhour",
+      "description": "Tasks you logged time on in the last seven days",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.everhour:recentTasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "currentTimer",
+      "title": "Current Timer",
+      "subtitle": "Everhour",
+      "description": "Say what the timer does, or start or stop it",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "quickAction",
+          "required": false,
+          "type": "dropdown",
+          "placeholder": "Quick Action",
+          "data": [
+            {
+              "title": "No action",
+              "value": ""
+            },
+            {
+              "title": "Start if stopped",
+              "value": "start"
+            },
+            {
+              "title": "Stop if started",
+              "value": "stop"
+            }
+          ]
+        },
+        {
+          "name": "comment",
+          "type": "text",
+          "required": false,
+          "placeholder": "Timer Comment"
+        }
+      ],
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.everhour:currentTimer",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Everhour Token",
+      "description": "API token from the bottom of your Everhour profile page",
+      "placeholder": "Enter your Everhour token"
+    }
+  ],
+  "replaces": [
+    "raycast.everhour",
+    "648e97f7-ece1-41d9-a446-124ebb3b4105"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

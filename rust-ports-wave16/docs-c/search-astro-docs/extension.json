@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.search-astro-docs",
+  "slug": "search-astro-docs",
+  "name": "Search Astro Documentation",
+  "version": "0.1.0",
+  "description": "Search the Astro docs in your language and open a page in the browser.",
+  "author": "ElianCodes",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/search-astro-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Astro Documentation",
+      "description": "Browse the pages of the Astro docs or search their text.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "language",
+          "type": "dropdown",
+          "required": false,
+          "default": "en",
+          "title": "Language Setting",
+          "description": "Language of the pages that are listed and searched.",
+          "placeholder": "en",
+          "data": [
+            {
+              "title": "English",
+              "value": "en"
+            },
+            {
+              "title": "Deutsch",
+              "value": "de"
+            },
+            {
+              "title": "Português do Brasil",
+              "value": "pt-br"
+            },
+            {
+              "title": "Español",
+              "value": "es"
+            },
+            {
+              "title": "简体中文",
+              "value": "zh-cn"
+            },
+            {
+              "title": "正體中文",
+              "value": "zh-tw"
+            },
+            {
+              "title": "Français",
+              "value": "fr"
+            },
+            {
+              "title": "हिन्दी",
+              "value": "hi"
+            },
+            {
+              "title": "العربية",
+              "value": "ar"
+            },
+            {
+              "title": "日本語",
+              "value": "ja"
+            },
+            {
+              "title": "한국어",
+              "value": "ko"
+            },
+            {
+              "title": "Polski",
+              "value": "po"
+            },
+            {
+              "title": "Русский",
+              "value": "ru"
+            },
+            {
+              "title": "Italiano",
+              "value": "it"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.search-astro-docs:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.search-astro-docs",
+    "30fc5eb1-2ac8-4be5-ad3c-b85398383a46"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

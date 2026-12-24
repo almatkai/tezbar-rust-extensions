@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.oxford-collocation-dictionary",
+  "slug": "oxford-collocation-dictionary",
+  "name": "Oxford Collocation Dictionary",
+  "version": "0.1.0",
+  "description": "Find out which words go together in English: adjectives, verbs and prepositions for a word.",
+  "author": "guilhermevictor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/oxford-collocation-dictionary/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search a Word",
+      "description": "Shows the collocations of a word.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.oxford-collocation-dictionary:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-selected-word",
+      "title": "Search Selected Text",
+      "description": "Shows the collocations of the word selected in another app.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.oxford-collocation-dictionary:search-selected-word",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.oxford-collocation-dictionary",
+    "5106f1dc-a24f-4c82-ba14-e40cac5181a6"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open",
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

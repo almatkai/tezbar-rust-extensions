@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.upnote",
+  "slug": "upnote",
+  "name": "UpNote",
+  "version": "0.1.0",
+  "description": "Create notes and notebooks in the UpNote app, or show the notes with a tag.",
+  "author": "ujjwal1998",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/upnote/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-note",
+      "title": "Create Note",
+      "description": "Write a note and hand it to UpNote",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.upnote:create-note",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-tag",
+      "title": "View Tag",
+      "description": "Show the notes with a tag in UpNote",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.upnote:view-tag",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-notebook",
+      "title": "Create Notebook",
+      "description": "Create a new notebook in UpNote",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.upnote:create-notebook",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.upnote",
+    "8794944f-2624-4bb0-89f6-b36d1d2b6a27"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

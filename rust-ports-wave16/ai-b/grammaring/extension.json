@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.grammaring",
+  "slug": "grammaring",
+  "name": "Grammaring",
+  "version": "0.1.0",
+  "description": "Correct grammar and spelling without changing your style. Questions in {curly braces} are replaced by their answers.",
+  "author": "valenradovich",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/grammaring/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "fix-fact-text",
+      "title": "Fix & Fact - Selected Text",
+      "subtitle": "Grammaring",
+      "description": "Correct the selected or copied text and paste it back",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 210000,
+      "launcher": {
+        "id": "extcmd:raycast.grammaring:fix-fact-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "fix-fact-text-input",
+      "title": "Fix & Fact - Interface",
+      "subtitle": "Grammaring",
+      "description": "Correct a text that you type or paste",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.grammaring:fix-fact-text-input",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "OpenAI API Key",
+      "description": "Your API key from platform.openai.com"
+    },
+    {
+      "name": "model",
+      "type": "dropdown",
+      "required": true,
+      "default": "gpt-4o-mini",
+      "title": "AI Model",
+      "description": "OpenAI model that corrects the text. A model that OpenAI switched off is replaced by its successor.",
+      "data": [
+        {
+          "title": "GPT-4o Mini (Default)",
+          "value": "gpt-4o-mini"
+        },
+        {
+          "title": "GPT-4.1 Mini",
+          "value": "gpt-4.1-mini"
+        },
+        {
+          "title": "GPT-4.1 Nano",
+          "value": "gpt-4.1-nano"
+        },
+        {
+          "title": "GPT-5 Mini",
+          "value": "gpt-5-mini"
+        },
+        {
+          "title": "GPT-5 Nano",
+          "value": "gpt-5-nano"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.grammaring",
+    "d23dd475-1f6f-4fce-a437-f6c6a7f0c973"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

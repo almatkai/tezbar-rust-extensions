@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.uptime-kuma",
+  "slug": "uptime-kuma",
+  "name": "Uptime Kuma",
+  "version": "0.1.0",
+  "description": "See the monitors of your Uptime Kuma server with their state, uptime and response time.",
+  "author": "MarlburroW",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/uptime-kuma/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Monitors",
+      "subtitle": "Uptime Kuma",
+      "description": "Log in once, then see, pause and resume your monitors.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.uptime-kuma:index",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.uptime-kuma",
+    "b814de51-2b1b-48dd-a99b-f413e57484e3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

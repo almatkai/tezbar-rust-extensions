@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.antd-open-browser",
+  "slug": "antd-open-browser",
+  "name": "Antd",
+  "version": "0.1.0",
+  "description": "Browse the components of Ant Design with a preview, and open their documentation.",
+  "author": "crazyair",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/antd-open-browser/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Browse Components",
+      "subtitle": "Antd",
+      "description": "Find an Ant Design component and open its page.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.antd-open-browser:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": false,
+      "title": "Language",
+      "description": "Language of the component list and of the pages it opens.",
+      "data": [
+        {
+          "value": "en-US",
+          "title": "en-US"
+        },
+        {
+          "value": "zh-CN",
+          "title": "zh-CN"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.antd-open-browser",
+    "d2fc4202-244c-47a0-89c5-ce0b1e1aaf9d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

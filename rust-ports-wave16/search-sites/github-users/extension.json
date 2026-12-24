@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.github-users",
+  "slug": "github-users",
+  "name": "GitHub Users Search",
+  "version": "0.1.0",
+  "description": "Find people on GitHub and see their profile, website and follower count.",
+  "author": "luisFilipePT",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/github-users/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list",
+      "title": "Search Users",
+      "subtitle": "GitHub",
+      "description": "Search GitHub users, sorted by followers.",
+      "mode": "view",
+      "keywords": [
+        "github",
+        "portfolio"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.github-users:list",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.github-users",
+    "266ebdf0-743c-44db-8d95-70433c6dc358"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

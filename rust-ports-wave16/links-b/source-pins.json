@@ -1,0 +1,208 @@
+[
+  {
+    "slug": "dub",
+    "storeId": "7fbe8a53-690e-4811-b75e-5490b9c4d0bd",
+    "storeUrl": "https://www.raycast.com/dubinc/dub",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dub/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "shorten-link": "view",
+      "search-links": "view"
+    },
+    "aiToolsNotPorted": [
+      "getAllShortLinks",
+      "getAllDomains",
+      "createShortLink",
+      "deleteShortLink",
+      "getAllTags",
+      "getShortLinksCount"
+    ]
+  },
+  {
+    "slug": "gistly",
+    "storeId": "2b5b3def-0c70-40df-acc1-c2b936bba170",
+    "storeUrl": "https://www.raycast.com/rafal_zawadzki/gistly",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gistly/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-insights": "view",
+      "get-transcript": "view",
+      "get-summary": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "doppler-share-secrets",
+    "storeId": "9f2f6d77-3550-49a2-a5d9-dc7aa67f7e4e",
+    "storeUrl": "https://www.raycast.com/thomas/doppler-share-secrets",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/doppler-share-secrets/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "clipboardSecret": "view",
+      "search-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pinboard",
+    "storeId": "84f3d263-1ee3-4565-a5e5-263999f5df15",
+    "storeUrl": "https://www.raycast.com/fe9lix/pinboard",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pinboard/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "addBookmark": "view",
+      "searchBookmarks": "view",
+      "searchBookmarksWithConstantTags": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "coda-bookmarks-search",
+    "storeId": "2c58967b-dc12-4e97-98c9-776a87440f0f",
+    "storeUrl": "https://www.raycast.com/allienx/coda-bookmarks-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/coda-bookmarks-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "share-my-code",
+    "storeId": "d1e12387-b591-47c1-a03c-c5dbe0b2c9c8",
+    "storeUrl": "https://www.raycast.com/jairaume/share-my-code",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/share-my-code/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create": "view",
+      "get": "view",
+      "recent": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "open-in-json-hero",
+    "storeId": "8b6e566a-bfef-44ab-b3e6-aacaae536138",
+    "storeUrl": "https://www.raycast.com/maverickdotdev/open-in-json-hero",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/open-in-json-hero/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tldraw",
+    "storeId": "372f332a-b7e9-4361-a243-17a248354c12",
+    "storeUrl": "https://www.raycast.com/zephraph/tldraw",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tldraw/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-project": "no-view",
+      "add-existing-project": "no-view",
+      "list-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "whimsical",
+    "storeId": "586b61c7-eeed-4a43-9d72-2f2fb63898b0",
+    "storeUrl": "https://www.raycast.com/kud/whimsical",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/whimsical/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "info": "view"
+    },
+    "aiToolsNotPorted": [
+      "diagram"
+    ]
+  },
+  {
+    "slug": "excalidraw",
+    "storeId": "e6f75712-b312-4fae-afe0-9a69e6bf4348",
+    "storeUrl": "https://www.raycast.com/slyguy5646/excalidraw",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/excalidraw/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "import-new": "view",
+      "open-saved": "view",
+      "remove-saved": "view",
+      "open": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "save-to-cubox",
+    "storeId": "46b0b267-548d-4b88-bc27-ea90ae426869",
+    "storeUrl": "https://www.raycast.com/xyxc0673/save-to-cubox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/save-to-cubox/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "save-to-cubox": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "send-to-flomo",
+    "storeId": "86ab838a-46b3-48a3-bf89-5db4da3e04c0",
+    "storeUrl": "https://www.raycast.com/ahonn/send-to-flomo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/send-to-flomo/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "send-to-flomo": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "matter",
+    "storeId": "3b6a94fb-b42a-4494-9216-7f8498b262e8",
+    "storeUrl": "https://www.raycast.com/zan/matter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/matter/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "bookmark-url": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

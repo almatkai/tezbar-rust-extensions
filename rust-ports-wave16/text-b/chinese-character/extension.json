@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.chinese-character",
+  "slug": "chinese-character",
+  "name": "Chinese Character",
+  "version": "0.1.0",
+  "description": "Change Chinese text between Simplified and Traditional characters, or write it in pinyin.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/chinese-character/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "simplified-to-traditional",
+      "title": "Simplified to Traditional",
+      "description": "Writes typed, selected or copied text in Traditional characters.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "simplifiedToTraditionalQuoteStyle",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Convert Quotation Marks",
+          "description": "Also turn ‘’ into 「」 and “” into 『』."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.chinese-character:simplified-to-traditional",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "traditional-to-simplified",
+      "title": "Traditional to Simplified",
+      "description": "Writes typed, selected or copied text in Simplified characters.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "traditionalToSimplifiedQuoteStyle",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Convert Quotation Marks",
+          "description": "Also turn 「」 into ‘’ and 『』 into “”."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.chinese-character:traditional-to-simplified",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "chinese-to-pinyin",
+      "title": "Chinese to Pinyin",
+      "description": "Writes the pronunciation of typed, selected or copied text.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "type": "text",
+          "required": false,
+          "placeholder": "Text"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "tones",
+          "type": "dropdown",
+          "required": false,
+          "default": "",
+          "title": "Tones",
+          "description": "Tone marks as in hàn, digits as in han4, or none.",
+          "data": [
+            {
+              "title": "No Tones",
+              "value": "none"
+            },
+            {
+              "title": "Symbol Tones",
+              "value": "sym"
+            },
+            {
+              "title": "Number Tones",
+              "value": "num"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.chinese-character:chinese-to-pinyin",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "actionAfterConversion",
+      "type": "dropdown",
+      "required": false,
+      "default": "Paste",
+      "title": "Action After Conversion",
+      "description": "Whether the result is pasted or copied.",
+      "data": [
+        {
+          "title": "Paste to Active App",
+          "value": "Paste"
+        },
+        {
+          "title": "Copy to Clipboard",
+          "value": "Copy"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.chinese-character",
+    "e78fc20f-ae3a-409c-911f-f1cc56ecb5bd"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mem0",
+  "slug": "mem0",
+  "name": "Mem0",
+  "version": "0.1.0",
+  "description": "Save text as memories in Mem0, list them and search them.",
+  "author": "dev_khant",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mem0/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "add-memories",
+      "title": "Add Text Snippet",
+      "subtitle": "Mem0",
+      "description": "Save the text on the clipboard as memories",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.mem0:add-memories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-memories",
+      "title": "Get Text Snippet",
+      "subtitle": "Mem0",
+      "description": "List your saved memories",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.mem0:get-memories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-memories",
+      "title": "Search Text Snippet",
+      "subtitle": "Mem0",
+      "description": "Find memories by their meaning",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.mem0:search-memories",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "mem0ApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Mem0 API Key",
+      "description": "Your API key from app.mem0.ai",
+      "placeholder": "m0-xx...xxx"
+    },
+    {
+      "name": "defaultUserId",
+      "type": "textfield",
+      "required": false,
+      "default": "raycast",
+      "title": "Default User ID",
+      "description": "The user your memories are saved for"
+    }
+  ],
+  "replaces": [
+    "raycast.mem0",
+    "3b6a75a1-3590-42b7-be0d-bfecff73f6f3"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

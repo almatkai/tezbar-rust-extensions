@@ -1,0 +1,189 @@
+[
+  {
+    "slug": "stock-tracker",
+    "storeId": "5217a33e-51fc-4680-bcaf-39dcc0d12274",
+    "storeUrl": "https://www.raycast.com/hmarr/stock-tracker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/stock-tracker/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "menubar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "stock-lookup",
+    "storeId": "aa81e33b-4b7e-4d7b-b830-2f05ac15c866",
+    "storeUrl": "https://www.raycast.com/jones-sam/stock-lookup",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/stock-lookup/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "stock-lookup": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "coingecko",
+    "storeId": "d0684743-02a3-4860-946f-60c46475ccd2",
+    "storeUrl": "https://www.raycast.com/destiner/coingecko",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/coingecko/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "calculate": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "coinpaprika",
+    "storeId": "33c00ad8-c474-4c4d-abcf-855ee38df354",
+    "storeUrl": "https://www.raycast.com/gumbleliks/coinpaprika",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/coinpaprika/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "coinpaprika": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "coinbase-pro",
+    "storeId": "e22473c4-a09a-47ae-9dd0-a4075dcae170",
+    "storeUrl": "https://www.raycast.com/farisaziz12/coinbase-pro",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/coinbase-pro/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wise-quotes",
+    "storeId": "de9320e3-4ab4-4b87-98e8-1b3c1f075a99",
+    "storeUrl": "https://www.raycast.com/hugoliconv/wise-quotes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wise-quotes/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-wise-quote": "view",
+      "current-rate": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "splitwise",
+    "storeId": "d27bc7e1-39d8-4c7c-923c-71f4e3125e19",
+    "storeUrl": "https://www.raycast.com/ilian/splitwise",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/splitwise/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "add-expense": "view",
+      "list-expenses": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "polymarket",
+    "storeId": "8feea6f7-ce87-47d4-bda6-45937a15a532",
+    "storeUrl": "https://www.raycast.com/Osprey/polymarket",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/polymarket/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-for-market": "view",
+      "search-for-trader": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "banca-d-italia-currency-converter",
+    "storeId": "9bb15bbc-abaa-4aee-b79c-39d23151f97e",
+    "storeUrl": "https://www.raycast.com/FezVrasta/banca-d-italia-currency-converter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/banca-d-italia-currency-converter/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dex-screener",
+    "storeId": "1ed44492-422a-4cd1-baa8-9bc6e5bedf27",
+    "storeUrl": "https://www.raycast.com/wp-lai/dex-screener",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dex-screener/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "blockchain-gas-tracker",
+    "storeId": "fc54b02a-8ca3-488d-8eb0-5376b679b444",
+    "storeUrl": "https://www.raycast.com/Vonernue/blockchain-gas-tracker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/blockchain-gas-tracker/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "currentGas": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "icloud-global-pricing-comparison",
+    "storeId": "2d39ad93-c263-4476-8094-9a675c7c7ebf",
+    "storeUrl": "https://www.raycast.com/elonwoo/icloud-global-pricing-comparison",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/icloud-global-pricing-comparison/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "summation",
+    "storeId": "23a318b1-0d61-4421-834e-eba881fd5e76",
+    "storeUrl": "https://www.raycast.com/monvelasquez/summation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/summation/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

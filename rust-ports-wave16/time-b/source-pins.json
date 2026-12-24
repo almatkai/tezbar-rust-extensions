@@ -1,0 +1,192 @@
+[
+  {
+    "slug": "work-time-countdown",
+    "storeId": "67396f88-2f86-4d63-8d74-3f69619070e8",
+    "storeUrl": "https://www.raycast.com/thomas/work-time-countdown",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/work-time-countdown/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "time-until-i-do",
+    "storeId": "7ac1f2a4-99d5-432a-97cb-af384ec66659",
+    "storeUrl": "https://www.raycast.com/MuhaddiMu/time-until-i-do",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/time-until-i-do/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "time-converter",
+    "storeId": "6e5ab568-028c-4256-9c3d-7504f08baef9",
+    "storeUrl": "https://www.raycast.com/alex_jones/time-converter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/time-converter/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "convert": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "unix-timestamp-converter",
+    "storeId": "8b221695-4970-4e8d-9339-10144a75872a",
+    "storeUrl": "https://www.raycast.com/ride-space/unix-timestamp-converter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/unix-timestamp-converter/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "convert-timestamp": "view",
+      "generate-timestamp": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "week-number",
+    "storeId": "65ce895e-d596-4d2e-a3c7-0253f270042f",
+    "storeUrl": "https://www.raycast.com/koinzhang/week-number",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/week-number/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "week-number": "menu-bar",
+      "find-week-number": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "time-teller",
+    "storeId": "0b8d2bb2-33bb-4aee-af7a-9e87e4e4f449",
+    "storeUrl": "https://www.raycast.com/ickas/time-teller",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/time-teller/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "time-logger",
+    "storeId": "e050efc9-061d-4208-b7c3-044a17620ba8",
+    "storeUrl": "https://www.raycast.com/aramikuto/time-logger",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/time-logger/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "gcalTimeLogger": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "life-progress",
+    "storeId": "971fb5f2-ce26-42d2-aa08-94ec30db73ca",
+    "storeUrl": "https://www.raycast.com/koinzhang/life-progress",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/life-progress/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "life-progress": "view",
+      "life-progress-menubar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "moon-phrase",
+    "storeId": "6d627d82-1380-46a4-941f-aaaf442d81d6",
+    "storeUrl": "https://www.raycast.com/bucketfish/moon-phrase",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/moon-phrase/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "info": "view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sun-moon-times",
+    "storeId": "b4f76da2-8af2-4f08-b4cd-e5673375d0e6",
+    "storeUrl": "https://www.raycast.com/DannySeidel/sun-moon-times",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sun-moon-times/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "metronome",
+    "storeId": "9a4e64ca-b79e-4f82-b108-ecb260706a84",
+    "storeUrl": "https://www.raycast.com/Visual-Studio-Coder/metronome",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/metronome/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": [
+      "play-metronome"
+    ]
+  },
+  {
+    "slug": "numpad",
+    "storeId": "ba7129a0-2c8d-4e2d-a94f-68223f32ad7b",
+    "storeUrl": "https://www.raycast.com/paulovictor237/numpad",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/numpad/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "vat-calculator",
+    "storeId": "ca887149-f9cf-404f-8f65-a29c6b493c87",
+    "storeUrl": "https://www.raycast.com/justiniscoding/vat-calculator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vat-calculator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "vat": "view",
+      "noview": "no-view",
+      "noviewnet": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.youversion-suggest",
+  "slug": "youversion-suggest",
+  "name": "YouVersion Bible Suggest",
+  "version": "0.1.0",
+  "description": "Jump to Bible verses by reference, search by phrase and copy verses from YouVersion in your language and version.",
+  "author": "caleb531",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/youversion-suggest/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "lookup-reference",
+      "title": "Look up Bible Reference by Name",
+      "description": "Finds a chapter, verse or range of verses by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.youversion-suggest:lookup-reference",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-bible",
+      "title": "Search the Bible by Phrase",
+      "description": "Finds verses by a word or phrase.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.youversion-suggest:search-bible",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "set-preferences",
+      "title": "Set Bible Preferences",
+      "description": "Choose the language, the version and the format of copied verses.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.youversion-suggest:set-preferences",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.youversion-suggest",
+    "932469be-f049-40bd-a481-bba8f7e8a006"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

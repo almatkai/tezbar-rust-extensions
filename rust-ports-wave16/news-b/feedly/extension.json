@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.feedly",
+  "slug": "feedly",
+  "name": "Feedly",
+  "version": "0.1.0",
+  "description": "Read the feeds you follow in Feedly by category, and save articles for later.",
+  "author": "shubham",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/feedly/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "feedly",
+      "title": "Feedly",
+      "description": "Lists your Feedly feeds and their newest articles.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.feedly:feedly",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "feedlyAccessToken",
+      "type": "password",
+      "required": true,
+      "title": "Feedly Access Token",
+      "description": "Your personal token from the developer page of Feedly.",
+      "placeholder": "Find here: https://feedly.com/v3/auth/dev"
+    }
+  ],
+  "replaces": [
+    "raycast.feedly",
+    "ffd0200a-a44e-4f42-b52a-79587c77be26"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

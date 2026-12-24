@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.brand-dev",
+  "slug": "brand-dev",
+  "name": "Context.dev (formerly Brand.dev)",
+  "version": "0.1.0",
+  "description": "Logos, colors, styleguides and website screenshots of companies from Context.dev (formerly Brand.dev), kept for later on your computer.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/brand-dev/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "retrieve-styleguides",
+      "title": "Retrieve Styleguides",
+      "description": "Colors, fonts, spacing and components of a website",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.brand-dev:retrieve-styleguides",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "retrieve-brands",
+      "title": "Retrieve Brands",
+      "description": "Find a brand by domain, stock ticker or name and see its logos, colors and contacts",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "context.dev",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "action",
+          "type": "dropdown",
+          "required": false,
+          "default": "del",
+          "title": "Secondary Action",
+          "description": "What the second action of a saved brand does",
+          "data": [
+            {
+              "title": "Delete",
+              "value": "del"
+            },
+            {
+              "title": "New",
+              "value": "new"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.brand-dev:retrieve-brands",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "take-screenshots",
+      "title": "Take Screenshots",
+      "description": "Capture a page of a website",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.brand-dev:take-screenshots",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Key from your Context.dev dashboard. Requests use the credits of your account",
+      "placeholder": "brand__XXX... / ctxt_secret_xx..."
+    }
+  ],
+  "replaces": [
+    "raycast.brand-dev",
+    "9079bbc4-7b2c-4e8f-98f8-2ede725cc54f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

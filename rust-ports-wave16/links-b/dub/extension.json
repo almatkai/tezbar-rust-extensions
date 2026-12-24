@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dub",
+  "slug": "dub",
+  "name": "Dub",
+  "version": "0.1.0",
+  "description": "Make short links with dub.co, and search and delete the ones you have.",
+  "author": "quuu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dub/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "shorten-link",
+      "title": "Shorten Link",
+      "description": "Shorten a typed, selected or copied address with your own domains and tags.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "URL",
+          "type": "text"
+        },
+        {
+          "name": "key",
+          "placeholder": "Key",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.dub:shorten-link",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-links",
+      "title": "Search Links",
+      "description": "Search the short links of your Dub workspace.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.dub:search-links",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Key of your Dub workspace, from Settings, API Keys.",
+      "placeholder": "dub_..."
+    }
+  ],
+  "replaces": [
+    "raycast.dub",
+    "7fbe8a53-690e-4811-b75e-5490b9c4d0bd"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "selection.read",
+    "dialog.confirm",
+    "window.visibility",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

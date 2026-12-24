@@ -1,0 +1,184 @@
+[
+  {
+    "slug": "typescript-documentation-search",
+    "storeId": "ff4f7a8f-0556-4268-a443-3206dc67074c",
+    "storeUrl": "https://www.raycast.com/chezhe/typescript-documentation-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/typescript-documentation-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "php-docs",
+    "storeId": "f9e18837-1f77-4b4f-a39d-baba2c4786b1",
+    "storeUrl": "https://www.raycast.com/comes/php-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/php-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "php": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "apple-developer-docs",
+    "storeId": "8d8d8357-3193-478c-8a53-068c339fccc1",
+    "storeUrl": "https://www.raycast.com/cali/apple-developer-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/apple-developer-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "swift-evolution",
+    "storeId": "70e45d7e-19a3-4a57-948b-43326fc405b2",
+    "storeUrl": "https://www.raycast.com/BProg/swift-evolution",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/swift-evolution/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mui-documentation",
+    "storeId": "c7269f86-8ea2-4486-863a-2f99ffa4765d",
+    "storeUrl": "https://www.raycast.com/kgrhartlage/mui-documentation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mui-documentation/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "vuejs-documentation",
+    "storeId": "6d76863b-9198-4450-9e17-b857f340093a",
+    "storeUrl": "https://www.raycast.com/DavidPascaud/vuejs-documentation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vuejs-documentation/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "github-cli-manual",
+    "storeId": "cea4a7a1-df26-44c1-8bbb-19c9da03a9f8",
+    "storeUrl": "https://www.raycast.com/demartini/github-cli-manual",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/github-cli-manual/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "search-astro-docs",
+    "storeId": "30fc5eb1-2ac8-4be5-ad3c-b85398383a46",
+    "storeUrl": "https://www.raycast.com/ElianCodes/search-astro-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/search-astro-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wordpress-docs",
+    "storeId": "761dea61-814b-476f-9883-6c32bbb42387",
+    "storeUrl": "https://www.raycast.com/tillkruss/wordpress-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wordpress-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "discordjs-documentation",
+    "storeId": "08aabf3f-07ec-4928-8b5a-32c725a02e14",
+    "storeUrl": "https://www.raycast.com/mah51/discordjs-documentation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/discordjs-documentation/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dotnet-docs-search",
+    "storeId": "226b9654-15ae-416f-9129-4f2530d1313c",
+    "storeUrl": "https://www.raycast.com/huseyint/dotnet-docs-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dotnet-docs-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wcag",
+    "storeId": "67388cfd-6584-4fa1-b88e-dc8fdc473fef",
+    "storeUrl": "https://www.raycast.com/fgeierst/wcag",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wcag/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kubernetes-docs",
+    "storeId": "3a54a119-c241-4989-958d-d4d0401a44ff",
+    "storeUrl": "https://www.raycast.com/rpvsilva/kubernetes-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kubernetes-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

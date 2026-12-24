@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.chakra-ui-docs",
+  "slug": "chakra-ui-docs",
+  "name": "Chakra UI Documentation",
+  "version": "0.1.0",
+  "description": "Find pages of the Chakra UI documentation: guides, style props, components and hooks.",
+  "author": "pgvr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/chakra-ui-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-started",
+      "title": "Get Started",
+      "subtitle": "Chakra UI",
+      "description": "Find the guides for setting up Chakra UI.",
+      "mode": "view",
+      "keywords": [
+        "get started"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.chakra-ui-docs:get-started",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "styled-system",
+      "title": "Search Styled System",
+      "subtitle": "Chakra UI",
+      "description": "Find pages about style props, themes and tokens.",
+      "mode": "view",
+      "keywords": [
+        "styled system"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.chakra-ui-docs:styled-system",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "components",
+      "title": "Search Components",
+      "subtitle": "Chakra UI",
+      "description": "Find a Chakra UI component and open its page.",
+      "mode": "view",
+      "keywords": [
+        "components"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.chakra-ui-docs:components",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "hooks",
+      "title": "Search Hooks",
+      "subtitle": "Chakra UI",
+      "description": "Find a Chakra UI hook and open its page.",
+      "mode": "view",
+      "keywords": [
+        "hooks"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.chakra-ui-docs:hooks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.chakra-ui-docs",
+    "2050d4a2-b87d-42f3-826a-606b03dcbd2d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

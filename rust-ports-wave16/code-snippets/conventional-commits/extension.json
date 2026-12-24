@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.conventional-commits",
+  "slug": "conventional-commits",
+  "name": "Conventional Commits",
+  "version": "0.1.0",
+  "description": "Paste commit types such as feat and fix into the app you are using, and look up the message format.",
+  "author": "niemtec",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/conventional-commits/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Insert Conventional Commit Prefix",
+      "description": "Choose a commit type and paste it into the app you are using",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.conventional-commits:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "commit-message-structure",
+      "title": "View Conventional Commit Message Structure",
+      "description": "Read how a commit message is put together, with examples",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.conventional-commits:commit-message-structure",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.conventional-commits",
+    "04c81574-ec65-4945-aa27-7f47af60baeb"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

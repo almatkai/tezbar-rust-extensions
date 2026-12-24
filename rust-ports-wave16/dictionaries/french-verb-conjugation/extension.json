@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.french-verb-conjugation",
+  "slug": "french-verb-conjugation",
+  "name": "French Verb Conjugation",
+  "version": "0.1.0",
+  "description": "Conjugate about 7,000 French verbs in every mood and tense, including compound tenses and reflexive verbs.",
+  "author": "Joellee",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/french-verb-conjugation/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Conjugate",
+      "description": "Shows every form of a French verb.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "verb",
+          "placeholder": "aller",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.french-verb-conjugation:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.french-verb-conjugation",
+    "c4ea4e63-d763-4298-8702-a10fcaa95858"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

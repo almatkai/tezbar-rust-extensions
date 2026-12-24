@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.productboard",
+  "slug": "productboard",
+  "name": "Productboard",
+  "version": "0.1.0",
+  "description": "Read Productboard notes and objectives, and add notes written in Markdown.",
+  "author": "honzatmn",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/productboard/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "notes",
+      "title": "Notes",
+      "description": "Read notes and add new ones.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "USER_EMAIL",
+          "type": "textfield",
+          "required": false,
+          "title": "Default Said by",
+          "description": "Address filled in as the person who said it.",
+          "placeholder": "Enter valid email"
+        },
+        {
+          "name": "TAGS_DEFAULT",
+          "type": "textfield",
+          "required": false,
+          "title": "Default tags",
+          "description": "Tags filled in for new notes, separated by commas.",
+          "placeholder": "Enter tags (separate by comma)"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.productboard:notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "objectives",
+      "title": "Objectives",
+      "description": "See objectives and their status.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.productboard:objectives",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "PUBLIC_API_TOKEN",
+      "type": "password",
+      "required": true,
+      "title": "Public API Access token",
+      "description": "Access token from Workspace settings, Integrations, Public APIs.",
+      "placeholder": "Access token"
+    }
+  ],
+  "replaces": [
+    "raycast.productboard",
+    "7cf5ebac-a9cd-4f02-9571-1fd004cb052e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

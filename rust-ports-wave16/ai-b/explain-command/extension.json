@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.explain-command",
+  "slug": "explain-command",
+  "name": "Explain Command",
+  "version": "0.1.0",
+  "description": "Paste a terminal command and OpenAI explains what it does, part by part.",
+  "author": "maantje",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/explain-command/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "explain-command",
+      "title": "Explain Command",
+      "subtitle": "openai.com",
+      "description": "Get an explanation of a terminal command",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.explain-command:explain-command",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "OpenAI API key",
+      "description": "Your API key from platform.openai.com"
+    }
+  ],
+  "replaces": [
+    "raycast.explain-command",
+    "311fc59d-710f-4da2-a366-979711e5daae"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

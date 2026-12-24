@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.deepl-api-usage",
+  "slug": "deepl-api-usage",
+  "name": "DeepL API Usage",
+  "version": "0.1.0",
+  "description": "See how many characters your DeepL API keys have used. Keys are stored encrypted and can be sorted into used and unused.",
+  "author": "jaredliu233",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/deepl-api-usage/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Check API Usage",
+      "description": "Shows the used characters and the limit of every saved DeepL key.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.deepl-api-usage:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.deepl-api-usage",
+    "3a6e6447-9cd7-44e3-9643-0f8b042489b6"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,165 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nextcloud",
+  "slug": "nextcloud",
+  "name": "Nextcloud",
+  "version": "0.1.0",
+  "description": "Find files, favorites, activity, Deck tasks and notes on your Nextcloud.",
+  "author": "uetchy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nextcloud/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Files",
+      "subtitle": "Nextcloud",
+      "description": "Find files and folders by name.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "files_owner",
+          "type": "textfield",
+          "required": false,
+          "title": "Files Owner",
+          "description": "User whose files are searched, if it is not the user name.",
+          "placeholder": "username"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.nextcloud:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorites",
+      "title": "List Favorites",
+      "subtitle": "Nextcloud",
+      "description": "See files and folders that are marked with a star.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.nextcloud:favorites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "activity",
+      "title": "Show Activity",
+      "subtitle": "Nextcloud",
+      "description": "See what changed lately. The Activity app must be on.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.nextcloud:activity",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "deck",
+      "title": "Show Deck",
+      "subtitle": "Nextcloud",
+      "description": "See boards and tasks. The Deck app must be on.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.nextcloud:deck",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notes",
+      "title": "Show Notes",
+      "subtitle": "Nextcloud",
+      "description": "Read your notes. The Notes app must be on.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.nextcloud:notes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "hostname",
+      "type": "textfield",
+      "required": true,
+      "title": "Hostname",
+      "description": "Address of your Nextcloud. Without http:// or https:// in front, https:// is used.",
+      "placeholder": "cloud.example.com"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "The name you sign in with.",
+      "placeholder": "akira"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "App Password",
+      "description": "App password from Settings, Security, Devices and sessions.",
+      "placeholder": "supersecret"
+    },
+    {
+      "name": "scope",
+      "type": "textfield",
+      "required": false,
+      "title": "Search Scope",
+      "description": "Folder to search in, such as Documents. Empty means all files.",
+      "placeholder": "Empty or folder path (e.g. Documents)"
+    }
+  ],
+  "replaces": [
+    "raycast.nextcloud",
+    "9ae88b96-d7e8-45bb-b035-404f8400b073"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

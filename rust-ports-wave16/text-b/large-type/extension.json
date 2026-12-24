@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.large-type",
+  "slug": "large-type",
+  "name": "Large Type",
+  "version": "0.1.0",
+  "description": "Show a text in letters large enough to read across a room, with colored digits and symbols.",
+  "author": "gbarba",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/large-type/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Enter Text",
+      "description": "Type a text and see it in large letters.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.large-type:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-clipboard",
+      "title": "Show Clipboard",
+      "description": "Shows the copied text in large letters.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.large-type:show-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-selected-text",
+      "title": "Show Selected Text",
+      "description": "Shows the text selected in another app in large letters.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.large-type:show-selected-text",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "fontStyle",
+      "type": "dropdown",
+      "required": false,
+      "title": "Font Style",
+      "description": "The kind of letters.",
+      "data": [
+        {
+          "title": "Sans Serif Font",
+          "value": "sans-serif"
+        },
+        {
+          "title": "Monospaced Font",
+          "value": "monospace"
+        }
+      ]
+    },
+    {
+      "name": "indexedType",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Display settings",
+      "label": "Split by letter and index",
+      "description": "Put every character in its own numbered cell."
+    },
+    {
+      "name": "colorCode",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Color code numbers and symbols",
+      "description": "Give digits and symbols their own colors, so that O and 0 look different."
+    }
+  ],
+  "replaces": [
+    "raycast.large-type",
+    "00912a61-5dea-4907-905c-8ff35230b46a"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "window.visibility",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

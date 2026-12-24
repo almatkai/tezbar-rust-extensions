@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.simple-memo",
+  "slug": "simple-memo",
+  "name": "Simple Memo",
+  "version": "0.1.0",
+  "description": "Markdown memos kept on this computer: write, search and save a line at once.",
+  "author": "hyokwonkim",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/simple-memo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-memo",
+      "title": "Create Memo",
+      "subtitle": "Simple Memo",
+      "description": "Write a new memo",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.simple-memo:create-memo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-memos",
+      "title": "Search Memos",
+      "subtitle": "Simple Memo",
+      "description": "Find, read, edit and delete memos",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.simple-memo:search-memos",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-memo",
+      "title": "Quick Memo",
+      "subtitle": "Simple Memo",
+      "description": "Save the typed text as a memo",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "content",
+          "placeholder": "Type your memo content",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.simple-memo:quick-memo",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.simple-memo",
+    "6bf117a3-1669-4321-a0e5-7518bd303296"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

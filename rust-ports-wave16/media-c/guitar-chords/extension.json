@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.guitar-chords",
+  "slug": "guitar-chords",
+  "name": "Guitar Chords",
+  "version": "0.1.0",
+  "description": "Show fingerings for guitar chords as diagrams. Works offline after the first start.",
+  "author": "GastroGeek",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/guitar-chords/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "chords-quickfind",
+      "title": "Quickfind Chord",
+      "description": "Show the diagrams of one chord, for example key F# and suffix 7b5.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "chordKey",
+          "placeholder": "key",
+          "required": true,
+          "type": "text"
+        },
+        {
+          "name": "chordSuffix",
+          "placeholder": "suffix",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.guitar-chords:chords-quickfind",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "chords-search",
+      "title": "Search Chords",
+      "description": "Browse all chords by key or by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.guitar-chords:chords-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.guitar-chords",
+    "f9947328-f57a-4915-8eb5-ef34b05ae3be"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

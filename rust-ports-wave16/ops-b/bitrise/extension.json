@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bitrise",
+  "slug": "bitrise",
+  "name": "Bitrise",
+  "version": "0.1.0",
+  "description": "Follow your Bitrise builds, start new ones, list your apps and search the Step Library.",
+  "author": "ofalvai",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bitrise/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "builds",
+      "title": "Builds",
+      "description": "Running and finished builds of all apps or of one app.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.bitrise:builds",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "apps",
+      "title": "Apps",
+      "description": "Your apps, grouped by owner.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.bitrise:apps",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-build",
+      "title": "Start Build",
+      "description": "Choose an app and a workflow or pipeline, then start a build.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.bitrise:start-build",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "steps",
+      "title": "Search Step Library",
+      "description": "Search the public Bitrise Step Library.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.bitrise:steps",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Bitrise Token",
+      "description": "Create it in Bitrise under Account settings, Security.",
+      "placeholder": "Enter the token you created in your Profile Settings"
+    }
+  ],
+  "replaces": [
+    "raycast.bitrise",
+    "bfb6b557-f1ed-47df-ba06-194b6ee721c5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

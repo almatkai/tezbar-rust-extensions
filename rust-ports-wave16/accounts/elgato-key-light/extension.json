@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.elgato-key-light",
+  "slug": "elgato-key-light",
+  "name": "Elgato Key Light",
+  "version": "0.1.0",
+  "description": "Switch Elgato Key Lights on and off, change their brightness and color temperature, and save presets.",
+  "author": "thomas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/elgato-key-light/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "configure-target-lights",
+      "title": "Configure Target Lights",
+      "subtitle": "Elgato Key Light",
+      "description": "Choose which lamps the other commands control, or add a lamp by its address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.elgato-key-light:configure-target-lights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "discoverLights",
+      "title": "Discover Lights",
+      "subtitle": "Elgato Key Light",
+      "description": "Search the network for Key Lights again",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.elgato-key-light:discoverLights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle",
+      "title": "Toggle Lights",
+      "subtitle": "Elgato Key Light",
+      "description": "Switch the chosen lamps on or off",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.elgato-key-light:toggle",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "increaseBrightness",
+      "title": "Increase Brightness",
+      "subtitle": "Elgato Key Light",
+      "description": "Make the chosen lamps 5% brighter",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.elgato-key-light:increaseBrightness",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "decreaseBrightness",
+      "title": "Decrease Brightness",
+      "subtitle": "Elgato Key Light",
+      "description": "Make the chosen lamps 5% darker",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.elgato-key-light:decreaseBrightness",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "increaseTemperature",
+      "title": "Warmer Color Temperature",
+      "subtitle": "Elgato Key Light",
+      "description": "Make the light of the chosen lamps warmer",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.elgato-key-light:increaseTemperature",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "decreaseTemperature",
+      "title": "Cooler Color Temperature",
+      "subtitle": "Elgato Key Light",
+      "description": "Make the light of the chosen lamps cooler",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.elgato-key-light:decreaseTemperature",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "apply-preset",
+      "title": "Apply Preset",
+      "subtitle": "Elgato Key Light",
+      "description": "Use, create, change or delete presets for brightness and warmth",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.elgato-key-light:apply-preset",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.elgato-key-light",
+    "7175144e-e332-4679-9153-a9e4827fd991"
+  ],
+  "capabilities": [
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

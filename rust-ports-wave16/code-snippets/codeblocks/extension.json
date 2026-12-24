@@ -1,0 +1,52 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.codeblocks",
+  "slug": "codeblocks",
+  "name": "CodeBlocks",
+  "version": "0.1.0",
+  "description": "Give every code block in a selected or copied Markdown text the same language.",
+  "author": "isfeng",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/codeblocks/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Set Language",
+      "subtitle": "CodeBlocks",
+      "description": "Set the language of all code blocks in the selected or copied Markdown",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.codeblocks:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.codeblocks",
+    "466bb6b7-9a97-4fa8-832e-d4c3e846842e"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

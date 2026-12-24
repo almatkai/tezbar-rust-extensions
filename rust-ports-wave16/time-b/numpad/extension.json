@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.numpad",
+  "slug": "numpad",
+  "name": "NumPad",
+  "version": "0.1.0",
+  "description": "An on-screen number pad that builds a number or a sum and copies or pastes it into another app.",
+  "author": "paulovictor237",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/numpad/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "NumPad Keyboard",
+      "description": "Opens the number pad.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.numpad:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.numpad",
+    "ba7129a0-2c8d-4e2d-a94f-68223f32ad7b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

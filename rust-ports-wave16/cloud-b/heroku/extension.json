@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.heroku",
+  "slug": "heroku",
+  "name": "Heroku",
+  "version": "0.1.0",
+  "description": "Look at Heroku apps, their builds, logs and config vars, and change config vars.",
+  "author": "Yukai",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/heroku/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "apps",
+      "title": "Apps List",
+      "subtitle": "Heroku",
+      "description": "See your apps, their builds, logs and config vars.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.heroku:apps",
+        "recommendation": 0
+      },
+      "refreshMs": 10000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "API key from the Heroku account settings.",
+      "placeholder": "Enter your Heroku API Key"
+    }
+  ],
+  "replaces": [
+    "raycast.heroku",
+    "805dde09-7a9b-41c7-b61c-b6a3de255022"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

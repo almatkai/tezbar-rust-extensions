@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.project-hub",
+  "slug": "project-hub",
+  "name": "Project Hub",
+  "version": "0.1.0",
+  "description": "Keep the links of each project together, search them and open them all at once.",
+  "author": "rodrigoarias",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/project-hub/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-projects",
+      "title": "Manage Projects",
+      "subtitle": "Project Hub",
+      "description": "Your projects and their links",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.project-hub:manage-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "maxRecentProjects",
+      "type": "dropdown",
+      "required": false,
+      "default": "3",
+      "title": "Max Recent Projects",
+      "description": "How many recently opened projects are at the top",
+      "data": [
+        {
+          "title": "1",
+          "value": "1"
+        },
+        {
+          "title": "2",
+          "value": "2"
+        },
+        {
+          "title": "3",
+          "value": "3"
+        },
+        {
+          "title": "4",
+          "value": "4"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "6",
+          "value": "6"
+        },
+        {
+          "title": "7",
+          "value": "7"
+        },
+        {
+          "title": "8",
+          "value": "8"
+        },
+        {
+          "title": "9",
+          "value": "9"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.project-hub",
+    "a882310e-87c2-43b1-9ff9-23acaff613e6"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.splitwise",
+  "slug": "splitwise",
+  "name": "Splitwise",
+  "version": "0.1.0",
+  "description": "Add shared expenses to Splitwise, and view, change or delete the ones you have.",
+  "author": "ilian",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/splitwise/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "add-expense",
+      "title": "Add Expense",
+      "subtitle": "View balances and add expenses",
+      "description": "See balances and split a new expense with a friend or a group",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.splitwise:add-expense",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-expenses",
+      "title": "List Expenses",
+      "subtitle": "View expenses",
+      "description": "View, change and delete your expenses",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.splitwise:list-expenses",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "personalAccessToken",
+      "type": "password",
+      "required": true,
+      "title": "Personal Access Token",
+      "description": "API key of an application you register at secure.splitwise.com/apps",
+      "placeholder": "API Key"
+    },
+    {
+      "name": "loadingLimit",
+      "type": "dropdown",
+      "required": true,
+      "default": "250",
+      "title": "Loading Limit",
+      "description": "How many of the newest expenses to load",
+      "data": [
+        {
+          "value": "100",
+          "title": "100"
+        },
+        {
+          "value": "250",
+          "title": "250"
+        },
+        {
+          "value": "500",
+          "title": "500"
+        },
+        {
+          "value": "750",
+          "title": "750"
+        },
+        {
+          "value": "1000",
+          "title": "1000"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.splitwise",
+    "d27bc7e1-39d8-4c7c-923c-71f4e3125e19"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

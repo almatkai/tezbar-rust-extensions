@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.taskplane",
+  "slug": "taskplane",
+  "name": "Taskplane",
+  "version": "0.1.0",
+  "description": "Tasks of your Taskplane workspaces. The Taskplane service did not answer in December 2026.",
+  "author": "albingroen",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/taskplane/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "browse-tasks",
+      "title": "Browse Tasks",
+      "subtitle": "Taskplane",
+      "description": "Workspaces and their tasks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.taskplane:browse-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "subtitle": "Taskplane",
+      "description": "Add a task to a workspace",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.taskplane:create-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sign-out",
+      "title": "Sign Out",
+      "subtitle": "Taskplane",
+      "description": "Forget the saved sign-in",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.taskplane:sign-out",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.taskplane",
+    "bcb4060b-cf10-4104-9f90-d2e22b7422d4"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

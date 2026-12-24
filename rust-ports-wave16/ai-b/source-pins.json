@@ -1,0 +1,203 @@
+[
+  {
+    "slug": "kagi-fastgpt",
+    "storeId": "a58c8f3c-502e-447c-b104-5bd911adbf92",
+    "storeUrl": "https://www.raycast.com/http.james/kagi-fastgpt",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kagi-fastgpt/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ask": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mem0",
+    "storeId": "3b6a75a1-3590-42b7-be0d-bfecff73f6f3",
+    "storeUrl": "https://www.raycast.com/dev_khant/mem0",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mem0/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "add-memories": "view",
+      "get-memories": "view",
+      "search-memories": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "openrouter-quick-actions",
+    "storeId": "e5e43246-bbcc-42a8-a51f-64d8f5a0230b",
+    "storeUrl": "https://www.raycast.com/hugo_gresse/openrouter-quick-actions",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/openrouter-quick-actions/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "summarize": "view",
+      "proofread": "view",
+      "proofread-no-ui": "no-view",
+      "custom": "view",
+      "execute": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ai-humanizer",
+    "storeId": "a1ddb86a-eccf-4c7b-a9b3-e8517c44dd66",
+    "storeUrl": "https://www.raycast.com/frolik/ai-humanizer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ai-humanizer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "grammaring",
+    "storeId": "d23dd475-1f6f-4fce-a437-f6c6a7f0c973",
+    "storeUrl": "https://www.raycast.com/valenradovich/grammaring",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/grammaring/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "fix-fact-text": "no-view",
+      "fix-fact-text-input": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fix-language",
+    "storeId": "50f9b071-5683-4c0c-9556-527c3d1d85d9",
+    "storeUrl": "https://www.raycast.com/tin5451/fix-language",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fix-language/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "switch-selected-language": "no-view",
+      "switch-clipboard-language": "no-view",
+      "fix-language": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ai-code-namer",
+    "storeId": "24cf5bb9-0c45-4dbc-8b89-293c5b08fcff",
+    "storeUrl": "https://www.raycast.com/HunterJi/ai-code-namer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ai-code-namer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "name-variable": "view",
+      "name-function": "view",
+      "name-class": "view",
+      "name-constant": "view",
+      "name-type": "view",
+      "name-file": "view",
+      "name-module": "view",
+      "name-enum": "view",
+      "name-folder": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "explain-command",
+    "storeId": "311fc59d-710f-4da2-a366-979711e5daae",
+    "storeUrl": "https://www.raycast.com/maantje/explain-command",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/explain-command/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "explain-command": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tokenizer",
+    "storeId": "36201a42-aa49-40bb-bf1c-71de2b992ba8",
+    "storeUrl": "https://www.raycast.com/ashleymavericks/tokenizer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tokenizer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "tokenizeSelected": "no-view",
+      "tokenizeClipboard": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cursor-costs",
+    "storeId": "8fb0ec88-669f-4405-ae37-67cd9a922873",
+    "storeUrl": "https://www.raycast.com/Shadeov/cursor-costs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cursor-costs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "cursor-costs-menu": "menu-bar",
+      "cursor-costs-list": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "commit-message-generator",
+    "storeId": "d9d4a99b-88ad-4047-804d-9bb96aac23e7",
+    "storeUrl": "https://www.raycast.com/rokartur/commit-message-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/commit-message-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-random-commit-message": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ai-text-to-calendar",
+    "storeId": "50c16957-cd93-4b76-94a5-ef4ed63e1287",
+    "storeUrl": "https://www.raycast.com/izm51/ai-text-to-calendar",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ai-text-to-calendar/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ai-text-to-calendar": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "citation-generator",
+    "storeId": "46371f95-d5dc-49ac-9073-70509653a3c1",
+    "storeUrl": "https://www.raycast.com/AbhinavPalacharla/citation-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/citation-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-citation": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

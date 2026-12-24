@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sun-moon-times",
+  "slug": "sun-moon-times",
+  "name": "Sun/Moon Times",
+  "version": "0.1.0",
+  "description": "Finds a city and shows when the Sun and the Moon rise and set there on any day. Cities can be kept as favorites.",
+  "author": "DannySeidel",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sun-moon-times/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Sun/Moon Times",
+      "description": "Finds a city and shows its sunrise, sunset, twilight and moon times.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sun-moon-times:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.sun-moon-times",
+    "b4f76da2-8af2-4f08-b4cd-e5673375d0e6"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

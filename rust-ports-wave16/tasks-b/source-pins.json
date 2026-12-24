@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "checklist",
+    "storeId": "fa25536f-5917-4707-8fd4-d7a10e69e939",
+    "storeUrl": "https://www.raycast.com/zeekrey/checklist",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/checklist/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "show-checklists": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "everhour",
+    "storeId": "648e97f7-ece1-41d9-a446-124ebb3b4105",
+    "storeUrl": "https://www.raycast.com/farisaziz12/everhour",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/everhour/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "recentTasks": "view",
+      "currentTimer": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "clockify",
+    "storeId": "67e9580a-4744-45ef-836a-54ab71eaab3f",
+    "storeUrl": "https://www.raycast.com/isma/clockify",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/clockify/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "clockifymenu": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jira-time-tracking",
+    "storeId": "c92432c7-2769-4f79-b407-6666aa009d12",
+    "storeUrl": "https://www.raycast.com/niallpaterson/jira-time-tracking",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jira-time-tracking/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "viewLoggedTime": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "redmine",
+    "storeId": "0709e4ed-7392-4cfc-9601-50e374fa0792",
+    "storeUrl": "https://www.raycast.com/jwickers/redmine",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/redmine/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open-issues": "view",
+      "created-by-me": "view",
+      "issue": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-issues"
+    ]
+  },
+  {
+    "slug": "taskplane",
+    "storeId": "bcb4060b-cf10-4104-9f90-d2e22b7422d4",
+    "storeUrl": "https://www.raycast.com/albingroen/taskplane",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/taskplane/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "browse-tasks": "view",
+      "create-task": "view",
+      "sign-out": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "plane",
+    "storeId": "a5b4ce18-4a2d-4e9a-88a8-32976e8f7ddc",
+    "storeUrl": "https://www.raycast.com/makeplane/plane",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/plane/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-work-item": "view",
+      "search-work-items": "view",
+      "search-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shortcut",
+    "storeId": "5a56d9d1-a9d4-4fd6-bd2c-8d6631f2ccff",
+    "storeUrl": "https://www.raycast.com/Yukai/shortcut",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shortcut/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "assigned-stories": "view",
+      "show-iterations": "view",
+      "show-epics": "view",
+      "create-story": "view",
+      "search-stories": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "outline-document-search",
+    "storeId": "ec0cc667-e930-4c84-9647-54f9887997f7",
+    "storeUrl": "https://www.raycast.com/dnlfrst/outline-document-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/outline-document-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-outline-documents": "view",
+      "manage-outline-instances": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "google-calendar-quickadd",
+    "storeId": "7d9bd3fc-fdc1-4feb-bf47-76e5adcb0e92",
+    "storeUrl": "https://www.raycast.com/ben_aguirre/google-calendar-quickadd",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/google-calendar-quickadd/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-event": "no-view",
+      "select-default-calendar": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jira2git",
+    "storeId": "c2bb2274-52d3-4317-b33d-4190f060b279",
+    "storeUrl": "https://www.raycast.com/ipiranhaa/jira2git",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jira2git/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "transform": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "project-hub",
+    "storeId": "a882310e-87c2-43b1-9ff9-23acaff613e6",
+    "storeUrl": "https://www.raycast.com/rodrigoarias/project-hub",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/project-hub/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "manage-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "simple-memo",
+    "storeId": "6bf117a3-1669-4321-a0e5-7518bd303296",
+    "storeUrl": "https://www.raycast.com/hyokwonkim/simple-memo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/simple-memo/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-memo": "view",
+      "search-memos": "view",
+      "quick-memo": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

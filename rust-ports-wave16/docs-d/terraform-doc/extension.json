@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.terraform-doc",
+  "slug": "terraform-doc",
+  "name": "Terraform Doc",
+  "version": "0.1.0",
+  "description": "Read the documentation of Terraform providers for any published version.",
+  "author": "shopping-jaws",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/terraform-doc/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list_providers",
+      "title": "Terraform Doc",
+      "subtitle": "Terraform",
+      "description": "Pick a provider and a version, then read about its resources and data sources.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.terraform-doc:list_providers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list_history",
+      "title": "Terraform Doc History",
+      "subtitle": "Terraform",
+      "description": "Return to the Terraform pages you opened before.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.terraform-doc:list_history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.terraform-doc",
+    "1c142f78-8fe1-413a-9655-78fc7a164750"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

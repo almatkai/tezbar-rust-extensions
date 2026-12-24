@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "guerrilla-mail",
+    "storeId": "e4899a36-d0f1-481c-bd7e-db1b42927597",
+    "storeUrl": "https://www.raycast.com/krsntn/guerrilla-mail",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/guerrilla-mail/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate_random_email_address": "no-view",
+      "create_email_address": "no-view",
+      "email_accounts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fastmail-masked-email",
+    "storeId": "20db0004-783e-4524-b7a9-c8ae0ffe755a",
+    "storeUrl": "https://www.raycast.com/LightQuantum/fastmail-masked-email",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fastmail-masked-email/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create": "view",
+      "list": "view",
+      "create-quick": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hubspot",
+    "storeId": "d9c3d3e0-f976-4532-a3ca-15c9f9ece893",
+    "storeUrl": "https://www.raycast.com/harisvsulaiman/hubspot",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hubspot/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "contacts": "view",
+      "companies": "view",
+      "deals": "view",
+      "calls": "view",
+      "communications": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "webflow-sites",
+    "storeId": "495a8d50-ba96-46f0-b658-a032668cda56",
+    "storeUrl": "https://www.raycast.com/peeks/webflow-sites",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/webflow-sites/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "postman",
+    "storeId": "dffa9ebf-bc07-4dd0-9e57-cc58a7428a9f",
+    "storeUrl": "https://www.raycast.com/tarikyildizci/postman",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/postman/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "sendRequest": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "firecrawl",
+    "storeId": "91cdd3df-7d0e-4ed6-bfcd-beba6a08cc06",
+    "storeUrl": "https://www.raycast.com/firecrawl/firecrawl",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/firecrawl/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open-firecrawl": "no-view",
+      "generate-llms-txt": "view"
+    },
+    "aiToolsNotPorted": [
+      "deep-research",
+      "search-web",
+      "scrape"
+    ]
+  },
+  {
+    "slug": "tana",
+    "storeId": "acf103d2-edfa-4836-b881-fd56d317d322",
+    "storeUrl": "https://www.raycast.com/cheslip/tana",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tana/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "quickAddCommand": "view",
+      "manageTargetNodesCommand": "view",
+      "manageSupertagsCommand": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "upnote",
+    "storeId": "8794944f-2624-4bb0-89f6-b36d1d2b6a27",
+    "storeUrl": "https://www.raycast.com/ujjwal1998/upnote",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/upnote/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-note": "view",
+      "view-tag": "view",
+      "create-notebook": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "oura",
+    "storeId": "bdd625bb-5778-4e22-9a20-0d60b6c12ccc",
+    "storeUrl": "https://www.raycast.com/Rob/oura",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/oura/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "summary": "no-view",
+      "workouts": "view",
+      "readiness": "view",
+      "sleep": "view",
+      "activity": "view",
+      "resilience": "view",
+      "stress": "view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "whoop",
+    "storeId": "86ca3e99-8714-40ff-817c-0d17221dd5ad",
+    "storeUrl": "https://www.raycast.com/josha1len/whoop",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/whoop/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "overview": "no-view",
+      "biometrics": "view",
+      "workouts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lifx",
+    "storeId": "dd954ab2-ab58-46d7-80c8-fa76a773899a",
+    "storeUrl": "https://www.raycast.com/felixb1010/lifx",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lifx/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "viewScenes": "view",
+      "viewEffects": "view",
+      "turnOnAllLights": "no-view",
+      "turnOffAllLights": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "elgato-key-light",
+    "storeId": "7175144e-e332-4679-9153-a9e4827fd991",
+    "storeUrl": "https://www.raycast.com/thomas/elgato-key-light",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/elgato-key-light/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "configure-target-lights": "view",
+      "discoverLights": "no-view",
+      "toggle": "no-view",
+      "increaseBrightness": "no-view",
+      "decreaseBrightness": "no-view",
+      "increaseTemperature": "no-view",
+      "decreaseTemperature": "no-view",
+      "apply-preset": "view"
+    },
+    "aiToolsNotPorted": [
+      "apply-preset",
+      "create-preset",
+      "get-presets",
+      "get-lights",
+      "turn-on",
+      "turn-off",
+      "update-settings"
+    ]
+  },
+  {
+    "slug": "github-profile",
+    "storeId": "720ba690-c227-4168-aef1-913bc1c813fb",
+    "storeUrl": "https://www.raycast.com/ViGeng/github-profile",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/github-profile/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "show-github-profile": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

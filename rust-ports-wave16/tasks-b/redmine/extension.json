@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.redmine",
+  "slug": "redmine",
+  "name": "Redmine",
+  "version": "0.1.0",
+  "description": "Open Redmine issues by project: all, created by you or assigned to you. Change status, person and priority, and add notes.",
+  "author": "jwickers",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/redmine/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-issues",
+      "title": "Open Issues",
+      "description": "All open issues",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.redmine:open-issues",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "created-by-me",
+      "title": "Created by Me",
+      "description": "Open issues you created",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.redmine:created-by-me",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "issue",
+      "title": "My Issues",
+      "description": "Open issues assigned to you",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.redmine:issue",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "domain",
+      "type": "textfield",
+      "required": true,
+      "title": "Redmine Domain",
+      "description": "Address of your Redmine, with port and path if it has them",
+      "placeholder": "mycompany.redmine.org"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "API access key from the page My account of your Redmine"
+    },
+    {
+      "name": "redIssues",
+      "type": "textfield",
+      "required": false,
+      "default": "Critical,Urgent",
+      "title": "Red Issues Priorities",
+      "description": "Priorities with a red dot, separated by commas"
+    },
+    {
+      "name": "orangeIssues",
+      "type": "textfield",
+      "required": false,
+      "default": "High",
+      "title": "Orange Issues Priorities",
+      "description": "Priorities with an orange dot, separated by commas"
+    },
+    {
+      "name": "blueIssues",
+      "type": "textfield",
+      "required": false,
+      "default": "Low",
+      "title": "Blue Issues Priorities",
+      "description": "Priorities with a blue dot, separated by commas"
+    }
+  ],
+  "replaces": [
+    "raycast.redmine",
+    "0709e4ed-7392-4cfc-9601-50e374fa0792"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

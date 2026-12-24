@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.citation-generator",
+  "slug": "citation-generator",
+  "name": "Citation Generator",
+  "version": "0.1.0",
+  "description": "Get an MLA citation for a web page and copy it. The page details come from formatically.com.",
+  "author": "AbhinavPalacharla",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/citation-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-citation",
+      "title": "Generate Citation",
+      "description": "Create an MLA citation from a web address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.citation-generator:generate-citation",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.citation-generator",
+    "46371f95-d5dc-49ac-9073-70509653a3c1"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

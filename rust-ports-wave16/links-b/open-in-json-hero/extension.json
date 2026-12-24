@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.open-in-json-hero",
+  "slug": "open-in-json-hero",
+  "name": "Open in JSON Hero",
+  "version": "0.1.0",
+  "description": "Look at the JSON in your clipboard with JSON Hero, on its website or on your own server.",
+  "author": "maverickdotdev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/open-in-json-hero/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open in JSON Hero",
+      "description": "Upload the JSON in your clipboard and open it in JSON Hero.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "title",
+          "placeholder": "Untitled",
+          "required": false,
+          "type": "text"
+        },
+        {
+          "name": "ttl",
+          "placeholder": "TTL",
+          "required": false,
+          "type": "dropdown",
+          "data": [
+            {
+              "title": "1 minute",
+              "value": "60"
+            },
+            {
+              "title": "5 minutes",
+              "value": "300"
+            },
+            {
+              "title": "15 minutes",
+              "value": "900"
+            },
+            {
+              "title": "30 minutes",
+              "value": "1800"
+            },
+            {
+              "title": "1 hour",
+              "value": "3600"
+            },
+            {
+              "title": "6 hour",
+              "value": "21600"
+            },
+            {
+              "title": "12 hour",
+              "value": "43200"
+            },
+            {
+              "title": "1 day",
+              "value": "86400"
+            },
+            {
+              "title": "3 days",
+              "value": "259200"
+            },
+            {
+              "title": "1 week",
+              "value": "604800"
+            },
+            {
+              "title": "1 month",
+              "value": "2592000"
+            },
+            {
+              "title": "Eternity",
+              "value": "0"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.open-in-json-hero:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "ttl",
+      "type": "dropdown",
+      "required": false,
+      "default": "86400",
+      "title": "Keep the file for:",
+      "description": "When JSON Hero deletes the file.",
+      "data": [
+        {
+          "title": "1 minute",
+          "value": "60"
+        },
+        {
+          "title": "5 minutes",
+          "value": "300"
+        },
+        {
+          "title": "15 minutes",
+          "value": "900"
+        },
+        {
+          "title": "30 minutes",
+          "value": "1800"
+        },
+        {
+          "title": "1 hour",
+          "value": "3600"
+        },
+        {
+          "title": "6 hour",
+          "value": "21600"
+        },
+        {
+          "title": "12 hour",
+          "value": "43200"
+        },
+        {
+          "title": "1 day",
+          "value": "86400"
+        },
+        {
+          "title": "3 days",
+          "value": "259200"
+        },
+        {
+          "title": "1 week",
+          "value": "604800"
+        },
+        {
+          "title": "1 month",
+          "value": "2592000"
+        },
+        {
+          "title": "Eternity",
+          "value": "0"
+        }
+      ]
+    },
+    {
+      "name": "domain",
+      "type": "textfield",
+      "required": false,
+      "default": "https://jsonhero.io",
+      "title": "Domain to use:",
+      "description": "Address of the JSON Hero server, without a path.",
+      "placeholder": "https://jsonhero.io or http://localhost:8787"
+    }
+  ],
+  "replaces": [
+    "raycast.open-in-json-hero",
+    "8b6e566a-bfef-44ab-b3e6-aacaae536138"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

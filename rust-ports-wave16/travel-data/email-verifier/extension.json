@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.email-verifier",
+  "slug": "email-verifier",
+  "name": "Email Verifier",
+  "version": "0.1.0",
+  "description": "Find out whether an email address can receive mail, and whether it is disposable, a role account or from a free provider. The address is sent to the public AfterShip checker.",
+  "author": "HerbertLu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/email-verifier/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "email-verifier",
+      "title": "Check Email",
+      "description": "Check one address without writing to it",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "email",
+          "placeholder": "email@example.com",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.email-verifier:email-verifier",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.email-verifier",
+    "7ebfb681-ae82-429f-abb9-f354e958a930"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

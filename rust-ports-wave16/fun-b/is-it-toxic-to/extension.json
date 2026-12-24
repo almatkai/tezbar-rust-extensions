@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.is-it-toxic-to",
+  "slug": "is-it-toxic-to",
+  "name": "Is It Toxic To?",
+  "version": "0.1.0",
+  "description": "Tells whether a plant is known to be toxic to cats, dogs or horses.",
+  "author": "chesterhow",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/is-it-toxic-to/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Is It Toxic To?",
+      "description": "Searches plants that are toxic to pets",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.is-it-toxic-to:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.is-it-toxic-to",
+    "36123e39-6143-4315-b5f8-21dc6372f3e5"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

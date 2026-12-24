@@ -1,0 +1,280 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.advanced-replace",
+  "slug": "advanced-replace",
+  "name": "Advanced Replace",
+  "version": "0.1.0",
+  "description": "Save regular expressions that replace or cut out text, and run them on the selected or copied text.",
+  "author": "rocksack",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/advanced-replace/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "advanced-replace",
+      "title": "Extract and Replace Text",
+      "description": "Create, sort and run your rules.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.advanced-replace:advanced-replace",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-slot-1",
+      "title": "Quick Slot 1",
+      "subtitle": "Regex Replace",
+      "description": "Runs the rule assigned to Quick Slot 1 on the selected or copied text. Assign one in Extract and Replace Text and give this command a hotkey.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "resultType",
+          "type": "dropdown",
+          "required": false,
+          "default": "paste",
+          "title": "Result Action",
+          "description": "Whether the new text is pasted or copied.",
+          "data": [
+            {
+              "title": "Paste",
+              "value": "paste"
+            },
+            {
+              "title": "Copy",
+              "value": "copy"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.advanced-replace:quick-slot-1",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-slot-2",
+      "title": "Quick Slot 2",
+      "subtitle": "Regex Replace",
+      "description": "Runs the rule assigned to Quick Slot 2 on the selected or copied text. Assign one in Extract and Replace Text and give this command a hotkey.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "resultType",
+          "type": "dropdown",
+          "required": false,
+          "default": "paste",
+          "title": "Result Action",
+          "description": "Whether the new text is pasted or copied.",
+          "data": [
+            {
+              "title": "Paste",
+              "value": "paste"
+            },
+            {
+              "title": "Copy",
+              "value": "copy"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.advanced-replace:quick-slot-2",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-slot-3",
+      "title": "Quick Slot 3",
+      "subtitle": "Regex Replace",
+      "description": "Runs the rule assigned to Quick Slot 3 on the selected or copied text. Assign one in Extract and Replace Text and give this command a hotkey.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "resultType",
+          "type": "dropdown",
+          "required": false,
+          "default": "paste",
+          "title": "Result Action",
+          "description": "Whether the new text is pasted or copied.",
+          "data": [
+            {
+              "title": "Paste",
+              "value": "paste"
+            },
+            {
+              "title": "Copy",
+              "value": "copy"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.advanced-replace:quick-slot-3",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-slot-4",
+      "title": "Quick Slot 4",
+      "subtitle": "Regex Replace",
+      "description": "Runs the rule assigned to Quick Slot 4 on the selected or copied text. Assign one in Extract and Replace Text and give this command a hotkey.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "resultType",
+          "type": "dropdown",
+          "required": false,
+          "default": "paste",
+          "title": "Result Action",
+          "description": "Whether the new text is pasted or copied.",
+          "data": [
+            {
+              "title": "Paste",
+              "value": "paste"
+            },
+            {
+              "title": "Copy",
+              "value": "copy"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.advanced-replace:quick-slot-4",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-slot-5",
+      "title": "Quick Slot 5",
+      "subtitle": "Regex Replace",
+      "description": "Runs the rule assigned to Quick Slot 5 on the selected or copied text. Assign one in Extract and Replace Text and give this command a hotkey.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "resultType",
+          "type": "dropdown",
+          "required": false,
+          "default": "paste",
+          "title": "Result Action",
+          "description": "Whether the new text is pasted or copied.",
+          "data": [
+            {
+              "title": "Paste",
+              "value": "paste"
+            },
+            {
+              "title": "Copy",
+              "value": "copy"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.advanced-replace:quick-slot-5",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-slot-6",
+      "title": "Quick Slot 6",
+      "subtitle": "Regex Replace",
+      "description": "Runs the rule assigned to Quick Slot 6 on the selected or copied text. Assign one in Extract and Replace Text and give this command a hotkey.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "resultType",
+          "type": "dropdown",
+          "required": false,
+          "default": "paste",
+          "title": "Result Action",
+          "description": "Whether the new text is pasted or copied.",
+          "data": [
+            {
+              "title": "Paste",
+              "value": "paste"
+            },
+            {
+              "title": "Copy",
+              "value": "copy"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.advanced-replace:quick-slot-6",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.advanced-replace",
+    "bdd1916c-bf4e-4845-8fbd-1757677286b6"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nato-phonetic-alphabet",
+  "slug": "nato-phonetic-alphabet",
+  "name": "NATO Phonetic Alphabet",
+  "version": "0.1.0",
+  "description": "Spell words with Alfa, Bravo, Charlie and the rest of the NATO alphabet.",
+  "author": "jns",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nato-phonetic-alphabet/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "full-alphabet",
+      "title": "Full Alphabet",
+      "description": "All code words with their pronunciation.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nato-phonetic-alphabet:full-alphabet",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "spell",
+      "title": "Spell",
+      "description": "Spells a text with code words.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "Term",
+          "placeholder": "boat",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nato-phonetic-alphabet:spell",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.nato-phonetic-alphabet",
+    "6f2b7f76-a82c-4017-865f-5af0b72f74a7"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

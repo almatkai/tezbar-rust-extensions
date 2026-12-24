@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.time-until-i-do",
+  "slug": "time-until-i-do",
+  "name": "Time Until I Do",
+  "version": "0.1.0",
+  "description": "Counts down the days, hours, minutes and seconds until your wedding, birthday, holiday or another big day.",
+  "author": "MuhaddiMu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/time-until-i-do/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Big Day Countdown",
+      "description": "Shows the time left until your big day.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.time-until-i-do:index",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "bigDayDate",
+      "type": "textfield",
+      "required": true,
+      "title": "Big Day Date",
+      "description": "The date, written like 2027-06-12. A time can follow, like 2027-06-12 15:30.",
+      "placeholder": "YYYY-MM-DD"
+    },
+    {
+      "name": "bigDayName",
+      "type": "textfield",
+      "required": true,
+      "title": "Big Day Name",
+      "description": "What you are looking forward to.",
+      "placeholder": "Give your big day a name"
+    }
+  ],
+  "replaces": [
+    "raycast.time-until-i-do",
+    "7ac1f2a4-99d5-432a-97cb-af384ec66659"
+  ],
+  "capabilities": [
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

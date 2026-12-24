@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.search-regexp",
+  "slug": "search-regexp",
+  "name": "Regular Expressions Search",
+  "version": "0.1.0",
+  "description": "Find a ready-made JavaScript regular expression, from email addresses to the ZIP codes of each country.",
+  "author": "musienkoyuriy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/search-regexp/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchRegexp",
+      "title": "Search RegExp",
+      "description": "Search regular expressions, copy one or try it on regex101.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.search-regexp:searchRegexp",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.search-regexp",
+    "e3981d93-b534-4095-b174-d803d84555b7"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

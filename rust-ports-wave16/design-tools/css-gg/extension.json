@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.css-gg",
+  "slug": "css-gg",
+  "name": "CSS.GG",
+  "version": "0.1.0",
+  "description": "Find CSS.GG icons and symbols, and copy or paste them.",
+  "author": "astrit",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/css-gg/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "css-gg",
+      "title": "Search Icons",
+      "subtitle": "css.gg",
+      "description": "Find a CSS.GG icon and copy or paste its SVG.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.css-gg:css-gg",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "css-gg-glyphs",
+      "title": "Search Glyphs",
+      "subtitle": "css.gg",
+      "description": "Find a symbol, such as an arrow or a currency sign.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.css-gg:css-gg-glyphs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.css-gg",
+    "42280646-38ba-4d5a-aaef-dfe18eec916a"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

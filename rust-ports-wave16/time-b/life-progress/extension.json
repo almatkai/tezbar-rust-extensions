@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.life-progress",
+  "slug": "life-progress",
+  "name": "Life Progress",
+  "version": "0.1.0",
+  "description": "Shows how much of today, the week, the month, the year and an 80-year life has passed, and counts down to dates you save.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/life-progress/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "life-progress",
+      "title": "Life Progress",
+      "description": "Lists passed and remaining time, and your own countdown dates.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.life-progress:life-progress",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "life-progress-menubar",
+      "title": "Life Progress Menubar",
+      "description": "Keeps the progress of the day, week, month or year in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "interval": "5m",
+      "preferences": [
+        {
+          "name": "colorIcon",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Colorful Icon",
+          "description": "Use a coloured ring as the icon."
+        },
+        {
+          "name": "showTitle",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show Title",
+          "description": "Show the numbers next to the icon."
+        },
+        {
+          "name": "hour24",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "24 Hour",
+          "description": "Write the time with 24 hours."
+        },
+        {
+          "name": "commandMetadata",
+          "type": "dropdown",
+          "required": false,
+          "default": "Year",
+          "title": "Menubar Progress",
+          "description": "The period shown next to the icon.",
+          "data": [
+            {
+              "title": "Day",
+              "value": "Day"
+            },
+            {
+              "title": "Week",
+              "value": "Week"
+            },
+            {
+              "title": "Month",
+              "value": "Month"
+            },
+            {
+              "title": "Year",
+              "value": "Year"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.life-progress:life-progress-menubar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "showProgressBar",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show Progress Bar",
+      "description": "Show a bar and a percentage next to each line."
+    },
+    {
+      "name": "countdownDateFirst",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Countdown Date First",
+      "description": "Put the countdowns above the facts about your life."
+    },
+    {
+      "name": "birthday",
+      "type": "textfield",
+      "required": false,
+      "default": "1995-01-01",
+      "title": "Birthday",
+      "description": "Your date of birth, written like 1995-01-01.",
+      "placeholder": "1995-01-01"
+    },
+    {
+      "name": "weekStart",
+      "type": "dropdown",
+      "required": false,
+      "default": "Sunday",
+      "title": "Week Start",
+      "description": "The first day of your week.",
+      "data": [
+        {
+          "title": "Sunday",
+          "value": "Sunday"
+        },
+        {
+          "title": "Monday",
+          "value": "Monday"
+        },
+        {
+          "title": "Tuesday",
+          "value": "Tuesday"
+        },
+        {
+          "title": "Wednesday",
+          "value": "Wednesday"
+        },
+        {
+          "title": "Thursday",
+          "value": "Thursday"
+        },
+        {
+          "title": "Friday",
+          "value": "Friday"
+        },
+        {
+          "title": "Saturday",
+          "value": "Saturday"
+        }
+      ]
+    },
+    {
+      "name": "progressSymbol",
+      "type": "dropdown",
+      "required": false,
+      "default": "■",
+      "title": "Progress Bar Symbol",
+      "description": "The sign the progress bar is made of.",
+      "data": [
+        {
+          "title": "■",
+          "value": "■"
+        },
+        {
+          "title": "●",
+          "value": "●"
+        },
+        {
+          "title": "♥︎",
+          "value": "♥︎"
+        },
+        {
+          "title": "✿",
+          "value": "✿"
+        },
+        {
+          "title": "★",
+          "value": "★"
+        },
+        {
+          "title": "✪",
+          "value": "✪"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.life-progress",
+    "971fb5f2-ce26-42d2-aa08-94ec30db73ca"
+  ],
+  "capabilities": [
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

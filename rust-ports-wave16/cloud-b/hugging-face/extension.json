@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hugging-face",
+  "slug": "hugging-face",
+  "name": "Hugging Face",
+  "version": "0.1.0",
+  "description": "Search models and datasets on Hugging Face, read their cards and keep favorites.",
+  "author": "crisboarna",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hugging-face/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchModels",
+      "title": "Search Models",
+      "subtitle": "Hugging Face",
+      "description": "Find a model, read its card or keep it as a favorite.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.hugging-face:searchModels",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchDatasets",
+      "title": "Search Datasets",
+      "subtitle": "Hugging Face",
+      "description": "Find a dataset, read its card or keep it as a favorite.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.hugging-face:searchDatasets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "modelsResultsCount",
+      "type": "textfield",
+      "required": false,
+      "default": "30",
+      "title": "Models to retrieve",
+      "description": "How many results one search brings."
+    },
+    {
+      "name": "historyCount",
+      "type": "textfield",
+      "required": false,
+      "default": "30",
+      "title": "History Count",
+      "description": "How many past searches are kept."
+    },
+    {
+      "name": "showLinkToSearchResultsInListView",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show link to huggingface.co results in list view",
+      "label": "Show link in list view",
+      "description": "Add a row that opens the same search on huggingface.co."
+    }
+  ],
+  "replaces": [
+    "raycast.hugging-face",
+    "d86b7ab8-3774-4d00-863d-bbd4420b2ab3"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

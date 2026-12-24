@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.v2ex",
+  "slug": "v2ex",
+  "name": "v2ex",
+  "version": "0.1.0",
+  "description": "What V2EX talks about most today. Works through a proxy if you set one.",
+  "author": "leo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/v2ex/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "hot",
+      "title": "Show v2ex Top 10",
+      "subtitle": "v2ex",
+      "description": "Lists the topics with the most discussion today.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.v2ex:hot",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "proxy",
+      "type": "textfield",
+      "required": false,
+      "title": "Proxy URL",
+      "description": "Address of an HTTP proxy for reaching V2EX. Leave it empty to connect directly.",
+      "placeholder": "URL of proxy e.g. http://127.0.0.1:7890"
+    }
+  ],
+  "replaces": [
+    "raycast.v2ex",
+    "4dd4485c-80e9-4e9c-89fd-b25d82bbadd3"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

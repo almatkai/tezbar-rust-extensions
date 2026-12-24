@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fix-language",
+  "slug": "fix-language",
+  "name": "Fix Language",
+  "version": "0.1.0",
+  "description": "Repair text that was typed with the wrong keyboard layout, Thai or English.",
+  "author": "tin5451",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fix-language/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "switch-selected-language",
+      "title": "Switch Selected Language",
+      "description": "Retype the selected text in the other layout",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.fix-language:switch-selected-language",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "switch-clipboard-language",
+      "title": "Switch Clipboard Language",
+      "description": "Retype the clipboard text in the other layout",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.fix-language:switch-clipboard-language",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "fix-language",
+      "title": "Fix Language",
+      "subtitle": "Switch the language input source",
+      "description": "Type or paste text and see it in the other layout",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.fix-language:fix-language",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "firstLang",
+      "type": "dropdown",
+      "required": true,
+      "default": "Thai",
+      "title": "First Language",
+      "description": "Used when a text has no majority of Thai or English letters",
+      "placeholder": "select first language",
+      "data": [
+        {
+          "value": "th",
+          "title": "Thai"
+        },
+        {
+          "value": "en",
+          "title": "English"
+        }
+      ]
+    },
+    {
+      "name": "secondLang",
+      "type": "dropdown",
+      "required": true,
+      "default": "English",
+      "title": "Second Language",
+      "description": "Has to be another language than the first one",
+      "placeholder": "select second language",
+      "data": [
+        {
+          "value": "th",
+          "title": "Thai"
+        },
+        {
+          "value": "en",
+          "title": "English"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.fix-language",
+    "50f9b071-5683-4c0c-9556-527c3d1d85d9"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

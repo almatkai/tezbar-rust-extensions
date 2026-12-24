@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lifx",
+  "slug": "lifx",
+  "name": "LIFX",
+  "version": "0.1.0",
+  "description": "Control LIFX lamps: power, brightness, color, white tone, scenes and the Move effect.",
+  "author": "felixb1010",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lifx/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Manage Lights",
+      "subtitle": "LIFX",
+      "description": "See your lamps and change their power, brightness and color",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lifx:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewScenes",
+      "title": "Set Scene",
+      "subtitle": "LIFX",
+      "description": "Switch your lamps to one of your scenes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lifx:viewScenes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewEffects",
+      "title": "Set Effect",
+      "subtitle": "LIFX",
+      "description": "Start or stop the moving effect on light strips and beams",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lifx:viewEffects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "turnOnAllLights",
+      "title": "Turn On All Lights",
+      "subtitle": "LIFX",
+      "description": "Switch on every lamp of your account",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lifx:turnOnAllLights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "turnOffAllLights",
+      "title": "Turn Off All Lights",
+      "subtitle": "LIFX",
+      "description": "Switch off every lamp of your account",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lifx:turnOffAllLights",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "lifx_token",
+      "type": "textfield",
+      "required": true,
+      "title": "LIFX Token",
+      "description": "A token from the LIFX Cloud settings",
+      "placeholder": "23141342344273647"
+    },
+    {
+      "name": "move_effect_period",
+      "type": "textfield",
+      "required": false,
+      "default": "3",
+      "title": "Move Effect Period",
+      "description": "How many seconds the Move effect takes for one round"
+    }
+  ],
+  "replaces": [
+    "raycast.lifx",
+    "dd954ab2-ab58-46d7-80c8-fa76a773899a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

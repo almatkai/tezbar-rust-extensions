@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nextdns",
+  "slug": "nextdns",
+  "name": "NextDNS",
+  "version": "0.1.0",
+  "description": "Manage the allowlist and denylist of a NextDNS profile, read its logs and check the connection.",
+  "author": "pernielsentikaer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nextdns/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "allowlist",
+      "title": "Manage Allowlist",
+      "subtitle": "NextDNS",
+      "description": "See, add, pause and delete allowed domains.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.nextdns:allowlist",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "denylist",
+      "title": "Manage Denylist",
+      "subtitle": "NextDNS",
+      "description": "See, add, pause and delete blocked domains.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.nextdns:denylist",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "logs",
+      "title": "Search Logs",
+      "subtitle": "NextDNS",
+      "description": "Search recent DNS queries and allow or block their domains.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "hideDeviceNames",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Options",
+          "label": "Hide device names",
+          "description": "Leave the names of devices out of the list."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.nextdns:logs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "status",
+      "title": "Current Status",
+      "subtitle": "NextDNS",
+      "description": "Tell whether this computer uses NextDNS.",
+      "mode": "no-view",
+      "interval": "5m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.nextdns:status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "nextdns_api_key",
+      "type": "password",
+      "required": true,
+      "title": "NextDNS API Key",
+      "description": "API key from the bottom of your NextDNS account page.",
+      "placeholder": "Your NextDNS API key"
+    },
+    {
+      "name": "nextdns_profile_id",
+      "type": "textfield",
+      "required": true,
+      "title": "NextDNS Profile ID",
+      "description": "ID of the profile, such as abcdef.",
+      "placeholder": "Your NextDNS profile ID, e.g. abcdef"
+    }
+  ],
+  "replaces": [
+    "raycast.nextdns",
+    "46f3a642-0a65-4c56-836f-6b480273ed04"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

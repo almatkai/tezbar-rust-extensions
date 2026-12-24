@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.latest-news",
+  "slug": "latest-news",
+  "name": "Latest Local News",
+  "version": "0.1.0",
+  "description": "News about the place you are in, found with Bing News. Choose a topic and hide sources you do not like.",
+  "author": "FilipeCerejo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/latest-news/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Latest Local News",
+      "subtitle": "Microsoft Bing",
+      "description": "Lists current news for the country and region of your internet connection.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.latest-news:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.latest-news",
+    "c36b6f09-cd4d-4e2a-8c60-f6c4fb0a3893"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

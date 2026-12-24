@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.metronome",
+  "slug": "metronome",
+  "name": "Metronome",
+  "version": "0.1.0",
+  "description": "Plays steady clicks at the tempo you enter, with an optional accent on the first click of each group.",
+  "author": "Visual-Studio-Coder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/metronome/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Start Metronome",
+      "subtitle": "Input the desired BPM",
+      "description": "Starts the clicks at the tempo you enter.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "bpm",
+          "placeholder": "BPM",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "group",
+          "placeholder": "Accents",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.metronome:index",
+        "recommendation": 0
+      },
+      "refreshMs": 500
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.metronome",
+    "9a4e64ca-b79e-4f82-b108-ecb260706a84"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

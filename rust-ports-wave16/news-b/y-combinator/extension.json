@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.y-combinator",
+  "slug": "y-combinator",
+  "name": "Y Combinator",
+  "version": "0.1.0",
+  "description": "Look up companies funded by Y Combinator, and count the days to Demo Day in the menu bar.",
+  "author": "thomas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/y-combinator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-companies",
+      "title": "Search Companies",
+      "subtitle": "Y Combinator",
+      "description": "Searches the company directory by name, topic and batch.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.y-combinator:search-companies",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "demo-day-countdown",
+      "title": "Demo Day Countdown",
+      "subtitle": "Y Combinator",
+      "description": "Puts the days left until Demo Day in the menu bar.",
+      "mode": "menu-bar",
+      "interval": "1h",
+      "preferences": [
+        {
+          "name": "demoDay",
+          "type": "dropdown",
+          "required": false,
+          "default": "2023-04-05",
+          "title": "Demo Day",
+          "description": "The day to count to. Once it is over, the date announced by Y Combinator is used.",
+          "data": [
+            {
+              "title": "First Day",
+              "value": "2023-04-05"
+            },
+            {
+              "title": "Second Day",
+              "value": "2023-04-06"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.y-combinator:demo-day-countdown",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.y-combinator",
+    "1db4678a-5788-432c-a6ee-cc8952796f80"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

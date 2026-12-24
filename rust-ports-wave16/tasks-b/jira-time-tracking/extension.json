@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jira-time-tracking",
+  "slug": "jira-time-tracking",
+  "name": "Jira Time Tracking",
+  "version": "0.1.0",
+  "description": "Log time on Jira issues and see your work logs of a month, in Jira Cloud and Jira Server.",
+  "author": "niallpaterson",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/jira-time-tracking/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Log Time",
+      "subtitle": "Jira Time Tracking",
+      "description": "Choose an issue and log time on it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-time-tracking:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewLoggedTime",
+      "title": "View Logged Time",
+      "subtitle": "Jira Time Tracking",
+      "description": "Your work logs by day, month by month",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-time-tracking:viewLoggedTime",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "isJiraCloud",
+      "type": "dropdown",
+      "required": true,
+      "default": "cloud",
+      "title": "Select your Jira instance type",
+      "description": "Jira Cloud signs in with user name and API token, Jira Server with a personal access token",
+      "data": [
+        {
+          "title": "Jira Cloud",
+          "value": "cloud"
+        },
+        {
+          "title": "Jira Server",
+          "value": "server"
+        }
+      ]
+    },
+    {
+      "name": "domain",
+      "type": "textfield",
+      "required": true,
+      "title": "Jira Domain/Url",
+      "description": "Address of your Jira",
+      "placeholder": "your-domain.atlassian.net"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Jira Username",
+      "description": "The email of your Atlassian account, or your Jira Server user name",
+      "placeholder": "user@domain.com"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "API token (Cloud) or personal access token (Server)"
+    },
+    {
+      "name": "customJQL",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom JQL Query",
+      "description": "Extra condition for the list of issues, in JQL",
+      "placeholder": "e.g., assignee = currentUser() AND status = 'In Progress'"
+    },
+    {
+      "name": "defaultProject",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Project Key",
+      "description": "Key of the project that is chosen first",
+      "placeholder": "Enter project key"
+    },
+    {
+      "name": "dailyHoursThreshold",
+      "type": "textfield",
+      "required": false,
+      "default": "7",
+      "title": "Daily Hours Threshold",
+      "description": "Days with fewer hours than this offer to log time",
+      "placeholder": "7"
+    }
+  ],
+  "replaces": [
+    "raycast.jira-time-tracking",
+    "c92432c7-2769-4f79-b407-6666aa009d12"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

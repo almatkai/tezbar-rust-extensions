@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.navidrome",
+  "slug": "navidrome",
+  "name": "Navidrome",
+  "version": "0.1.0",
+  "description": "Search your Navidrome library and open artists, albums and playlists in its web player.",
+  "author": "alexandervarney",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/navidrome/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search",
+      "subtitle": "Navidrome",
+      "description": "Find artists, albums, songs and playlists on your server.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.navidrome:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recently-added",
+      "title": "Recently Added Albums",
+      "subtitle": "Navidrome",
+      "description": "See the albums that were added last.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.navidrome:recently-added",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "most-played",
+      "title": "Most Played Albums",
+      "subtitle": "Navidrome",
+      "description": "See the albums you play most.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.navidrome:most-played",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "playlists",
+      "title": "Playlists",
+      "subtitle": "Navidrome",
+      "description": "See your playlists.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.navidrome:playlists",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "serverUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Server URL",
+      "description": "The address of your server, with http:// or https://.",
+      "placeholder": "https://music.example.com"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "The name you sign in with."
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "The password you sign in with. It is never sent itself, only a one-time value made from it."
+    }
+  ],
+  "replaces": [
+    "raycast.navidrome",
+    "670cfbc3-e39d-4e92-b2c6-07177a312ab0"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

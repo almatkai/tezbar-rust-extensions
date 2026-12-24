@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.crunchbase",
+  "slug": "crunchbase",
+  "name": "Crunchbase",
+  "version": "0.1.0",
+  "description": "Finds companies on Crunchbase by name. Needs the key of a Crunchbase API plan.",
+  "author": "qdequele",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/crunchbase/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Company Search",
+      "subtitle": "Crunchbase",
+      "description": "Finds companies on Crunchbase",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.crunchbase:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "Crunchbase API Key",
+      "description": "The key of a Crunchbase API plan, from your Crunchbase account."
+    }
+  ],
+  "replaces": [
+    "raycast.crunchbase",
+    "8e89d1e4-70ae-4fe8-80b3-ff6536232f0f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

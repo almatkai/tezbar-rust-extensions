@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jira2git",
+  "slug": "jira2git",
+  "name": "Jira2Git",
+  "version": "0.1.0",
+  "description": "Make a Git branch name from a Jira issue address and copy it.",
+  "author": "ipiranhaa",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/jira2git/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "transform",
+      "title": "Transform Jira URL to Git Branch Name",
+      "description": "Copy a branch name made of the key and title of a Jira issue",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "prefix",
+          "placeholder": "Prefix",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "url",
+          "placeholder": "Jira issue URL",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jira2git:transform",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "domain",
+      "type": "textfield",
+      "required": true,
+      "title": "Jira Domain",
+      "description": "Address of your Jira, such as my.atlassian.net",
+      "placeholder": "my.atlassian.net"
+    },
+    {
+      "name": "user",
+      "type": "textfield",
+      "required": true,
+      "title": "User Name",
+      "description": "The email of your Atlassian account",
+      "placeholder": "me@company.com"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "API token from the security page of your Atlassian account"
+    }
+  ],
+  "replaces": [
+    "raycast.jira2git",
+    "c2bb2274-52d3-4317-b33d-4190f060b279"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

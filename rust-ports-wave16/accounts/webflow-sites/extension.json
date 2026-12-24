@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.webflow-sites",
+  "slug": "webflow-sites",
+  "name": "Webflow",
+  "version": "0.1.0",
+  "description": "Open your Webflow sites in the Designer or live, and look at their settings and files.",
+  "author": "peeks",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/webflow-sites/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open Sites",
+      "subtitle": "Webflow",
+      "description": "Find a Webflow site and open it in the Designer or live",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.webflow-sites:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "webflowToken",
+      "type": "password",
+      "required": false,
+      "title": "Webflow API Token",
+      "description": "A Webflow API token that may read sites and assets. Separate the tokens of several sites with commas",
+      "placeholder": "Paste Webflow API Token"
+    }
+  ],
+  "replaces": [
+    "raycast.webflow-sites",
+    "495a8d50-ba96-46f0-b658-a032668cda56"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

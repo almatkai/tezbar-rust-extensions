@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kagi-fastgpt",
+  "slug": "kagi-fastgpt",
+  "name": "Kagi FastGPT",
+  "version": "0.1.0",
+  "description": "Ask Kagi FastGPT and get an answer from the web with its sources.",
+  "author": "http.james",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kagi-fastgpt/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ask",
+      "title": "Ask FastGPT",
+      "description": "Answer a question with a web search",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "placeholder": "Who is Vladimir Prevolac?",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.kagi-fastgpt:ask",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Kagi API Key",
+      "description": "Your API key from kagi.com. It needs API credit."
+    }
+  ],
+  "replaces": [
+    "raycast.kagi-fastgpt",
+    "a58c8f3c-502e-447c-b104-5bd911adbf92"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

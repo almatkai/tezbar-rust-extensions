@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.aspect-raytio",
+  "slug": "aspect-raytio",
+  "name": "Aspect Raytio",
+  "version": "0.1.0",
+  "description": "Work out sizes for common and own aspect ratios, and resize a size with its shape kept.",
+  "author": "ickas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/aspect-raytio/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Calculate Aspect Raytio",
+      "description": "Get the other side for each aspect ratio from a width or a height.",
+      "mode": "view",
+      "keywords": [
+        "aspect",
+        "ratio",
+        "calculate",
+        "size",
+        "width",
+        "height"
+      ],
+      "arguments": [
+        {
+          "name": "width",
+          "placeholder": "Width",
+          "type": "text"
+        },
+        {
+          "name": "height",
+          "placeholder": "Height",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.aspect-raytio:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "resize-from-dimensions",
+      "title": "Resize From Dimensions",
+      "description": "Find the ratio of a size and scale it to a new width or height.",
+      "mode": "view",
+      "keywords": [
+        "aspect",
+        "ratio",
+        "resize",
+        "scale",
+        "dimensions",
+        "width",
+        "height"
+      ],
+      "arguments": [
+        {
+          "name": "original",
+          "placeholder": "1000x800",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "newSize",
+          "placeholder": "New Size",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.aspect-raytio:resize-from-dimensions",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.aspect-raytio",
+    "c32f8f33-51e3-4f31-969d-03243723393b"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

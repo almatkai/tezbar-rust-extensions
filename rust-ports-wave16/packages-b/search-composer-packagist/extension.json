@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.search-composer-packagist",
+  "slug": "search-composer-packagist",
+  "name": "Search Composer Packagist",
+  "version": "0.1.0",
+  "description": "Find PHP packages on Packagist and copy the Composer command.",
+  "author": "danyelkeddah",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/search-composer-packagist/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "composer",
+      "title": "Search Packages",
+      "subtitle": "Composer Packagist",
+      "description": "Find a PHP package on Packagist",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.search-composer-packagist:composer",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.search-composer-packagist",
+    "c2a5199e-6259-4803-bf2f-3e7ce55be68f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

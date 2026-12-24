@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.easings",
+  "slug": "easings",
+  "name": "Easings",
+  "version": "0.1.0",
+  "description": "Copy common easing curves for CSS, Figma and Motion, and keep your own curves and springs.",
+  "author": "madebyankur",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/easings/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Easings",
+      "subtitle": "Easings",
+      "description": "Find an easing curve and copy its value.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.easings:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add",
+      "title": "Add Custom Easing",
+      "subtitle": "Easings",
+      "description": "Save your own easing curve or spring.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.easings:add",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.easings",
+    "9fcda94d-b493-4e17-9164-81d5e5b86e11"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

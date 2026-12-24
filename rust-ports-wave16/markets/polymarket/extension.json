@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.polymarket",
+  "slug": "polymarket",
+  "name": "Polymarket",
+  "version": "0.1.0",
+  "description": "Look up prediction markets on Polymarket with their price history, and the results of traders.",
+  "author": "Osprey",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/polymarket/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-for-market",
+      "title": "Polymarket Markets",
+      "subtitle": "Search & View Markets",
+      "description": "Most traded markets of the day, or search all open ones",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.polymarket:search-for-market",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-for-trader",
+      "title": "Polymarket Traders",
+      "subtitle": "Search & View Traders",
+      "description": "Best traders of the day, or search by name or wallet",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.polymarket:search-for-trader",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.polymarket",
+    "8feea6f7-ce87-47d4-bda6-45937a15a532"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

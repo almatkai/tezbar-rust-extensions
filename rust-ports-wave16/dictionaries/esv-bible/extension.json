@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.esv-bible",
+  "slug": "esv-bible",
+  "name": "ESV Bible",
+  "version": "0.1.0",
+  "description": "Look up and search the English Standard Version of the Bible, and copy or paste passages. Needs a free ESV API token.",
+  "author": "cpenned",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/esv-bible/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "passage-lookup",
+      "title": "Lookup Passage",
+      "subtitle": "ESV",
+      "description": "Shows passages by reference, ready to copy or paste.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "defaultAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "copyStyled",
+          "title": "Default Action",
+          "description": "What Enter does first.",
+          "data": [
+            {
+              "title": "Copy Styled Text",
+              "value": "copyStyled"
+            },
+            {
+              "title": "Paste Styled Text",
+              "value": "pasteStyled"
+            },
+            {
+              "title": "Copy Plain Text",
+              "value": "copyPlain"
+            },
+            {
+              "title": "Paste Plain Text",
+              "value": "pastePlain"
+            },
+            {
+              "title": "Copy Reference",
+              "value": "copyRef"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.esv-bible:passage-lookup",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "passage-search",
+      "title": "Search Bible",
+      "subtitle": "ESV",
+      "description": "Finds verses that contain a word or phrase.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "defaultAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "openEsv",
+          "title": "Default Action",
+          "description": "What Enter does first.",
+          "data": [
+            {
+              "title": "Open at ESV.org",
+              "value": "openEsv"
+            },
+            {
+              "title": "Copy Search Results",
+              "value": "copyResults"
+            },
+            {
+              "title": "Paste Search Results",
+              "value": "pasteResults"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.esv-bible:passage-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "searchMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "live",
+      "title": "Search Mode",
+      "description": "Search while you type, or only when you press Enter.",
+      "data": [
+        {
+          "title": "Live Search",
+          "value": "live"
+        },
+        {
+          "title": "Search on Enter",
+          "value": "manual"
+        }
+      ]
+    },
+    {
+      "name": "ESVApiToken",
+      "type": "password",
+      "required": true,
+      "title": "ESV API Token",
+      "description": "Create a free token at api.esv.org.",
+      "placeholder": "Can be created at https://api.esv.org/"
+    },
+    {
+      "name": "includePassageReferences",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Include passage references",
+      "description": "Put the reference above the text."
+    },
+    {
+      "name": "includeVerseNumbers",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Include verse numbers",
+      "description": "Show the number of every verse."
+    },
+    {
+      "name": "includeFirstVerseNumbers",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Include first verse number",
+      "description": "Show the number of the first verse of a chapter."
+    },
+    {
+      "name": "includeSelahs",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Include Selahs",
+      "description": "Keep the word Selah in the Psalms."
+    },
+    {
+      "name": "includeFootnotes",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Include footnotes",
+      "description": "Show footnotes and their marks."
+    },
+    {
+      "name": "includeHeadings",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Include headings",
+      "description": "Show section headings, such as \"The Sermon on the Mount\"."
+    },
+    {
+      "name": "indentParagraphs",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Indent Paragraphs",
+      "description": "Indent paragraphs by two characters."
+    },
+    {
+      "name": "indentPoetry",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Indent Poetry",
+      "description": "Indent lines of poetry."
+    },
+    {
+      "name": "includeCopyright",
+      "type": "dropdown",
+      "required": false,
+      "default": "short",
+      "title": "Include Copyright",
+      "description": "Which copyright notice to add. ESV.org requires one when you publish the text.",
+      "data": [
+        {
+          "title": "Short Copyright",
+          "value": "short"
+        },
+        {
+          "title": "Full Copyright",
+          "value": "full"
+        },
+        {
+          "title": "No Copyright",
+          "value": "none"
+        }
+      ]
+    },
+    {
+      "name": "indentUsing",
+      "type": "dropdown",
+      "required": false,
+      "default": "spaces",
+      "title": "Tabs or Spaces",
+      "label": "Indent Using",
+      "description": "Indent with spaces or with tabs.",
+      "data": [
+        {
+          "title": "Spaces",
+          "value": "spaces"
+        },
+        {
+          "title": "Tabs",
+          "value": "tabs"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.esv-bible",
+    "4a278366-d768-445b-80c4-296ede4dfa08"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

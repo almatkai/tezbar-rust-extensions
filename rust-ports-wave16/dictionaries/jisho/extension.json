@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jisho",
+  "slug": "jisho",
+  "name": "Jisho - Japanese Dictionary",
+  "version": "0.1.0",
+  "description": "Look up Japanese and English words in the Jisho.org dictionary, with readings and a local history.",
+  "author": "dmacdermott",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/jisho/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Translate Japanese",
+      "subtitle": "Jisho",
+      "description": "Finds Japanese and English words on Jisho.org.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.jisho:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "Search History",
+      "subtitle": "Jisho",
+      "description": "Lists the words and searches you used before.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.jisho:history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "save-to-history-on-clear",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Save to history on clear",
+      "description": "Add the last search to the history when you clear the search field."
+    }
+  ],
+  "replaces": [
+    "raycast.jisho",
+    "a93f9712-a6e9-4f9a-9d89-ab5e22362a69"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

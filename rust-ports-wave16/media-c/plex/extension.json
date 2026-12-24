@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.plex",
+  "slug": "plex",
+  "name": "Plex",
+  "version": "0.1.0",
+  "description": "Browse the libraries of your Plex Media Server and see what is playing on it.",
+  "author": "mSarheed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/plex/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Plex Library",
+      "subtitle": "View all media in your Plex Media Server",
+      "description": "Browse your libraries, sort them and open titles in Plex.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.plex:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sessions",
+      "title": "Active Sessions",
+      "subtitle": "View all active sessions in your Plex Media Server",
+      "description": "See who is playing what on your server right now.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.plex:sessions",
+        "recommendation": 0
+      },
+      "refreshMs": 10000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "plexBaseUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Plex Media Server URL",
+      "description": "The address of your server with its port, usually 32400.",
+      "placeholder": "http://192.168.1.5:32400"
+    },
+    {
+      "name": "plexToken",
+      "type": "password",
+      "required": true,
+      "title": "Plex Media X-Token",
+      "description": "The X-Plex-Token of your account. Plex Support explains how to find it.",
+      "placeholder": "Your X-Plex-Token"
+    }
+  ],
+  "replaces": [
+    "raycast.plex",
+    "48b273bd-39e2-4691-946a-3b1813a921f5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

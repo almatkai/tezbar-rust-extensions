@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-fly",
+  "slug": "raycast-fly",
+  "name": "Fly.io",
+  "version": "0.1.0",
+  "description": "See Fly.io apps and their machines, copy addresses and restart machines.",
+  "author": "devuo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raycast-fly/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "View Fly.io Applications",
+      "description": "See your Fly.io apps and act on them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-fly:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "authToken",
+      "type": "password",
+      "required": true,
+      "title": "Authentication Token",
+      "description": "Token from the Fly.io dashboard or from fly tokens create.",
+      "placeholder": "See documentation on how to get a token"
+    }
+  ],
+  "replaces": [
+    "raycast.raycast-fly",
+    "86a4e14d-236f-437b-85e4-6e5fd4498fbd"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

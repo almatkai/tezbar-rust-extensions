@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.chinese-numbers",
+  "slug": "chinese-numbers",
+  "name": "Chinese Numbers",
+  "version": "0.1.0",
+  "description": "Write numbers in everyday or banking Chinese numerals, or as an amount in yuan.",
+  "author": "raffeyang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/chinese-numbers/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Chinese Numbers",
+      "subtitle": "Chinese Numbers",
+      "description": "Type a number and copy it in Chinese.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chinese-numbers:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.chinese-numbers",
+    "09a6f486-bb83-4d7f-8e62-f15b1aedb437"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

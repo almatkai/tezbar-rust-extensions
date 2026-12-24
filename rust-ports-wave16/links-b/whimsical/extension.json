@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.whimsical",
+  "slug": "whimsical",
+  "name": "Whimsical",
+  "version": "0.1.0",
+  "description": "Explains the Whimsical diagram tool, which works only in Raycast AI, and opens Whimsical.",
+  "author": "kud",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/whimsical/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "info",
+      "title": "About Whimsical AI Tools",
+      "description": "Read why the diagram tool is not available in Tezbar.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.whimsical:info",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.whimsical",
+    "586b61c7-eeed-4a43-9d72-2f2fb63898b0"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

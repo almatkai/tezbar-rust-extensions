@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.linguee",
+  "slug": "linguee",
+  "name": "Linguee",
+  "version": "0.1.0",
+  "description": "Look up words in the Linguee dictionaries between English and Chinese, German, Italian, Spanish or French.",
+  "author": "geekdada",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/linguee/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "english-chinese",
+      "title": "English ↔️ Chinese",
+      "subtitle": "Translate English and Chinese",
+      "description": "Translates words between English and Chinese.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.linguee:english-chinese",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "english-german",
+      "title": "English ↔️ German",
+      "subtitle": "Translate English and German",
+      "description": "Translates words between English and German.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.linguee:english-german",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "english-italian",
+      "title": "English ↔️ Italian",
+      "subtitle": "Translate English and Italian",
+      "description": "Translates words between English and Italian.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.linguee:english-italian",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "english-spanish",
+      "title": "English ↔️ Spanish",
+      "subtitle": "Translate English and Spanish",
+      "description": "Translates words between English and Spanish.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.linguee:english-spanish",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "english-french",
+      "title": "English ↔️ French",
+      "subtitle": "Translate English and French",
+      "description": "Translates words between English and French.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.linguee:english-french",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.linguee",
+    "9a287797-ef32-4887-b9e7-0b54c11211e7"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

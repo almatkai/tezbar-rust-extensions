@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.table-converter",
+  "slug": "table-converter",
+  "name": "Table Converter",
+  "version": "0.1.0",
+  "description": "Convert a table between Markdown, CSV, JSON, HTML and tab-separated text. The input format is recognized.",
+  "author": "naserowaimer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/table-converter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "universal-table-converter",
+      "title": "Universal Table Converter",
+      "description": "Convert the copied table to another format",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.table-converter:universal-table-converter",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.table-converter",
+    "000d77a8-0ecb-45a0-adc1-ab5e22eefb43"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

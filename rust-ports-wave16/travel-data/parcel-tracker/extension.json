@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.parcel-tracker",
+  "slug": "parcel-tracker",
+  "name": "Parcel Tracker",
+  "version": "0.1.0",
+  "description": "Track parcels of Korean and some international couriers and keep a list of them. Uses the public tracker.delivery service, because the original service has closed.",
+  "author": "junhyukjin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/parcel-tracker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "track",
+      "title": "Track Packages",
+      "subtitle": "Parcel Tracker",
+      "description": "Choose a courier and type a tracking number",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.parcel-tracker:track",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "myPackages",
+      "title": "Manage Packages",
+      "subtitle": "Parcel Tracker",
+      "description": "See, update and remove the parcels you saved",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.parcel-tracker:myPackages",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.parcel-tracker",
+    "8a64c8e0-7b29-49ae-8734-00de433f76ba"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

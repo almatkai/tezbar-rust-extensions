@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.awesome-mac",
+  "slug": "awesome-mac",
+  "name": "Awesome Mac",
+  "version": "0.1.0",
+  "description": "Browse the Awesome Mac list of macOS apps by category, then open an app's page or its source code.",
+  "author": "ViGeng",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/awesome-mac/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchAwesomeMac",
+      "title": "Search Mac Apps",
+      "description": "Find a Mac app in the Awesome Mac list",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.awesome-mac:searchAwesomeMac",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.awesome-mac",
+    "9659add8-6cf5-4f5f-b7ef-f28c7393cfcd"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

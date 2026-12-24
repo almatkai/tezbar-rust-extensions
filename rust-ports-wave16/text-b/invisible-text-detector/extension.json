@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.invisible-text-detector",
+  "slug": "invisible-text-detector",
+  "name": "Invisible Text Detector",
+  "version": "0.1.0",
+  "description": "Find and remove characters that nobody sees, such as zero-width spaces, and turn typographic ones into plain ones.",
+  "author": "garrett",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/invisible-text-detector/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-invisible-text-detector",
+      "title": "Open Invisible Text Detector",
+      "description": "Check a text as you type, see what is hidden in it and clean it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.invisible-text-detector:open-invisible-text-detector",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "fix-invisible-characters",
+      "title": "Fix Invisible Characters",
+      "description": "Cleans the selected or copied text in one step.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.invisible-text-detector:fix-invisible-characters",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "analyze-clipboard-invisible-characters",
+      "title": "Analyze Clipboard for Invisible Characters",
+      "description": "Counts hidden characters in the selected or copied text and copies a report.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.invisible-text-detector:analyze-clipboard-invisible-characters",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultCleanMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "invisible",
+      "title": "Default Clean Mode (Quick Commands)",
+      "description": "Remove only hidden characters, or keep nothing but the characters of an English keyboard.",
+      "data": [
+        {
+          "title": "Only Invisible Characters",
+          "value": "invisible"
+        },
+        {
+          "title": "All Unicode Characters",
+          "value": "all"
+        }
+      ]
+    },
+    {
+      "name": "preferSelectedText",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Prefer Selected Text over Clipboard",
+      "label": "Use selected text when available",
+      "description": "Look at the selected text first and at the clipboard when nothing is selected."
+    },
+    {
+      "name": "actionAfterClean",
+      "type": "dropdown",
+      "required": false,
+      "default": "copy",
+      "title": "After Clean (Quick Commands)",
+      "description": "What the quick command does with the clean text.",
+      "data": [
+        {
+          "title": "Copy Cleaned Text",
+          "value": "copy"
+        },
+        {
+          "title": "Paste Cleaned Text",
+          "value": "paste"
+        }
+      ]
+    },
+    {
+      "name": "showToasts",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show Summary Toasts",
+      "label": "Show toast summaries",
+      "description": "Say what was found after a quick command."
+    },
+    {
+      "name": "replaceNBSPWithSpace",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Replace NBSP with Space (All Unicode)",
+      "label": "NBSP → Space",
+      "description": "For the All mode: turn no-break and other special spaces into normal ones."
+    },
+    {
+      "name": "convertSmartQuotes",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Convert Smart Quotes (All Unicode)",
+      "label": "Curly quotes → Straight quotes",
+      "description": "For the All mode: turn curly quotes into straight ones."
+    },
+    {
+      "name": "convertDashes",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Convert En/Em Dashes (All Unicode)",
+      "label": "– — → -",
+      "description": "For the All mode: turn long dashes into hyphens."
+    },
+    {
+      "name": "replaceEllipsis",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Replace Ellipsis with ... (All Unicode)",
+      "label": "… → ...",
+      "description": "For the All mode: turn the ellipsis character into three points."
+    },
+    {
+      "name": "tabWidth",
+      "type": "textfield",
+      "required": false,
+      "default": "4",
+      "title": "Tab Width for Replacement (All Unicode)",
+      "description": "For the All mode: how many spaces stand for a tab, up to 16."
+    },
+    {
+      "name": "collapseMultipleSpaces",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Collapse Multiple Spaces (All Unicode)",
+      "label": "Collapse repeated spaces",
+      "description": "For the All mode: leave only one of several spaces."
+    },
+    {
+      "name": "normalizeNFKD",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Normalize NFKD & Remove Combining Marks (All Unicode)",
+      "label": "NFKD normalize & strip marks",
+      "description": "For the All mode: write é as e and ﬁ as fi instead of dropping them."
+    },
+    {
+      "name": "previewShowSpaces",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "UI Preview: Show Spaces",
+      "label": "Reveal spaces",
+      "description": "Mark spaces and tabs in the preview."
+    },
+    {
+      "name": "previewShowNonKeyboard",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "UI Preview: Show Non-Keyboard Unicode",
+      "label": "Reveal non-keyboard characters",
+      "description": "Mark curly quotes, dashes and ellipses in the preview."
+    },
+    {
+      "name": "previewShowUnicodeTags",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "UI Preview: Show [U+XXXX] Tags",
+      "label": "Show [U+XXXX] tags",
+      "description": "Write the code point after every character outside ASCII in the preview."
+    }
+  ],
+  "replaces": [
+    "raycast.invisible-text-detector",
+    "4828fb6e-2851-4c04-931c-52eb0a9146f0"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

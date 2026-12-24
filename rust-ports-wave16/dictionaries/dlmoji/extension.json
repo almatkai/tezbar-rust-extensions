@@ -1,0 +1,110 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dlmoji",
+  "slug": "dlmoji",
+  "name": "DLmoji",
+  "version": "0.1.0",
+  "description": "Turn English or Chinese text into emojis, emojis into text, and find emojis by name or keyword.",
+  "author": "Hydrapse",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dlmoji/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "dlmoji",
+      "title": "Get Emoji",
+      "subtitle": "DLmoji",
+      "description": "Translates text to emojis and back, and finds matching emojis.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.dlmoji:dlmoji",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "useEmojiTranslate",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "API Selection",
+      "label": "Emoji Translate",
+      "description": "Turn text into emojis with EmojiTranslate."
+    },
+    {
+      "name": "useBidirectTranslate",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "EMOJIALL Bidirectional Translate",
+      "description": "Turn emojis into text, and Chinese text into emojis."
+    },
+    {
+      "name": "useEmojiAll",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "EMOJIALL Emoji Dictionary",
+      "description": "Find emojis by name and keyword."
+    },
+    {
+      "name": "isAutomaticPaste",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Others",
+      "label": "Automatic Paste",
+      "description": "Paste a copied emoji into the active app at once."
+    },
+    {
+      "name": "deepmojiURL",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Deepmoji Service URL",
+      "description": "Address of your own Deepmoji service. Leave it empty to skip emotion analysis."
+    },
+    {
+      "name": "baiduAppId",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Baidu App ID",
+      "description": "Your own Baidu Translate app ID. Only needed to send Chinese text to Deepmoji."
+    },
+    {
+      "name": "baiduAppSecret",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Baidu App Secret",
+      "description": "The secret of your Baidu Translate app."
+    }
+  ],
+  "replaces": [
+    "raycast.dlmoji",
+    "3a146592-260d-4a57-8c6c-7f125ba15bca"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

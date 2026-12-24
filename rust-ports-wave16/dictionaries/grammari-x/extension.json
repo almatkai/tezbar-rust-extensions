@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.grammari-x",
+  "slug": "grammari-x",
+  "name": "Grammarix",
+  "version": "0.1.0",
+  "description": "Correct, rephrase or continue text and change its tone, with Tezbar AI or your own OpenAI key.",
+  "author": "hakob_nersesian",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/grammari-x/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "grammariX",
+      "title": "Improve Writing",
+      "description": "Corrects or rewrites the text you enter.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "Text",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "grammarType",
+          "type": "dropdown",
+          "placeholder": "Grammar Type",
+          "required": false,
+          "default": "Fix grammer",
+          "data": [
+            {
+              "title": "Fix grammer",
+              "value": "Fix grammer"
+            },
+            {
+              "title": "Paraphrase",
+              "value": "Paraphrase"
+            },
+            {
+              "title": "Change Tone",
+              "value": "Change Tone"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grammari-x:grammariX",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "grammariX-selected",
+      "title": "Improve Selected Text",
+      "description": "Corrects or rewrites the text selected in another app.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grammari-x:grammariX-selected",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "History",
+      "subtitle": "GrammariX",
+      "description": "Lists your recent texts and answers.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grammari-x:history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "saved",
+      "title": "Saved Answers",
+      "subtitle": "GrammariX",
+      "description": "Lists the answers you saved.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grammari-x:saved",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openaiAccessToken",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "OpenAI access token",
+      "description": "Your OpenAI API key. Leave it empty to use Tezbar AI.",
+      "placeholder": "[Enter Your Access Token]"
+    },
+    {
+      "name": "isHistoryPaused",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Pause History",
+      "label": "Enable pause history",
+      "description": "Do not add new answers to the history."
+    }
+  ],
+  "replaces": [
+    "raycast.grammari-x",
+    "4cf105a4-2904-45fe-8ea2-c360a9ccef97"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "dialog.confirm",
+    "settings.open",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

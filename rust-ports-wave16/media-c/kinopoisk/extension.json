@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kinopoisk",
+  "slug": "kinopoisk",
+  "name": "Kinopoisk",
+  "version": "0.1.0",
+  "description": "Look up films and series on Kinopoisk, with rating, length and description.",
+  "author": "mattisssa",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kinopoisk/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchMovie",
+      "title": "Search Movie",
+      "subtitle": "Kinopoisk",
+      "description": "Find a film or a series on Kinopoisk.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.kinopoisk:searchMovie",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Your token from https://kinopoiskapiunofficial.tech, an unofficial service.",
+      "placeholder": "00000000-0000-0000-0000-000000000000"
+    }
+  ],
+  "replaces": [
+    "raycast.kinopoisk",
+    "aeb29047-7935-4707-a4d9-0e052988df32"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

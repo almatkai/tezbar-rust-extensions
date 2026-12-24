@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.trackflight",
+  "slug": "trackflight",
+  "name": "Flight Tracker",
+  "version": "0.1.0",
+  "description": "Times, terminals, gates and status of a flight by its number, from the AeroDataBox API.",
+  "author": "cojmeister",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/trackflight/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "trackFlight",
+      "title": "Track Flight",
+      "description": "Show one flight today, or on a day close to it",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "flightNumber",
+          "placeholder": "e.g. \"AB123\"",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.trackflight:trackFlight",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "ApiToken",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "AeroData Box API Token",
+      "description": "RapidAPI key with a subscription to AeroDataBox"
+    }
+  ],
+  "replaces": [
+    "raycast.trackflight",
+    "f7dffd99-9f6f-458d-a276-db7dc026728f"
+  ],
+  "capabilities": [
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

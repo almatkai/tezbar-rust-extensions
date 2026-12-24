@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.circle-ci",
+  "slug": "circle-ci",
+  "name": "CircleCI Workflows",
+  "version": "0.1.0",
+  "description": "See the pipelines, workflows and jobs of your CircleCI projects.",
+  "author": "qeude",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/circle-ci/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "command-project-search",
+      "title": "Project Search",
+      "subtitle": "CircleCI",
+      "description": "Search the projects you follow and look into their pipelines.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.circle-ci:command-project-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "CircleCI API token",
+      "description": "Create it at https://app.circleci.com/settings/user/tokens"
+    },
+    {
+      "name": "myPipelines",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Pipeline filtering",
+      "label": "Only my pipelines",
+      "description": "Show only pipelines that you started."
+    }
+  ],
+  "replaces": [
+    "raycast.circle-ci",
+    "ee17966e-1eff-47ee-a8d1-6c4e0d4e22d2"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

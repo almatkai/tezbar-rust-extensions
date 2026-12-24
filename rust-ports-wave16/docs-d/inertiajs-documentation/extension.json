@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.inertiajs-documentation",
+  "slug": "inertiajs-documentation",
+  "name": "InertiaJS Documentation",
+  "version": "0.1.0",
+  "description": "Search the documentation of Inertia.js and open its pages.",
+  "author": "danyelkeddah",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/inertiajs-documentation/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "inertiajs",
+      "title": "Search Documentation",
+      "subtitle": "Inertiajs",
+      "description": "Find a page of the Inertia.js documentation.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "inertiajsVersion",
+          "type": "dropdown",
+          "required": true,
+          "default": "v1.x",
+          "title": "InertiaJS Version",
+          "description": "The Inertia.js version whose documentation is searched.",
+          "data": [
+            {
+              "title": "v1.x",
+              "value": "v1.x"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.inertiajs-documentation:inertiajs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.inertiajs-documentation",
+    "87b134ae-b1d8-4dc0-a8c6-a4a0df47edf7"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

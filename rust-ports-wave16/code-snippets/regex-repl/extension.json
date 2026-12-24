@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.regex-repl",
+  "slug": "regex-repl",
+  "name": "RegEx REPL",
+  "version": "0.1.0",
+  "description": "Try JavaScript regular expressions on your own text, see the matches while you type, and keep the ones you need.",
+  "author": "hongkiulam",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/regex-repl/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-and-test-regex",
+      "title": "Create And Test RegEx",
+      "description": "Write a regular expression and see what it matches",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "use-last-used-pattern",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Use last used pattern",
+          "description": "Start with the newest expression from the history"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.regex-repl:create-and-test-regex",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.regex-repl",
+    "9c98d539-bc5d-4984-917a-13b94031847e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

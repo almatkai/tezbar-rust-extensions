@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.radix",
+  "slug": "radix",
+  "name": "Radix",
+  "version": "0.1.0",
+  "description": "Find Radix Primitives, Radix Themes and Radix Colors and open their documentation.",
+  "author": "peduarte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/radix/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "colors",
+      "title": "Radix Colors",
+      "subtitle": "Documentation",
+      "description": "Find a color scale of Radix Colors and open its page.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.radix:colors",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "primitives",
+      "title": "Radix Primitives",
+      "subtitle": "Documentation",
+      "description": "Find an unstyled Radix component and open its page.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.radix:primitives",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "themes",
+      "title": "Radix Themes",
+      "subtitle": "Documentation",
+      "description": "Find a page about Radix Themes and open it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.radix:themes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.radix",
+    "801b01a3-9db9-4e02-8b58-33d07c44c791"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

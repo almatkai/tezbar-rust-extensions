@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.banca-d-italia-currency-converter",
+  "slug": "banca-d-italia-currency-converter",
+  "name": "Banca d'Italia Currency Converter",
+  "version": "0.1.0",
+  "description": "Convert amounts with the official reference rates of the Bank of Italy, for today or a past day.",
+  "author": "FezVrasta",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/banca-d-italia-currency-converter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Convert Currency",
+      "subtitle": "Banca d'Italia",
+      "description": "Convert an amount between two currencies at the official rate of a day",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.banca-d-italia-currency-converter:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "decimals",
+      "type": "textfield",
+      "required": false,
+      "default": "6",
+      "title": "Decimals",
+      "description": "How many decimals to show"
+    }
+  ],
+  "replaces": [
+    "raycast.banca-d-italia-currency-converter",
+    "9bb15bbc-abaa-4aee-b79c-39d23151f97e"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

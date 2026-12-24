@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ai-text-to-calendar",
+  "slug": "ai-text-to-calendar",
+  "name": "AI Text to Calendar",
+  "version": "0.1.0",
+  "description": "Select text about an appointment and get a filled-in Google Calendar event.",
+  "author": "izm51",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ai-text-to-calendar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ai-text-to-calendar",
+      "title": "AI Text to Calendar",
+      "description": "Open the selected text as a new Google Calendar event",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "apiKey",
+          "type": "password",
+          "required": true,
+          "title": "AI Service API Key",
+          "description": "Key for OpenAI or for the service at the address below"
+        },
+        {
+          "name": "endpoint",
+          "type": "textfield",
+          "required": false,
+          "default": "https://api.openai.com/v1",
+          "title": "Custom API Endpoint",
+          "description": "Address of an OpenAI-compatible service, up to and including /v1"
+        },
+        {
+          "name": "model",
+          "type": "textfield",
+          "required": false,
+          "default": "gpt-4o-mini",
+          "title": "Model Name",
+          "description": "Model that reads the text"
+        },
+        {
+          "name": "language",
+          "type": "dropdown",
+          "required": false,
+          "default": "English",
+          "title": "Language",
+          "description": "Language for the title and the notes of the event",
+          "data": [
+            {
+              "title": "English",
+              "value": "English"
+            },
+            {
+              "title": "Chinese",
+              "value": "Chinese"
+            },
+            {
+              "title": "Japanese",
+              "value": "Japanese"
+            },
+            {
+              "title": "Korean",
+              "value": "Korean"
+            },
+            {
+              "title": "Spanish",
+              "value": "Spanish"
+            },
+            {
+              "title": "French",
+              "value": "French"
+            },
+            {
+              "title": "German",
+              "value": "German"
+            },
+            {
+              "title": "Italian",
+              "value": "Italian"
+            },
+            {
+              "title": "Dutch",
+              "value": "Dutch"
+            },
+            {
+              "title": "Portuguese",
+              "value": "Portuguese"
+            },
+            {
+              "title": "Russian",
+              "value": "Russian"
+            },
+            {
+              "title": "Arabic",
+              "value": "Arabic"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 210000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-text-to-calendar:ai-text-to-calendar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ai-text-to-calendar",
+    "50c16957-cd93-4b76-94a5-ef4ed63e1287"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

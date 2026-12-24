@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.air-quality",
+  "slug": "air-quality",
+  "name": "Air Quality",
+  "version": "0.1.0",
+  "description": "The air quality index of your city or a measuring station, with a forecast, as a list and in the menu bar. Data: World Air Quality Index project.",
+  "author": "earthpyy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/air-quality/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-air-quality",
+      "title": "Show Air Quality",
+      "description": "Current index, station and forecast for the place in the settings",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.air-quality:show-air-quality",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "air-quality-menu",
+      "title": "Air Quality Menu Bar",
+      "description": "Keep the current index in the menu bar (notification area on Windows)",
+      "mode": "menu-bar",
+      "interval": "5m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.air-quality:air-quality-menu",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Free token from aqicn.org/data-platform/token"
+    },
+    {
+      "name": "city",
+      "type": "textfield",
+      "required": false,
+      "title": "City/Station",
+      "description": "City name, aqicn.org address, or station id such as @1234. Empty: the place of your internet connection"
+    }
+  ],
+  "replaces": [
+    "raycast.air-quality",
+    "34a75a54-9d4a-4fb8-986b-5ec5b79e7568"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

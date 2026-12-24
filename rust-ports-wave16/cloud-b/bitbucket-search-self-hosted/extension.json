@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bitbucket-search-self-hosted",
+  "slug": "bitbucket-search-self-hosted",
+  "name": "Bitbucket Search (Self-Hosted)",
+  "version": "0.1.0",
+  "description": "Find repositories and open pull requests on a Bitbucket server that you or your company run.",
+  "author": "yuercl",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bitbucket-search-self-hosted/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchRepositories",
+      "title": "Search Repositories",
+      "subtitle": "Bitbucket",
+      "description": "Find a repository and open it, its branches or its pull requests.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bitbucket-search-self-hosted:searchRepositories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchMyOpenPullRequests",
+      "title": "Search My Open Pull Requests",
+      "subtitle": "Bitbucket",
+      "description": "See the open pull requests that involve you.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bitbucket-search-self-hosted:searchMyOpenPullRequests",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "baseURL",
+      "type": "textfield",
+      "required": true,
+      "default": "",
+      "title": "URL",
+      "description": "Address of the Bitbucket server, without /rest/api.",
+      "placeholder": "https://api.bitbucket-self-hosted.com"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "Personal Access Token",
+      "description": "HTTP access token with read access. Create it in your Bitbucket account settings.",
+      "placeholder": "bXlzZWNyZXRhcGlrZXkqwd"
+    }
+  ],
+  "replaces": [
+    "raycast.bitbucket-search-self-hosted",
+    "4df446ca-6653-4009-94aa-ad1f924c7771"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

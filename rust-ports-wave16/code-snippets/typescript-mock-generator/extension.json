@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.typescript-mock-generator",
+  "slug": "typescript-mock-generator",
+  "name": "Typescript Mock Generator",
+  "version": "0.1.0",
+  "description": "Create mock data for TypeScript interfaces. The interfaces are sent to the ts-faker web service.",
+  "author": "comoser",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/typescript-mock-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Generate Mock",
+      "description": "Send interfaces to ts-faker.vercel.app and copy the mock data it returns",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.typescript-mock-generator:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.typescript-mock-generator",
+    "b1d803f3-3466-4320-a8f6-b51ff37813e8"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

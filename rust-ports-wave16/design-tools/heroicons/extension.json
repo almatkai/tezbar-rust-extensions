@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.heroicons",
+  "slug": "heroicons",
+  "name": "Heroicons",
+  "version": "0.1.0",
+  "description": "Find a Heroicons icon and copy or paste it as SVG, JSX or an import.",
+  "author": "johndoe123789",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/heroicons/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "icons",
+      "title": "Heroicons Search",
+      "description": "Find a Heroicons icon by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.heroicons:icons",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": true,
+      "default": "pasteJSX",
+      "title": "Primary Action",
+      "description": "The first action of each icon.",
+      "data": [
+        {
+          "title": "Paste JSX",
+          "value": "pasteJSX"
+        },
+        {
+          "title": "Paste SVG",
+          "value": "pasteSVG"
+        },
+        {
+          "title": "Paste React import",
+          "value": "pasteReactImport"
+        },
+        {
+          "title": "Paste Vue import",
+          "value": "pasteVueImport"
+        },
+        {
+          "title": "Copy JSX",
+          "value": "copyJSX"
+        },
+        {
+          "title": "Copy SVG",
+          "value": "copySVG"
+        },
+        {
+          "title": "Copy React import",
+          "value": "copyReactImport"
+        },
+        {
+          "title": "Copy Vue import",
+          "value": "copyVueImport"
+        },
+        {
+          "title": "Copy Name",
+          "value": "copyName"
+        }
+      ]
+    },
+    {
+      "name": "secondaryAction",
+      "type": "dropdown",
+      "required": true,
+      "default": "pasteSVG",
+      "title": "Secondary Action",
+      "description": "The second action of each icon.",
+      "data": [
+        {
+          "title": "Paste SVG",
+          "value": "pasteSVG"
+        },
+        {
+          "title": "Paste JSX",
+          "value": "pasteJSX"
+        },
+        {
+          "title": "Paste React import",
+          "value": "pasteReactImport"
+        },
+        {
+          "title": "Paste Vue import",
+          "value": "pasteVueImport"
+        },
+        {
+          "title": "Copy JSX",
+          "value": "copyJSX"
+        },
+        {
+          "title": "Copy SVG",
+          "value": "copySVG"
+        },
+        {
+          "title": "Copy React import",
+          "value": "copyReactImport"
+        },
+        {
+          "title": "Copy Vue import",
+          "value": "copyVueImport"
+        },
+        {
+          "title": "Copy Name",
+          "value": "copyName"
+        }
+      ]
+    },
+    {
+      "name": "importTemplate",
+      "type": "textfield",
+      "required": true,
+      "default": "import { %icon_name% } from '@heroicons/%library%/%icon_path%'",
+      "title": "Import declaration template",
+      "description": "The text of an import. %icon_name%, %library% and %icon_path% are filled in."
+    }
+  ],
+  "replaces": [
+    "raycast.heroicons",
+    "e696f171-1cc1-4e21-8422-a70a8d96c8aa"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

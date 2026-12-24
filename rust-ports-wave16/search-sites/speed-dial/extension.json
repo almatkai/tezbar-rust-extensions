@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.speed-dial",
+  "slug": "speed-dial",
+  "name": "Speed Dial",
+  "version": "0.1.0",
+  "description": "Save links to your Zoom, Microsoft Teams, Google Meet and other meeting rooms and join them from one list.",
+  "author": "osama_aamer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/speed-dial/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-rooms",
+      "title": "View Rooms",
+      "description": "Open, rename or remove a saved room.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "room",
+          "placeholder": "Name",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.speed-dial:list-rooms",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-room",
+      "title": "Add Room",
+      "description": "Save the link of a meeting room.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.speed-dial:add-room",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.speed-dial",
+    "fe293863-e035-492f-96c4-2ea5878c814e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

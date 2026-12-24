@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.korean-spell-checker",
+  "slug": "korean-spell-checker",
+  "name": "Korean Spell Checker",
+  "version": "0.1.0",
+  "description": "Check the spelling and grammar of Korean text, choose corrections and copy the corrected text.",
+  "author": "jcha0713",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/korean-spell-checker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "check-spelling",
+      "title": "Check Korean Spelling",
+      "description": "Checks typed or selected Korean text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 220000,
+      "launcher": {
+        "id": "extcmd:raycast.korean-spell-checker:check-spelling",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.korean-spell-checker",
+    "ed94a8e4-3c06-4ac9-8191-d366999bb22a"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

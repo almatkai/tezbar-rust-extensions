@@ -1,0 +1,225 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.porkbun",
+  "slug": "porkbun",
+  "name": "Porkbun",
+  "version": "0.1.0",
+  "description": "Manage Porkbun domains: DNS records, name servers, forwarding, SSL bundles, prices and balance.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/porkbun/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "domain-pricing",
+      "title": "Domain Pricing",
+      "subtitle": "Porkbun",
+      "description": "Compare prices of domain endings. Needs no key.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.porkbun:domain-pricing",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ping",
+      "title": "Ping",
+      "subtitle": "Porkbun",
+      "description": "Ask Porkbun which IP address you have.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.porkbun:ping",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-dns-record",
+      "title": "Create DNS Record",
+      "subtitle": "Porkbun",
+      "description": "Add a DNS record to a domain.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.porkbun:create-dns-record",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "edit-dns-record",
+      "title": "Edit DNS Record",
+      "subtitle": "Porkbun",
+      "description": "Change DNS records by their ID or by type and name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.porkbun:edit-dns-record",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "delete-dns-record",
+      "title": "Delete DNS Record",
+      "subtitle": "Porkbun",
+      "description": "Delete DNS records by their ID or by type and name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.porkbun:delete-dns-record",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "retrieve-dns-records",
+      "title": "Retrieve DNS Records",
+      "subtitle": "Porkbun",
+      "description": "See DNS records of a domain.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.porkbun:retrieve-dns-records",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "retrieve-ssl-bundle",
+      "title": "Retrieve SSL Bundle",
+      "subtitle": "Porkbun",
+      "description": "Copy the certificate chain and keys of a domain.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "domain",
+          "placeholder": "DOMAIN",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.porkbun:retrieve-ssl-bundle",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "retrieve-all-domains",
+      "title": "Retrieve All Domains",
+      "subtitle": "Porkbun",
+      "description": "See your domains, their records, name servers and forwarding.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.porkbun:retrieve-all-domains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "retrieve-account-balance",
+      "title": "Retrieve Account Balance",
+      "subtitle": "Porkbun",
+      "description": "Tell how much credit the account has.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.porkbun:retrieve-account-balance",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "Porkbun API Key",
+      "description": "API key from your Porkbun account, API Access."
+    },
+    {
+      "name": "secret_api_key",
+      "type": "password",
+      "required": true,
+      "title": "Porkbun Secret API Key",
+      "description": "Secret key that belongs to the API key."
+    },
+    {
+      "name": "force_ipv4",
+      "type": "checkbox",
+      "required": false,
+      "label": "Force IPv4",
+      "description": "Talk to Porkbun over IPv4 only."
+    }
+  ],
+  "replaces": [
+    "raycast.porkbun",
+    "ae01566d-36db-4661-8b59-ca2ed691d113"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

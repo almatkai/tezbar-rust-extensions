@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mui-documentation",
+  "slug": "mui-documentation",
+  "name": "MUI Documentation",
+  "version": "0.1.0",
+  "description": "Search the docs of Material UI, Joy UI, Base UI, MUI X and MUI System, and open the source of a component.",
+  "author": "kgrhartlage",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mui-documentation/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Documentation",
+      "subtitle": "MUI",
+      "description": "Search the docs of the MUI libraries.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.mui-documentation:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "material-ui",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Include in search results",
+      "label": "Material UI",
+      "description": "React components in the style of Material Design."
+    },
+    {
+      "name": "joy-ui",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Joy UI",
+      "description": "React components in the own style of MUI."
+    },
+    {
+      "name": "base",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Base UI",
+      "description": "React components without any styles."
+    },
+    {
+      "name": "mui-x",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "MUI X",
+      "description": "Data grid, date pickers, charts and tree view."
+    },
+    {
+      "name": "system",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "MUI System",
+      "description": "Helpers for writing styles."
+    },
+    {
+      "name": "limit",
+      "type": "dropdown",
+      "required": false,
+      "default": "5",
+      "title": "Maximum search results per section",
+      "description": "With fewer results per section, more sections fit on the screen.",
+      "data": [
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "10",
+          "value": "10"
+        },
+        {
+          "title": "All",
+          "value": "all"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.mui-documentation",
+    "c7269f86-8ea2-4486-863a-2f99ffa4765d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

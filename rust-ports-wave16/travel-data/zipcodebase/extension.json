@@ -1,0 +1,325 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zipcodebase",
+  "slug": "zipcodebase",
+  "name": "Zipcodebase",
+  "version": "0.1.0",
+  "description": "Places of postal codes, distances between them, and the codes of a city, state or area, from Zipcodebase.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zipcodebase/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-postal-code-location-information",
+      "title": "Get Postal Code Location Information",
+      "subtitle": "Zipcodebase",
+      "description": "Where one or more postal codes are",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "codes",
+          "placeholder": "PO_1,PO_2...",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "country",
+          "placeholder": "COUNTRY_CODE",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.zipcodebase:get-postal-code-location-information",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-postal-code-distance",
+      "title": "Get Postal Code Distance",
+      "subtitle": "Zipcodebase",
+      "description": "Distance from one postal code to others",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "code",
+          "placeholder": "PO_1",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "compare",
+          "placeholder": "PO_2,PO_3...",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "country",
+          "placeholder": "COUNTRY_CODE",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.zipcodebase:get-postal-code-distance",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-postal-codes-within-radius",
+      "title": "Get Postal Codes Within Radius",
+      "subtitle": "Zipcodebase",
+      "description": "Postal codes around one code",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "code",
+          "placeholder": "PO",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "radius",
+          "placeholder": "RADIUS<500",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "country",
+          "placeholder": "COUNTRY_CODE",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.zipcodebase:get-postal-codes-within-radius",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-postal-codes-within-distance",
+      "title": "Get Postal Codes Within Distance",
+      "subtitle": "Zipcodebase",
+      "description": "Which of the given codes lie close to each other",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "codes",
+          "placeholder": "PO_1,PO_2...",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "distance",
+          "placeholder": "DISTANCE<500",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "country",
+          "placeholder": "COUNTRY_CODE",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.zipcodebase:get-postal-codes-within-distance",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-postal-codes-by-city",
+      "title": "Get Postal Codes by City",
+      "subtitle": "Zipcodebase",
+      "description": "Postal codes of a city",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "city",
+          "placeholder": "CITY",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "country",
+          "placeholder": "COUNTRY_CODE",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "state_name",
+          "placeholder": "STATE_NAME",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.zipcodebase:get-postal-codes-by-city",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-postal-codes-by-state",
+      "title": "Get Postal Codes By State",
+      "subtitle": "Zipcodebase",
+      "description": "Postal codes of a state or province",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "state_name",
+          "placeholder": "STATE",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "country",
+          "placeholder": "COUNTRY_CODE",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.zipcodebase:get-postal-codes-by-state",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-states-by-country",
+      "title": "Get States By Country",
+      "subtitle": "Zipcodebase",
+      "description": "States or provinces of a country",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "country",
+          "placeholder": "COUNTRY_CODE",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.zipcodebase:get-states-by-country",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-remaining-requests",
+      "title": "Get Remaining Requests",
+      "subtitle": "Zipcodebase",
+      "description": "How many requests your plan has left",
+      "mode": "no-view",
+      "interval": "1h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.zipcodebase:get-remaining-requests",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Key from your Zipcodebase account"
+    },
+    {
+      "name": "default_unit",
+      "type": "dropdown",
+      "required": true,
+      "title": "Default Unit",
+      "description": "Unit for distances and radiuses",
+      "data": [
+        {
+          "title": "km",
+          "value": "km"
+        },
+        {
+          "title": "miles",
+          "value": "miles"
+        }
+      ]
+    },
+    {
+      "name": "default_limit",
+      "type": "textfield",
+      "required": false,
+      "default": "10",
+      "title": "Default Limit",
+      "description": "Most codes to list for a city or a state"
+    }
+  ],
+  "replaces": [
+    "raycast.zipcodebase",
+    "325a55c8-6b51-4f03-b944-635506bf3c9d"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

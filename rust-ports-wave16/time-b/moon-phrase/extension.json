@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.moon-phrase",
+  "slug": "moon-phrase",
+  "name": "Moon Phrase",
+  "version": "0.1.0",
+  "description": "Tells the present phase of the Moon and how much of it is lit, also in the menu bar or notification area.",
+  "author": "bucketfish",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/moon-phrase/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "info",
+      "title": "Show Moon Phase Info",
+      "description": "Shows the phase of the Moon and its lit part.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.moon-phrase:info",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Moon Phase Menu Bar",
+      "description": "Keeps the phase of the Moon in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "interval": "6h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.moon-phrase:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.moon-phrase",
+    "6d627d82-1380-46a4-941f-aaaf442d81d6"
+  ],
+  "capabilities": [
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

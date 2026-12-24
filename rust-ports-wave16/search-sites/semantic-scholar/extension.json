@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.semantic-scholar",
+  "slug": "semantic-scholar",
+  "name": "Semantic Scholar",
+  "version": "0.1.0",
+  "description": "Search research papers on Semantic Scholar, read abstracts and copy a DOI or BibTeX entry.",
+  "author": "blainerothrock",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/semantic-scholar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Papers",
+      "subtitle": "Semantic Scholar",
+      "description": "Search papers by title, topic or author.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.semantic-scholar:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.semantic-scholar",
+    "b3a000cf-3d03-4b6a-bf4a-a8496998bc2e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

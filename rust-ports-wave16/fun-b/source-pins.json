@@ -1,0 +1,190 @@
+[
+  {
+    "slug": "developer-excuse",
+    "storeId": "b02819f7-23e5-4a24-a97e-ddc7d68064a7",
+    "storeUrl": "https://www.raycast.com/niemtec/developer-excuse",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/developer-excuse/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "useless-facts",
+    "storeId": "c07ce415-fe3f-4842-af63-c5632446bbf3",
+    "storeUrl": "https://www.raycast.com/xmok/useless-facts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/useless-facts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "random-useless-fact": "view",
+      "today-s-useless-fact": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "truth-or-dare",
+    "storeId": "d1f0bec1-72fa-42d9-9fcf-730528348bd5",
+    "storeUrl": "https://www.raycast.com/coding/truth-or-dare",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/truth-or-dare/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "play": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "office-quotes",
+    "storeId": "6d9f376e-4634-4921-83e6-99565d3bd093",
+    "storeUrl": "https://www.raycast.com/braydoncoyer/office-quotes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/office-quotes/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "is-it-toxic-to",
+    "storeId": "36123e39-6143-4315-b5f8-21dc6372f3e5",
+    "storeUrl": "https://www.raycast.com/chesterhow/is-it-toxic-to",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/is-it-toxic-to/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "type-the-alphabet",
+    "storeId": "b9ab3908-8da2-4112-ae24-d8008baca4b2",
+    "storeUrl": "https://www.raycast.com/Visual-Studio-Coder/type-the-alphabet",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/type-the-alphabet/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "typethealphabet": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "minecraft-crafting-recipes",
+    "storeId": "f59ac49b-c838-4cf6-8566-a7f5e196f004",
+    "storeUrl": "https://www.raycast.com/luisafk/minecraft-crafting-recipes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/minecraft-crafting-recipes/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-recipes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nfl-information",
+    "storeId": "e04ac501-3d47-4624-869b-ca0cc8e34a3f",
+    "storeUrl": "https://www.raycast.com/kciarnie/nfl-information",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nfl-information/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "nfl-schedule": "view",
+      "nfl-news": "view",
+      "nfl-team": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "social-network-trends",
+    "storeId": "9fa5ad18-ad97-43c0-b520-b5afbe1e6992",
+    "storeUrl": "https://www.raycast.com/koinzhang/social-network-trends",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/social-network-trends/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-trends-of-social-network": "view",
+      "search-trends-of-social-network-menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "crunchbase",
+    "storeId": "8e89d1e4-70ae-4fe8-80b3-ff6536232f0f",
+    "storeUrl": "https://www.raycast.com/qdequele/crunchbase",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/crunchbase/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ingredients-lister",
+    "storeId": "be23f977-0ec7-44f2-bcbf-46ee9625a9fa",
+    "storeUrl": "https://www.raycast.com/Visual-Studio-Coder/ingredients-lister",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ingredients-lister/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "youtubeVideoIngridients": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ratio-calculator",
+    "storeId": "9d7a2f57-7920-459b-8f0f-03e39282f542",
+    "storeUrl": "https://www.raycast.com/justiniscoding/ratio-calculator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ratio-calculator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "calculate-ratio": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "better-deal",
+    "storeId": "228740e1-c967-44b5-9e03-150d29b7cb7e",
+    "storeUrl": "https://www.raycast.com/juxtdesigncc/better-deal",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/better-deal/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "view": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

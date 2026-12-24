@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.verify-number",
+  "slug": "verify-number",
+  "name": "Verify Number",
+  "version": "0.1.0",
+  "description": "Check phone numbers and see their country, carrier and line type, with the Number Verification API of APILayer.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/verify-number/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "countries",
+      "title": "Search Countries",
+      "subtitle": "Verify Number",
+      "description": "Countries that the service covers, with their dialling codes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.verify-number:countries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "validate-number",
+      "title": "Validate Number",
+      "subtitle": "Verify Number",
+      "description": "Check one phone number, best written with its country code",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "number",
+          "type": "text",
+          "required": true,
+          "placeholder": "Number"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.verify-number:validate-number",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "APILayer key with a subscription to the Number Verification API"
+    }
+  ],
+  "replaces": [
+    "raycast.verify-number",
+    "49999cb3-298f-4119-b176-478d6849e5ed"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

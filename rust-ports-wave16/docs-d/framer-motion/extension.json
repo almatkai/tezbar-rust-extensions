@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.framer-motion",
+  "slug": "framer-motion",
+  "name": "Framer Motion",
+  "version": "0.1.0",
+  "description": "Search the documentation of Motion, formerly Framer Motion, and copy ready-made code snippets.",
+  "author": "madebyankur",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/framer-motion/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Documentation",
+      "subtitle": "Framer Motion",
+      "description": "Find a page of the Motion documentation for React, JavaScript or Vue.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.framer-motion:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "utilities",
+      "title": "Search Utilities",
+      "subtitle": "Framer Motion",
+      "description": "Find a prop, option, hook or function and copy its code.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.framer-motion:utilities",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.framer-motion",
+    "2df2cef6-4bec-4588-ae7d-1233fc106a77"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

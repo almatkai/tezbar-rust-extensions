@@ -1,0 +1,203 @@
+[
+  {
+    "slug": "advanced-replace",
+    "storeId": "bdd1916c-bf4e-4845-8fbd-1757677286b6",
+    "storeUrl": "https://www.raycast.com/rocksack/advanced-replace",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/advanced-replace/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "advanced-replace": "view",
+      "quick-slot-1": "no-view",
+      "quick-slot-2": "no-view",
+      "quick-slot-3": "no-view",
+      "quick-slot-4": "no-view",
+      "quick-slot-5": "no-view",
+      "quick-slot-6": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "append-clipboard",
+    "storeId": "028ea3b4-650b-46e2-bbfe-5390583842f2",
+    "storeUrl": "https://www.raycast.com/koinzhang/append-clipboard",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/append-clipboard/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "append-to-clipboard": "no-view",
+      "prepend-to-clipboard": "no-view",
+      "merge-clipboard": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "clipboard-utilities",
+    "storeId": "27eeafcc-81f7-452e-8d92-fc04253502c7",
+    "storeUrl": "https://www.raycast.com/csharp/clipboard-utilities",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/clipboard-utilities/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "perform-action-on-last-n-clipboard-items": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "invisible-text-detector",
+    "storeId": "4828fb6e-2851-4c04-931c-52eb0a9146f0",
+    "storeUrl": "https://www.raycast.com/garrett/invisible-text-detector",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/invisible-text-detector/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open-invisible-text-detector": "view",
+      "fix-invisible-characters": "no-view",
+      "analyze-clipboard-invisible-characters": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "clean-text",
+    "storeId": "8e16afbc-250f-4937-8ccc-ff13acd0d277",
+    "storeUrl": "https://www.raycast.com/GenuineCheddar/clean-text",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/clean-text/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "clean-text": "view",
+      "combo1": "no-view",
+      "combo2": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "deduplicator",
+    "storeId": "7f6c6e90-5391-4bf4-842e-7bfd306d76ec",
+    "storeUrl": "https://www.raycast.com/HerbertLu/deduplicator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/deduplicator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "deduplicator": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chinese-character",
+    "storeId": "e78fc20f-ae3a-409c-911f-f1cc56ecb5bd",
+    "storeUrl": "https://www.raycast.com/koinzhang/chinese-character",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chinese-character/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "simplified-to-traditional": "no-view",
+      "traditional-to-simplified": "no-view",
+      "chinese-to-pinyin": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chinese-numbers",
+    "storeId": "09a6f486-bb83-4d7f-8e62-f15b1aedb437",
+    "storeUrl": "https://www.raycast.com/raffeyang/chinese-numbers",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chinese-numbers/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nato-phonetic-alphabet",
+    "storeId": "6f2b7f76-a82c-4017-865f-5af0b72f74a7",
+    "storeUrl": "https://www.raycast.com/jns/nato-phonetic-alphabet",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nato-phonetic-alphabet/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "full-alphabet": "view",
+      "spell": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wiggle-text",
+    "storeId": "048a6520-0a33-4060-b11a-69f261c24ac4",
+    "storeUrl": "https://www.raycast.com/PineappleRind/wiggle-text",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wiggle-text/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "large-type",
+    "storeId": "00912a61-5dea-4907-905c-8ff35230b46a",
+    "storeUrl": "https://www.raycast.com/gbarba/large-type",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/large-type/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "show-clipboard": "view",
+      "show-selected-text": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fix-link-embeds",
+    "storeId": "0842c360-3e36-4386-b7dd-e01ed6d63095",
+    "storeUrl": "https://www.raycast.com/eggsy/fix-link-embeds",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fix-link-embeds/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "selected": "no-view",
+      "clipboard": "no-view",
+      "args": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "utm-campaign-builder",
+    "storeId": "407f8037-95c7-4632-8860-85d69b73c9da",
+    "storeUrl": "https://www.raycast.com/vimtor/utm-campaign-builder",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/utm-campaign-builder/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

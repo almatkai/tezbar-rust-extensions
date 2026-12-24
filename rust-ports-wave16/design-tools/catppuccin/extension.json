@@ -1,0 +1,174 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.catppuccin",
+  "slug": "catppuccin",
+  "name": "Catppuccin",
+  "version": "0.1.0",
+  "description": "Look up Catppuccin colors, and find ports and userstyles of the theme.",
+  "author": "dvhsh",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/catppuccin/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-docs",
+      "title": "Open Docs",
+      "subtitle": "Catppuccin",
+      "description": "Open the Catppuccin documentation in the browser.",
+      "mode": "no-view",
+      "keywords": [
+        "catppuccin",
+        "documentation",
+        "specification",
+        "colors",
+        "style",
+        "guide"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.catppuccin:open-docs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-ports",
+      "title": "Search Ports",
+      "subtitle": "Catppuccin",
+      "description": "Find apps and tools that have a Catppuccin theme.",
+      "mode": "view",
+      "keywords": [
+        "ports",
+        "catppuccin"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.catppuccin:search-ports",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-userstyles",
+      "title": "Search Userstyles",
+      "subtitle": "Catppuccin",
+      "description": "Find websites that have a Catppuccin style.",
+      "mode": "view",
+      "keywords": [
+        "user",
+        "styles",
+        "catppuccin"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.catppuccin:search-userstyles",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-palette",
+      "title": "Search Palette",
+      "subtitle": "Catppuccin",
+      "description": "Find a color of the palette and copy its value.",
+      "mode": "view",
+      "keywords": [
+        "catppuccin",
+        "colors",
+        "palette"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.catppuccin:search-palette",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "gridSize",
+      "type": "dropdown",
+      "required": false,
+      "default": "8",
+      "title": "Grid Size",
+      "description": "How large the colors are shown.",
+      "data": [
+        {
+          "value": "8",
+          "title": "Small"
+        },
+        {
+          "value": "5",
+          "title": "Medium"
+        },
+        {
+          "value": "3",
+          "title": "Large"
+        }
+      ]
+    },
+    {
+      "name": "flavor",
+      "type": "dropdown",
+      "required": false,
+      "default": "mocha",
+      "title": "Catppuccin Flavor",
+      "description": "The flavor that is shown first.",
+      "data": [
+        {
+          "title": "Mocha",
+          "value": "mocha"
+        },
+        {
+          "title": "Macchiato",
+          "value": "macchiato"
+        },
+        {
+          "title": "Frappé",
+          "value": "frappe"
+        },
+        {
+          "title": "Latte",
+          "value": "latte"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.catppuccin",
+    "bcbcdca7-d82f-4aef-8f93-5d2570668dd6"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

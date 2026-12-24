@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.douban",
+  "slug": "douban",
+  "name": "Douban",
+  "version": "0.1.0",
+  "description": "Search Douban for films, books, music, groups, users, sites and games, with ratings and summaries.",
+  "author": "crazyczy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/douban/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-movies",
+      "title": "Search Movies",
+      "description": "Find films and series on Douban.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.douban:search-movies",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-books",
+      "title": "Search Books",
+      "description": "Find books on Douban.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.douban:search-books",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-music",
+      "title": "Search Music",
+      "description": "Find albums and songs on Douban.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.douban:search-music",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-groups",
+      "title": "Search Groups",
+      "description": "Find groups on Douban.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.douban:search-groups",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-users",
+      "title": "Search Users",
+      "description": "Find people on Douban.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.douban:search-users",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-sites",
+      "title": "Search Sites",
+      "description": "Find artist and brand sites on Douban.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.douban:search-sites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-games",
+      "title": "Search Games",
+      "description": "Find games on Douban.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.douban:search-games",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.douban",
+    "e6b5fafd-128b-4c95-bb68-974877b6cb23"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.append-clipboard",
+  "slug": "append-clipboard",
+  "name": "Append Clipboard",
+  "version": "0.1.0",
+  "description": "Collect text: add what you select to the end or the beginning of what is copied.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/append-clipboard/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "append-to-clipboard",
+      "title": "Append to Clipboard",
+      "description": "Adds the selected text after the copied text.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "appendSeparator",
+          "type": "textfield",
+          "required": false,
+          "default": "{newline}",
+          "title": "Append Separator",
+          "description": "What goes between the two texts. {newline} is a line break and {tab} a tab."
+        },
+        {
+          "name": "trimBeforeAppendClipboardText",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Clipboard Text",
+          "label": "Trim Before Appending",
+          "description": "Remove white space around the copied text before joining."
+        },
+        {
+          "name": "trimBeforeAppendSelectedText",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Selected Text",
+          "label": "Trim Before Appending",
+          "description": "Remove white space around the selected text before joining."
+        },
+        {
+          "name": "trimAppendedText",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Appended Text",
+          "label": "Trim After Appending",
+          "description": "Remove white space around the finished text."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.append-clipboard:append-to-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "prepend-to-clipboard",
+      "title": "Prepend to Clipboard",
+      "description": "Adds the selected text before the copied text.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "appendSeparator",
+          "type": "textfield",
+          "required": false,
+          "default": "{newline}",
+          "title": "Prepend Separator",
+          "description": "What goes between the two texts. {newline} is a line break and {tab} a tab."
+        },
+        {
+          "name": "trimBeforeAppendClipboardText",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Clipboard Text",
+          "label": "Trim Before Prepending",
+          "description": "Remove white space around the copied text before joining."
+        },
+        {
+          "name": "trimBeforeAppendSelectedText",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Selected Text",
+          "label": "Trim Before Prepending",
+          "description": "Remove white space around the selected text before joining."
+        },
+        {
+          "name": "trimAppendedText",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Appended Text",
+          "label": "Trim After Prepending",
+          "description": "Remove white space around the finished text."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.append-clipboard:prepend-to-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "merge-clipboard",
+      "title": "Merge Clipboard",
+      "description": "Not available in Tezbar, which gives extensions only the text copied last. Use Append to Clipboard instead.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "mergeNum",
+          "type": "dropdown",
+          "required": false,
+          "placeholder": "2",
+          "data": [
+            {
+              "title": "3",
+              "value": "3"
+            },
+            {
+              "title": "4",
+              "value": "4"
+            },
+            {
+              "title": "5",
+              "value": "5"
+            },
+            {
+              "title": "6",
+              "value": "6"
+            }
+          ]
+        },
+        {
+          "name": "mergeOrder",
+          "type": "dropdown",
+          "required": false,
+          "placeholder": "Forward",
+          "data": [
+            {
+              "title": "Backward",
+              "value": "Backward"
+            }
+          ]
+        }
+      ],
+      "preferences": [
+        {
+          "name": "appendSeparator",
+          "type": "textfield",
+          "required": false,
+          "default": "{newline}",
+          "title": "Merge Separator",
+          "description": "Has no effect in Tezbar."
+        },
+        {
+          "name": "trimBeforeMerging",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Actions Before Merging",
+          "label": "Trim Clipboard Text",
+          "description": "Has no effect in Tezbar."
+        },
+        {
+          "name": "trimAfterMerging",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Actions After Merging",
+          "label": "Trim Merged Text",
+          "description": "Has no effect in Tezbar."
+        },
+        {
+          "name": "copyAfterMerging",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Copy Merged Text",
+          "description": "Has no effect in Tezbar."
+        },
+        {
+          "name": "pasteAfterMerging",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Paste Merged Text",
+          "description": "Has no effect in Tezbar."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.append-clipboard:merge-clipboard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.append-clipboard",
+    "028ea3b4-650b-46e2-bbfe-5390583842f2"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

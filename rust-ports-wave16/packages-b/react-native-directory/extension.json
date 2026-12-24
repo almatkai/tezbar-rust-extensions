@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.react-native-directory",
+  "slug": "react-native-directory",
+  "name": "React Native Directory",
+  "version": "0.1.0",
+  "description": "Search the React Native Directory, with filters for platforms and status.",
+  "author": "shubh_porwal",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/react-native-directory/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-libraries",
+      "title": "Search Libraries",
+      "description": "Find a library for React Native",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.react-native-directory:search-libraries",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "libraries_sort_order",
+      "type": "dropdown",
+      "required": false,
+      "default": "descending",
+      "title": "Libraries Sort Order",
+      "description": "Direction in which the list is sorted",
+      "data": [
+        {
+          "title": "Descending",
+          "value": "descending"
+        },
+        {
+          "title": "Ascending",
+          "value": "ascending"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.react-native-directory",
+    "b97f8352-effd-433c-9dc8-fbf7fbf9cfad"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

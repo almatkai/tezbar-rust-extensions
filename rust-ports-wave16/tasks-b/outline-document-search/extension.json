@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.outline-document-search",
+  "slug": "outline-document-search",
+  "name": "Outline Document Search",
+  "version": "0.1.0",
+  "description": "Search the documents of one or more Outline wikis, in the cloud or on your own server.",
+  "author": "dnlfrst",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/outline-document-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-outline-documents",
+      "title": "Search Documents",
+      "subtitle": "Outline",
+      "description": "Search all your Outline wikis at once, or one of them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.outline-document-search:search-outline-documents",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-outline-instances",
+      "title": "Manage Instances",
+      "subtitle": "Outline",
+      "description": "Add, change and remove the Outline wikis to search",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.outline-document-search:manage-outline-instances",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.outline-document-search",
+    "ec0cc667-e930-4c84-9647-54f9887997f7"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

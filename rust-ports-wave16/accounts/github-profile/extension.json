@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.github-profile",
+  "slug": "github-profile",
+  "name": "GitHub Profile",
+  "version": "0.1.0",
+  "description": "Show a GitHub user's profile, contribution calendar, activity charts and repositories.",
+  "author": "ViGeng",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/github-profile/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-github-profile",
+      "title": "Show GitHub Profile",
+      "subtitle": "GitHub Profile",
+      "description": "Show the profile, contributions and repositories of the GitHub user from the settings",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.github-profile:show-github-profile",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "GitHub Username",
+      "description": "The GitHub user to show",
+      "placeholder": "username"
+    },
+    {
+      "name": "githubToken",
+      "type": "password",
+      "required": true,
+      "title": "GitHub Personal Access Token",
+      "description": "A GitHub access token. It needs no scopes; GitHub asks for one to show the contribution calendar",
+      "placeholder": "ghp_xxxxxxxxxxxxxxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.github-profile",
+    "720ba690-c227-4168-aef1-913bc1c813fb"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

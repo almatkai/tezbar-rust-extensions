@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.new-relic",
+  "slug": "new-relic",
+  "name": "New Relic",
+  "version": "0.1.0",
+  "description": "Find services, hosts, monitors and dashboards in New Relic and open them.",
+  "author": "cirne",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/new-relic/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "New Relic",
+      "description": "Search by name and see errors, response time and load.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.new-relic:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "New Relic API Key",
+      "description": "A user key. Create it at https://one.newrelic.com/api-keys",
+      "placeholder": "See https://one.newrelic.com/api-keys"
+    },
+    {
+      "name": "region",
+      "type": "dropdown",
+      "required": true,
+      "default": "US",
+      "title": "New Relic Region",
+      "description": "Where the data of your account is kept.",
+      "data": [
+        {
+          "title": "US",
+          "value": "US"
+        },
+        {
+          "title": "EU",
+          "value": "EU"
+        },
+        {
+          "title": "Staging (NR Internal Only)",
+          "value": "STAGING"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.new-relic",
+    "0ea28dbd-8445-41df-b697-be2a373b046a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

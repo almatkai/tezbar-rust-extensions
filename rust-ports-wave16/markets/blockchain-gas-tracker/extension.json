@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.blockchain-gas-tracker",
+  "slug": "blockchain-gas-tracker",
+  "name": "Blockchain Gas Tracker",
+  "version": "0.1.0",
+  "description": "See current gas prices on Ethereum, Polygon and BNB Smart Chain and what a transaction would cost.",
+  "author": "Vonernue",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/blockchain-gas-tracker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "currentGas",
+      "title": "Show Current Gas",
+      "description": "Current gas prices and the cost of a transaction",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.blockchain-gas-tracker:currentGas",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "ethscanKey",
+      "type": "password",
+      "required": false,
+      "title": "Etherscan API Key",
+      "description": "Optional. Free API key from etherscan.io; it is used for the other networks too"
+    },
+    {
+      "name": "polygonscanKey",
+      "type": "password",
+      "required": false,
+      "title": "Polygonscan API Key",
+      "description": "Optional. An Etherscan key to use only for Polygon"
+    },
+    {
+      "name": "bscscanKey",
+      "type": "password",
+      "required": false,
+      "title": "Bscscan API Key",
+      "description": "Optional. An Etherscan key to use only for BNB Smart Chain; free keys do not cover it"
+    }
+  ],
+  "replaces": [
+    "raycast.blockchain-gas-tracker",
+    "fc54b02a-8ca3-488d-8eb0-5376b679b444"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

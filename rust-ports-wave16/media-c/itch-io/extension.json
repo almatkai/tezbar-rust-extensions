@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.itch-io",
+  "slug": "itch-io",
+  "name": "itch.io",
+  "version": "0.1.0",
+  "description": "Browse the top rated games on itch.io by category, and follow the numbers of your own projects.",
+  "author": "Aayush9029",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/itch-io/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Games",
+      "subtitle": "itch.io",
+      "description": "Browse the top rated games on itch.io.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.itch-io:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my_games",
+      "title": "My Games",
+      "subtitle": "itch.io",
+      "description": "See views, downloads and purchases of the projects you can edit.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "api_key",
+          "type": "password",
+          "required": true,
+          "title": "API Key",
+          "description": "A key from your itch.io account settings, under API keys."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.itch-io:my_games",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.itch-io",
+    "7b0404c6-597d-4093-8771-fdeb69cb37e9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.music-link-converter",
+  "slug": "music-link-converter",
+  "name": "Music Link Converter",
+  "version": "0.1.0",
+  "description": "Turn a link from one music service into links for the others, using song.link.",
+  "author": "Quentin23Soleil",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/music-link-converter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Convert Music Link to Other Providers",
+      "description": "Find a song or an album on other music services. Takes a typed link or the one on your clipboard.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "song link to convert",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.music-link-converter:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-providers",
+      "title": "Manage Providers",
+      "description": "Choose which music services appear in the results.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.music-link-converter:manage-providers",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.music-link-converter",
+    "d19d5528-8b21-456f-b10e-aa7b8368c2d9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

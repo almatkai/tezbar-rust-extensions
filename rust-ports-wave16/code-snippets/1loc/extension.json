@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.1loc",
+  "slug": "1loc",
+  "name": "1 LOC - JavaScript Utilities in Single Line of Code",
+  "version": "0.1.0",
+  "description": "Find short JavaScript and TypeScript one-liners from the public 1loc collection, then copy or paste the code.",
+  "author": "kud",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/1loc/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search JavaScript Utilities",
+      "subtitle": "1 LOC",
+      "description": "Search the 1loc snippets and copy or paste one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.1loc:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "personalAccessToken",
+      "type": "password",
+      "required": true,
+      "title": "GitHub Personal Access Token",
+      "description": "Sent to GitHub when the snippets are downloaded. The collection is public, so it also loads without a token.",
+      "placeholder": "github_pat_XXX...XXX"
+    }
+  ],
+  "replaces": [
+    "raycast.1loc",
+    "2ea041dc-2d97-433d-9d3c-5f4b6223ef8c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

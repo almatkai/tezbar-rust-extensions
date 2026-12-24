@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "new-york-times",
+    "storeId": "b72a5717-2fe6-478a-b10f-11d285e9cef2",
+    "storeUrl": "https://www.raycast.com/Antonwy/new-york-times",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/new-york-times/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "nyt-popular-posts": "view",
+      "nyt-search-posts": "view",
+      "nyt-top-posts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "latest-news",
+    "storeId": "c36b6f09-cd4d-4e2a-8c60-f6c4fb0a3893",
+    "storeUrl": "https://www.raycast.com/FilipeCerejo/latest-news",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/latest-news/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "macrumors",
+    "storeId": "480a8eb3-24ca-4993-b9d7-78a5ef893784",
+    "storeUrl": "https://www.raycast.com/hughmcmillanv/macrumors",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/macrumors/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "macrumors": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "techcrunch",
+    "storeId": "08cdbf06-b715-4006-9971-2a52e1527645",
+    "storeUrl": "https://www.raycast.com/khlebobul/techcrunch",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/techcrunch/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "the-verge",
+    "storeId": "b8858022-d621-4469-9a88-10cd6ec12ae7",
+    "storeUrl": "https://www.raycast.com/klkvsky/the-verge",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/the-verge/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "the-verge": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dev-to",
+    "storeId": "b5ebb82d-4acc-4dc7-9fe4-b42ba87b91b7",
+    "storeUrl": "https://www.raycast.com/lin/dev-to",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dev-to/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-article": "view",
+      "create-article": "view",
+      "search-reading-list": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "v2ex",
+    "storeId": "4dd4485c-80e9-4e9c-89fd-b25d82bbadd3",
+    "storeUrl": "https://www.raycast.com/leo/v2ex",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/v2ex/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "hot": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "v2ex-viewer",
+    "storeId": "23b513e9-95ef-4230-b398-9e93ef4faebc",
+    "storeUrl": "https://www.raycast.com/kvdo2/v2ex-viewer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/v2ex-viewer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "viewNodeTopics": "view",
+      "viewLatestTopics": "view",
+      "viewHotTopics": "view",
+      "viewNotifications": "view",
+      "viewToken": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lobsters",
+    "storeId": "3e2f7b7d-d030-4c71-97e0-f9de87aba58b",
+    "storeUrl": "https://www.raycast.com/dev99problems/lobsters",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lobsters/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "feedbin",
+    "storeId": "f239eeef-b257-428f-9905-8b8735c36819",
+    "storeUrl": "https://www.raycast.com/third774/feedbin",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/feedbin/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "all-feeds": "view",
+      "unread-menu-bar": "menu-bar",
+      "starred-entries": "view",
+      "subscriptions": "view",
+      "add-subscription": "view",
+      "read-later": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "feedly",
+    "storeId": "ffd0200a-a44e-4f42-b52a-79587c77be26",
+    "storeUrl": "https://www.raycast.com/shubham/feedly",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/feedly/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "feedly": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "y-combinator",
+    "storeId": "1db4678a-5788-432c-a6ee-cc8952796f80",
+    "storeUrl": "https://www.raycast.com/thomas/y-combinator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/y-combinator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-companies": "view",
+      "demo-day-countdown": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cricketcast",
+    "storeId": "3b9f9d79-ea3d-49f4-b4f4-123164386192",
+    "storeUrl": "https://www.raycast.com/sampoder/cricketcast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cricketcast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "news": "view",
+      "scores-menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  }
+]

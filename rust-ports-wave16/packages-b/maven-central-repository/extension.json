@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.maven-central-repository",
+  "slug": "maven-central-repository",
+  "name": "Maven Central Repository",
+  "version": "0.1.0",
+  "description": "Find Java libraries on Maven Central and copy the dependency for Maven, Gradle and other build tools.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/maven-central-repository/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-maven-central-repository",
+      "title": "Search Maven Central Repository",
+      "description": "Find a library by name, group, version or class",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "repository",
+          "placeholder": "Repository",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.maven-central-repository:search-maven-central-repository",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.maven-central-repository",
+    "d9255ef1-7738-431e-9686-0813d575f5d5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

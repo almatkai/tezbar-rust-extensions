@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nfl-information",
+  "slug": "nfl-information",
+  "name": "NFL",
+  "version": "0.1.0",
+  "description": "Shows this week's NFL games, the latest news and all teams.",
+  "author": "kciarnie",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nfl-information/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "nfl-schedule",
+      "title": "Weekly Schedule",
+      "subtitle": "NFL",
+      "description": "Shows the games of this NFL week",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nfl-information:nfl-schedule",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "nfl-news",
+      "title": "Latest News",
+      "subtitle": "NFL",
+      "description": "Shows the latest NFL news",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nfl-information:nfl-news",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "nfl-team",
+      "title": "Team Information",
+      "subtitle": "NFL",
+      "description": "Shows the NFL teams, their pages and their news",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nfl-information:nfl-team",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.nfl-information",
+    "e04ac501-3d47-4624-869b-ca0cc8e34a3f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

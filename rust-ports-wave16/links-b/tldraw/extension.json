@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tldraw",
+  "slug": "tldraw",
+  "name": "tldraw",
+  "version": "0.1.0",
+  "description": "Keep a list of your tldraw boards and open them from it.",
+  "author": "zephraph",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tldraw/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-project",
+      "title": "Create New Project",
+      "subtitle": "tldraw",
+      "description": "Start a new board on tldraw and add it to your list.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "name",
+          "type": "text",
+          "required": true,
+          "placeholder": "name..."
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "required": false,
+          "placeholder": "description..."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tldraw:create-project",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-existing-project",
+      "title": "Add Existing Project",
+      "subtitle": "tldraw",
+      "description": "Add a board you already have to your list.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "type": "text",
+          "required": true,
+          "placeholder": "https://www.tldraw.com/..."
+        },
+        {
+          "name": "name",
+          "type": "text",
+          "required": true,
+          "placeholder": "name..."
+        },
+        {
+          "name": "description",
+          "type": "text",
+          "required": false,
+          "placeholder": "description..."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tldraw:add-existing-project",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-projects",
+      "title": "List Projects",
+      "subtitle": "tldraw",
+      "description": "Open, edit or delete the boards in your list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tldraw:list-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.tldraw",
+    "372f332a-b7e9-4361-a243-17a248354c12"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

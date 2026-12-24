@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.send-to-flomo",
+  "slug": "send-to-flomo",
+  "name": "Send to flomo",
+  "version": "0.1.0",
+  "description": "Send a memo to flomo.",
+  "author": "ahonn",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/send-to-flomo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "send-to-flomo",
+      "title": "Send MEMO",
+      "subtitle": "flomo",
+      "description": "Write a memo and send it to flomo.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.send-to-flomo:send-to-flomo",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api",
+      "type": "textfield",
+      "required": true,
+      "title": "MEMO API URL",
+      "description": "Your personal flomo API address."
+    },
+    {
+      "name": "defaultTags",
+      "type": "textfield",
+      "required": false,
+      "default": "#raycast",
+      "title": "Default tags",
+      "description": "Tags for every new memo, separated by spaces."
+    }
+  ],
+  "replaces": [
+    "raycast.send-to-flomo",
+    "86ab838a-46b3-48a3-bf89-5db4da3e04c0"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

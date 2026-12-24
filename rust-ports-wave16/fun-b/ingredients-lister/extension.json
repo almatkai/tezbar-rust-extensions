@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ingredients-lister",
+  "slug": "ingredients-lister",
+  "name": "Ingredients Lister",
+  "version": "0.1.0",
+  "description": "Lists the ingredients of a recipe from selected text, pasted text or a YouTube video. Uses the AI model chosen in Tezbar.",
+  "author": "Visual-Studio-Coder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ingredients-lister/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "List Ingredients",
+      "description": "Lists the ingredients in the selected text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ingredients-lister:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "youtubeVideoIngridients",
+      "title": "List Ingredients From YouTube Video",
+      "subtitle": "Enter a valid youtube video url.",
+      "description": "Lists the ingredients of a recipe in a YouTube video",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "type": "text",
+          "placeholder": "Video URL or ID",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ingredients-lister:youtubeVideoIngridients",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ingredients-lister",
+    "be23f977-0ec7-44f2-bcbf-46ee9625a9fa"
+  ],
+  "capabilities": [
+    "selection.read",
+    "ai.ask",
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

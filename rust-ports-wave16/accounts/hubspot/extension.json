@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hubspot",
+  "slug": "hubspot",
+  "name": "HubSpot",
+  "version": "0.1.0",
+  "description": "Find contacts, companies and deals in HubSpot and look at recent calls and messages.",
+  "author": "harisvsulaiman",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hubspot/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "contacts",
+      "title": "Search Contacts",
+      "subtitle": "HubSpot",
+      "description": "Find people, then call, write to or open them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.hubspot:contacts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "companies",
+      "title": "Search Companies",
+      "subtitle": "HubSpot",
+      "description": "Find companies by name, website or description",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.hubspot:companies",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "deals",
+      "title": "Search Deals",
+      "subtitle": "HubSpot",
+      "description": "Find deals and see their amount and stage",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.hubspot:deals",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "calls",
+      "title": "List Calls",
+      "subtitle": "HubSpot",
+      "description": "Show the calls logged in HubSpot",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.hubspot:calls",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "communications",
+      "title": "List Communications",
+      "subtitle": "HubSpot",
+      "description": "Show the messages logged in HubSpot",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.hubspot:communications",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "HubSpot AccessToken",
+      "description": "The access token of a HubSpot private app that may read your CRM",
+      "placeholder": "pat-xxx-xxx...xxx"
+    },
+    {
+      "name": "customCompanyProperties",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Custom Company Properties",
+      "description": "More company properties to show, separated by commas, such as annualrevenue,numberofemployees"
+    },
+    {
+      "name": "propertyFormatting",
+      "type": "textfield",
+      "required": false,
+      "default": "{\"monthly_tpv\": \"currency\"}",
+      "title": "Property Formatting Rules",
+      "description": "How to show properties, as JSON. Each one can be currency, number, percentage or date, such as {\"annualrevenue\": \"currency\"}"
+    }
+  ],
+  "replaces": [
+    "raycast.hubspot",
+    "d9c3d3e0-f976-4532-a3ca-15c9f9ece893"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

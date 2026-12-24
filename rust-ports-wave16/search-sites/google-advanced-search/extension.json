@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-advanced-search",
+  "slug": "google-advanced-search",
+  "name": "Google Advanced Search",
+  "version": "0.1.0",
+  "description": "Fill in a form to search Google by phrase, site, language, region, file type and license.",
+  "author": "developerlover",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/google-advanced-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "google-advanced-search",
+      "title": "Google Advanced Search",
+      "description": "Build a precise Google search and open it in your browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.google-advanced-search:google-advanced-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.google-advanced-search",
+    "617bc240-639b-48cb-a8d1-96fde3f90014"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.stock-lookup",
+  "slug": "stock-lookup",
+  "name": "Stock Lookup",
+  "version": "0.1.0",
+  "description": "Find a stock and see its last quote from Alpha Vantage. Needs a free API key.",
+  "author": "jones-sam",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/stock-lookup/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "stock-lookup",
+      "title": "Stock Lookup",
+      "subtitle": "Alpha Vantage",
+      "description": "Find a stock and see its last quote",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.stock-lookup:stock-lookup",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "textfield",
+      "required": false,
+      "title": "API Key",
+      "description": "Free key from alphavantage.co. The service does not answer without one."
+    }
+  ],
+  "replaces": [
+    "raycast.stock-lookup",
+    "aa81e33b-4b7e-4d7b-b830-2f05ac15c866"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

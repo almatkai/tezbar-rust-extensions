@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fastmail-masked-email",
+  "slug": "fastmail-masked-email",
+  "name": "Fastmail Masked Email",
+  "version": "0.1.0",
+  "description": "Create masked email addresses in Fastmail and block, restore or delete the ones you have.",
+  "author": "LightQuantum",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fastmail-masked-email/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create",
+      "title": "Create Masked Email",
+      "subtitle": "Fastmail",
+      "description": "Create a masked address with a description, website and prefix",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fastmail-masked-email:create",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list",
+      "title": "Show Masked Emails",
+      "subtitle": "Fastmail",
+      "description": "Search, copy, block, restore or delete your masked addresses",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.fastmail-masked-email:list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-quick",
+      "title": "Quick Create Masked Email",
+      "subtitle": "Fastmail",
+      "description": "Create a masked address and copy it without asking anything",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fastmail-masked-email:create-quick",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "Fastmail API Token",
+      "description": "A Fastmail API token with the Masked Email scope"
+    },
+    {
+      "name": "create_prefix",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Prefix",
+      "description": "New addresses start with this. Up to 64 characters: a-z, 0-9 and _"
+    }
+  ],
+  "replaces": [
+    "raycast.fastmail-masked-email",
+    "20db0004-783e-4524-b7a9-c8ae0ffe755a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

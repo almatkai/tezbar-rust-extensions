@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.openweathermap",
+  "slug": "openweathermap",
+  "name": "OpenWeatherMap",
+  "version": "0.1.0",
+  "description": "Weather now and the hourly and daily forecast for any place, from OpenWeatherMap. Needs a key with the One Call 3.0 subscription.",
+  "author": "tonka3000",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/openweathermap/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "weather",
+      "title": "Weather",
+      "subtitle": "OpenWeatherMap",
+      "description": "Current weather, sunrise and sunset, and the forecast",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.openweathermap:weather",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apikey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Key from openweathermap.org. It also needs the One Call by Call subscription, which has a free daily amount",
+      "placeholder": "Enter your OpenWeatherMap API Key"
+    },
+    {
+      "name": "unitsystem",
+      "type": "dropdown",
+      "required": false,
+      "default": "metric",
+      "title": "Unit System",
+      "description": "Celsius and km/h, or Fahrenheit and mph",
+      "data": [
+        {
+          "title": "Metric System",
+          "value": "metric"
+        },
+        {
+          "title": "Imperial Units",
+          "value": "imperial"
+        }
+      ]
+    },
+    {
+      "name": "defaultquery",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Default query",
+      "description": "The place that is shown while the search field is empty",
+      "placeholder": "Empty or location (e.g. London)"
+    },
+    {
+      "name": "hourlyforecastcount",
+      "type": "textfield",
+      "required": false,
+      "default": "3",
+      "title": "Number of Hourly Forecasts",
+      "description": "How many of the next hours to list. 0 hides them",
+      "placeholder": "3"
+    },
+    {
+      "name": "dailyforecastcount",
+      "type": "textfield",
+      "required": false,
+      "default": "7",
+      "title": "Number of Daily Forecasts",
+      "description": "How many days to list, at most 8. 0 hides them",
+      "placeholder": "7"
+    }
+  ],
+  "replaces": [
+    "raycast.openweathermap",
+    "310c421b-c396-413e-b4ca-ba577962d72b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

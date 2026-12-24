@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.libraries-io",
+  "slug": "libraries-io",
+  "name": "Libraries.io",
+  "version": "0.1.0",
+  "description": "Find packages of many package managers on Libraries.io, with their versions and dependencies. Needs a free API key.",
+  "author": "djpowers",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/libraries-io/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-packages",
+      "title": "Search Packages",
+      "subtitle": "Libraries.io",
+      "description": "Find a package on Libraries.io, in one package manager or in all",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "platform",
+          "placeholder": "Platform",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.libraries-io:search-packages",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-platforms",
+      "title": "Show Platforms",
+      "subtitle": "Libraries.io",
+      "description": "List the package managers that Libraries.io covers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.libraries-io:show-platforms",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-subscriptions",
+      "title": "Show Subscriptions",
+      "subtitle": "Libraries.io",
+      "description": "List the packages you follow on Libraries.io",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.libraries-io:show-subscriptions",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Libraries.io API Key",
+      "description": "Your API key from the Libraries.io account page",
+      "placeholder": "https://libraries.io/api"
+    }
+  ],
+  "replaces": [
+    "raycast.libraries-io",
+    "73f335e7-dee0-40ca-a563-b331462872a0"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

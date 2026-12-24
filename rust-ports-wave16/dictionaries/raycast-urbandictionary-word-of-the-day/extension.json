@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-urbandictionary-word-of-the-day",
+  "slug": "raycast-urbandictionary-word-of-the-day",
+  "name": "Urban Dictionary Word of the Day",
+  "version": "0.1.0",
+  "description": "Read Urban Dictionary's word of the day, or a random word, with its definition.",
+  "author": "r0hin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raycast-urbandictionary-word-of-the-day/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "word-of-the-day",
+      "title": "Word of the Day",
+      "subtitle": "Urban Dictionary",
+      "description": "Tells you the word of the day.",
+      "mode": "no-view",
+      "interval": "6h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-urbandictionary-word-of-the-day:word-of-the-day",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "define-word-of-the-day",
+      "title": "Define Word of the Day",
+      "subtitle": "Urban Dictionary",
+      "description": "Shows the definition of the word of the day.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-urbandictionary-word-of-the-day:define-word-of-the-day",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "random-word",
+      "title": "Random Word",
+      "subtitle": "Urban Dictionary",
+      "description": "Shows a random word.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-urbandictionary-word-of-the-day:random-word",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.raycast-urbandictionary-word-of-the-day",
+    "8d88dc12-8e7a-4bd3-966a-a50d532afe7c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

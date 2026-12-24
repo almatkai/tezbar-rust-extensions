@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "trackflight",
+    "storeId": "f7dffd99-9f6f-458d-a276-db7dc026728f",
+    "storeUrl": "https://www.raycast.com/cojmeister/trackflight",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/trackflight/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "trackFlight": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "iata-code-decoder",
+    "storeId": "2f8180e0-d794-42d8-aa6b-3c268669fb8c",
+    "storeUrl": "https://www.raycast.com/timrogers/iata-code-decoder",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/iata-code-decoder/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "airports": "view",
+      "airlines": "view",
+      "aircraft": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "air-quality",
+    "storeId": "34a75a54-9d4a-4fb8-986b-5ec5b79e7568",
+    "storeUrl": "https://www.raycast.com/earthpyy/air-quality",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/air-quality/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "show-air-quality": "view",
+      "air-quality-menu": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "openweathermap",
+    "storeId": "310c421b-c396-413e-b4ca-ba577962d72b",
+    "storeUrl": "https://www.raycast.com/tonka3000/openweathermap",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/openweathermap/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "weather": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "package-tracker",
+    "storeId": "fff9a73a-f3aa-4498-8089-a86161aba9b2",
+    "storeUrl": "https://www.raycast.com/cojmeister/package-tracker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/package-tracker/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "trackParcel": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "parcel-tracker",
+    "storeId": "8a64c8e0-7b29-49ae-8734-00de433f76ba",
+    "storeUrl": "https://www.raycast.com/junhyukjin/parcel-tracker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/parcel-tracker/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "track": "view",
+      "myPackages": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zipcodebase",
+    "storeId": "325a55c8-6b51-4f03-b944-635506bf3c9d",
+    "storeUrl": "https://www.raycast.com/xmok/zipcodebase",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zipcodebase/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-postal-code-location-information": "view",
+      "get-postal-code-distance": "view",
+      "get-postal-codes-within-radius": "view",
+      "get-postal-codes-within-distance": "view",
+      "get-postal-codes-by-city": "view",
+      "get-postal-codes-by-state": "view",
+      "get-states-by-country": "view",
+      "get-remaining-requests": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "verify-number",
+    "storeId": "49999cb3-298f-4119-b176-478d6849e5ed",
+    "storeUrl": "https://www.raycast.com/xmok/verify-number",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/verify-number/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "countries": "view",
+      "validate-number": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "email-verifier",
+    "storeId": "7ebfb681-ae82-429f-abb9-f354e958a930",
+    "storeUrl": "https://www.raycast.com/HerbertLu/email-verifier",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/email-verifier/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "email-verifier": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "what-happened-today",
+    "storeId": "b0f3965c-503b-4b97-ba32-f80a87d32b79",
+    "storeUrl": "https://www.raycast.com/nikhil_tiwari/what-happened-today",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/what-happened-today/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-events-today": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "just-delete-me",
+    "storeId": "22c2ad87-8b27-4308-8331-771beb8debee",
+    "storeUrl": "https://www.raycast.com/andreaselia/just-delete-me",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/just-delete-me/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ens-name-lookup",
+    "storeId": "233ea4bd-d7c8-4386-9be5-e292a980d9dc",
+    "storeUrl": "https://www.raycast.com/Yukai/ens-name-lookup",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ens-name-lookup/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "brand-dev",
+    "storeId": "9079bbc4-7b2c-4e8f-98f8-2ede725cc54f",
+    "storeUrl": "https://www.raycast.com/xmok/brand-dev",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/brand-dev/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "retrieve-styleguides": "view",
+      "retrieve-brands": "view",
+      "take-screenshots": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

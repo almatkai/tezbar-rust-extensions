@@ -1,0 +1,201 @@
+[
+  {
+    "slug": "tmdb",
+    "storeId": "37feb863-4c93-44a0-99fb-662a711a2335",
+    "storeUrl": "https://www.raycast.com/Aayush9029/tmdb",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tmdb/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "now-playing": "view",
+      "top-rated": "view",
+      "upcoming-movies": "view",
+      "get-episode-info": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "music-link-converter",
+    "storeId": "d19d5528-8b21-456f-b10e-aa7b8368c2d9",
+    "storeUrl": "https://www.raycast.com/Quentin23Soleil/music-link-converter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/music-link-converter/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "manage-providers": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-providers",
+      "update-providers",
+      "convert-music-link"
+    ]
+  },
+  {
+    "slug": "plex",
+    "storeId": "48b273bd-39e2-4691-946a-3b1813a921f5",
+    "storeUrl": "https://www.raycast.com/mSarheed/plex",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/plex/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "sessions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "navidrome",
+    "storeId": "670cfbc3-e39d-4e92-b2c6-07177a312ab0",
+    "storeUrl": "https://www.raycast.com/alexandervarney/navidrome",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/navidrome/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "recently-added": "view",
+      "most-played": "view",
+      "playlists": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kinopoisk",
+    "storeId": "aeb29047-7935-4707-a4d9-0e052988df32",
+    "storeUrl": "https://www.raycast.com/mattisssa/kinopoisk",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kinopoisk/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "searchMovie": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "itch-io",
+    "storeId": "7b0404c6-597d-4093-8771-fdeb69cb37e9",
+    "storeUrl": "https://www.raycast.com/Aayush9029/itch-io",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/itch-io/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "my_games": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "guitar-chords",
+    "storeId": "f9947328-f57a-4915-8eb5-ef34b05ae3be",
+    "storeUrl": "https://www.raycast.com/GastroGeek/guitar-chords",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/guitar-chords/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "chords-quickfind": "view",
+      "chords-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chords-and-tabs",
+    "storeId": "3c77379a-3866-4cd3-b98b-476d1c0b3b41",
+    "storeUrl": "https://www.raycast.com/BossElijah/chords-and-tabs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chords-and-tabs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "guitaretab": "view",
+      "songsterr": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ratingsdb",
+    "storeId": "c66385e5-699f-4618-89e0-cae5c758953b",
+    "storeUrl": "https://www.raycast.com/krod12/ratingsdb",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ratingsdb/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-ratings": "view",
+      "view-watchlist": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-ratings"
+    ]
+  },
+  {
+    "slug": "douban",
+    "storeId": "e6b5fafd-128b-4c95-bb68-974877b6cb23",
+    "storeUrl": "https://www.raycast.com/crazyczy/douban",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/douban/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-movies": "view",
+      "search-books": "view",
+      "search-music": "view",
+      "search-groups": "view",
+      "search-users": "view",
+      "search-sites": "view",
+      "search-games": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "apple-books",
+    "storeId": "edab9fc7-99ee-445a-bb1f-a4c9eb4a0b4e",
+    "storeUrl": "https://www.raycast.com/vimtor/apple-books",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/apple-books/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sonos",
+    "storeId": "72a85f3d-bed7-450c-ac4a-30491c701f2d",
+    "storeUrl": "https://www.raycast.com/AntonNiklasson/sonos",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sonos/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "play-pause": "no-view",
+      "set-group": "view",
+      "now-playing": "menu-bar",
+      "increase-volume": "no-view",
+      "decrease-volume": "no-view",
+      "next-track": "no-view",
+      "previous-track": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

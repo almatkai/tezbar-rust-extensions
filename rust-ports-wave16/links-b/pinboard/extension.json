@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pinboard",
+  "slug": "pinboard",
+  "name": "Pinboard",
+  "version": "0.1.0",
+  "description": "Save bookmarks to Pinboard and find them by their tags.",
+  "author": "fe9lix",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pinboard/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "addBookmark",
+      "title": "Add Bookmark",
+      "subtitle": "Pinboard",
+      "description": "Save an address to Pinboard, filled in from the selected text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.pinboard:addBookmark",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchBookmarks",
+      "title": "Search Bookmarks",
+      "subtitle": "Pinboard",
+      "description": "Find bookmarks by their tags.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pinboard:searchBookmarks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchBookmarksWithConstantTags",
+      "title": "Search Bookmarks With Constant Tags",
+      "subtitle": "Pinboard",
+      "description": "Find bookmarks that also have the tags from the settings.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pinboard:searchBookmarksWithConstantTags",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Shown on pinboard.in under Settings, Password.",
+      "placeholder": "user:XXXXXXXX"
+    },
+    {
+      "name": "constantTags",
+      "type": "textfield",
+      "required": false,
+      "title": "Constant tags",
+      "description": "Tags that every result of the second search must have.",
+      "placeholder": "bookmarks"
+    }
+  ],
+  "replaces": [
+    "raycast.pinboard",
+    "84f3d263-1ee3-4565-a5e5-263999f5df15"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "selection.read",
+    "dialog.confirm",
+    "window.visibility",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

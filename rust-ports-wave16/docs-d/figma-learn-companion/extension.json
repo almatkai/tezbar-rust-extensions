@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.figma-learn-companion",
+  "slug": "figma-learn-companion",
+  "name": "Figma Learn Companion",
+  "version": "0.1.0",
+  "description": "Search the help center of Figma and read what is new in its products.",
+  "author": "madmaxmckinney",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/figma-learn-companion/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Figma Learn",
+      "description": "Find articles in the Figma help center.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.figma-learn-companion:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "updates",
+      "title": "View Updates",
+      "description": "Read the release notes of Figma and its other products.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.figma-learn-companion:updates",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.figma-learn-companion",
+    "381b6bc8-d0e0-4466-9c8c-48693e8854bf"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

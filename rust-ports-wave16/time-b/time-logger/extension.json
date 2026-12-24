@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.time-logger",
+  "slug": "time-logger",
+  "name": "Google Calendar Epic Time Logger",
+  "version": "0.1.0",
+  "description": "Tracks how long you work on an epic, then opens Google Calendar with the event filled in.",
+  "author": "aramikuto",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/time-logger/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "gcalTimeLogger",
+      "title": "Log Your Work",
+      "subtitle": "Google Calendar",
+      "description": "Manages your epics, and starts and stops the time.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.time-logger:gcalTimeLogger",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "templateEventUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "Template event",
+      "description": "Optional link to a published Google Calendar event whose details new events should take over. In Google Calendar, open an event, choose Publish event in its menu and copy the link.",
+      "placeholder": "https://calendar.google.com/calendar/event?action=TEMPLATE&tmeid=IIIIII&tmsrc=email@gmail.com"
+    },
+    {
+      "name": "epicSortMethod",
+      "type": "dropdown",
+      "required": false,
+      "default": "addedTime",
+      "title": "Sort method",
+      "description": "The order of the epics.",
+      "data": [
+        {
+          "value": "addedTime",
+          "title": "Added time"
+        },
+        {
+          "value": "lastUsedTime",
+          "title": "Last used time"
+        },
+        {
+          "value": "nameAsc",
+          "title": "Name (ascending)"
+        },
+        {
+          "value": "nameDesc",
+          "title": "Name (descending)"
+        }
+      ]
+    },
+    {
+      "name": "bringActiveEpicToTop",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Bring active epic to the top",
+      "label": "Active epic sorting",
+      "description": "Show the epic you are working on first."
+    }
+  ],
+  "replaces": [
+    "raycast.time-logger",
+    "e050efc9-061d-4208-b7c3-044a17620ba8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

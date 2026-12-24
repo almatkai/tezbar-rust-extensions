@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sonos",
+  "slug": "sonos",
+  "name": "Sonos",
+  "version": "0.1.0",
+  "description": "Control the Sonos speakers in your network: play, pause, skip, change the volume, choose the group, and keep what is playing in the menu bar or system tray.",
+  "author": "AntonNiklasson",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sonos/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "play-pause",
+      "title": "Play / Pause",
+      "subtitle": "Sonos",
+      "description": "Start or pause the music in the active group.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sonos:play-pause",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "set-group",
+      "title": "Set Active Group",
+      "subtitle": "Sonos",
+      "description": "Choose the group of speakers that the other commands control.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sonos:set-group",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "now-playing",
+      "title": "Now Playing",
+      "subtitle": "Sonos",
+      "description": "Keep what is playing, with controls, in the menu bar or system tray.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sonos:now-playing",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "increase-volume",
+      "title": "Increase Volume",
+      "subtitle": "Sonos",
+      "description": "Make the active group louder.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sonos:increase-volume",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "decrease-volume",
+      "title": "Decrease Volume",
+      "subtitle": "Sonos",
+      "description": "Make the active group quieter.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sonos:decrease-volume",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "next-track",
+      "title": "Next Track",
+      "subtitle": "Sonos",
+      "description": "Skip to the next track in the active group.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sonos:next-track",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "previous-track",
+      "title": "Previous Track",
+      "subtitle": "Sonos",
+      "description": "Go back to the previous track in the active group.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sonos:previous-track",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "volumeStep",
+      "type": "dropdown",
+      "required": false,
+      "default": "2",
+      "title": "Volume Step",
+      "description": "How much the volume changes with each command.",
+      "data": [
+        {
+          "value": "2",
+          "title": "Small"
+        },
+        {
+          "value": "5",
+          "title": "Medium"
+        },
+        {
+          "value": "10",
+          "title": "Large"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.sonos",
+    "72a85f3d-bed7-450c-ac4a-30491c701f2d"
+  ],
+  "capabilities": [
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

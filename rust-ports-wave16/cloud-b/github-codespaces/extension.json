@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.github-codespaces",
+  "slug": "github-codespaces",
+  "name": "GitHub Codespaces",
+  "version": "0.1.0",
+  "description": "Open, create, rename, stop and delete GitHub Codespaces, and keep the running ones in the menu bar.",
+  "author": "michael.wang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/github-codespaces/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-codespace",
+      "title": "Open Codespace",
+      "description": "See your codespaces, open them and manage them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.github-codespaces:open-codespace",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "active-codespaces",
+      "title": "Active Codespaces",
+      "subtitle": "GitHub Codespaces",
+      "description": "Show running codespaces in the menu bar.",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.github-codespaces:active-codespaces",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "personalAccessToken",
+      "type": "password",
+      "required": true,
+      "title": "Personal Access Token",
+      "description": "GitHub token with the codespace scope."
+    },
+    {
+      "name": "preferredEditor",
+      "type": "dropdown",
+      "required": false,
+      "title": "Preferred Editor",
+      "description": "Where a codespace opens first.",
+      "data": [
+        {
+          "title": "Visual Studio Code",
+          "value": "vscode"
+        },
+        {
+          "title": "Web editor",
+          "value": "web"
+        },
+        {
+          "title": "SSH",
+          "value": "ssh"
+        }
+      ]
+    },
+    {
+      "name": "useInsiders",
+      "type": "checkbox",
+      "required": false,
+      "label": "Prefer Insiders",
+      "description": "Open codespaces in the Insiders build of VS Code."
+    }
+  ],
+  "replaces": [
+    "raycast.github-codespaces",
+    "6f510691-b1d3-4ff0-a235-a3d7224d1d60"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

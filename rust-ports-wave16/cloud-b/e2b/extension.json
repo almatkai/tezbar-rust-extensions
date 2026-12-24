@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.e2b",
+  "slug": "e2b",
+  "name": "E2B Code Interpreter",
+  "version": "0.1.0",
+  "description": "Run a line of Python in a fresh E2B cloud sandbox and get the output in the clipboard.",
+  "author": "mlejva",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/e2b/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "run-code",
+      "title": "Run Code",
+      "description": "Run Python code in a sandbox and copy what it prints.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "code",
+          "type": "text",
+          "placeholder": "Enter code to execute",
+          "description": "Python code to run."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.e2b:run-code",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "E2B API Key",
+      "description": "API key from the E2B dashboard. Sandboxes are billed to its account.",
+      "placeholder": "e2b_…"
+    }
+  ],
+  "replaces": [
+    "raycast.e2b",
+    "0433c706-43ec-491c-8137-02ec87117836"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

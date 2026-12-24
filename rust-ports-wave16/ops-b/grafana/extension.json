@@ -1,0 +1,178 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.grafana",
+  "slug": "grafana",
+  "name": "Grafana",
+  "version": "0.1.0",
+  "description": "Open Grafana dashboards, manage annotations and keep queries for Explore.",
+  "author": "Francois",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/grafana/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchDashboards",
+      "title": "Search Dashboards",
+      "subtitle": "Grafana",
+      "description": "Find a dashboard and open it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grafana:searchDashboards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchAnnotations",
+      "title": "Search Annotations",
+      "subtitle": "Grafana",
+      "description": "Find, change and delete annotations.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.grafana:searchAnnotations",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createAnnotation",
+      "title": "Create Annotation",
+      "subtitle": "Grafana",
+      "description": "Add an annotation with tags.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grafana:createAnnotation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "explore",
+      "title": "Explore",
+      "subtitle": "Grafana",
+      "description": "Open Explore with one of your data sources.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grafana:explore",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createSavedQuery",
+      "title": "Create Saved Query",
+      "subtitle": "Grafana",
+      "description": "Save a PromQL or LogQL query on this computer.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grafana:createSavedQuery",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "listSavedQueries",
+      "title": "List Saved Queries",
+      "subtitle": "Grafana",
+      "description": "Open, copy and delete your saved queries.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.grafana:listSavedQueries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pages",
+      "title": "Pages",
+      "subtitle": "Grafana",
+      "description": "Open common pages of Grafana.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grafana:pages",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "rootApiUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "",
+      "title": "Root API URL (without the trailing slash)",
+      "description": "Address of your Grafana, for example https://name.grafana.net",
+      "placeholder": "https://<organization>.grafana.net"
+    },
+    {
+      "name": "apikey",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "Service Account Token",
+      "description": "Create it in Grafana under Administration, Service accounts.",
+      "placeholder": "glsa_bXlzZWNyZXRhcGlrZXk="
+    }
+  ],
+  "replaces": [
+    "raycast.grafana",
+    "0da636f1-33e7-42d2-8c35-45d963a75864"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

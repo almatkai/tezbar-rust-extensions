@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tmdb",
+  "slug": "tmdb",
+  "name": "The Movie Database",
+  "version": "0.1.0",
+  "description": "Search films and TV shows on The Movie Database, see what is playing, top rated or coming soon, and look up single episodes.",
+  "author": "Aayush9029",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tmdb/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search",
+      "subtitle": "The Movie Database",
+      "description": "Find films and TV shows, or see what is trending today.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tmdb:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "now-playing",
+      "title": "Now Playing",
+      "subtitle": "The Movie Database",
+      "description": "See films in theaters and TV shows that air today.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tmdb:now-playing",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "top-rated",
+      "title": "Top Rated",
+      "subtitle": "The Movie Database",
+      "description": "See the best rated films and TV shows.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tmdb:top-rated",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upcoming-movies",
+      "title": "Upcoming Movies",
+      "subtitle": "The Movie Database",
+      "description": "See films that come out soon.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tmdb:upcoming-movies",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-episode-info",
+      "title": "Get Episode Info",
+      "subtitle": "The Movie Database",
+      "description": "Find a TV show and go through its seasons and episodes.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "currShow",
+          "type": "textfield",
+          "required": false,
+          "title": "Current Show",
+          "description": "The show you are watching now: its name or its TMDB ID."
+        },
+        {
+          "name": "currShowSeason",
+          "type": "textfield",
+          "required": false,
+          "title": "Current Show Season",
+          "description": "The number of the season you are watching now."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.tmdb:get-episode-info",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "TMDB API Key",
+      "description": "The API key or the read access token from your TMDB account settings."
+    }
+  ],
+  "replaces": [
+    "raycast.tmdb",
+    "37feb863-4c93-44a0-99fb-662a711a2335"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

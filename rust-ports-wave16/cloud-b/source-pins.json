@@ -1,0 +1,212 @@
+[
+  {
+    "slug": "digitalocean",
+    "storeId": "8570bfb6-25a8-47ad-8ce6-af8ddf763677",
+    "storeUrl": "https://www.raycast.com/shukantpal/digitalocean",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/digitalocean/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-container-registry": "view",
+      "search-databases": "view",
+      "search-domains": "view",
+      "search-droplets": "view",
+      "search-kubernetes-clusters": "view",
+      "search-projects": "view",
+      "search-app-platform": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "heroku",
+    "storeId": "805dde09-7a9b-41c7-b61c-b6a3de255022",
+    "storeUrl": "https://www.raycast.com/Yukai/heroku",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/heroku/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "apps": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "render",
+    "storeId": "3c6e0b95-2977-40e3-9ca2-161e8f8fc07d",
+    "storeUrl": "https://www.raycast.com/destiner/render",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/render/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view-services": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-fly",
+    "storeId": "86a4e14d-236f-437b-85e4-6e5fd4498fbd",
+    "storeUrl": "https://www.raycast.com/devuo/raycast-fly",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-fly/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "porkbun",
+    "storeId": "ae01566d-36db-4661-8b59-ca2ed691d113",
+    "storeUrl": "https://www.raycast.com/xmok/porkbun",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/porkbun/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "domain-pricing": "view",
+      "ping": "no-view",
+      "create-dns-record": "view",
+      "edit-dns-record": "view",
+      "delete-dns-record": "view",
+      "retrieve-dns-records": "view",
+      "retrieve-ssl-bundle": "view",
+      "retrieve-all-domains": "view",
+      "retrieve-account-balance": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nextdns",
+    "storeId": "46f3a642-0a65-4c56-836f-6b480273ed04",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/nextdns",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nextdns/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "allowlist": "view",
+      "denylist": "view",
+      "logs": "view",
+      "status": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "github-codespaces",
+    "storeId": "6f510691-b1d3-4ff0-a235-a3d7224d1d60",
+    "storeUrl": "https://www.raycast.com/michael.wang/github-codespaces",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/github-codespaces/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open-codespace": "view",
+      "active-codespaces": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "e2b",
+    "storeId": "0433c706-43ec-491c-8137-02ec87117836",
+    "storeUrl": "https://www.raycast.com/e2b/e2b",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/e2b/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "run-code": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "run-code"
+    ]
+  },
+  {
+    "slug": "hugging-face",
+    "storeId": "d86b7ab8-3774-4d00-863d-bbd4420b2ab3",
+    "storeUrl": "https://www.raycast.com/crisboarna/hugging-face",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hugging-face/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "searchModels": "view",
+      "searchDatasets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bitbucket-search-self-hosted",
+    "storeId": "4df446ca-6653-4009-94aa-ad1f924c7771",
+    "storeUrl": "https://www.raycast.com/yuercl/bitbucket-search-self-hosted",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bitbucket-search-self-hosted/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "searchRepositories": "view",
+      "searchMyOpenPullRequests": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "productboard",
+    "storeId": "7cf5ebac-a9cd-4f02-9571-1fd004cb052e",
+    "storeUrl": "https://www.raycast.com/honzatmn/productboard",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/productboard/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "notes": "view",
+      "objectives": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nextcloud",
+    "storeId": "9ae88b96-d7e8-45bb-b035-404f8400b073",
+    "storeUrl": "https://www.raycast.com/uetchy/nextcloud",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nextcloud/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "favorites": "view",
+      "activity": "view",
+      "deck": "view",
+      "notes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shlink",
+    "storeId": "c249c071-0593-4d2d-86a0-6eda3d8b5612",
+    "storeUrl": "https://www.raycast.com/xeretis/shlink",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shlink/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "shorten-url": "view",
+      "list-shortened-urls": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

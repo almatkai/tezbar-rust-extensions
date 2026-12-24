@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sql-format",
+  "slug": "sql-format",
+  "name": "Format SQL",
+  "version": "0.1.0",
+  "description": "Lay out SQL from the clipboard, the selection or a form, for 20 dialects.",
+  "author": "tonngw",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sql-format/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "formatClipboard",
+      "title": "Format Clipboard SQL",
+      "description": "Format the SQL on the clipboard, then copy or paste it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sql-format:formatClipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "formatSelection",
+      "title": "Format Selected SQL",
+      "description": "Format the selected SQL, then copy or paste it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sql-format:formatSelection",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "index",
+      "title": "Format SQL",
+      "description": "Enter SQL in a form and copy or view the formatted text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sql-format:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "formatSelectionAndPreview",
+      "title": "Format Selected SQL Preview",
+      "description": "Format the selected SQL and show it here first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.sql-format:formatSelectionAndPreview",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "autoPaste",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Auto Paste",
+      "label": "Automatically paste the formatted SQL",
+      "description": "Paste the result into the active app instead of copying it"
+    },
+    {
+      "name": "tabWidth",
+      "type": "dropdown",
+      "required": false,
+      "default": "2",
+      "title": "Tab Width",
+      "description": "How far each level is indented",
+      "data": [
+        {
+          "title": "Spaces: 2",
+          "value": "2"
+        },
+        {
+          "title": "Spaces: 4",
+          "value": "4"
+        },
+        {
+          "title": "Tab: 8",
+          "value": "tab"
+        }
+      ]
+    },
+    {
+      "name": "keywordCase",
+      "type": "dropdown",
+      "required": false,
+      "default": "preserve",
+      "title": "Keyword Case",
+      "description": "How words such as SELECT are written",
+      "data": [
+        {
+          "title": "Preserve Case",
+          "value": "preserve"
+        },
+        {
+          "title": "Upper Case",
+          "value": "upper"
+        },
+        {
+          "title": "Lower Case",
+          "value": "lower"
+        }
+      ]
+    },
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": false,
+      "default": "sql",
+      "title": "SQL Dialect",
+      "description": "The database that the SQL is written for",
+      "data": [
+        {
+          "title": "Standard SQL",
+          "value": "sql"
+        },
+        {
+          "title": "BigQuery",
+          "value": "bigquery"
+        },
+        {
+          "title": "ClickHouse",
+          "value": "clickhouse"
+        },
+        {
+          "title": "DB2",
+          "value": "db2"
+        },
+        {
+          "title": "DB2i",
+          "value": "db2i"
+        },
+        {
+          "title": "DuckDB",
+          "value": "duckdb"
+        },
+        {
+          "title": "Apache Hive",
+          "value": "hive"
+        },
+        {
+          "title": "MariaDB",
+          "value": "mariadb"
+        },
+        {
+          "title": "MySQL",
+          "value": "mysql"
+        },
+        {
+          "title": "TiDB",
+          "value": "tidb"
+        },
+        {
+          "title": "Couchbase N1QL",
+          "value": "n1ql"
+        },
+        {
+          "title": "Oracle PL/SQL",
+          "value": "plsql"
+        },
+        {
+          "title": "PostgreSQL",
+          "value": "postgresql"
+        },
+        {
+          "title": "Amazon Redshift",
+          "value": "redshift"
+        },
+        {
+          "title": "SingleStoreDB",
+          "value": "singlestoredb"
+        },
+        {
+          "title": "Snowflake",
+          "value": "snowflake"
+        },
+        {
+          "title": "Spark",
+          "value": "spark"
+        },
+        {
+          "title": "SQLite",
+          "value": "sqlite"
+        },
+        {
+          "title": "SQL Server Transact-SQL",
+          "value": "transactsql"
+        },
+        {
+          "title": "Trino",
+          "value": "trino"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.sql-format",
+    "f3589720-f2ac-46a8-b188-691e313cb37d"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

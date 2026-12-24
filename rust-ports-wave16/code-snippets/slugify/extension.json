@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.slugify",
+  "slug": "slugify",
+  "name": "Slugify",
+  "version": "0.1.0",
+  "description": "Turn selected, copied or typed text into a slug for a web address. Letters of other alphabets become Latin letters.",
+  "author": "unreadablename",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/slugify/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Slugify",
+      "description": "Compare slugs of the selected, copied or typed text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.slugify:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "slugify",
+      "title": "Slugify Clipboard",
+      "description": "Replace the text on the clipboard with its slug",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "strict",
+          "placeholder": "Strict",
+          "required": false,
+          "type": "dropdown",
+          "data": [
+            {
+              "title": "Not Strict",
+              "value": "0"
+            },
+            {
+              "title": "Strict",
+              "value": "1"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.slugify:slugify",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.slugify",
+    "770b11cf-9d86-4d5b-87cd-e2f95dcb116b"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

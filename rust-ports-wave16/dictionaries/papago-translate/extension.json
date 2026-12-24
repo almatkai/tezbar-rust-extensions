@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.papago-translate",
+  "slug": "papago-translate",
+  "name": "Papago Translate",
+  "version": "0.1.0",
+  "description": "Translate between Korean, English and Japanese with Naver Papago, using your own Naver Cloud keys.",
+  "author": "rita_mordio",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/papago-translate/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Translate",
+      "subtitle": "Papago",
+      "description": "Translates while you type and keeps a history.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "initializeText",
+          "placeholder": "Word or Sentence",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.papago-translate:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": true,
+      "title": "Papago Client ID",
+      "description": "The client ID of your Papago application at Naver Cloud."
+    },
+    {
+      "name": "clientSecret",
+      "type": "password",
+      "required": true,
+      "title": "Papago Client Secret",
+      "description": "The client secret of the same application."
+    },
+    {
+      "name": "sourceLanguage",
+      "type": "dropdown",
+      "required": false,
+      "default": "en",
+      "title": "Source Language",
+      "description": "The language of your text.",
+      "data": [
+        {
+          "title": "Korea",
+          "value": "ko"
+        },
+        {
+          "title": "English",
+          "value": "en"
+        },
+        {
+          "title": "japan",
+          "value": "pa"
+        }
+      ]
+    },
+    {
+      "name": "targetLanguage",
+      "type": "dropdown",
+      "required": false,
+      "default": "ko",
+      "title": "Target Language",
+      "description": "The language to translate into.",
+      "data": [
+        {
+          "title": "Korea",
+          "value": "ko"
+        },
+        {
+          "title": "English",
+          "value": "en"
+        },
+        {
+          "title": "japan",
+          "value": "pa"
+        }
+      ]
+    },
+    {
+      "name": "korEngMode",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Option",
+      "label": "Korea / English Mode",
+      "description": "Detect the language: Korean becomes English, anything else becomes Korean."
+    }
+  ],
+  "replaces": [
+    "raycast.papago-translate",
+    "c5592db9-33a5-4cf6-9d00-825bab704870"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.clockify",
+  "slug": "clockify",
+  "name": "Clockify",
+  "version": "0.1.0",
+  "description": "Start and stop Clockify timers, add past entries, and keep the running timer in the menu bar or system tray.",
+  "author": "isma",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/clockify/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Time Tracking",
+      "subtitle": "Clockify",
+      "description": "Recent time entries, the running timer and new entries",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.clockify:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clockifymenu",
+      "title": "Current Timer",
+      "subtitle": "Clockify",
+      "description": "Keep the running timer in the menu bar or system tray",
+      "mode": "menu-bar",
+      "interval": "10s",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.clockify:clockifymenu",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "API key from the profile settings on the Clockify website",
+      "placeholder": "XXX...xxxx"
+    },
+    {
+      "name": "region",
+      "type": "dropdown",
+      "required": true,
+      "default": "GLOBAL",
+      "title": "Region",
+      "description": "Where your Clockify data is kept",
+      "data": [
+        {
+          "title": "Global",
+          "value": "GLOBAL"
+        },
+        {
+          "title": "USA",
+          "value": "USA"
+        },
+        {
+          "title": "AU",
+          "value": "AU"
+        },
+        {
+          "title": "EU",
+          "value": "EU"
+        },
+        {
+          "title": "UK",
+          "value": "UK"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.clockify",
+    "67e9580a-4744-45ef-836a-54ab71eaab3f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

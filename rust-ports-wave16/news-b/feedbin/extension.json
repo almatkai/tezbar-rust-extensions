@@ -1,0 +1,210 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.feedbin",
+  "slug": "feedbin",
+  "name": "Feedbin",
+  "version": "0.1.0",
+  "description": "Read, star and tidy up your Feedbin feeds, follow new ones, and keep the unread count in view.",
+  "author": "third774",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/feedbin/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "all-feeds",
+      "title": "View Feeds",
+      "description": "Lists unread and recent entries, for all feeds or for one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.feedbin:all-feeds",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unread-menu-bar",
+      "title": "Feedbin Menu Bar",
+      "description": "Puts your unread entries in the menu bar and updates them every 15 minutes.",
+      "mode": "menu-bar",
+      "interval": "15m",
+      "preferences": [
+        {
+          "name": "showCountInMenuBar",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show Unread Count",
+          "description": "Shows the number of unread entries beside the icon. Windows shows it when you point at the icon."
+        },
+        {
+          "name": "openWhileMarkingAsRead",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "Open While Marking as Read",
+          "description": "Also opens an entry when you mark it as read in the menu."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.feedbin:unread-menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "starred-entries",
+      "title": "View Starred Content",
+      "description": "Lists the entries you starred.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.feedbin:starred-entries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "subscriptions",
+      "title": "Subscriptions",
+      "description": "Lists the feeds you follow, to read, rename or unsubscribe.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.feedbin:subscriptions",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-subscription",
+      "title": "Subscribe to URL",
+      "description": "Follows the feed of a website. Without an address it uses the selected or copied text, as set in the settings.",
+      "mode": "view",
+      "arguments": [
+        {
+          "type": "text",
+          "name": "url",
+          "placeholder": "https://example.com",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.feedbin:add-subscription",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "read-later",
+      "title": "Read Later",
+      "description": "Saves a web page to Feedbin. Without an address it uses the selected or copied text, as set in the settings.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "type": "text",
+          "name": "url",
+          "placeholder": "https://example.com",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.feedbin:read-later",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": true,
+      "title": "Email",
+      "description": "The email address you sign in to Feedbin with."
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "The password of your Feedbin account."
+    },
+    {
+      "name": "urlSource",
+      "type": "dropdown",
+      "required": false,
+      "default": "selected-text",
+      "title": "URL Source",
+      "description": "Where commands look for a web address when you type none.",
+      "data": [
+        {
+          "title": "Selected Text",
+          "value": "selected-text"
+        },
+        {
+          "title": "Clipboard",
+          "value": "clipboard"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.feedbin",
+    "f239eeef-b257-428f-9905-8b8735c36819"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "background.release",
+    "background.retain",
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

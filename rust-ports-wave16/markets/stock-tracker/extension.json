@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.stock-tracker",
+  "slug": "stock-tracker",
+  "name": "Stock Tracker",
+  "version": "0.1.0",
+  "description": "Stock prices from Yahoo Finance, with a list of favorites and prices in the menu bar or notification area.",
+  "author": "hmarr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/stock-tracker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "View Stocks",
+      "description": "Your favorite stocks, or search for others",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.stock-tracker:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menubar",
+      "title": "Menu Bar Stocks",
+      "description": "Keep the prices of chosen stocks in the menu bar or notification area",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.stock-tracker:menubar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.stock-tracker",
+    "5217a33e-51fc-4680-bcaf-39dcc0d12274"
+  ],
+  "capabilities": [
+    "shell.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.firecrawl",
+  "slug": "firecrawl",
+  "name": "Firecrawl",
+  "version": "0.1.0",
+  "description": "Let Firecrawl read a website and make an llms.txt or llms-full.txt file from it.",
+  "author": "nickscamara",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/firecrawl/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-firecrawl",
+      "title": "Open Firecrawl",
+      "description": "Open the Firecrawl website",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.firecrawl:open-firecrawl",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-llms-txt",
+      "title": "Generate LLMs.txt",
+      "description": "Make an llms.txt file that lists and describes the pages of a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.firecrawl:generate-llms-txt",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "API Key",
+      "description": "Your Firecrawl API key. Generate LLMs.txt needs it"
+    },
+    {
+      "name": "maxCredits",
+      "type": "textfield",
+      "required": false,
+      "default": "100",
+      "title": "Max Credits",
+      "description": "A limit for the Deep Research AI tool, which Tezbar does not have. The commands here do not use it",
+      "placeholder": "100"
+    }
+  ],
+  "replaces": [
+    "raycast.firecrawl",
+    "91cdd3df-7d0e-4ed6-bfcd-beba6a08cc06"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

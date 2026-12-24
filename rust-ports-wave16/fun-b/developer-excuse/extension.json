@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.developer-excuse",
+  "slug": "developer-excuse",
+  "name": "Developer Excuses",
+  "version": "0.1.0",
+  "description": "Pastes a random excuse for unfinished work. The list was written for Tezbar.",
+  "author": "niemtec",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/developer-excuse/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Insert Developer Excuse",
+      "description": "Pastes a random excuse into the active window",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.developer-excuse:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.developer-excuse",
+    "b02819f7-23e5-4a24-a97e-ddc7d68064a7"
+  ],
+  "capabilities": [
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "youdao-translate",
+    "storeId": "4fd7a3bb-7d39-41f8-920a-282e0b2b16c3",
+    "storeUrl": "https://www.raycast.com/tiancheng92/youdao-translate",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/youdao-translate/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "youdao_translate": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "papago-translate",
+    "storeId": "c5592db9-33a5-4cf6-9d00-825bab704870",
+    "storeUrl": "https://www.raycast.com/rita_mordio/papago-translate",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/papago-translate/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "linguee",
+    "storeId": "9a287797-ef32-4887-b9e7-0b54c11211e7",
+    "storeUrl": "https://www.raycast.com/geekdada/linguee",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/linguee/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "english-chinese": "view",
+      "english-german": "view",
+      "english-italian": "view",
+      "english-spanish": "view",
+      "english-french": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jisho",
+    "storeId": "a93f9712-a6e9-4f9a-9d89-ab5e22362a69",
+    "storeUrl": "https://www.raycast.com/dmacdermott/jisho",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jisho/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "oxford-collocation-dictionary",
+    "storeId": "5106f1dc-a24f-4c82-ba14-e40cac5181a6",
+    "storeUrl": "https://www.raycast.com/guilhermevictor/oxford-collocation-dictionary",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/oxford-collocation-dictionary/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "search-selected-word": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "french-verb-conjugation",
+    "storeId": "c4ea4e63-d763-4298-8702-a10fcaa95858",
+    "storeUrl": "https://www.raycast.com/Joellee/french-verb-conjugation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/french-verb-conjugation/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "deepl-api-usage",
+    "storeId": "3a6e6447-9cd7-44e3-9643-0f8b042489b6",
+    "storeUrl": "https://www.raycast.com/jaredliu233/deepl-api-usage",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/deepl-api-usage/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "grammari-x",
+    "storeId": "4cf105a4-2904-45fe-8ea2-c360a9ccef97",
+    "storeUrl": "https://www.raycast.com/hakob_nersesian/grammari-x",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/grammari-x/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "grammariX": "view",
+      "grammariX-selected": "view",
+      "history": "view",
+      "saved": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "korean-spell-checker",
+    "storeId": "ed94a8e4-3c06-4ac9-8191-d366999bb22a",
+    "storeUrl": "https://www.raycast.com/jcha0713/korean-spell-checker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/korean-spell-checker/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "check-spelling": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-urbandictionary-word-of-the-day",
+    "storeId": "8d88dc12-8e7a-4bd3-966a-a50d532afe7c",
+    "storeUrl": "https://www.raycast.com/r0hin/raycast-urbandictionary-word-of-the-day",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-urbandictionary-word-of-the-day/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "word-of-the-day": "no-view",
+      "define-word-of-the-day": "view",
+      "random-word": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dlmoji",
+    "storeId": "3a146592-260d-4a57-8c6c-7f125ba15bca",
+    "storeUrl": "https://www.raycast.com/Hydrapse/dlmoji",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dlmoji/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "dlmoji": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "esv-bible",
+    "storeId": "4a278366-d768-445b-80c4-296ede4dfa08",
+    "storeUrl": "https://www.raycast.com/cpenned/esv-bible",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/esv-bible/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "passage-lookup": "view",
+      "passage-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "youversion-suggest",
+    "storeId": "932469be-f049-40bd-a481-bba8f7e8a006",
+    "storeUrl": "https://www.raycast.com/caleb531/youversion-suggest",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/youversion-suggest/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "lookup-reference": "view",
+      "search-bible": "view",
+      "set-preferences": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

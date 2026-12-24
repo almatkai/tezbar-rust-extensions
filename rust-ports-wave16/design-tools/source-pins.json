@@ -1,0 +1,193 @@
+[
+  {
+    "slug": "css-gg",
+    "storeId": "42280646-38ba-4d5a-aaef-dfe18eec916a",
+    "storeUrl": "https://www.raycast.com/astrit/css-gg",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/css-gg/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "css-gg": "view",
+      "css-gg-glyphs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "heroicons",
+    "storeId": "e696f171-1cc1-4e21-8422-a70a8d96c8aa",
+    "storeUrl": "https://www.raycast.com/johndoe123789/heroicons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/heroicons/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "icons": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "catppuccin",
+    "storeId": "bcbcdca7-d82f-4aef-8f93-5d2570668dd6",
+    "storeUrl": "https://www.raycast.com/dvhsh/catppuccin",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/catppuccin/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open-docs": "no-view",
+      "search-ports": "view",
+      "search-userstyles": "view",
+      "search-palette": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "easings",
+    "storeId": "9fcda94d-b493-4e17-9164-81d5e5b86e11",
+    "storeUrl": "https://www.raycast.com/madebyankur/easings",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/easings/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "add": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "text-decorator",
+    "storeId": "0c31a49d-e480-4e57-b59a-6b6002df7f93",
+    "storeUrl": "https://www.raycast.com/koinzhang/text-decorator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/text-decorator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "decorate-text": "no-view",
+      "undecorate-text": "no-view",
+      "decorate-text-with-font": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "px-to-rem-converter",
+    "storeId": "dc1507f7-c410-4b6f-80b1-07df7456ae9e",
+    "storeUrl": "https://www.raycast.com/raulanatol/px-to-rem-converter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/px-to-rem-converter/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "aspect-raytio",
+    "storeId": "c32f8f33-51e3-4f31-969d-03243723393b",
+    "storeUrl": "https://www.raycast.com/ickas/aspect-raytio",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/aspect-raytio/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "resize-from-dimensions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tints-and-shades",
+    "storeId": "1faa963e-7298-463c-ad3f-b614b15574fb",
+    "storeUrl": "https://www.raycast.com/anu/tints-and-shades",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tints-and-shades/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mynaui-icons",
+    "storeId": "313cdef4-88bd-440c-901b-51e52e036ccd",
+    "storeUrl": "https://www.raycast.com/praveenjuge/mynaui-icons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mynaui-icons/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "color-studio-picker",
+    "storeId": "37282c08-4b8e-461e-bae6-7f746eb8e813",
+    "storeUrl": "https://www.raycast.com/Automattic_Inc/color-studio-picker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/color-studio-picker/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "golden-ratio",
+    "storeId": "92431495-bf30-4e47-bd9d-85f2e76a078a",
+    "storeUrl": "https://www.raycast.com/yang_monch/golden-ratio",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/golden-ratio/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "golden-ratio": "view",
+      "silver-ratio": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "covert-color",
+    "storeId": "31679adf-e105-40f7-9f3e-a91c9b8611bf",
+    "storeUrl": "https://www.raycast.com/yf_zhang/covert-color",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/covert-color/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dynamic-font-size",
+    "storeId": "fe2562c1-aed3-4d51-a470-3ae8000d1885",
+    "storeUrl": "https://www.raycast.com/nils_hoenson/dynamic-font-size",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dynamic-font-size/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

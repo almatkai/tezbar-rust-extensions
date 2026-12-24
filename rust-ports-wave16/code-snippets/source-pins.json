@@ -1,0 +1,190 @@
+[
+  {
+    "slug": "bintools",
+    "storeId": "ec9d7375-3833-4f07-86d7-b7db63ea1d8f",
+    "storeUrl": "https://www.raycast.com/frostplexx/bintools",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bintools/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "regex-repl",
+    "storeId": "9c98d539-bc5d-4984-917a-13b94031847e",
+    "storeUrl": "https://www.raycast.com/hongkiulam/regex-repl",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/regex-repl/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-and-test-regex": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "conventional-commits",
+    "storeId": "04c81574-ec65-4945-aa27-7f47af60baeb",
+    "storeUrl": "https://www.raycast.com/niemtec/conventional-commits",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/conventional-commits/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "commit-message-structure": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "commitlint",
+    "storeId": "f19236bd-a134-46bc-9529-5d1d4f1900df",
+    "storeUrl": "https://www.raycast.com/lardissone/commitlint",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/commitlint/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "slugify",
+    "storeId": "770b11cf-9d86-4d5b-87cd-e2f95dcb116b",
+    "storeUrl": "https://www.raycast.com/unreadablename/slugify",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/slugify/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "slugify": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "percentage-calculator",
+    "storeId": "5dfe1379-1c5b-4f85-a1ba-cef36297266a",
+    "storeUrl": "https://www.raycast.com/theapache64/percentage-calculator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/percentage-calculator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "percentage-calculator": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cidr",
+    "storeId": "0432da65-add7-457f-bf0b-39107fc04405",
+    "storeUrl": "https://www.raycast.com/Gnosnay/cidr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cidr/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "cidr-to-ip-range": "view",
+      "ip-range-to-cidr": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "codeblocks",
+    "storeId": "466bb6b7-9a97-4fa8-832e-d4c3e846842e",
+    "storeUrl": "https://www.raycast.com/isfeng/codeblocks",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/codeblocks/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "array-this",
+    "storeId": "2de637ce-e3ee-4f84-8fee-ae3c86325e55",
+    "storeUrl": "https://www.raycast.com/matheus_de_paula_domingos/array-this",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/array-this/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "table-converter",
+    "storeId": "000d77a8-0ecb-45a0-adc1-ab5e22eefb43",
+    "storeUrl": "https://www.raycast.com/naserowaimer/table-converter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/table-converter/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "universal-table-converter": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sql-format",
+    "storeId": "f3589720-f2ac-46a8-b188-691e313cb37d",
+    "storeUrl": "https://www.raycast.com/tonngw/sql-format",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sql-format/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "formatClipboard": "no-view",
+      "formatSelection": "no-view",
+      "index": "view",
+      "formatSelectionAndPreview": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "typescript-mock-generator",
+    "storeId": "b1d803f3-3466-4320-a8f6-b51ff37813e8",
+    "storeUrl": "https://www.raycast.com/comoser/typescript-mock-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/typescript-mock-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "1loc",
+    "storeId": "2ea041dc-2d97-433d-9d3c-5f4b6223ef8c",
+    "storeUrl": "https://www.raycast.com/kud/1loc",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/1loc/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

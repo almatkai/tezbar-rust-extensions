@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gistly",
+  "slug": "gistly",
+  "name": "Gistly",
+  "version": "0.1.0",
+  "description": "Read the transcript, the main points or a summary of a YouTube video, made by Gistly.",
+  "author": "rafal_zawadzki",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gistly/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-insights",
+      "title": "Get YouTube Insights",
+      "subtitle": "Gistly For YouTube",
+      "description": "Show the main points of a video.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "video",
+          "placeholder": "Video URL or ID",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.gistly:get-insights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-transcript",
+      "title": "Get YouTube Transcript",
+      "subtitle": "Gistly For YouTube",
+      "description": "Show what is said in a video, with times.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "video",
+          "placeholder": "Video URL or ID",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.gistly:get-transcript",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-summary",
+      "title": "Get YouTube Summary",
+      "subtitle": "Gistly For YouTube",
+      "description": "Show a summary of a video, with times.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "video",
+          "placeholder": "Video URL or ID",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.gistly:get-summary",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "textfield",
+      "required": false,
+      "title": "API Key",
+      "description": "Optional Gistly key. It raises the daily limit."
+    }
+  ],
+  "replaces": [
+    "raycast.gistly",
+    "2b5b3def-0c70-40df-acc1-c2b936bba170"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

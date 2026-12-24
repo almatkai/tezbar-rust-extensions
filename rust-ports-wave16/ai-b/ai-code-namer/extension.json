@@ -1,0 +1,206 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ai-code-namer",
+  "slug": "ai-code-namer",
+  "name": "AI Code Namer",
+  "version": "0.1.0",
+  "description": "Describe a piece of code and let AI suggest names for it, in the naming style you choose.",
+  "author": "HunterJi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ai-code-namer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "name-variable",
+      "title": "Name Variable",
+      "description": "Suggest names for a variable",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-code-namer:name-variable",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "name-function",
+      "title": "Name Function",
+      "description": "Suggest names for a function",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-code-namer:name-function",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "name-class",
+      "title": "Name Class",
+      "description": "Suggest names for a class",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-code-namer:name-class",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "name-constant",
+      "title": "Name Constant",
+      "description": "Suggest names for a constant",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-code-namer:name-constant",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "name-type",
+      "title": "Name Type",
+      "description": "Suggest names for a type",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-code-namer:name-type",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "name-file",
+      "title": "Name File",
+      "description": "Suggest names for a file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-code-namer:name-file",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "name-module",
+      "title": "Name Module",
+      "description": "Suggest names for a module",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-code-namer:name-module",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "name-enum",
+      "title": "Name Enum",
+      "description": "Suggest names for an enum",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-code-namer:name-enum",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "name-folder",
+      "title": "Name Folder",
+      "description": "Suggest names for a folder",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-code-namer:name-folder",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "copy",
+      "title": "Default Action",
+      "description": "What Enter does with a name",
+      "placeholder": "Default Action",
+      "data": [
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        },
+        {
+          "title": "Paste",
+          "value": "paste"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.ai-code-namer",
+    "24cf5bb9-0c45-4dbc-8b89-293c5b08fcff"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

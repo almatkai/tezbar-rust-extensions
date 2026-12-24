@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.plane",
+  "slug": "plane",
+  "name": "Plane",
+  "version": "0.1.0",
+  "description": "Create, find and edit work items in Plane, and browse its projects.",
+  "author": "saurabhkmr98",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/plane/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-work-item",
+      "title": "Create Work Item",
+      "subtitle": "Plane",
+      "description": "Choose a project and add a work item to it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.plane:create-work-item",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-work-items",
+      "title": "Search Work Items",
+      "subtitle": "Plane",
+      "description": "Find work items in one project or in all",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.plane:search-work-items",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-projects",
+      "title": "Search Projects",
+      "subtitle": "Plane",
+      "description": "Projects of the workspace and their work items",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.plane:search-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "API_BASE_PATH",
+      "type": "textfield",
+      "required": false,
+      "default": "https://api.plane.so",
+      "title": "API Base Path",
+      "description": "Address of the Plane API. Change it only for your own server."
+    },
+    {
+      "name": "APP_BASE_URL",
+      "type": "textfield",
+      "required": false,
+      "default": "https://app.plane.so",
+      "title": "App Base URL",
+      "description": "Address of the Plane website. Change it only for your own server."
+    },
+    {
+      "name": "API_KEY",
+      "type": "password",
+      "required": false,
+      "title": "API Key",
+      "description": "Personal access token from your Plane profile settings",
+      "placeholder": "plane_api_xxx...xxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.plane",
+    "a5b4ce18-4a2d-4e9a-88a8-32976e8f7ddc"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

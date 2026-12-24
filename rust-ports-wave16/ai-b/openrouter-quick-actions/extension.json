@@ -1,0 +1,374 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.openrouter-quick-actions",
+  "slug": "openrouter-quick-actions",
+  "name": "Openrouter Quick Actions",
+  "version": "0.1.0",
+  "description": "Summarize, proofread or change the selected text with any model on OpenRouter.",
+  "author": "hugo_gresse",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/openrouter-quick-actions/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "summarize",
+      "title": "Summarize",
+      "description": "Show a summary of the selected text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_summarize",
+          "type": "textfield",
+          "required": false,
+          "default": "Summarize the following text as concise as possible: \n\n",
+          "title": "Summarize Prompt",
+          "description": "Instruction that goes along with the selected text"
+        },
+        {
+          "name": "model_summarize",
+          "type": "textfield",
+          "required": false,
+          "title": "Model ID Override",
+          "description": "Model ID for this command only. Leave empty to use the general one.",
+          "placeholder": "Follow global model"
+        },
+        {
+          "name": "provider_sort_summarize",
+          "type": "dropdown",
+          "required": false,
+          "title": "Provider Sort Override",
+          "description": "Provider choice for this command only",
+          "placeholder": "Follow global provider sort",
+          "data": [
+            {
+              "title": "Follow global model",
+              "value": "global"
+            },
+            {
+              "title": "price",
+              "value": "price"
+            },
+            {
+              "title": "throughput",
+              "value": "throughput"
+            },
+            {
+              "title": "latency",
+              "value": "latency"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.openrouter-quick-actions:summarize",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "proofread",
+      "title": "Proofread",
+      "description": "Show the selected text without mistakes",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_proofread",
+          "type": "textfield",
+          "required": false,
+          "default": "Fix the grammar and typo of the text, only return the given text. Respect line breaks.",
+          "title": "Proofread Prompt",
+          "description": "Instruction that goes along with the selected text"
+        },
+        {
+          "name": "model_proofread",
+          "type": "textfield",
+          "required": false,
+          "title": "Model Override",
+          "description": "Model ID for this command only. Leave empty to use the general one.",
+          "placeholder": "Follow global model"
+        },
+        {
+          "name": "provider_sort_proofread",
+          "type": "dropdown",
+          "required": false,
+          "title": "Provider Sort Override",
+          "description": "Provider choice for this command only",
+          "placeholder": "Follow global provider sort",
+          "data": [
+            {
+              "title": "Follow global model",
+              "value": "global"
+            },
+            {
+              "title": "price",
+              "value": "price"
+            },
+            {
+              "title": "throughput",
+              "value": "throughput"
+            },
+            {
+              "title": "latency",
+              "value": "latency"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.openrouter-quick-actions:proofread",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "proofread-no-ui",
+      "title": "Proofread (no Ui)",
+      "description": "Replace the selected text with a corrected version",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "prompt_proofread_no_ui",
+          "type": "textfield",
+          "required": false,
+          "default": "Fix the grammar and typo of the text, only return the given text. Respect line breaks.",
+          "title": "Proofread Prompt",
+          "description": "Instruction that goes along with the selected text"
+        },
+        {
+          "name": "model_proofread_no_ui",
+          "type": "textfield",
+          "required": false,
+          "title": "Model Override",
+          "description": "Model ID for this command only. Leave empty to use the general one.",
+          "placeholder": "Follow global model"
+        },
+        {
+          "name": "provider_sort_proofread_no_ui",
+          "type": "dropdown",
+          "required": false,
+          "title": "Provider Sort Override",
+          "description": "Provider choice for this command only",
+          "placeholder": "Follow global provider sort",
+          "data": [
+            {
+              "title": "Follow global model",
+              "value": "global"
+            },
+            {
+              "title": "price",
+              "value": "price"
+            },
+            {
+              "title": "throughput",
+              "value": "throughput"
+            },
+            {
+              "title": "latency",
+              "value": "latency"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.openrouter-quick-actions:proofread-no-ui",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "custom",
+      "title": "Custom Action",
+      "description": "Use your own prompt on the selected text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_custom",
+          "type": "textfield",
+          "required": false,
+          "default": "Refine the writing and correct grammar mistakes: \n\n",
+          "title": "Custom Prompt",
+          "description": "Instruction that goes along with the selected text"
+        },
+        {
+          "name": "model_custom",
+          "type": "textfield",
+          "required": false,
+          "title": "Model Override",
+          "description": "Model ID for this command only. Leave empty to use the general one.",
+          "placeholder": "Follow global model"
+        },
+        {
+          "name": "provider_sort_custom",
+          "type": "dropdown",
+          "required": false,
+          "title": "Provider Sort Override",
+          "description": "Provider choice for this command only",
+          "placeholder": "Follow global provider sort",
+          "data": [
+            {
+              "title": "Follow global model",
+              "value": "global"
+            },
+            {
+              "title": "price",
+              "value": "price"
+            },
+            {
+              "title": "throughput",
+              "value": "throughput"
+            },
+            {
+              "title": "latency",
+              "value": "latency"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.openrouter-quick-actions:custom",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "execute",
+      "title": "Execute",
+      "description": "Send the selected text as a prompt and replace it with the answer",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "model_execute",
+          "type": "textfield",
+          "required": false,
+          "title": "Model Override",
+          "description": "Model ID for this command only. Leave empty to use the general one.",
+          "placeholder": "Follow global model"
+        },
+        {
+          "name": "provider_sort_execute",
+          "type": "dropdown",
+          "required": false,
+          "title": "Provider Sort Override",
+          "description": "Provider choice for this command only",
+          "placeholder": "Follow global provider sort",
+          "data": [
+            {
+              "title": "Follow global model",
+              "value": "global"
+            },
+            {
+              "title": "price",
+              "value": "price"
+            },
+            {
+              "title": "throughput",
+              "value": "throughput"
+            },
+            {
+              "title": "latency",
+              "value": "latency"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.openrouter-quick-actions:execute",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apikey",
+      "type": "password",
+      "required": true,
+      "title": "OpenRouter API Key",
+      "description": "Your API key from openrouter.ai"
+    },
+    {
+      "name": "model",
+      "type": "textfield",
+      "required": true,
+      "default": "google/gemini-2.5-flash",
+      "title": "OpenRouter Model ID",
+      "description": "Model ID from openrouter.ai/models"
+    },
+    {
+      "name": "provider_sort",
+      "type": "dropdown",
+      "required": true,
+      "default": "global",
+      "title": "Provider Sort",
+      "description": "What matters most when OpenRouter chooses a provider",
+      "placeholder": "Follow global provider sort",
+      "data": [
+        {
+          "title": "default (uptime + price, decided by OpenRouter)",
+          "value": "global"
+        },
+        {
+          "title": "price",
+          "value": "price"
+        },
+        {
+          "title": "throughput",
+          "value": "throughput"
+        },
+        {
+          "title": "latency",
+          "value": "latency"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.openrouter-quick-actions",
+    "e5e43246-bbcc-42a8-a51f-64d8f5a0230b"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

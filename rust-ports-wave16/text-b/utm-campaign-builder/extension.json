@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.utm-campaign-builder",
+  "slug": "utm-campaign-builder",
+  "name": "UTM Campaign Builder",
+  "version": "0.1.0",
+  "description": "Add UTM parameters to a web address so that visits from a campaign can be told apart.",
+  "author": "vimtor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/utm-campaign-builder/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Create Campaign URL",
+      "description": "Fill in the campaign details and copy the link.",
+      "mode": "view",
+      "keywords": [
+        "utm"
+      ],
+      "arguments": [
+        {
+          "name": "utm",
+          "placeholder": "Existing UTM",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.utm-campaign-builder:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.utm-campaign-builder",
+    "407f8037-95c7-4632-8860-85d69b73c9da"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

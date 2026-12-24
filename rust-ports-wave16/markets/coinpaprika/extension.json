@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.coinpaprika",
+  "slug": "coinpaprika",
+  "name": "Coinpaprika",
+  "version": "0.1.0",
+  "description": "Prices, market value and changes of the 1,500 largest cryptocurrencies from Coinpaprika.",
+  "author": "gumbleliks",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/coinpaprika/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "coinpaprika",
+      "title": "Check Crypto Prices & Statistics",
+      "subtitle": "Coinpaprika",
+      "description": "Browse the largest coins with their price and changes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.coinpaprika:coinpaprika",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.coinpaprika",
+    "33c00ad8-c474-4c4d-abcf-855ee38df354"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

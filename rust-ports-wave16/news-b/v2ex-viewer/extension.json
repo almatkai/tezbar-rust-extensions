@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.v2ex-viewer",
+  "slug": "v2ex-viewer",
+  "name": "V2EX",
+  "version": "0.1.0",
+  "description": "Read V2EX topics and replies by node, newest or hottest, and keep up with your notifications.",
+  "author": "kvdo2",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/v2ex-viewer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "viewNodeTopics",
+      "title": "View Topics By Node",
+      "subtitle": "V2EX",
+      "description": "Lists the topics of one of your nodes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.v2ex-viewer:viewNodeTopics",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewLatestTopics",
+      "title": "View Latest Topics",
+      "subtitle": "V2EX",
+      "description": "Lists the newest topics of the whole site.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.v2ex-viewer:viewLatestTopics",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewHotTopics",
+      "title": "View Hot Topics",
+      "subtitle": "V2EX",
+      "description": "Lists the topics with the most discussion.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.v2ex-viewer:viewHotTopics",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewNotifications",
+      "title": "View Notifications",
+      "subtitle": "V2EX",
+      "description": "Lists your notifications, to open or delete.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.v2ex-viewer:viewNotifications",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewToken",
+      "title": "View Token",
+      "subtitle": "V2EX",
+      "description": "Shows when your access token expires and how much it is used.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.v2ex-viewer:viewToken",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Token",
+      "description": "A personal access token for version 2 of the V2EX API.",
+      "placeholder": "Please enter an access token"
+    },
+    {
+      "name": "nodes",
+      "type": "textfield",
+      "required": true,
+      "default": "programmer create share ideas apple jobs all4all qna",
+      "title": "Nodes",
+      "description": "Names of the nodes to offer, separated by spaces.",
+      "placeholder": "Please enter the names of the nodes you want to visit, separated by spaces"
+    }
+  ],
+  "replaces": [
+    "raycast.v2ex-viewer",
+    "23b513e9-95ef-4230-b398-9e93ef4faebc"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

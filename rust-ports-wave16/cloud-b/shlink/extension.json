@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shlink",
+  "slug": "shlink",
+  "name": "Shlink",
+  "version": "0.1.0",
+  "description": "Shorten addresses with your own Shlink server and see how often the links are visited.",
+  "author": "xeretis",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shlink/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "shorten-url",
+      "title": "Shorten URL",
+      "description": "Make a short URL, with a slug, limits and tags if you like.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.shlink:shorten-url",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-shortened-urls",
+      "title": "List Shortened URLs",
+      "description": "Find your short URLs, their visits and QR codes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.shlink:list-shortened-urls",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "hostUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Host URL",
+      "description": "Address of your Shlink server.",
+      "placeholder": "https://shlink.example.com"
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "API key made with shlink api-key:generate.",
+      "placeholder": "your-api-key"
+    }
+  ],
+  "replaces": [
+    "raycast.shlink",
+    "c249c071-0593-4d2d-86a0-6eda3d8b5612"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.writeImage",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

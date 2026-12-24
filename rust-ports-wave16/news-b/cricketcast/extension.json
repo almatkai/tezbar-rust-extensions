@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cricketcast",
+  "slug": "cricketcast",
+  "name": "CricketCast",
+  "version": "0.1.0",
+  "description": "Cricket scores and news from the public feeds of ESPNcricinfo, also as a menu bar item.",
+  "author": "sampoder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cricketcast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Cricket Scores",
+      "description": "Lists the matches being played now with their scores.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.cricketcast:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "news",
+      "title": "Cricket News",
+      "description": "Lists the newest cricket stories, with a summary and picture if you show the details.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.cricketcast:news",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "scores-menu-bar",
+      "title": "Cricket Scores (Menu Bar)",
+      "description": "Keeps the current scores in the menu bar and updates them every minute.",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.cricketcast:scores-menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cricketcast",
+    "3b9f9d79-ea3d-49f4-b4f4-123164386192"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,187 @@
+[
+  {
+    "slug": "go-package-search",
+    "storeId": "53dd46b5-512c-42e2-be1a-ac341f2591a9",
+    "storeUrl": "https://www.raycast.com/bstncartwright/go-package-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/go-package-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "maven-central-repository",
+    "storeId": "d9255ef1-7738-431e-9686-0813d575f5d5",
+    "storeUrl": "https://www.raycast.com/koinzhang/maven-central-repository",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/maven-central-repository/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-maven-central-repository": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "libraries-io",
+    "storeId": "73f335e7-dee0-40ca-a563-b331462872a0",
+    "storeUrl": "https://www.raycast.com/djpowers/libraries-io",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/libraries-io/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-packages": "view",
+      "show-platforms": "view",
+      "show-subscriptions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bundlephobia-search",
+    "storeId": "425cb4f4-3bf9-4daa-84d2-86f281e1667e",
+    "storeUrl": "https://www.raycast.com/dgrzedzielski/bundlephobia-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bundlephobia-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "search-composer-packagist",
+    "storeId": "c2a5199e-6259-4803-bf2f-3e7ce55be68f",
+    "storeUrl": "https://www.raycast.com/danyelkeddah/search-composer-packagist",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/search-composer-packagist/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "composer": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "search-rubygems",
+    "storeId": "7a685855-4d01-4a9f-a756-e492619007b4",
+    "storeUrl": "https://www.raycast.com/aleks/search-rubygems",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/search-rubygems/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cratecast",
+    "storeId": "e4fadd40-065f-4bd5-8cdf-8b16108bd3d8",
+    "storeUrl": "https://www.raycast.com/matt/cratecast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cratecast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wordpress-plugins",
+    "storeId": "1606decc-fefe-4ad2-8415-162a56ce68eb",
+    "storeUrl": "https://www.raycast.com/edmundcwm/wordpress-plugins",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wordpress-plugins/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "swift-package-index",
+    "storeId": "cc44e21c-28ce-4c46-8ca2-795e233b2b4f",
+    "storeUrl": "https://www.raycast.com/maximkrouk/swift-package-index",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/swift-package-index/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "react-native-directory",
+    "storeId": "b97f8352-effd-433c-9dc8-fbf7fbf9cfad",
+    "storeUrl": "https://www.raycast.com/shubh_porwal/react-native-directory",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/react-native-directory/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-libraries": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "quicktype",
+    "storeId": "df4a6624-a095-498d-958d-a0a044eb5a87",
+    "storeUrl": "https://www.raycast.com/Aayush9029/quicktype",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/quicktype/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "awesome-mac",
+    "storeId": "9659add8-6cf5-4f5f-b7ef-f28c7393cfcd",
+    "storeUrl": "https://www.raycast.com/ViGeng/awesome-mac",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/awesome-mac/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "searchAwesomeMac": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "php-toolbox",
+    "storeId": "e11a032d-0d0f-4e10-8eaf-7d698bafd42f",
+    "storeUrl": "https://www.raycast.com/inxilpro/php-toolbox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/php-toolbox/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "timestamps": "view",
+      "php-date-formats": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

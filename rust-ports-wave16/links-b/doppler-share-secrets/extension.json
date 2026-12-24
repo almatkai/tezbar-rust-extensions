@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.doppler-share-secrets",
+  "slug": "doppler-share-secrets",
+  "name": "Doppler Share Secrets",
+  "version": "0.1.0",
+  "description": "Share a secret with a Doppler link that expires, and look through your Doppler projects, configs and secrets.",
+  "author": "thomas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/doppler-share-secrets/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Share Secret",
+      "subtitle": "Doppler",
+      "description": "Turn a secret into a link that expires.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.doppler-share-secrets:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clipboardSecret",
+      "title": "Share Clipboard Secret",
+      "subtitle": "Doppler",
+      "description": "Turn the text in your clipboard into a link that expires.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.doppler-share-secrets:clipboardSecret",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-projects",
+      "title": "Search Projects",
+      "subtitle": "Doppler",
+      "description": "Look through projects, configs, secrets and logs.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "access_token",
+          "type": "password",
+          "required": true,
+          "title": "Access Token",
+          "description": "Personal access token of your Doppler account.",
+          "placeholder": "dp.pt_xx...xxx"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.doppler-share-secrets:search-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.doppler-share-secrets",
+    "9f2f6d77-3550-49a2-a5d9-dc7aa67f7e4e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

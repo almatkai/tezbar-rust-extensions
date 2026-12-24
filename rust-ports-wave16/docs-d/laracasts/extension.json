@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.laracasts",
+  "slug": "laracasts",
+  "name": "Laracasts",
+  "version": "0.1.0",
+  "description": "Search the video series of Laracasts about Laravel, PHP and web development, and open their episodes.",
+  "author": "danyelkeddah",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/laracasts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "laracasts",
+      "title": "Search Course",
+      "subtitle": "Laracasts",
+      "description": "Find a Laracasts series and open it or one of its episodes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.laracasts:laracasts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.laracasts",
+    "fbe2edbf-412b-41bb-89ef-21c044852666"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

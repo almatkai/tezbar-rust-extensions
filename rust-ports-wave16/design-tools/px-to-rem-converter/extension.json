@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.px-to-rem-converter",
+  "slug": "px-to-rem-converter",
+  "name": "PX to Rem Converter",
+  "version": "0.1.0",
+  "description": "Convert pixels to rem and rem to pixels.",
+  "author": "raulanatol",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/px-to-rem-converter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Convert PX to REM",
+      "description": "Convert a number between px and rem.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "basePixel",
+          "type": "textfield",
+          "required": false,
+          "title": "Base PX Value",
+          "description": "Pixels of 1rem. 16 if empty.",
+          "placeholder": "16"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.px-to-rem-converter:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.px-to-rem-converter",
+    "dc1507f7-c410-4b6f-80b1-07df7456ae9e"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

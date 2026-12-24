@@ -1,0 +1,200 @@
+[
+  {
+    "slug": "sentry",
+    "storeId": "96955228-ccea-435d-bd84-eb02c43eb904",
+    "storeUrl": "https://www.raycast.com/thomas/sentry",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sentry/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "releases": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "grafana",
+    "storeId": "0da636f1-33e7-42d2-8c35-45d963a75864",
+    "storeUrl": "https://www.raycast.com/Francois/grafana",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/grafana/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "searchDashboards": "view",
+      "searchAnnotations": "view",
+      "createAnnotation": "view",
+      "explore": "view",
+      "createSavedQuery": "view",
+      "listSavedQueries": "view",
+      "pages": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "circle-ci",
+    "storeId": "ee17966e-1eff-47ee-a8d1-6c4e0d4e22d2",
+    "storeUrl": "https://www.raycast.com/qeude/circle-ci",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/circle-ci/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "command-project-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "opsgenie",
+    "storeId": "ce58ab1f-ed9c-40a9-92c4-bc419c333703",
+    "storeUrl": "https://www.raycast.com/ricoberger/opsgenie",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/opsgenie/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "alerts": "view",
+      "incidents": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pagerduty",
+    "storeId": "d51a54d3-5661-4b62-8a33-0e30a80aacd8",
+    "storeUrl": "https://www.raycast.com/horimislime/pagerduty",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pagerduty/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "my-incidents": "view",
+      "oncall-shifts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jenkins",
+    "storeId": "cbfd9f92-9511-4ef8-ad8f-0f672688ddd9",
+    "storeUrl": "https://www.raycast.com/k8scat/jenkins",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jenkins/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "jenkins": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "new-relic",
+    "storeId": "0ea28dbd-8445-41df-b697-be2a373b046a",
+    "storeUrl": "https://www.raycast.com/cirne/new-relic",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/new-relic/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bitrise",
+    "storeId": "bfb6b557-f1ed-47df-ba06-194b6ee721c5",
+    "storeUrl": "https://www.raycast.com/ofalvai/bitrise",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bitrise/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "builds": "view",
+      "apps": "view",
+      "start-build": "view",
+      "steps": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "uptime-kuma",
+    "storeId": "b814de51-2b1b-48dd-a99b-f413e57484e3",
+    "storeUrl": "https://www.raycast.com/MarlburroW/uptime-kuma",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/uptime-kuma/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "web-audit",
+    "storeId": "3faf5472-7cf3-4233-855e-298e7844f645",
+    "storeUrl": "https://www.raycast.com/flornkm/web-audit",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/web-audit/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "analyze": "view",
+      "info": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pagespeed",
+    "storeId": "09675fd2-3c1b-4554-addd-62a580d60a20",
+    "storeUrl": "https://www.raycast.com/vorillaz/pagespeed",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pagespeed/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "form": "view",
+      "pagespeed": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dig",
+    "storeId": "442d0c70-358d-478a-ae3a-7710516a051b",
+    "storeUrl": "https://www.raycast.com/danielbahl/dig",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dig/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "redis",
+    "storeId": "501ddad8-fb70-4854-a269-11521c682b37",
+    "storeUrl": "https://www.raycast.com/k8scat/redis",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/redis/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "run-command": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,299 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-calendar-quickadd",
+  "slug": "google-calendar-quickadd",
+  "name": "Google Calendar Events Quick Add",
+  "version": "0.1.0",
+  "description": "Add Google Calendar events from a line of plain words, such as \"dinner friday 7pm\". The AI of Tezbar reads the text.",
+  "author": "ben_aguirre",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/google-calendar-quickadd/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-event",
+      "title": "Create Event",
+      "subtitle": "Google Calendar Events Quick Add",
+      "description": "Add an event described in plain words, such as \"dentist tomorrow 3pm\"",
+      "mode": "no-view",
+      "keywords": [
+        "event",
+        "calendar",
+        "schedule",
+        "create"
+      ],
+      "arguments": [
+        {
+          "name": "eventDetails",
+          "placeholder": "Game today 4pm 2 hrs",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "color",
+          "type": "dropdown",
+          "placeholder": "Event Color",
+          "required": false,
+          "data": [
+            {
+              "title": "Lavender",
+              "value": "1"
+            },
+            {
+              "title": "Sage",
+              "value": "2"
+            },
+            {
+              "title": "Grape",
+              "value": "3"
+            },
+            {
+              "title": "Flamingo",
+              "value": "4"
+            },
+            {
+              "title": "Banana",
+              "value": "5"
+            },
+            {
+              "title": "Tangerine",
+              "value": "6"
+            },
+            {
+              "title": "Peacock",
+              "value": "7"
+            },
+            {
+              "title": "Graphite",
+              "value": "8"
+            },
+            {
+              "title": "Blueberry",
+              "value": "9"
+            },
+            {
+              "title": "Basil",
+              "value": "10"
+            },
+            {
+              "title": "Tomato",
+              "value": "11"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.google-calendar-quickadd:create-event",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "select-default-calendar",
+      "title": "Select Default Calendar",
+      "subtitle": "Google Calendar Events Quick Add",
+      "description": "Sign in to Google and choose the calendar for new events",
+      "mode": "view",
+      "keywords": [
+        "calendar",
+        "default",
+        "select",
+        "settings"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.google-calendar-quickadd:select-default-calendar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "googleClientId",
+      "type": "textfield",
+      "required": false,
+      "title": "Google OAuth Client ID",
+      "description": "Client ID of your own OAuth client of the type Desktop app, made in Google Cloud",
+      "placeholder": "123-abc.apps.googleusercontent.com"
+    },
+    {
+      "name": "defaultCalendar",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Calendar",
+      "description": "ID of the calendar for new events. The command Select Default Calendar has priority.",
+      "placeholder": "Leave empty to use primary calendar"
+    },
+    {
+      "name": "defaultDuration",
+      "type": "dropdown",
+      "required": false,
+      "default": "60",
+      "title": "Default Event Duration",
+      "description": "Length of an event when the text does not give one",
+      "data": [
+        {
+          "title": "15 minutes",
+          "value": "15"
+        },
+        {
+          "title": "30 minutes",
+          "value": "30"
+        },
+        {
+          "title": "1 hour",
+          "value": "60"
+        },
+        {
+          "title": "1.5 hours",
+          "value": "90"
+        },
+        {
+          "title": "2 hours",
+          "value": "120"
+        }
+      ]
+    },
+    {
+      "name": "defaultColor",
+      "type": "dropdown",
+      "required": false,
+      "default": "0",
+      "title": "Default Event Color",
+      "description": "Color of new events",
+      "data": [
+        {
+          "title": "Calendar Default",
+          "value": "0"
+        },
+        {
+          "title": "Lavender",
+          "value": "1"
+        },
+        {
+          "title": "Sage",
+          "value": "2"
+        },
+        {
+          "title": "Grape",
+          "value": "3"
+        },
+        {
+          "title": "Flamingo",
+          "value": "4"
+        },
+        {
+          "title": "Banana",
+          "value": "5"
+        },
+        {
+          "title": "Tangerine",
+          "value": "6"
+        },
+        {
+          "title": "Peacock",
+          "value": "7"
+        },
+        {
+          "title": "Graphite",
+          "value": "8"
+        },
+        {
+          "title": "Blueberry",
+          "value": "9"
+        },
+        {
+          "title": "Basil",
+          "value": "10"
+        },
+        {
+          "title": "Tomato",
+          "value": "11"
+        }
+      ]
+    },
+    {
+      "name": "includeDescription",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Auto-Generate Event Descriptions",
+      "label": "Enable smart descriptions",
+      "description": "Let the AI write a short description for each event"
+    },
+    {
+      "name": "enableNotifications",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Event Reminders",
+      "label": "Enable reminders",
+      "description": "Show a reminder before new events"
+    },
+    {
+      "name": "defaultReminderMinutes",
+      "type": "dropdown",
+      "required": false,
+      "default": "15",
+      "title": "Reminder Time",
+      "description": "How long before the event the reminder comes",
+      "data": [
+        {
+          "title": "5 minutes before",
+          "value": "5"
+        },
+        {
+          "title": "10 minutes before",
+          "value": "10"
+        },
+        {
+          "title": "15 minutes before",
+          "value": "15"
+        },
+        {
+          "title": "30 minutes before",
+          "value": "30"
+        },
+        {
+          "title": "1 hour before",
+          "value": "60"
+        },
+        {
+          "title": "1 day before",
+          "value": "1440"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.google-calendar-quickadd",
+    "7d9bd3fc-fdc1-4feb-bf47-76e5adcb0e92"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "clipboard.write",
+    "shell.open",
+    "settings.open",
+    "window.suppressBlur"
+  ],
+  "artifacts": {},
+  "files": {}
+}

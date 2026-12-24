@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.text-decorator",
+  "slug": "text-decorator",
+  "name": "Text Decorator",
+  "version": "0.1.0",
+  "description": "Turn text into Unicode letters that look like another font, and back into plain text.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/text-decorator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "decorate-text",
+      "title": "Decorate Text",
+      "subtitle": "With Font",
+      "description": "Change the selected or copied text to a Unicode font.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "font",
+          "type": "dropdown",
+          "required": false,
+          "placeholder": "With Font",
+          "data": [
+            {
+              "title": "Bold serif",
+              "value": "bold_serif"
+            },
+            {
+              "title": "Italic serif",
+              "value": "italic_serif"
+            },
+            {
+              "title": "Bold italic serif",
+              "value": "bold_italic_serif"
+            },
+            {
+              "title": "Script",
+              "value": "script"
+            },
+            {
+              "title": "Bold script",
+              "value": "bold_script"
+            },
+            {
+              "title": "Fraktur",
+              "value": "fraktur"
+            },
+            {
+              "title": "Bold fraktur",
+              "value": "bold_fraktur"
+            },
+            {
+              "title": "Double struck",
+              "value": "double_struck"
+            },
+            {
+              "title": "Sans serif",
+              "value": "sans_serif"
+            },
+            {
+              "title": "Bold sans serif",
+              "value": "bold_sans_serif"
+            },
+            {
+              "title": "Italic sans serif",
+              "value": "italic_sans_serif"
+            },
+            {
+              "title": "Bold italic sans serif",
+              "value": "bold_italic_sans_serif"
+            },
+            {
+              "title": "Monospace",
+              "value": "monospace"
+            },
+            {
+              "title": "Regional indicator",
+              "value": "regional_indicator"
+            },
+            {
+              "title": "Circle",
+              "value": "circle"
+            },
+            {
+              "title": "Black circle",
+              "value": "black_circle"
+            },
+            {
+              "title": "Square",
+              "value": "square"
+            },
+            {
+              "title": "Parenthesized",
+              "value": "parenthesized"
+            },
+            {
+              "title": "Fullwidth",
+              "value": "fullwidth"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.text-decorator:decorate-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "undecorate-text",
+      "title": "Undecorate Text",
+      "description": "Change selected or copied Unicode letters back to plain text.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.text-decorator:undecorate-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "decorate-text-with-font",
+      "title": "Decorate Text with Font",
+      "description": "Pick a Unicode font for the text and for the next Decorate Text.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "itemLayout",
+          "type": "dropdown",
+          "required": false,
+          "default": "Grid",
+          "title": "Font Layout",
+          "description": "Show the fonts as a grid or as a list.",
+          "data": [
+            {
+              "title": "Grid",
+              "value": "Grid"
+            },
+            {
+              "title": "List",
+              "value": "List"
+            }
+          ]
+        },
+        {
+          "name": "columns",
+          "type": "dropdown",
+          "required": false,
+          "default": "7",
+          "title": "Font Item Columns",
+          "description": "Fonts in one row of the grid. The app shows at least 2.",
+          "data": [
+            {
+              "title": "1",
+              "value": "1"
+            },
+            {
+              "title": "2",
+              "value": "2"
+            },
+            {
+              "title": "3",
+              "value": "3"
+            },
+            {
+              "title": "4",
+              "value": "4"
+            },
+            {
+              "title": "5",
+              "value": "5"
+            },
+            {
+              "title": "6",
+              "value": "6"
+            },
+            {
+              "title": "7",
+              "value": "7"
+            },
+            {
+              "title": "8",
+              "value": "8"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.text-decorator:decorate-text-with-font",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "fontFallback",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Font Fallback",
+      "label": "Fallback to Unsupported Fonts",
+      "description": "Use capital letters where a font has no small ones. Letters outside A to Z never change."
+    },
+    {
+      "name": "actionAfterDecoration",
+      "type": "dropdown",
+      "required": false,
+      "default": "Paste",
+      "title": "Action After Decoration",
+      "description": "What happens with the changed text.",
+      "data": [
+        {
+          "title": "Paste to Active App",
+          "value": "Paste"
+        },
+        {
+          "title": "Copy to Clipboard",
+          "value": "Copy"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.text-decorator",
+    "0c31a49d-e480-4e57-b59a-6b6002df7f93"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "settings.open",
+    "window.launchCommand",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

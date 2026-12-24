@@ -1,0 +1,370 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.clean-text",
+  "slug": "clean-text",
+  "name": "Clean Text",
+  "version": "0.1.0",
+  "description": "Tidy up text from PDFs, scans and web pages: spaces, line breaks, quotes, bullets and hidden characters.",
+  "author": "GenuineCheddar",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/clean-text/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "clean-text",
+      "title": "Clean Text",
+      "description": "Preview seven ways to clean the selected or copied text, then paste or copy one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.clean-text:clean-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "combo1",
+      "title": "Clean Combo 1",
+      "description": "Does your first set of modifications in one step.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "popToRoot",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Pop to Root",
+          "label": "Return to root after action",
+          "description": "Kept from the original. It changes nothing, because this command has no window."
+        },
+        {
+          "name": "normalizeWhitespace",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Normalize Whitespace",
+          "label": "Remove newlines and extra spaces",
+          "description": "Turns every run of spaces into one; line breaks stay. Not needed with Single Paragraph Mode."
+        },
+        {
+          "name": "unifyQuotes",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Unify Quotes",
+          "label": "Convert quotes using global settings",
+          "description": "Turns curly and angle quotes into the style chosen in the extension settings."
+        },
+        {
+          "name": "removeInvisibleCharacters",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Remove Invisible Characters",
+          "label": "Remove invisible characters",
+          "description": "Removes zero-width, control and formatting characters."
+        },
+        {
+          "name": "maintainLineBreaks",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Maintain Line Breaks",
+          "label": "Standardize line break format",
+          "description": "Gives all line breaks the format chosen in the extension settings. Not used with Single Paragraph Mode."
+        },
+        {
+          "name": "singleParagraph",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Single Paragraph Mode",
+          "label": "Convert to single paragraph",
+          "description": "Joins all lines into one paragraph with single spaces."
+        },
+        {
+          "name": "removeNumbering",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Remove Numbering",
+          "label": "Remove bullets and numbering",
+          "description": "Removes bullets, dashes and numbers at the start of lines."
+        },
+        {
+          "name": "capitalizeSentences",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Capitalize Sentences",
+          "label": "Capitalize first letter of sentences",
+          "description": "Starts every sentence and every line with a capital letter."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.clean-text:combo1",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "combo2",
+      "title": "Clean Combo 2",
+      "description": "Does your second set of modifications in one step.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "popToRoot",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Pop to Root",
+          "label": "Return to root after action",
+          "description": "Kept from the original. It changes nothing, because this command has no window."
+        },
+        {
+          "name": "normalizeWhitespace",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Normalize Whitespace",
+          "label": "Remove newlines and extra spaces",
+          "description": "Turns every run of spaces into one; line breaks stay. Not needed with Single Paragraph Mode."
+        },
+        {
+          "name": "unifyQuotes",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Unify Quotes",
+          "label": "Convert quotes using global settings",
+          "description": "Turns curly and angle quotes into the style chosen in the extension settings."
+        },
+        {
+          "name": "removeInvisibleCharacters",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Remove Invisible Characters",
+          "label": "Remove invisible characters",
+          "description": "Removes zero-width, control and formatting characters."
+        },
+        {
+          "name": "maintainLineBreaks",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Maintain Line Breaks",
+          "label": "Standardize line break format",
+          "description": "Gives all line breaks the format chosen in the extension settings. Not used with Single Paragraph Mode."
+        },
+        {
+          "name": "singleParagraph",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Single Paragraph Mode",
+          "label": "Convert to single paragraph",
+          "description": "Joins all lines into one paragraph with single spaces."
+        },
+        {
+          "name": "removeNumbering",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Remove Numbering",
+          "label": "Remove bullets and numbering",
+          "description": "Removes bullets, dashes and numbers at the start of lines."
+        },
+        {
+          "name": "capitalizeSentences",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Capitalize Sentences",
+          "label": "Capitalize first letter of sentences",
+          "description": "Starts every sentence and every line with a capital letter."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.clean-text:combo2",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "source",
+      "type": "dropdown",
+      "required": false,
+      "default": "selection",
+      "title": "Preferred Source",
+      "description": "Where to look for text first. The other place is used when it is empty.",
+      "data": [
+        {
+          "title": "Selected Text",
+          "value": "selection"
+        },
+        {
+          "title": "Clipboard",
+          "value": "clipboard"
+        }
+      ]
+    },
+    {
+      "name": "action",
+      "type": "dropdown",
+      "required": false,
+      "default": "paste",
+      "title": "Preferred Action",
+      "description": "Whether the clean text is pasted or copied.",
+      "data": [
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        },
+        {
+          "title": "Paste to Active App",
+          "value": "paste"
+        }
+      ]
+    },
+    {
+      "name": "popToRoot",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Pop to Root",
+      "label": "Return to root after action",
+      "description": "Go back to the main search after a modification."
+    },
+    {
+      "name": "defaultQuoteType",
+      "type": "dropdown",
+      "required": false,
+      "default": "double",
+      "title": "Default Quote Type",
+      "description": "The style that Unify Quotes uses.",
+      "data": [
+        {
+          "title": "Double Quotes (\")",
+          "value": "double"
+        },
+        {
+          "title": "Single Quotes (')",
+          "value": "single"
+        },
+        {
+          "title": "Smart Double Quotes (\"\")",
+          "value": "smart-double"
+        },
+        {
+          "title": "Smart Single Quotes ('')",
+          "value": "smart-single"
+        }
+      ]
+    },
+    {
+      "name": "defaultWhitespaceType",
+      "type": "dropdown",
+      "required": false,
+      "default": "space",
+      "title": "Default Whitespace Type",
+      "description": "The character that stands for a run of spaces.",
+      "data": [
+        {
+          "title": "Regular Space",
+          "value": "space"
+        },
+        {
+          "title": "No-Break Space",
+          "value": "no-break-space"
+        },
+        {
+          "title": "Thin Space",
+          "value": "thin-space"
+        },
+        {
+          "title": "Custom",
+          "value": "custom"
+        }
+      ]
+    },
+    {
+      "name": "customWhitespaceChar",
+      "type": "textfield",
+      "required": false,
+      "default": " ",
+      "title": "Custom Whitespace Character",
+      "description": "Used when the whitespace type is Custom."
+    },
+    {
+      "name": "defaultLineBreakFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": "auto",
+      "title": "Default Line Break Format",
+      "description": "The format that Maintain Line Breaks and Single Paragraph Mode use.",
+      "data": [
+        {
+          "title": "Auto (detect OS)",
+          "value": "auto"
+        },
+        {
+          "title": "LF (Unix/Linux/macOS)",
+          "value": "LF"
+        },
+        {
+          "title": "CRLF (Windows)",
+          "value": "CRLF"
+        }
+      ]
+    },
+    {
+      "name": "abbreviationExceptions",
+      "type": "textfield",
+      "required": false,
+      "default": "etc., p. ej., vs., e.g., i.e., cf., op. cit., et al., Ph.D., M.D., Dr., Mr., Mrs., Ms., Prof., Sr., Jr.",
+      "title": "Abbreviation Exceptions",
+      "description": "Separated by commas. The point of an abbreviation does not end a sentence."
+    }
+  ],
+  "replaces": [
+    "raycast.clean-text",
+    "8e16afbc-250f-4937-8ccc-ff13acd0d277"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "window.visibility",
+    "host.navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}
