@@ -1,6 +1,6 @@
-//! Credentials at rest. On Windows they are encrypted for the current user with DPAPI.
-//! Elsewhere there is no such call without a keychain prompt, so `seal` answers `None`.
-#[cfg(windows)]
+//! Credentials at rest: encrypted for the current user with DPAPI on Windows, and with a key
+//! from the login keychain on macOS. `seal` answers `None` where neither works.
+#[cfg(any(windows, target_os = "macos"))]
 use base64::{engine::general_purpose::STANDARD, Engine};
 
 #[cfg(windows)]
@@ -31,27 +31,80 @@ fn convert(input: &[u8], protect: bool) -> Option<Vec<u8>> {
     }
 }
 
-#[cfg(windows)]
+/// macOS: a random key in the login keychain encrypts the secrets of this extension.
+#[cfg(target_os = "macos")]
+fn convert(input: &[u8], protect: bool) -> Option<Vec<u8>> {
+    use ring::{
+        aead::{Aad, LessSafeKey, Nonce, UnboundKey, AES_256_GCM, NONCE_LEN},
+        rand::{SecureRandom, SystemRandom},
+    };
+    let key = LessSafeKey::new(UnboundKey::new(&AES_256_GCM, &mac_key(protect)?).ok()?);
+    if protect {
+        let mut nonce = [0; NONCE_LEN];
+        SystemRandom::new().fill(&mut nonce).ok()?;
+        let mut text = input.to_vec();
+        key.seal_in_place_append_tag(Nonce::assume_unique_for_key(nonce), Aad::empty(), &mut text).ok()?;
+        return Some([&nonce[..], &text].concat());
+    }
+    let (nonce, text) = input.split_at_checked(NONCE_LEN)?;
+    let mut text = text.to_vec();
+    let nonce = Nonce::try_assume_unique_for_key(nonce).ok()?;
+    key.open_in_place(nonce, Aad::empty(), &mut text).ok().map(|plain| plain.to_vec())
+}
+
+/// Test builds never touch the login keychain.
+#[cfg(all(target_os = "macos", any(test, feature = "fixture-network")))]
+fn mac_key(_create: bool) -> Option<[u8; 32]> {
+    Some([7; 32])
+}
+
+#[cfg(all(target_os = "macos", not(any(test, feature = "fixture-network"))))]
+fn mac_key(create: bool) -> Option<[u8; 32]> {
+    use ring::rand::{SecureRandom, SystemRandom};
+    use security_framework::passwords::{get_generic_password, set_generic_password};
+    const SERVICE: &str = "com.tezbar.native.infrastructure";
+    const NOT_FOUND: i32 = -25300;
+    static KEY: std::sync::Mutex<Option<[u8; 32]>> = std::sync::Mutex::new(None);
+
+    let mut key = KEY.lock().ok()?;
+    if key.is_none() {
+        // Every extension has a key of its own.
+        let account = std::env::current_exe().ok()?.file_stem()?.to_string_lossy().into_owned();
+        *key = match get_generic_password(SERVICE, &account) {
+            Ok(saved) => saved.try_into().ok(),
+            Err(error) if create && error.code() == NOT_FOUND => {
+                let mut fresh = [0; 32];
+                SystemRandom::new().fill(&mut fresh).ok()?;
+                set_generic_password(SERVICE, &account, &fresh).ok()?;
+                Some(fresh)
+            }
+            Err(_) => None,
+        };
+    }
+    *key
+}
+
+#[cfg(any(windows, target_os = "macos"))]
 pub fn seal(secret: &str) -> Option<String> {
     convert(secret.as_bytes(), true).map(|bytes| STANDARD.encode(bytes))
 }
 
-#[cfg(windows)]
+#[cfg(any(windows, target_os = "macos"))]
 pub fn unseal(sealed: &str) -> Option<String> {
     String::from_utf8(convert(&STANDARD.decode(sealed).ok()?, false)?).ok()
 }
 
-#[cfg(not(windows))]
+#[cfg(not(any(windows, target_os = "macos")))]
 pub fn seal(_secret: &str) -> Option<String> {
     None
 }
 
-#[cfg(not(windows))]
+#[cfg(not(any(windows, target_os = "macos")))]
 pub fn unseal(_sealed: &str) -> Option<String> {
     None
 }
 
-#[cfg(all(test, windows))]
+#[cfg(all(test, any(windows, target_os = "macos")))]
 mod tests {
     use super::*;
 

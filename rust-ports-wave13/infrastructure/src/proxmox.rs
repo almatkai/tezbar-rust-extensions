@@ -58,15 +58,10 @@ impl Server {
         Self { id: text(saved, "id").into(), name: text(saved, "name").into(), url: text(saved, "url").into(), token: text(saved, "token").into(), secret }
     }
 
-    fn to_store(&self) -> Value {
-        let secret = self.secret.clone().unwrap_or_default();
-        let mut saved = json!({"id": self.id, "name": self.name, "url": self.url, "token": self.token});
-        match secret::seal(&secret) {
-            Some(sealed) => saved["sealed"] = json!(sealed),
-            // No encryption for the current user here; the store is a private file.
-            None => saved["secret"] = json!(secret),
-        }
-        saved
+    fn to_store(&self) -> Result<Value, &'static str> {
+        let secret = self.secret.as_deref().unwrap_or_default();
+        let sealed = secret::seal(secret).ok_or("This computer could not encrypt the token secret, so nothing was saved")?;
+        Ok(json!({"id": self.id, "name": self.name, "url": self.url, "token": self.token, "sealed": sealed}))
     }
 
     fn request(&self, method: Method, path: &str) -> Result<web::Request, Fault> {
@@ -385,7 +380,7 @@ impl Proxmox {
                 return Ok(After::Stay);
             }
         }
-        let (saved, name) = (server.to_store(), server.name.clone());
+        let (saved, name) = (server.to_store()?, server.name.clone());
         let edit = old.is_some();
         sdk::update_store(ctx, STORE, move |store| {
             let mut list = array(&store["list"]).to_vec();
@@ -626,8 +621,8 @@ mod tests {
     fn a_saved_server_keeps_its_secret_to_itself() {
         let server = Server { id: "1".into(), name: "n".into(), url: "https://a".into(), token: "t".into(), secret: Some("s3cret".into()) };
         assert!(!server.brief().to_string().contains("s3cret"));
-        let saved = server.to_store();
-        assert_eq!(cfg!(windows), !saved.to_string().contains("s3cret"));
+        let saved = server.to_store().unwrap();
+        assert!(!saved.to_string().contains("s3cret"));
         assert_eq!(Server::from_store(&saved).secret.as_deref(), Some("s3cret"));
     }
 

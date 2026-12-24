@@ -75,7 +75,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.lastfm:menubar",
         "recommendation": 0
@@ -93,7 +93,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.lastfm:now-playing",
         "recommendation": 0
@@ -112,7 +112,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.lastfm:combined",
         "recommendation": 0
@@ -130,7 +130,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.lastfm:songs",
         "recommendation": 0
@@ -148,7 +148,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.lastfm:recent",
         "recommendation": 0
@@ -166,7 +166,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.lastfm:artists",
         "recommendation": 0
@@ -184,7 +184,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.lastfm:albums",
         "recommendation": 0

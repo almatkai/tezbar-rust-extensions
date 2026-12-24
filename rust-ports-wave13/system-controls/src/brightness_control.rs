@@ -7,13 +7,14 @@ use serde_json::Value;
 use tezbar_extension_sdk::{self as sdk, CoreResult, ExtensionContext};
 use tezbar_port_kit::ui;
 
-#[cfg(feature = "fixture-network")]
+#[cfg(all(windows, feature = "fixture-network"))]
 #[path = "brightness_control/fake.rs"]
 mod system;
 #[cfg(any(target_os = "macos", test))]
 #[path = "brightness_control/macos.rs"]
 mod macos;
-#[cfg(all(target_os = "macos", not(feature = "fixture-network")))]
+/// Test builds use the same code with stand-ins for the system's programs and disks.
+#[cfg(target_os = "macos")]
 use macos as system;
 #[cfg(all(windows, not(feature = "fixture-network")))]
 #[path = "brightness_control/windows.rs"]

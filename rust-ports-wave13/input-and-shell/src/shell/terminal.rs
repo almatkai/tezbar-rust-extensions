@@ -1,5 +1,4 @@
 //! Opens a command in a separate terminal window.
-use base64::Engine;
 
 /// `(preference value, name shown to the user)`, in the order the actions are listed.
 pub const WINDOWS: &[(&str, &str)] =
@@ -22,11 +21,14 @@ pub fn chosen(preference: &str) -> (&'static str, &'static str) {
 }
 
 /// PowerShell takes the command as base64 of UTF-16, so no quoting can change it.
+#[cfg(any(windows, test))]
 fn encoded(command: &str) -> String {
+    use base64::Engine;
     let bytes: Vec<u8> = command.encode_utf16().flat_map(u16::to_le_bytes).collect();
     base64::engine::general_purpose::STANDARD.encode(bytes)
 }
 
+#[cfg(any(windows, test))]
 fn powershell_arguments(command: &str) -> String {
     format!("-NoLogo -NoProfile -NoExit -EncodedCommand {}", encoded(command))
 }
@@ -202,7 +204,7 @@ pub fn open(key: &str, command: &str) -> Result<&'static str, String> {
         return Err(format!("{name} is not in the Applications folder"));
     }
     let (program, arguments) = macos(key, command);
-    let status = std::process::Command::new(program)
+    let status = std::process::Command::new(tezbar_port_kit::tool::system(program))
         .args(arguments)
         .stdout(std::process::Stdio::null())
         .status()

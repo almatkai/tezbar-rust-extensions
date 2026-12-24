@@ -121,7 +121,44 @@ mod platform {
     }
 }
 
-#[cfg(target_os = "macos")]
+/// Test builds never touch the login keychain: a scrambled file stands in for it.
+#[cfg(all(target_os = "macos", any(test, feature = "fixture-network")))]
+mod platform {
+    use std::{fs, io::ErrorKind, path::Path, path::PathBuf};
+
+    fn file(dir: &Path, name: &str) -> PathBuf {
+        dir.join(format!("{name}.keychain"))
+    }
+
+    fn scramble(bytes: &[u8]) -> Vec<u8> {
+        bytes.iter().map(|byte| byte ^ 0xa5).collect()
+    }
+
+    pub fn load(dir: &Path, name: &str) -> Result<Option<Vec<u8>>, String> {
+        match fs::read(file(dir, name)) {
+            Ok(bytes) => Ok(Some(scramble(&bytes))),
+            Err(error) if error.kind() == ErrorKind::NotFound => Ok(None),
+            Err(_) => Err("Could not read the sign-in from the Keychain".into()),
+        }
+    }
+
+    pub fn save(dir: &Path, name: &str, bytes: &[u8]) -> Result<(), String> {
+        fs::create_dir_all(dir)
+            .and_then(|()| fs::write(file(dir, name), scramble(bytes)))
+            .map_err(|_| "Could not save the sign-in to the Keychain".into())
+    }
+
+    pub fn clear(dir: &Path, name: &str) -> Result<(), String> {
+        match fs::remove_file(file(dir, name)) {
+            Err(error) if error.kind() != ErrorKind::NotFound => {
+                Err("Could not remove the sign-in from the Keychain".into())
+            }
+            _ => Ok(()),
+        }
+    }
+}
+
+#[cfg(all(target_os = "macos", not(any(test, feature = "fixture-network"))))]
 mod platform {
     use security_framework::passwords::{
         delete_generic_password, get_generic_password, set_generic_password,

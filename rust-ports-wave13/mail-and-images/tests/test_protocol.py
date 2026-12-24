@@ -8,7 +8,7 @@ from urllib.parse import parse_qs
 
 LANE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LANE.parent / "tools"))
-from harness import Port, action, items, run, titles, web  # noqa: E402
+from harness import FakeTools, MAC, Port, action, items, mac_only, run, titles, web, windows_only  # noqa: E402
 
 BINS = sys.argv[1]
 YES, NO = {"response": 1}, {"response": 0}
@@ -364,6 +364,22 @@ def test_google_lens_uploads_the_selected_picture_after_a_yes(data):
         assert PNG in body and b'name="image"' in body and b"Content-Type: image/png" in body
 
 
+@mac_only
+def test_mac_google_lens_screenshot(data):
+    tools = FakeTools(data, screencapture="")  # Escape leaves no file.
+    effects = {"host.selection.read": [str(data / "notes.txt")], "host.dialog.confirm": YES, "host.shell.open": True}
+    with web(lambda *_: (200, {"filename": "ab12.png"})) as (origin, seen):
+        with Port(BINS, LANE, "google-lens", data / "store", effects, origin, env=tools.env) as port:
+            assert port.open(LENS)[1]["message"] == "Screenshot cancelled" and not seen
+            tools.put("screencapture", f"open(sys.argv[-1], 'wb').write({PNG!r})")
+            assert port.open(LENS)[1]["message"] == "Opening Google Lens"
+            assert PNG in seen[0][5] and tools.calls()[1][1] == "-i", tools.calls()
+            assert not Path(tools.calls()[1][-1]).exists(), "the picture must not stay behind"
+            port.open(LENS, preferences={"turnOffUploadAlert": True})
+            assert len(calls(port, "host.dialog.confirm")) == 2, "The alert is turned off"
+
+
+@windows_only
 def test_google_lens_screenshot(data):
     image = {"displayId": "0", "mimeType": "image/png", "data": base64.b64encode(PNG).decode(), "width": 1, "height": 1}
     shots = [{"status": "cancelled", "images": []}, {"status": "captured", "images": [image]}, {"status": "captured", "images": [image]}]
@@ -390,10 +406,11 @@ def test_google_lens_failures_and_recovery(data):
                 port.open(LENS, error=words)
             assert not calls(port, "host.shell.open")
             assert port.open(LENS)[1]["message"] == "Opening Google Lens"
+            problem = "tool could not be started" if MAC else "cannot capture a part of the screen"
             port.effects["host.selection.read"] = []
-            port.open(LENS, error="cannot capture a part of the screen")
+            port.open(LENS, error=problem)
             port.effects["host.selection.read"] = RuntimeError("no file manager")
-            port.open(LENS, error="cannot capture a part of the screen")
+            port.open(LENS, error=problem)
 
 
 # YouTube Companion

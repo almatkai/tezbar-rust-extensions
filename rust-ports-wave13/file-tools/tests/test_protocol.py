@@ -7,6 +7,7 @@ import hashlib
 from http.client import HTTPConnection
 import io
 import json
+import os
 from pathlib import Path
 import shutil
 import socket
@@ -21,7 +22,7 @@ import zlib
 
 LANE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LANE.parent / "tools"))
-from harness import Port, action, items, run, titles, web  # noqa: E402
+from harness import MAC, Port, action, items, run, titles, web, windows_only  # noqa: E402
 
 BINS = sys.argv[1]
 YES, NO = {"response": 1}, {"response": 0}
@@ -30,13 +31,17 @@ YES, NO = {"response": 1}, {"response": 0}
 # ---- Helpers ----
 
 def fake(folder, name, code):
-    """A real .exe that runs `code` with this Python, built from the launcher pip ships."""
+    """A program that runs `code` with this Python: on Windows a real .exe, built from the launcher pip ships."""
+    folder.mkdir(parents=True, exist_ok=True)
+    if MAC:
+        (folder / name).write_text(f"#!{sys.executable} -I\n{code}", encoding="utf-8")
+        (folder / name).chmod(0o755)
+        return
     from pip._vendor import distlib
     launcher = (Path(distlib.__file__).parent / "t64.exe").read_bytes()
     script = io.BytesIO()
     with zipfile.ZipFile(script, "w") as archive:
         archive.writestr("__main__.py", code)
-    folder.mkdir(parents=True, exist_ok=True)
     (folder / f"{name}.exe").write_bytes(launcher + f"#!{sys.executable}\n".encode() + script.getvalue())
 
 
@@ -45,7 +50,7 @@ def only(data, *folders):
     nowhere = str(data / "nowhere")
     keys = ["LOCALAPPDATA", "PROGRAMDATA", "USERPROFILE", "ProgramFiles", "ProgramFiles(x86)"]
     return {**{key: nowhere for key in keys}, "FFMPEG_PATH": "", "FFPROBE_PATH": "",
-            "PATH": ";".join(map(str, folders))}
+            "PATH": os.pathsep.join(map(str, folders))}
 
 
 def png(width, height, colour=(10, 120, 200)):
@@ -206,6 +211,7 @@ def es_log(data):
     return [json.loads(line) for line in (data / "es.log").read_text(encoding="utf-8").splitlines()]
 
 
+@windows_only
 def test_everything_explains_a_missing_program(data):
     effects = {"host.clipboard.write": True, "host.shell.open": True, "host.settings.open": True}
     with Port(BINS, LANE, "everything-search", data, effects, env=only(data, data / "bin")) as port:
@@ -220,6 +226,7 @@ def test_everything_explains_a_missing_program(data):
         assert "at least 3 characters" in empty(view)["description"], view
 
 
+@windows_only
 def test_everything_search_rows_and_actions(data):
     folder = data / "Папка, 📁"
     folder.mkdir()
@@ -260,6 +267,7 @@ def test_everything_search_rows_and_actions(data):
         assert not list(data.glob("everything-*.csv")), "Temporary files are removed"
 
 
+@windows_only
 def test_everything_recovers_when_it_was_not_running(data):
     plan(data, code=8, error="Error 8: Everything IPC not found.")
     with everything(data) as port:
@@ -279,6 +287,7 @@ def test_everything_recovers_when_it_was_not_running(data):
         assert "-r" in es_log(data)[-1], es_log(data)[-1]
 
 
+@windows_only
 def test_everything_admin_and_custom_explorer(data):
     tools = data / "tools"
     log = "import json, os, sys\nfrom pathlib import Path\nPath(os.environ['FAKE_ES'], {0!r}).write_text(json.dumps([sys.argv[1:], os.environ.get('TEZBAR_RUN_TARGET')]))"
@@ -333,6 +342,7 @@ class Etp(socketserver.StreamRequestHandler):
                 say("200 OK")
 
 
+@windows_only
 def test_evy_searches_servers_and_recovers(data):
     with socketserver.ThreadingTCPServer(("127.0.0.1", 0), Etp) as server:
         server.log, server.daemon_threads = [], True
@@ -409,7 +419,7 @@ def test_video_explains_missing_ffmpeg(data):
             session, view = port.open(command)
             assert "FFmpeg is needed" in markdown(view), view
         port.act(session, action(view, "Copy Install Command"))
-        assert "FFmpeg" in calls(port, "host.clipboard.write")[0]["text"]
+        assert "ffmpeg" in calls(port, "host.clipboard.write")[0]["text"].lower()
         for name in ["ffmpeg", "ffprobe"]:
             fake(data / "bin", name, FFMPEG)
         view = port.act(session, action(view, "Check Again"))

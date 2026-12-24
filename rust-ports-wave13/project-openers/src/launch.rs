@@ -44,6 +44,10 @@ impl App {
         if self.path.starts_with("shell:AppsFolder\\") || (path.is_absolute() && places::present(path)) {
             return Ok(self.path.clone());
         }
+        // The preset name is the Italian one. The program is the same in every language.
+        if cfg!(target_os = "macos") && ["terminal", "terminale"].contains(&self.name.to_lowercase().as_str()) {
+            return Ok("/System/Applications/Utilities/Terminal.app".into());
+        }
         let apps = effect(ctx, "host.apps.list", json!({})).await?;
         self.among(apps.as_array().map(Vec::as_slice).unwrap_or_default())
             .ok_or_else(|| format!("{} was not found. Choose an installed application in the extension settings.", self.name))

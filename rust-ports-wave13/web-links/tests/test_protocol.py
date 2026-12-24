@@ -8,7 +8,7 @@ from urllib.parse import parse_qs, unquote
 
 LANE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LANE.parent / "tools"))
-from harness import Port, action, items, nodes, run, titles, web  # noqa: E402
+from harness import FakeTools, Port, action, items, mac_only, nodes, run, titles, web  # noqa: E402
 
 BINS = sys.argv[1]
 KEY = "test-secret-key-123"
@@ -93,6 +93,19 @@ def test_wayback_browser_opens_the_current_tab(data):
     with wayback(data, {}) as port:
         port.open("browser", error="No open web page")
         assert not port.calls
+
+
+@mac_only
+def test_mac_wayback_asks_the_running_browsers(data):
+    tools = FakeTools(data, osascript="print('https://example.com/tab')")
+    with wayback(data / "store", {}, env={**tools.env, "TEZBAR_PORT_FIXTURE_TAB": "live"}) as port:
+        port.open("browser")
+        assert port.calls == [("host.shell.open", {"target": "https://web.archive.org/web/https://example.com/tab"})]
+        tools.put("osascript", "")
+        port.open("browser", error="No open web page")
+        tools.put("osascript", "sys.exit('Not authorized to send Apple events')")
+        port.open("browser", error="Privacy & Security")
+        assert len(port.calls) == 1
 
 
 def test_wayback_save_asks_first_and_reports_failures(data):

@@ -90,9 +90,20 @@ pub fn environment() -> BTreeMap<OsString, OsString> {
     all
 }
 
-#[cfg(any(not(windows), feature = "fixture-network"))]
+#[cfg(all(windows, feature = "fixture-network"))]
 pub fn environment() -> BTreeMap<OsString, OsString> {
     std::env::vars_os().collect()
+}
+
+/// The login shell adds the rest. Only the language comes from the terminal program, and without
+/// it many programs do not expect UTF-8.
+#[cfg(not(windows))]
+pub fn environment() -> BTreeMap<OsString, OsString> {
+    let mut all: BTreeMap<OsString, OsString> = std::env::vars_os().collect();
+    if !["LANG", "LC_ALL", "LC_CTYPE"].iter().any(|name| all.contains_key(std::ffi::OsStr::new(name))) {
+        all.insert("LC_CTYPE".into(), "UTF-8".into());
+    }
+    all
 }
 
 #[cfg(windows)]

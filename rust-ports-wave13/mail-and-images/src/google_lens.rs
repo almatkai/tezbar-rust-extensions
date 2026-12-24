@@ -1,6 +1,7 @@
 //! Google Lens: gives a picture a public address through the extension author's server, then
 //! opens Google Lens for that address.
 use crate::files::{confirm, safe_name, size};
+#[cfg(not(target_os = "macos"))]
 use base64::Engine;
 use serde_json::{json, Value};
 use std::path::{Path, PathBuf};
@@ -65,7 +66,11 @@ async fn screenshot(ctx: &ExtensionContext) -> Result<Option<Picture>, String> {
 async fn screenshot(_ctx: &ExtensionContext) -> Result<Option<Picture>, String> {
     let folder = tempfile::tempdir().map_err(|_| "The screenshot could not be saved")?;
     let path = folder.path().join("screenshot.png");
-    let run = tokio::process::Command::new("/usr/sbin/screencapture").arg("-i").arg(&path).kill_on_drop(true).status();
+    let run = tokio::process::Command::new(tezbar_port_kit::tool::system("/usr/sbin/screencapture"))
+        .arg("-i")
+        .arg(&path)
+        .kill_on_drop(true)
+        .status();
     tokio::time::timeout(std::time::Duration::from_secs(120), run)
         .await
         .map_err(|_| "The screenshot took too long")?

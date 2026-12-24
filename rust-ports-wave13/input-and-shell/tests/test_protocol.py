@@ -1,7 +1,7 @@
 """Protocol tests for the input-and-shell lane. Run through tools/verify.py.
 
 The executables are built with the `fixture-network` feature: speech, terminal windows and the
-keyboard are fakes that write to a log file. Shell commands really run, in a temporary profile.
+keyboard are fakes that write to a log file (on macOS `say`, `osascript` and `open` are). Shell commands really run, in a temporary profile.
 """
 import base64
 import ctypes
@@ -13,7 +13,7 @@ import time
 
 LANE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LANE.parent / "tools"))
-from harness import Port, action, items, nodes, run, titles, web  # noqa: E402
+from harness import FakeTools, MAC, Port, action, items, mac_only, nodes, run, titles, web, windows_only  # noqa: E402
 
 BINS = sys.argv[1]
 LEASE = {"host.background.retain": lambda p: {"retained": True, "key": p["key"]},
@@ -61,6 +61,12 @@ def until(port, session, ready, seconds=60):
 
 
 def alive(pid):
+    if MAC:
+        try:
+            os.kill(pid, 0)
+            return True
+        except ProcessLookupError:
+            return False
     kernel = ctypes.windll.kernel32
     kernel.OpenProcess.restype = ctypes.c_void_p
     handle = kernel.OpenProcess(0x00100000, False, pid)
@@ -111,9 +117,9 @@ def shell(data, effects=None, **more):
 
 
 def test_shell_lists_typed_recent_and_history_and_runs_nothing_while_typing(data):
-    folder = data / "home/AppData/Roaming/Microsoft/Windows/PowerShell/PSReadLine"
-    folder.mkdir(parents=True)
-    (folder / "ConsoleHost_history.txt").write_text("git status\nGIT log\nпривет мир\ngit status\n", encoding="utf-8")
+    history = data / "home" / (".zsh_history" if MAC else "AppData/Roaming/Microsoft/Windows/PowerShell/PSReadLine/ConsoleHost_history.txt")
+    history.parent.mkdir(parents=True)
+    history.write_text("git status\nGIT log\nпривет мир\ngit status\n", encoding="utf-8")
     with shell(data) as port:
         session, view = port.open("index")
         assert titles(view) == ["git status", "привет мир", "GIT log"], titles(view)
@@ -133,6 +139,7 @@ def test_shell_lists_typed_recent_and_history_and_runs_nothing_while_typing(data
         assert titles(view)[0] == "привет 🙂", titles(view)
 
 
+@windows_only
 def test_shell_runs_exactly_what_was_typed(data):
     with shell(data) as port:
         session, _ = port.open("index")
@@ -178,6 +185,7 @@ def test_shell_runs_an_argument_and_edits_a_command(data):
         assert "changed" in markdown(view), markdown(view)
 
 
+@windows_only
 def test_shell_decodes_console_code_pages(data):
     # Escapes keep the bytes exact: code page 866, UTF-8, and UTF-16 as wsl.exe writes it.
     legacy = "Привет из консоли".encode("cp866")
@@ -246,7 +254,8 @@ def test_shell_closing_the_screen_ends_the_command(data):
 def test_shell_keeps_started_programs_and_can_stop_them(data):
     program = script(data, "tree.py", TREE)
     with shell(data) as port:
-        session, view = port.open("index", arguments={"command": f'start "" /b {program} "{data}" & echo left'})
+        session, view = port.open("index", arguments={"command": f'nohup {program} "{data}" >/dev/null 2>&1 & echo left' if MAC else
+                                                       f'start "" /b {program} "{data}" & echo left'})
         pids = [int(p) for p in read_when_there(data / "pids.txt").split()]
         if view["refreshMs"]:
             view = until(port, session, lambda v: v["refreshMs"] is None)
@@ -257,6 +266,7 @@ def test_shell_keeps_started_programs_and_can_stop_them(data):
         after(port, session, lambda: called(port, "host.background.release"))
 
 
+@windows_only
 def test_shell_opens_the_chosen_terminal_once(data):
     typed = "Write-Host 'привет' \"& del *\""
     with shell(data) as port:
@@ -288,6 +298,48 @@ def test_shell_opens_the_chosen_terminal_once(data):
         assert "pwsh.exe" in log(data)[3]["line"], log(data)[3]
 
 
+@mac_only
+def test_mac_shell_runs_exactly_what_was_typed(data):
+    typed = 'echo "a  b" && echo 100% привет; pwd; exit 3'
+    with shell(data, SHELL="/bin/zsh") as port:
+        session, _ = port.open("index")
+        view = port.search(session, typed)
+        execute = action(view, "Execute")
+        view = port.act(session, execute)
+        if view["refreshMs"]:
+            view = until(port, session, lambda v: v["refreshMs"] is None)
+        text = markdown(view)
+        assert "a  b\n" in text and "100% привет" in text and str(data / "home") in text and "exit code 3" in text, text
+        view = port.act(session, execute)
+        assert markdown(view) == text, "a second press must not run it again"
+        port.act(session, action(view, "Copy Output"))
+        assert called(port, "host.clipboard.write")[0]["text"].splitlines()[:2] == ["a  b", "100% привет"], port.calls
+        port.dispose(session)
+        # The user's own settings and aliases apply, as in a terminal window.
+        (data / "home/.zshrc").write_text("alias greet='echo from-alias'\n")
+        _, view = port.open("index", arguments={"command": "greet; locale charmap"})
+        if view["refreshMs"]:
+            view = until(port, session, lambda v: v["refreshMs"] is None)
+        assert "from-alias" in markdown(view) and "UTF-8" in markdown(view), markdown(view)
+
+
+@mac_only
+def test_mac_shell_opens_the_chosen_terminal_once(data):
+    typed, tools = "echo 'привет' \"& quit\"", FakeTools(data, osascript="")
+    with shell(data, **tools.env) as port:
+        prefs = {"arguments_terminal": True, "arguments_terminal_type": "Terminal"}
+        session, view = port.open("index", arguments={"command": typed}, preferences=prefs)
+        assert "Terminal" in markdown(view), markdown(view)
+        port.refresh(session)
+        [call] = tools.calls()
+        assert call[:2] == ["osascript", "-e"] and call[3:] == ["--", typed] and "quit" not in call[2], call
+        assert port.calls[-1] == ("host.window.visibility", {"visible": False}), port.calls
+        tools.put("osascript", "sys.exit('Not authorized to send Apple events to Terminal. (-1743)')")
+        session, _ = port.open("index")
+        view = port.search(session, "ls")
+        port.act(session, action(view, "Execute in Terminal"), error="Privacy & Security")
+
+
 # Say
 
 
@@ -299,6 +351,7 @@ def spoken(data):
     return [line for line in log(data) if "say" in line]
 
 
+@windows_only
 def test_say_configuration_is_used_by_the_other_commands(data):
     with say(data, {"host.shell.open": True}) as port:
         session, view = port.open("configureSay")
@@ -321,6 +374,7 @@ def test_say_configuration_is_used_by_the_other_commands(data):
         assert items(view, "Form.Dropdown")[1]["value"] == "250", "settings survive a restart"
 
 
+@windows_only
 def test_say_matches_the_language_and_stops_on_blank_text(data):
     with say(data) as port:
         session, view = port.open("configureSay")
@@ -333,6 +387,7 @@ def test_say_matches_the_language_and_stops_on_blank_text(data):
         assert reply["message"] == "Stopped" and spoken(data)[-1] == {"say": "stopped"}, spoken(data)
 
 
+@windows_only
 def test_say_text_form_offers_stop_while_speaking(data):
     with say(data) as port:
         session, view = port.open("textToSay")
@@ -351,6 +406,7 @@ def test_say_text_form_offers_stop_while_speaking(data):
         after(port, session, lambda: port.calls[-1] == ("host.background.release", {"key": "speech"}))
 
 
+@windows_only
 def test_say_selected_text_and_stop_from_another_command(data):
     answers = ["Hello from the page", RuntimeError("No text is selected in the focused application"), RuntimeError("Nothing there")]
     with say(data, {"host.selection.read": lambda _: answers.pop(0)}) as port:
@@ -370,12 +426,96 @@ def test_say_selected_text_and_stop_from_another_command(data):
         assert len(spoken(data)) == count, "it must stay silent"
 
 
+@windows_only
 def test_say_explains_missing_speech(data):
     with say(data, TEZBAR_W13_NO_SPEECH="1") as port:
         _, view = port.open("configureSay")
         assert "not available" in items(view, "Form.Description")[0]["text"], view
         action(view, "Try Again")
         port.open("typeToSay", arguments={"content": "hi"}, error="not available")
+
+
+FAKE_SAY = """
+import os, time
+if sys.argv[1:] == ["-v", "?"]:
+    sys.stdout.buffer.write("Milena              ru_RU    # Привет\\nBad News            en_US    # Hello\\nAlex                en_US    # Hello\\n".encode())
+elif sys.argv[1:] == ["-a", "?"]:
+    print("   42 Built-in Output")
+else:
+    text = sys.stdin.buffer.read().decode()
+    with open(EFFECTS, "a") as log:
+        log.write(json.dumps({"say": text, "args": sys.argv[1:], "pid": os.getpid()}) + "\\n")
+    time.sleep(1 if text.startswith("short") else 60)
+"""
+
+
+@mac_only
+def test_mac_say_uses_the_chosen_voice_and_stops(data):
+    tools = FakeTools(data, say=FAKE_SAY.replace("EFFECTS", repr(str(data / "effects.log"))))
+
+    def last(count):
+        for _ in range(400):
+            if len(spoken(data)) >= count:
+                assert len(spoken(data)) == count, spoken(data)
+                return spoken(data)[-1]
+            time.sleep(0.05)
+        raise AssertionError(f"Not said: {spoken(data)}")
+
+    answers = ["Hello from the page", RuntimeError("No text is selected in the focused application"), RuntimeError("Nothing there")]
+    with say(data, {"host.shell.open": True, "host.selection.read": lambda _: answers.pop(0)}, **tools.env) as port:
+        session, view = port.open("configureSay")
+        voice, rate, device = items(view, "Form.Dropdown")
+        options = [n["props"]["value"] for n in nodes(view["root"]) if n["type"] == "Form.Dropdown.Item"]
+        assert options[:5] == ["System Settings", "Auto Detect (Offline)", "Alex", "Bad News", "Milena"], options
+        assert device["value"] == "System Settings" and "42" in options, options
+        view = port.act(session, voice["actionId"], value="Bad News")
+        view = port.act(session, items(view, "Form.Dropdown")[1]["actionId"], value="250")
+        view = port.act(session, items(view, "Form.Dropdown")[2]["actionId"], value="42")
+        port.act(session, action(view, "Say Example"))
+        first = last(1)
+        assert first["say"] == "Hello! This is Bad News.", first
+        assert first["args"] == ["-f", "-", "-v", "Bad News", "-r", "250", "-a", "42"], first
+        port.act(session, action(view, "Open System Settings"))
+        assert called(port, "host.shell.open")[0]["target"].startswith("x-apple.systempreferences:"), port.calls
+        port.act(session, items(view, "Form.Dropdown")[0]["actionId"], value="Auto Detect (Offline)")
+        port.open("typeToSay", arguments={"content": "Добрый день, как ваши дела?"})
+        second = last(2)
+        assert "Milena" in second["args"] and gone([first["pid"]]) and alive(second["pid"]), spoken(data)
+        assert port.open("typeToSay", arguments={"content": " "})[1]["message"] == "Stopped" and gone([second["pid"]])
+
+        port.open("selectedTextToSay")
+        assert last(3)["say"] == "Hello from the page"
+        assert port.open("stopRunningSay")[1]["message"] == "Stopped" and gone([spoken(data)[-1]["pid"]])
+        assert port.open("stopRunningSay")[1]["message"] == "Nothing is being said"
+        port.open("selectedTextToSay", error="No text is selected")
+        assert "No text is selected" in last(4)["say"]
+        port.act(session, items(view, "Form.Checkbox")[0]["actionId"], value=True)
+        port.open("selectedTextToSay", error="Nothing there")
+        port.open("stopRunningSay")
+        assert len(spoken(data)) == 4, "it must stay silent"
+
+        session, view = port.open("textToSay")
+        port.act(session, action(view, "Say"), content=" ", error="Type some text")
+        view = port.act(session, action(view, "Say"), content="-o /tmp/первая\nстрока <b>")
+        assert last(5)["say"] == "-o /tmp/первая\nстрока <b>" and view["refreshMs"], view
+        view = port.act(session, action(view, "Stop Saying"))
+        assert view["refreshMs"] is None and gone([spoken(data)[-1]["pid"]]), view
+        view = port.act(session, action(view, "Say"), content="short text")
+        view = until(port, session, lambda v: v["refreshMs"] is None)
+        action(view, "Say")
+        after(port, session, lambda: port.calls[-1] == ("host.background.release", {"key": "speech"}))
+        port.open("typeToSay", arguments={"content": "The end of it"})
+        pid = last(7)["pid"]
+    assert gone([pid]), "speech ends with the extension"
+
+
+@mac_only
+def test_mac_say_explains_missing_speech(data):
+    with say(data) as port:
+        _, view = port.open("configureSay")
+        assert "not available" in items(view, "Form.Description")[0]["text"], view
+        action(view, "Try Again")
+        port.open("typeToSay", arguments={"content": "hi"}, error="could not start")
 
 
 # Typer
@@ -417,6 +557,7 @@ def freed(data):
     raise AssertionError(f"Still locked: {log(data)}")
 
 
+@windows_only
 def test_clean_keyboard_unlocks_with_the_mouse(data):
     with keyboard(data) as port:
         session, view = port.open("clean-keyboard")
@@ -432,6 +573,7 @@ def test_clean_keyboard_unlocks_with_the_mouse(data):
         after(port, session, lambda: port.calls[-1] == ("host.window.suppressBlur", {"suppress": False}))
 
 
+@windows_only
 def test_clean_keyboard_unlocks_by_itself_and_starts_from_the_preference(data):
     with keyboard(data) as port:
         started = time.monotonic()
@@ -442,6 +584,7 @@ def test_clean_keyboard_unlocks_by_itself_and_starts_from_the_preference(data):
         assert "unlocked" in notice(view), view
 
 
+@windows_only
 def test_clean_keyboard_unlocks_with_the_shortcut(data):
     with keyboard(data) as port:
         session, _ = port.open("clean-keyboard", preferences={"defaultDuration": "0"})
@@ -453,6 +596,7 @@ def test_clean_keyboard_unlocks_with_the_shortcut(data):
         assert swallowed == [True] * 5 + [False], log(data)
 
 
+@windows_only
 def test_clean_keyboard_unlocks_when_the_screen_closes(data):
     with keyboard(data) as port:
         session, _ = port.open("clean-keyboard", preferences={"defaultDuration": "86400"})
@@ -461,6 +605,7 @@ def test_clean_keyboard_unlocks_when_the_screen_closes(data):
         assert freed(data) == "Requested"
 
 
+@windows_only
 def test_clean_keyboard_unlocks_when_nobody_looks(data):
     with keyboard(data) as port:
         session, _ = port.open("clean-keyboard", preferences={"defaultDuration": "3600"})
@@ -470,12 +615,14 @@ def test_clean_keyboard_unlocks_when_nobody_looks(data):
         assert "hidden" in notice(view), view
 
 
+@windows_only
 def test_clean_keyboard_unlocks_at_shutdown(data):
     with keyboard(data) as port:
         port.open("clean-keyboard", preferences={"defaultDuration": "3600"})
     assert port.pipe.returncode == 0 and freed(data) == "Requested"
 
 
+@windows_only
 def test_clean_keyboard_unlocks_when_tezbar_is_gone(data):
     """Tezbar crashed: nobody asks for a shutdown, the pipe just closes."""
     with keyboard(data) as port:
@@ -488,6 +635,7 @@ def test_clean_keyboard_unlocks_when_tezbar_is_gone(data):
         port.pipe.returncode = 0
 
 
+@windows_only
 def test_clean_keyboard_unlocks_after_a_panic(data):
     with keyboard(data) as port:
         session, _ = port.open("clean-keyboard", preferences={"defaultDuration": "0"})
@@ -499,6 +647,7 @@ def test_clean_keyboard_unlocks_after_a_panic(data):
         assert [line["keyboard"] for line in log(data)] == ["locked", "locked"], "it must work again"
 
 
+@windows_only
 def test_clean_keyboard_ends_its_process_when_the_lock_hangs(data):
     with keyboard(data) as port:
         session, view = port.open("clean-keyboard", preferences={"defaultDuration": "0"})
@@ -511,6 +660,7 @@ def test_clean_keyboard_ends_its_process_when_the_lock_hangs(data):
         port.pipe.returncode = 0
 
 
+@windows_only
 def test_clean_keyboard_refuses_without_its_safeguards(data):
     with keyboard(data, {"host.window.suppressBlur": RuntimeError("Window not found")}) as port:
         port.open("clean-keyboard", preferences={"defaultDuration": "15"}, error="was not locked")
@@ -565,6 +715,23 @@ def test_secret_browser_commands_searches_and_copies(data):
             view = port.search(session, "привет 🙂" * 500)
             assert "Nothing in Google Chrome" in items(view, "List.EmptyView")[0]["description"]
         assert len(seen) == 1, "one download is enough"
+
+
+@mac_only
+def test_mac_secret_browser_commands_opens_pages(data):
+    tools, answers = FakeTools(data, open=""), [{"response": 0}, {"response": 1}]
+    effects = {**COPY, "host.dialog.confirm": lambda _: answers.pop(0)}
+    with web(lambda *_: (200, source())) as (origin, _):
+        with Port(BINS, LANE, "secret-browser-commands", data, effects, origin, env=tools.env) as port:
+            session, view = port.open("listCommands", preferences={"hideDebugUrls": False})
+            port.act(session, action(view, "Open in Google Chrome", items(view)[0]))
+            assert tools.calls() == [["open", "-a", "Google Chrome", "chrome://flags"]] and port.calls == [], tools.calls()
+            crash = action(view, "Open in Google Chrome", next(i for i in items(view) if i["title"] == "Crash"))
+            assert port.act(session, crash)["mode"] == "unchanged" and len(tools.calls()) == 1
+            port.act(session, crash)
+            assert tools.calls()[-1][-1] == "chrome://crash", tools.calls()
+            tools.put("open", "sys.exit(1)")
+            port.act(session, action(view, "Open in Google Chrome", items(view)[0]), error="could not be opened")
 
 
 def test_secret_browser_commands_remembers_choices(data):

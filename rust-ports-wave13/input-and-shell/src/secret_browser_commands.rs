@@ -293,7 +293,7 @@ async fn open(ctx: &ExtensionContext, data: &Value) -> CoreResult {
             return Ok(sdk::unchanged());
         }
     }
-    let opening = tokio::process::Command::new("/usr/bin/open")
+    let opening = tokio::process::Command::new(tezbar_port_kit::tool::system("/usr/bin/open"))
         .args(["-a", browser.application, url])
         .stdin(std::process::Stdio::null())
         .stdout(std::process::Stdio::null())

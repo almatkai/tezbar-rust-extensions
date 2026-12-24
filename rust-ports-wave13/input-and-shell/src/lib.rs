@@ -1,9 +1,10 @@
 mod lease;
-#[cfg(feature = "fixture-network")]
+#[cfg(all(windows, feature = "fixture-network"))]
 mod fake;
 mod shell;
 mod say;
 mod typer;
+#[cfg(windows)]
 mod clean_keyboard;
 mod secret_browser_commands;
 
@@ -65,6 +66,7 @@ impl Extension for Adapter {
 
     fn shutdown<'a>(&'a self, _ctx: &'a ExtensionContext) -> BoxFuture<'a, CoreResult> {
         Box::pin(async {
+            #[cfg(windows)]
             clean_keyboard::release_now();
             shell::stop_everything();
             say::silence().await;
@@ -86,6 +88,7 @@ impl Extension for Adapter {
                 "shell" => shell::handle(ctx, command, op, payload, state).await,
                 "say" => say::handle(ctx, command, op, payload, state).await,
                 "typer" => typer::handle(ctx, command, op, payload, state).await,
+                #[cfg(windows)]
                 "clean-keyboard" => clean_keyboard::handle(ctx, command, op, payload, state).await,
                 "secret-browser-commands" => secret_browser_commands::handle(ctx, command, op, payload, state).await,
                 _ => Err("Unknown extension".into()),

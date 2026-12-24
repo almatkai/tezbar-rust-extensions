@@ -28,7 +28,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:history",
         "recommendation": 0
@@ -46,7 +46,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:setDefaultModel",
         "recommendation": 0
@@ -82,7 +82,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:askAI",
         "recommendation": 0
@@ -110,7 +110,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:aiChat",
         "recommendation": 0
@@ -146,7 +146,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:askAboutScreen",
         "recommendation": 0
@@ -182,7 +182,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:askAboutSelectedScreen",
         "recommendation": 0
@@ -218,7 +218,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:askAboutSelectedText",
         "recommendation": 0
@@ -245,7 +245,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:summarize",
         "recommendation": 0
@@ -272,7 +272,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:explain",
         "recommendation": 0
@@ -299,7 +299,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:comment",
         "recommendation": 0
@@ -326,7 +326,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:friendly",
         "recommendation": 0
@@ -353,7 +353,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:professional",
         "recommendation": 0
@@ -380,7 +380,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:synonym",
         "recommendation": 0
@@ -407,7 +407,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:grammar",
         "recommendation": 0
@@ -434,7 +434,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:longer",
         "recommendation": 0
@@ -461,7 +461,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:shorter",
         "recommendation": 0
@@ -512,7 +512,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.raycast-gemini:translate",
         "recommendation": 0

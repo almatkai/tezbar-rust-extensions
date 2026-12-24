@@ -300,26 +300,30 @@ pub async fn selection(ctx: &ExtensionContext) -> String {
 }
 
 /// The frontmost browser tab as (address, title). macOS only: Windows has no public way
-/// to ask a browser for its tab.
+/// to ask a browser for its tab. Only running browsers are asked, because a question starts
+/// the others, and each by itself, because one that is not installed fails.
 #[cfg(target_os = "macos")]
 pub async fn browser_tab() -> Option<(String, String)> {
     const SCRIPT: &str = r#"
-tell application "System Events" to set front to name of first application process whose frontmost is true
-set browsers to {"Google Chrome", "Brave Browser", "Microsoft Edge", "Arc", "Vivaldi", "Chromium"}
-repeat with candidate in ({front} & browsers & {"Safari"})
-  set appName to candidate as text
-  if application appName is running then
-    if appName is "Safari" then
-      tell application "Safari" to if (count of documents) > 0 then return (URL of front document) & linefeed & (name of front document)
-    else if browsers contains appName then
-      using terms from application "Google Chrome"
-        tell application appName to if (count of windows) > 0 then return (URL of active tab of front window) & linefeed & (title of active tab of front window)
-      end using terms from
-    end if
-  end if
-end repeat"#;
+function run() {
+    ObjC.import("AppKit");
+    const names = ["Google Chrome", "Brave Browser", "Microsoft Edge", "Arc", "Vivaldi", "Chromium", "Safari"];
+    const front = ObjC.unwrap($.NSWorkspace.sharedWorkspace.frontmostApplication.localizedName);
+    names.sort((a, b) => (b === front) - (a === front));
+    for (const name of names) {
+        try {
+            const app = Application(name);
+            if (!app.running() || app.windows.length === 0) continue;
+            const window = app.windows[0];
+            const tab = name === "Safari" ? window.currentTab : window.activeTab;
+            const url = tab.url();
+            if (url) return url + "\n" + (name === "Safari" ? tab.name() : tab.title());
+        } catch (_) {}
+    }
+    return "";
+}"#;
     let run = tokio::process::Command::new(tezbar_port_kit::tool::system("/usr/bin/osascript"))
-        .args(["-e", SCRIPT])
+        .args(["-l", "JavaScript", "-e", SCRIPT])
         .stdin(std::process::Stdio::null())
         .kill_on_drop(true)
         .output();

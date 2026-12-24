@@ -251,6 +251,9 @@ def web(routes):
         server.server_close()
 
 
+MAC = sys.platform == "darwin"
+
+
 def windows_only(test):
     """For behaviour that exists only on Windows."""
     test.platform = "win32"

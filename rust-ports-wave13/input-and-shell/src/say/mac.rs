@@ -6,15 +6,18 @@ use std::{
     sync::{Mutex, MutexGuard, PoisonError},
 };
 
-const SAY: &str = "/usr/bin/say";
 static PLAYING: Mutex<Option<Child>> = Mutex::new(None);
 
 fn playing() -> MutexGuard<'static, Option<Child>> {
     PLAYING.lock().unwrap_or_else(PoisonError::into_inner)
 }
 
+fn say() -> Command {
+    Command::new(tezbar_port_kit::tool::system("/usr/bin/say"))
+}
+
 fn list(kind: &str) -> Result<String, String> {
-    let output = Command::new(SAY).args([kind, "?"]).output().map_err(|_| "macOS speech is not available")?;
+    let output = say().args([kind, "?"]).output().map_err(|_| "macOS speech is not available")?;
     Ok(String::from_utf8_lossy(&output.stdout).into_owned())
 }
 
@@ -64,7 +67,7 @@ pub fn devices() -> Result<Vec<(String, String)>, String> {
 
 pub fn start(what: Utterance) -> Result<(), String> {
     stop()?;
-    let mut child = Command::new(SAY)
+    let mut child = say()
         .args(arguments(&what))
         .stdin(Stdio::piped())
         .stdout(Stdio::null())

@@ -1,17 +1,20 @@
 """Protocol tests for the developer-local lane. Run through tools/verify.py.
 
-Docker is always a fake engine on a private named pipe or a local port, SSH keys live in a
-temporary home folder, and `ping` is a stand-in script except for one ping of 127.0.0.1.
+Docker is always a fake engine on a private named pipe (a Unix socket on macOS) or a local port,
+SSH keys live in a temporary home folder, and `ping` is a stand-in script except for one ping of
+127.0.0.1 on Windows.
 """
-import _winapi
 import calendar
 from contextlib import contextmanager
 import datetime
 import hashlib
 import io
 import json
+import os
 from pathlib import Path
+import socket
 import sys
+import tempfile
 from threading import Thread
 from urllib.parse import unquote
 from uuid import uuid4
@@ -19,7 +22,10 @@ import zipfile
 
 LANE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LANE.parent / "tools"))
-from harness import Port, action, items, nodes, run, titles, web  # noqa: E402
+from harness import FakeTools, MAC, Port, action, items, mac_only, nodes, run, titles, web, windows_only  # noqa: E402
+
+if not MAC:
+    import _winapi
 
 BINS = sys.argv[1]
 COPY, PASTE, CONFIRM = "host.clipboard.write", "host.clipboard.pasteText", "host.dialog.confirm"
@@ -49,10 +55,14 @@ def fields(view):
 # --- Docker ---------------------------------------------------------------------------------
 
 class Engine:
-    """A Docker engine with three containers and two images, listening on a named pipe."""
+    """A Docker engine with three containers and two images, listening on a named pipe or a Unix socket."""
 
     def __init__(self):
-        self.pipe = rf"\\.\pipe\tezbar-w13-{uuid4()}"
+        name = f"tezbar-w13-{uuid4()}"
+        # A socket path may be at most 103 bytes long, so it is not in the data folder.
+        self.pipe = os.path.join(tempfile.gettempdir(), name[:24]) if MAC else "\\\\.\\pipe\\" + name
+        self.address = self.pipe.replace("\\", "/")
+        self.url = ("unix://" if MAC else "npipe://") + self.address
         self.calls, self.errors, self.alive = [], {}, False
         self.containers = {
             "aaa111": ["web", "nginx:1", "running", "shop"],
@@ -63,15 +73,47 @@ class Engine:
 
     def __enter__(self):
         self.alive = True
-        self._listen()
+        if MAC:
+            self.socket = socket.socket(socket.AF_UNIX)
+            self.socket.bind(self.pipe)
+            self.socket.listen()
+            Thread(target=self._accept, args=(self.socket,), daemon=True).start()
+        else:
+            self._listen()
         return self
 
     def __exit__(self, *_):
         self.alive = False
+        if MAC:
+            with socket.socket(socket.AF_UNIX) as last:
+                last.connect(self.pipe)  # Wake the thread that waits for a client.
+            os.unlink(self.pipe)
+            return
         try:  # Wake the waiting instance so that the pipe name disappears.
             _winapi.CloseHandle(_winapi.CreateFile(self.pipe, 0xC0000000, 0, 0, 3, 0, 0))
         except OSError:
             pass
+
+    def _accept(self, listener):
+        with listener:
+            while True:
+                client, _ = listener.accept()
+                if not self.alive:
+                    client.close()
+                    return
+                Thread(target=self._client, args=(client,), daemon=True).start()
+
+    def _client(self, client):
+        def read():
+            data = client.recv(65536)
+            if not data:
+                raise OSError("The client hung up")
+            return data
+        with client:
+            try:
+                self._talk(read, client.sendall)
+            except OSError:
+                pass
 
     def _listen(self):
         handle = _winapi.CreateNamedPipe(self.pipe, _winapi.PIPE_ACCESS_DUPLEX, 0, 255, 65536, 65536, 0, 0)
@@ -87,27 +129,30 @@ class Engine:
             if not self.alive:
                 return
             self._listen()
-            data = b""
-            while True:
-                while b"\r\n\r\n" not in data:
-                    data += _winapi.ReadFile(handle, 65536)[0]
-                head, _, data = data.partition(b"\r\n\r\n")
-                lines = head.decode().split("\r\n")
-                headers = {k.lower(): v.strip() for k, v in (line.split(":", 1) for line in lines[1:])}
-                length = int(headers.get("content-length", 0))
-                while len(data) < length:
-                    data += _winapi.ReadFile(handle, 65536)[0]
-                body, data = data[:length], data[length:]
-                method, target, _ = lines[0].split(" ")
-                path, _, query = target.partition("?")
-                status, value = self.answer(method, unquote(path), query, json.loads(body) if body else None)
-                text = b"" if value is None else json.dumps(value).encode()
-                size = b"" if status in (204, 304) else b"Content-Length: %d\r\n" % len(text)
-                _winapi.WriteFile(handle, b"HTTP/1.1 %d X\r\n%s\r\n%s" % (status, size, text))
+            self._talk(lambda: _winapi.ReadFile(handle, 65536)[0], lambda reply: _winapi.WriteFile(handle, reply))
         except OSError:
             pass  # The client hung up.
         finally:
             _winapi.CloseHandle(handle)
+
+    def _talk(self, read, write):
+        data = b""
+        while True:
+            while b"\r\n\r\n" not in data:
+                data += read()
+            head, _, data = data.partition(b"\r\n\r\n")
+            lines = head.decode().split("\r\n")
+            headers = {k.lower(): v.strip() for k, v in (line.split(":", 1) for line in lines[1:])}
+            length = int(headers.get("content-length", 0))
+            while len(data) < length:
+                data += read()
+            body, data = data[:length], data[length:]
+            method, target, _ = lines[0].split(" ")
+            path, _, query = target.partition("?")
+            status, value = self.answer(method, unquote(path), query, json.loads(body) if body else None)
+            text = b"" if value is None else json.dumps(value).encode()
+            size = b"" if status in (204, 304) else b"Content-Length: %d\r\n" % len(text)
+            write(b"HTTP/1.1 %d X\r\n%s\r\n%s" % (status, size, text))
 
     def answer(self, method, path, query, body):
         if method != "GET":
@@ -156,9 +201,9 @@ class Engine:
 def docker(data, engine, effects=None, **env):
     """A Docker extension that sees none of this computer's Docker settings."""
     clean = {"DOCKER_HOST": "", "DOCKER_CONTEXT": "", "DOCKER_TLS_VERIFY": "", "DOCKER_CERT_PATH": "",
-             "DOCKER_CONFIG": str(data / "docker-config"), "USERPROFILE": str(data)}
+             "DOCKER_CONFIG": str(data / "docker-config"), "USERPROFILE": str(data), "HOME": str(data)}
     port = Port(BINS, LANE, "docker", data, effects, env={**clean, **env})
-    port.settings = {"socketPath": engine.pipe.replace("\\", "/")} if engine else {}
+    port.settings = {"socketPath": engine.address} if engine else {}
     return port
 
 
@@ -267,6 +312,7 @@ def test_docker_projects_start_stop_and_open(data):
 
 
 def test_docker_images_inspect_create_and_remove(data):
+    folder = "/data" if MAC else "C:\\data"
     with Engine() as engine, docker(data, engine, {CONFIRM: yes, COPY: True}) as port:
         first = "sha256:" + "1" * 64
         session, view = port.open("image_list", preferences=port.settings)
@@ -284,12 +330,12 @@ def test_docker_images_inspect_create_and_remove(data):
         engine.errors.clear()
         engine.calls.clear()
         reply = act(port, session, form, "Create and Start Container", name="my app", port="8080",
-                    volume="C:\\data:/data", env="A=1, B=2")
+                    volume=f"{folder}:/data", env="A=1, B=2")
         assert notice(reply) == "Created and started my app", reply
         assert engine.calls == [
             ("POST", "/containers/create", "name=my%20app",
              {"Image": "nginx:1", "Env": ["A=1", "B=2"],
-              "HostConfig": {"Binds": ["C:\\data:/data"], "PortBindings": {"80/tcp": [{"HostPort": "8080"}]}}}),
+              "HostConfig": {"Binds": [f"{folder}:/data"], "PortBindings": {"80/tcp": [{"HostPort": "8080"}]}}}),
             ("POST", "/containers/ddd444/start", "", None)], engine.calls
         view = port.act(session, reply["root"]["props"]["backActionId"])
         engine.errors["/images/" + first] = (409, {"message": "image is being used"})
@@ -331,21 +377,20 @@ def test_docker_over_tcp_and_after_bad_answers(data):
             assert "did not answer like a Docker engine" in markdown(view).replace("\\", ""), view
             assert titles(act(port, session, view, "Refresh"), "List.EmptyView") == ["No containers"]
             assert seen[0][:4] == ("GET", "containers", "/json", "all=1"), seen
-            for bad, reason in [("/var/run/docker.sock", "named pipe"), ("ssh://me@host", "not supported")]:
+            for bad, reason in [("run/docker.sock", "must start with /") if MAC else ("/var/run/docker.sock", "named pipe"), ("ssh://me@host", "not supported")]:
                 _, view = port.open("container_list", preferences={"socketPath": bad})
                 assert reason in markdown(view), view
 
 
 def test_docker_uses_the_environment_and_the_current_context(data):
     with Engine() as engine:
-        address = "npipe://" + engine.pipe.replace("\\", "/")
-        with docker(data, None, DOCKER_HOST=address) as port:
+        with docker(data, None, DOCKER_HOST=engine.url) as port:
             assert titles(port.open("image_list")[1])[0] == "nginx:1"
         config = data / "docker-config"
         meta = config / "contexts/meta" / hashlib.sha256(b"lab").hexdigest()
         meta.mkdir(parents=True)
         (config / "config.json").write_text('{"currentContext": "lab"}')
-        (meta / "meta.json").write_text(json.dumps({"Endpoints": {"docker": {"Host": address}}}))
+        (meta / "meta.json").write_text(json.dumps({"Endpoints": {"docker": {"Host": engine.url}}}))
         with docker(data, None) as port:
             assert titles(port.open("container_list")[1])[0] == "web"
 
@@ -401,7 +446,7 @@ def test_ssh_list_copies_and_reveals(data):
         assert titles(view) == ["work.pub", "ключ.pub"] and "synthetic" not in json.dumps(view), view
         assert item(view, "work.pub")["accessories"] == [{"text": "ssh-rsa"}]
         assert act(port, session, view, "Copy SSH Key", "ключ.pub")["message"] == "Copied ключ.pub"
-        act(port, session, view, "Show in Explorer", "work.pub")
+        act(port, session, view, "Show in Finder" if MAC else "Show in Explorer", "work.pub")
         assert port.calls == [(COPY, {"text": keys["ключ"]}),
                               ("host.shell.reveal", {"path": str(data / "home/.ssh/work.pub")})], port.calls
         for file in (data / "home/.ssh").glob("*.pub"):
@@ -562,8 +607,13 @@ GOOD = """
 
 @contextmanager
 def ping(data, effects=None):
-    script = data / "fake-ping.cmd"
-    script.write_text('@echo off\n>>"%~dp0args.txt" echo %*\ntype "%~dp0out.bin"\nexit /b 1\n')
+    if MAC:
+        script = data / "fake-ping"
+        script.write_text('#!/bin/sh\ncd "$(dirname "$0")"\necho "$@" >>args.txt\ncat out.bin\nexit 1\n')
+        script.chmod(0o755)
+    else:
+        script = data / "fake-ping.cmd"
+        script.write_text('@echo off\n>>"%~dp0args.txt" echo %*\ntype "%~dp0out.bin"\nexit /b 1\n')
     with Port(BINS, LANE, "ping", data, effects, env={"TEZBAR_PORT_FIXTURE_PING": str(script)}) as port:
         yield port
 
@@ -572,6 +622,7 @@ def metadata(view):
     return {n["props"]["title"]: n["props"].get("text") for n in nodes(view["root"]["metadata"]) if n["props"].get("title")}
 
 
+@windows_only
 def test_ping_reads_translated_output_and_copies_it(data):
     raw = GOOD.replace("\n", "\r\n").encode("oem", "replace")
     (data / "out.bin").write_bytes(raw)
@@ -586,6 +637,7 @@ def test_ping_reads_translated_output_and_copies_it(data):
         assert port.calls[0][1]["text"].splitlines()[0] == raw.decode("oem").strip().splitlines()[0], port.calls
 
 
+@windows_only
 def test_ping_reports_silence_and_recovers(data):
     (data / "out.bin").write_bytes(b"Ping request could not find host example.com. Please check the name and try again.\r\n")
     with ping(data) as port:
@@ -615,10 +667,47 @@ def test_ping_without_the_program(data):
         assert "could not be started" in markdown(view), view
 
 
+@windows_only
 def test_ping_with_the_real_program_on_this_computer(data):
     with Port(BINS, LANE, "ping", data) as port:
         _, view = port.open("index", arguments={"domain": "127.0.0.1"})
         assert "answers" in markdown(view) and metadata(view)["Packet loss"] == "0%", view
+
+
+MAC_PING = """
+if sys.argv[-1] == "silent.test":
+    print("PING silent.test (10.0.0.9): 56 data bytes\\nRequest timeout for icmp_seq 0\\nRequest timeout for icmp_seq 1\\n")
+    print("--- silent.test ping statistics ---\\n3 packets transmitted, 0 packets received, 100.0% packet loss")
+    sys.exit(2)
+if sys.argv[-1] == "missing.test":
+    sys.exit("ping: cannot resolve missing.test: Unknown host")
+print("PING example.com (93.184.216.34): 56 data bytes\\n64 bytes from 93.184.216.34: icmp_seq=0 ttl=57 time=12.000 ms")
+print("Request timeout for icmp_seq 1\\n64 bytes from 93.184.216.34: icmp_seq=2 ttl=57 time=16.000 ms\\n")
+print("--- example.com ping statistics ---\\n3 packets transmitted, 2 packets received, 33.3% packet loss")
+print("round-trip min/avg/max/stddev = 12.000/14.000/16.000/2.000 ms")
+"""
+
+
+@mac_only
+def test_mac_ping_reads_replies_silence_and_ipv6(data):
+    tools = FakeTools(data, ping=MAC_PING, ping6=MAC_PING)
+    with Port(BINS, LANE, "ping", data, {COPY: True}, env=tools.env) as port:
+        session, view = port.open("index", arguments={"domain": " https://example.com/page "})
+        found = metadata(view)
+        assert "answers" in markdown(view) and (
+            found["Host"], found["Packet loss"], found["Average"], found["Fastest"], found["Slowest"],
+            found["Standard deviation"]) == ("example.com", "33%", "14 ms", "12 ms", "16 ms", "2 ms"), view
+        act(port, session, view, "Copy Output")
+        assert port.calls[0][1]["text"].startswith("PING example.com") and "stddev" in port.calls[0][1]["text"], port.calls
+        _, view = port.open("index", arguments={"domain": "silent.test"})
+        assert "does not answer" in markdown(view) and metadata(view)["Packet loss"] == "100%", view
+        _, view = port.open("index", arguments={"domain": "missing.test"})
+        assert "Unknown host" in markdown(view) and "does not answer" in markdown(view), view
+        port.open("index", arguments={"domain": "2001:db8::1"})
+        assert tools.calls() == [["ping", "-c", "3", "example.com"], ["ping", "-c", "3", "silent.test"],
+                                 ["ping", "-c", "3", "missing.test"], ["ping6", "-c", "3", "2001:db8::1"]], tools.calls()
+    with Port(BINS, LANE, "ping", data) as port:
+        assert "could not be started" in markdown(port.open("index", arguments={"domain": "127.0.0.1"})[1])
 
 
 if __name__ == "__main__":

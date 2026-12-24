@@ -28,7 +28,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:manage-profiles",
         "recommendation": 0
@@ -46,7 +46,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:fill-checkout",
         "recommendation": 0
@@ -64,7 +64,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:balance-transactions",
         "recommendation": 0
@@ -82,7 +82,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:balance",
         "recommendation": 0
@@ -100,7 +100,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:charges",
         "recommendation": 0
@@ -118,7 +118,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:connected-accounts",
         "recommendation": 0
@@ -136,7 +136,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:events",
         "recommendation": 0
@@ -154,7 +154,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:payment-intents",
         "recommendation": 0
@@ -172,7 +172,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:create-a-new-invoice",
         "recommendation": 0
@@ -190,7 +190,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:create-a-new-payment",
         "recommendation": 0
@@ -208,7 +208,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:create-a-new-product",
         "recommendation": 0
@@ -226,7 +226,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:create-a-new-subscription",
         "recommendation": 0
@@ -244,7 +244,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:manage-customers",
         "recommendation": 0
@@ -262,7 +262,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:create-coupon",
         "recommendation": 0
@@ -288,7 +288,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:create-coupon-quick",
         "recommendation": 0
@@ -306,7 +306,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.stripe:create-payment-link",
         "recommendation": 0

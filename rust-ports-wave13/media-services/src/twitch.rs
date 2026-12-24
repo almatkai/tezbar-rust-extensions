@@ -514,8 +514,18 @@ fn desktop_environment(command: &mut Command) {
     }
 }
 
+/// An app opened from the Dock does not see the folders of Homebrew and pipx, neither for
+/// Streamlink itself nor for the player that it looks for.
 #[cfg(not(windows))]
-fn desktop_environment(_: &mut Command) {}
+fn desktop_environment(command: &mut Command) {
+    let mut path = std::env::var_os("PATH").unwrap_or_default();
+    path.push(":/opt/homebrew/bin:/usr/local/bin");
+    if let Some(home) = dirs::home_dir() {
+        path.push(":");
+        path.push(home.join(".local/bin"));
+    }
+    command.env("PATH", path);
+}
 
 /// The line of Streamlink's output that says what went wrong.
 fn complaint(output: &str) -> String {

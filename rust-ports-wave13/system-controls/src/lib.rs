@@ -6,8 +6,8 @@ mod ports;
 #[cfg(windows)]
 mod powertoys_tool_runner;
 
-/// Test builds only. They hold no code that can touch the real system.
-#[cfg(feature = "fixture-network")]
+/// Windows test builds only. They hold no code that can touch the real system.
+#[cfg(all(windows, feature = "fixture-network"))]
 mod fixture;
 #[cfg(any(target_os = "macos", test))]
 mod mac;

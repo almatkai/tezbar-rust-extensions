@@ -27,7 +27,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.twitch:index",
         "recommendation": 0
@@ -44,7 +44,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.twitch:game",
         "recommendation": 0
@@ -61,7 +61,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 120000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.twitch:following",
         "recommendation": 0
@@ -79,7 +79,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 60000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.twitch:live",
         "recommendation": 0

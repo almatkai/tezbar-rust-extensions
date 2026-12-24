@@ -361,7 +361,11 @@ fn read_history(path: &Path) -> Vec<String> {
         file.take(LIMIT).read_to_end(&mut bytes)?;
         Ok(bytes)
     };
-    let text = String::from_utf8_lossy(&read().unwrap_or_default()).into_owned();
+    let mut bytes = read().unwrap_or_default();
+    if path.file_name().is_some_and(|name| name == ".zsh_history") {
+        bytes = plain_zsh(&bytes);
+    }
+    let text = String::from_utf8_lossy(&bytes).into_owned();
     let mut continued = false;
     let mut found = vec![];
     for line in text.lines() {
@@ -378,6 +382,23 @@ fn read_history(path: &Path) -> Vec<String> {
     }
     found.reverse();
     found
+}
+
+/// zsh writes some bytes, among them many of Cyrillic and emoji, as a mark and a changed byte.
+fn plain_zsh(bytes: &[u8]) -> Vec<u8> {
+    const MARK: u8 = 0x83;
+    let mut plain = Vec::with_capacity(bytes.len());
+    let mut rest = bytes.iter();
+    while let Some(&byte) = rest.next() {
+        match rest.as_slice().first() {
+            Some(changed) if byte == MARK => {
+                plain.push(changed ^ 0x20);
+                rest.next();
+            }
+            _ => plain.push(byte),
+        }
+    }
+    plain
 }
 
 fn shell_history() -> Vec<String> {
@@ -638,6 +659,11 @@ mod tests {
         std::fs::write(&file, "git status\nGet-Item `\n  -Path x\n\n: 1700000000:0;ls -la\nпривет\n").expect("write");
         assert_eq!(read_history(&file), ["привет", "ls -la", "git status"]);
         assert!(read_history(&folder.path().join("missing")).is_empty());
+
+        // The bytes that zsh 5.9 writes for "echo Нужно".
+        let file = folder.path().join(".zsh_history");
+        std::fs::write(&file, b": 1700000000:0;echo \xd0\x83\xbd\xd1\x83\xa3\xd0\xb6\xd0\xbd\xd0\xbe\n").expect("write");
+        assert_eq!(read_history(&file), ["echo Нужно"]);
     }
 
     #[test]

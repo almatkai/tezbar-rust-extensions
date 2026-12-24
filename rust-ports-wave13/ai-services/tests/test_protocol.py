@@ -12,7 +12,7 @@ from uuid import uuid4
 
 LANE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LANE.parent / "tools"))
-from harness import Port, action, items, nodes, run, titles, web  # noqa: E402
+from harness import FakeTools, MAC, Port, action, items, mac_only, nodes, run, titles, web, windows_only  # noqa: E402
 
 BINS = sys.argv[1]
 KEY = "TEST-KEY-0123456789"
@@ -299,10 +299,29 @@ def test_gemini_screen_commands(data):
             until(port, session, finished)
             assert len(asked(seen[-1])[1]) == 1, "a picture alone is a valid question"
             session, view = port.open("askAboutSelectedScreen", preferences=PREFS)
-            assert "cannot select a screen area" in markdown(view).replace("\\", ""), view
+            problem = "macOS could not take" if MAC else "cannot select a screen area"
+            assert problem in markdown(view).replace("\\", ""), view
             private(port, seen)
 
 
+@mac_only
+def test_mac_gemini_selected_screen_area_and_cancel(data):
+    draw = f"import base64\nopen(sys.argv[-1], 'wb').write(base64.b64decode({PNG!r}))"
+    tools = FakeTools(data, screencapture=draw)
+    with gemini(lambda _: says("A chart")) as (origin, seen, _):
+        with Port(BINS, LANE, "raycast-gemini", data / "store", {}, origin, env=tools.env) as port:
+            session, _ = port.open("askAboutSelectedScreen", preferences=PREFS, arguments={"query": "Explain"})
+            assert markdown(until(port, session, finished)) == "A chart"
+            assert tools.calls()[0][1:-1] == ["-i", "-x", "-t", "png"], tools.calls()
+            assert asked(seen[0])[1][0]["inlineData"] == {"mimeType": "image/png", "data": PNG}, seen
+            assert not Path(tools.calls()[0][-1]).exists(), "the picture must not stay behind"
+            tools.put("screencapture", "")  # Escape leaves no file.
+            _, reply = port.open("askAboutSelectedScreen", preferences=PREFS, arguments={"query": "Explain"})
+            assert reply["mode"] == "no-view" and "cancelled" in reply["message"], reply
+            assert len(seen) == 1, "nothing is sent after a cancel"
+
+
+@windows_only
 def test_gemini_selected_screen_area_and_cancel(data):
     image = {"displayId": "1", "mimeType": "image/png", "data": PNG, "width": 10, "height": 10}
     replies = [{"status": "captured", "images": [image]}, {"status": "cancelled", "images": []}]

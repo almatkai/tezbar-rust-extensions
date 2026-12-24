@@ -1,5 +1,5 @@
 //! Say: reads text aloud with the voices of the operating system, without a network.
-#[cfg(feature = "fixture-network")]
+#[cfg(all(windows, feature = "fixture-network"))]
 mod fake;
 #[cfg(any(not(windows), test))]
 #[cfg_attr(windows, allow(dead_code))]
@@ -8,9 +8,10 @@ mod mac;
 #[cfg_attr(feature = "fixture-network", allow(dead_code))]
 mod sapi;
 
-#[cfg(feature = "fixture-network")]
+#[cfg(all(windows, feature = "fixture-network"))]
 use fake as engine;
-#[cfg(all(not(windows), not(feature = "fixture-network")))]
+/// Test builds on macOS start a stand-in for `say`.
+#[cfg(not(windows))]
 use mac as engine;
 #[cfg(all(windows, not(feature = "fixture-network")))]
 use sapi as engine;
@@ -295,7 +296,7 @@ async fn configure(ctx: &ExtensionContext, state: &mut Value, notice: Option<&st
     let rates = std::iter::once(option(SYSTEM, "System default"))
         .chain(rates.map(|rate| option(&rate, &format!("{rate} words per minute"))));
     dropdown("rate", "Speaking Rate", &settings.rate, rates.collect());
-    #[cfg(all(not(windows), not(feature = "fixture-network")))]
+    #[cfg(not(windows))]
     {
         let devices = blocking(engine::devices).await.unwrap_or_default();
         let devices = std::iter::once(option(SYSTEM, "System default"))

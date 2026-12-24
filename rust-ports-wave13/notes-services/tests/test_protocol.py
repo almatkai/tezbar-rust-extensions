@@ -8,7 +8,7 @@ from urllib.parse import parse_qs
 
 LANE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LANE.parent / "tools"))
-from harness import Port, action, items, nodes, run, titles, web  # noqa: E402
+from harness import FakeTools, MAC, Port, action, items, mac_only, nodes, run, titles, web  # noqa: E402
 
 BINS = sys.argv[1]
 SECRET = "sk-test-SECRET-123"
@@ -148,6 +148,19 @@ def test_capacities_create_weblink(data):
         assert "# Saved" in markdown(view), view
         assert server.sent("POST /save-weblink") == [
             {"spaceId": "s2", "url": "https://example.com/b", "mdText": "Текст", "tags": ["a", "b"]}]
+
+
+@mac_only
+def test_mac_forms_start_with_the_open_browser_tab(data):
+    tools = FakeTools(data, osascript="print('https://example.com/tab\\nA page')")
+    server, host = Server({"GET /spaces": (200, SPACES)}), Host(clipboard="https://example.com/copied")
+    with web(server) as (origin, _), port("capacities", data / "store", host, origin, tools.env) as p:
+        _, view = p.open("create-weblink", preferences=CAP)
+        assert field(view, "url")["defaultValue"] == "https://example.com/tab", view
+        assert tools.calls()[0][1:4] == ["-l", "JavaScript", "-e"], tools.calls()
+        tools.put("osascript", "sys.exit(1)")  # No browser is open, or macOS refused.
+        _, view = p.open("create-weblink", preferences=CAP)
+        assert field(view, "url")["defaultValue"] == "https://example.com/copied", view
 
 
 def test_capacities_create_task(data):
@@ -872,7 +885,11 @@ def test_karakeep_update(data):
     compose = data / "docker-compose.yml"
     compose.write_text("services: {}", encoding="utf-8")
     (tools / "docker.py").write_text(FAKE_DOCKER, encoding="utf-8")
-    (tools / "docker.cmd").write_text(f'@"{sys.executable}" "%~dp0docker.py" %*\n', encoding="ascii")
+    if MAC:
+        (tools / "docker").write_text(f"#!{sys.executable}\n{FAKE_DOCKER}", encoding="utf-8")
+        (tools / "docker").chmod(0o755)
+    else:
+        (tools / "docker.cmd").write_text(f'@"{sys.executable}" "%~dp0docker.py" %*\n', encoding="ascii")
     label = "com.docker.compose."
     state = {"daemon": False, "fail": True, "container": {
         "Id": "abc123", "Image": "sha256:old", "State": {"Status": "running"},

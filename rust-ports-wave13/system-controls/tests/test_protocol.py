@@ -1,7 +1,8 @@
 """Protocol tests for the system-controls lane. Run through tools/verify.py.
 
-The executables under test are fixture builds: their system calls go to a JSON file, the
-`Computer` below, and the code for the real system is not compiled into them.
+The executables under test are fixture builds. On Windows their system calls go to a JSON file,
+the `Computer` below, and the code for the real system is not compiled into them. On macOS the
+real code runs, with stand-ins for `lunar`, `networksetup`, `security` and `diskutil`.
 """
 from contextlib import contextmanager
 import json
@@ -10,7 +11,7 @@ import sys
 
 LANE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LANE.parent / "tools"))
-from harness import Port, action, items, nodes, run, titles  # noqa: E402
+from harness import FakeTools, Port, action, items, mac_only, nodes, run, titles, windows_only  # noqa: E402
 
 BINS = sys.argv[1]
 YES, NO = {"response": 1}, {"response": 0}
@@ -50,6 +51,7 @@ def asked(port):
     return [params for method, params in port.calls if method == "host.dialog.confirm"]
 
 
+@windows_only
 def test_fixture_builds_cannot_reach_the_real_system(data):
     for slug, command in [("brightness-control", "up"), ("powertoys-tool-runner", "color-picker")]:
         with Port(BINS, LANE, slug, data) as port:
@@ -71,6 +73,7 @@ def displays():
     return [{"name": "Dell 🙂", "current": 40, "max": 80}, {"name": "Built-in display", "current": 95, "max": 100}]
 
 
+@windows_only
 def test_brightness_steps_change_every_display_once(data):
     with computer("brightness-control", data, HIDE, displays=displays()) as (port, pc):
         _, reply = port.open("up")
@@ -85,6 +88,7 @@ def test_brightness_steps_change_every_display_once(data):
         assert reply["message"] == "Brightness set to 25%", reply
 
 
+@windows_only
 def test_brightness_exact_maximum_and_minimum(data):
     with computer("brightness-control", data, HIDE, displays=displays()) as (port, pc):
         _, reply = port.open("set-brightness", arguments={"level": "30"}, preferences={"showDisplayName": True})
@@ -94,6 +98,7 @@ def test_brightness_exact_maximum_and_minimum(data):
         assert [e["value"] for e in pc.log] == [24, 30, 80, 100, 0, 0], pc.log
 
 
+@windows_only
 def test_brightness_refuses_bad_levels_and_reports_failures(data):
     with computer("brightness-control", data, HIDE, displays=displays()) as (port, pc):
         for bad in ["", "101", "-1", "bright", "🙂"]:
@@ -127,6 +132,7 @@ NETWORKS = [
 ]
 
 
+@windows_only
 def test_wifi_password_is_read_only_on_request(data):
     secret = "synthetic&*key_1"
     with computer("wifi-password-reveal", data, {"host.clipboard.write": True}, networks=NETWORKS) as (port, pc):
@@ -150,6 +156,7 @@ def test_wifi_password_is_read_only_on_request(data):
     assert not leaked, leaked
 
 
+@windows_only
 def test_wifi_explains_networks_without_a_visible_password(data):
     with computer("wifi-password-reveal", data, networks=NETWORKS) as (port, _):
         session, view = port.open("index")
@@ -165,6 +172,7 @@ def test_wifi_explains_networks_without_a_visible_password(data):
             view = port.act(session, action(detail, "Back to Networks"))
 
 
+@windows_only
 def test_wifi_recovers_after_failure(data):
     with computer("wifi-password-reveal", data, networks=NETWORKS, fail="Wi-Fi service stopped") as (port, pc):
         session, view = port.open("index")
@@ -197,6 +205,7 @@ DISKS = [
 ]
 
 
+@windows_only
 def test_eject_never_offers_the_system_disk_and_ejects_once(data):
     with computer("single-disk-eject", data, {"host.dialog.confirm": YES}, volumes=DISKS) as (port, pc):
         session, view = port.open("index")
@@ -208,6 +217,7 @@ def test_eject_never_offers_the_system_disk_and_ejects_once(data):
         assert pc.log == [{"eject": "E:"}], pc.log
 
 
+@windows_only
 def test_eject_stops_when_cancelled_changed_or_refused(data):
     with computer("single-disk-eject", data, {"host.dialog.confirm": NO}, volumes=DISKS) as (port, pc):
         session, view = port.open("index")
@@ -240,6 +250,7 @@ def test_eject_stops_when_cancelled_changed_or_refused(data):
         assert len(titles(view)) == 3 and pc.log == [], pc.log
 
 
+@windows_only
 def test_eject_ignored_unknown_and_failing_disks(data):
     with computer("single-disk-eject", data, volumes=DISKS) as (port, pc):
         session, view = port.open("index", preferences={"ignoredVolumes": "Photos, F:"})
@@ -279,6 +290,7 @@ def ports(data, effects=None):
     return computer("ports", data, effects, sockets=SOCKETS, processes=PROCESSES)
 
 
+@windows_only
 def test_ports_lists_filters_and_copies(data):
     with ports(data, {"host.clipboard.write": True}) as (port, pc):
         session, view = port.open("index")
@@ -305,6 +317,7 @@ def test_ports_lists_filters_and_copies(data):
         assert titles(port.search(session, "")) == ["0.0.0.0:5353"]
 
 
+@windows_only
 def test_ports_caps_long_lists(data):
     with ports(data) as (port, pc):
         pc.change(sockets=[{"port": 10000 + n, "address": "0.0.0.0", "pid": 20} for n in range(150)])
@@ -313,6 +326,7 @@ def test_ports_caps_long_lists(data):
         assert titles(port.search(session, "10149")) == ["0.0.0.0:10149"]
 
 
+@windows_only
 def test_ports_kill_confirms_and_acts_once(data):
     with ports(data, {"host.dialog.confirm": NO}) as (port, pc):
         session, view = port.open("index")
@@ -328,6 +342,7 @@ def test_ports_kill_confirms_and_acts_once(data):
         assert len(asked(port)) == 2
 
 
+@windows_only
 def test_ports_never_kill_a_different_or_protected_process(data):
     with ports(data, {"host.dialog.confirm": YES}) as (port, pc):
         session, view = port.open("index")
@@ -355,6 +370,7 @@ def test_ports_never_kill_a_different_or_protected_process(data):
         view, rows = fails("0.0.0.0:9000", "administrator")
 
 
+@windows_only
 def test_kill_port_frees_the_port(data):
     with ports(data, {"host.dialog.confirm": NO}) as (port, pc):
         _, reply = port.open("kill-port", arguments={"portNumber": "3000"})
@@ -368,6 +384,7 @@ def test_kill_port_frees_the_port(data):
         assert "already free" in reply["message"] and len(asked(port)) == 2, reply
 
 
+@windows_only
 def test_kill_port_refuses_bad_protected_and_reused_targets(data):
     with ports(data, {"host.dialog.confirm": YES}) as (port, pc):
         for bad in ["", "0", "65536", "80.5", "порт", "3000 & calc"]:
@@ -408,6 +425,7 @@ EVENTS = {
 PROGRAM = "C:\\Program Files\\PowerToys\\PowerToys.exe"
 
 
+@windows_only
 def test_powertoys_signals_the_event_of_every_tool(data):
     with computer("powertoys-tool-runner", data, HIDE, running=True, events=list(EVENTS.values())) as (port, pc):
         commands = {c["name"] for c in port.manifest["commands"]}
@@ -420,6 +438,7 @@ def test_powertoys_signals_the_event_of_every_tool(data):
             assert pc.log[before:] == [{"signal": event}], pc.log[before:]
 
 
+@windows_only
 def test_powertoys_awake_opens_settings(data):
     with computer("powertoys-tool-runner", data, HIDE, running=True, program=PROGRAM) as (port, pc):
         assert "settings" in port.open("awake")[1]["message"]
@@ -428,6 +447,7 @@ def test_powertoys_awake_opens_settings(data):
         port.open("awake", error="not installed")
 
 
+@windows_only
 def test_powertoys_starts_only_when_allowed(data):
     def start(_):
         pc.change(running=True, events=[EVENTS["color-picker"]])
@@ -443,10 +463,159 @@ def test_powertoys_starts_only_when_allowed(data):
         port.open("color-picker", error="not installed")
 
 
+@windows_only
 def test_powertoys_reports_a_tool_that_is_off(data):
     with computer("powertoys-tool-runner", data, running=True, events=[]) as (port, pc):
         port.open("light-switch", error="Turn it on in PowerToys Settings")
         assert port.calls == [] and pc.log == [], "the window stays and nothing is signalled"
+
+
+# macOS
+
+LUNAR = """
+import pathlib
+state = pathlib.Path(__file__).with_name("lunar.json")
+world = json.loads(state.read_text())
+args = sys.argv[2:]
+if args == ["--json"]:
+    print("Lunar 6", json.dumps(world["displays"]))
+elif args == ["cursor", "serial"]:
+    print("Serial: " + world["cursor"])
+elif world.get("refuses"):
+    sys.exit("Display is asleep")
+else:
+    display = world["displays"][args[0]]
+    if args[1] == "adaptive":
+        display["adaptive"] = False
+    elif args[2] == "--":
+        display["brightness"] += int(args[3])
+    else:
+        display["brightness"] = int(args[2])
+    state.write_text(json.dumps(world))
+"""
+
+
+@mac_only
+def test_mac_builds_for_tests_fail_closed(data):
+    with Port(BINS, LANE, "brightness-control", data) as port:
+        port.open("up", error="Install Lunar")
+    with Port(BINS, LANE, "wifi-password-reveal", data) as port:
+        assert "could not be started" in items(port.open("index")[1], "List.EmptyView")[0]["description"]
+    with Port(BINS, LANE, "single-disk-eject", data) as port:
+        assert "/nonexistent" in items(port.open("index")[1], "List.EmptyView")[0]["description"]
+
+
+@mac_only
+def test_mac_brightness_follows_the_pointer(data):
+    tools = FakeTools(data, lunar=LUNAR)
+    state = tools.folder / "lunar.json"
+    world = {"cursor": "A-1", "displays": {
+        "A-1": {"id": 1, "name": "Dell 🙂", "brightness": 40, "main": False, "active": True, "adaptive": True},
+        "B-2": {"id": 2, "name": "Built-in", "brightness": 70, "main": True, "active": True, "adaptive": False}}}
+    state.write_text(json.dumps(world))
+    show = {"showDisplayName": True}
+    with Port(BINS, LANE, "brightness-control", data, dict(HIDE), env=tools.env) as port:
+        assert port.open("up", preferences=show)[1]["message"] == "Dell 🙂: 50%"
+        assert tools.calls("lunar")[-1] == ["lunar", "displays", "A-1", "brightness", "--", "+10"], tools.calls()
+        assert port.open("down", preferences={"step": "25"})[1]["message"] == "Brightness set to 25%"
+        assert json.loads(state.read_text())["displays"]["A-1"]["adaptive"], "a step works with the adaptive mode"
+        assert port.open("set-brightness", arguments={"level": "30"}, preferences=show)[1]["message"] == "Dell 🙂: 25% to 30%"
+        assert [c[3:] for c in tools.calls("lunar")[-2:]] == [["adaptive", "off"], ["brightness", "30"]], tools.calls()
+        state.write_text(json.dumps({**world, "cursor": "gone"}))
+        assert port.open("max-brightness", preferences=show)[1]["message"] == "Built-in: 100%"
+        assert port.open("min-brightness", preferences=show)[1]["message"] == "Built-in: 0%"
+        before = len(tools.calls())
+        port.open("set-brightness", arguments={"level": "101"}, error="from 0 to 100")
+        assert len(tools.calls()) == before
+        state.write_text(json.dumps({**world, "refuses": True}))
+        port.open("up", error="Display is asleep")
+        state.write_text(json.dumps({"cursor": "", "displays": {}}))
+        port.open("up", error="no active display")
+
+
+NETWORKSETUP = """
+if sys.argv[1] == "-listallhardwareports":
+    print("\\nHardware Port: Ethernet\\nDevice: en0\\n\\nHardware Port: Wi-Fi\\nDevice: en1\\nEthernet Address: aa")
+elif sys.argv[1:] == ["-listpreferredwirelessnetworks", "en1"]:
+    sys.stdout.buffer.write("Preferred networks on en1:\\n\\tКафе 🙂\\n\\tLocked\\n".encode())
+else:
+    sys.exit("unexpected")
+"""
+SECURITY = """
+if sys.argv[1:5] != ["find-generic-password", "-D", "AirPort network password", "-a"] or sys.argv[6:] != ["-w"]:
+    sys.exit("unexpected")
+if sys.argv[5] == "Locked":
+    sys.exit("User canceled the operation.")
+print("synthetic&*key_1 ")
+"""
+
+
+@mac_only
+def test_mac_wifi_password_is_read_only_on_request(data):
+    tools, secret = FakeTools(data, networksetup=NETWORKSETUP, security=SECURITY), "synthetic&*key_1 "
+    with Port(BINS, LANE, "wifi-password-reveal", data, {"host.clipboard.write": True}, env=tools.env) as port:
+        session, view = port.open("index")
+        assert titles(view) == ["Кафе 🙂", "Locked"], view
+        assert tools.calls("security") == [], "listing must not read a key"
+        cafe = items(view)[0]
+        port.act(session, action(view, "Copy Password", cafe))
+        assert port.calls == [("host.clipboard.write", {"text": secret})], port.calls
+        assert [c[5] for c in tools.calls("security")] == ["Кафе 🙂"], tools.calls()
+        shown = port.act(session, action(view, "Show Password", cafe))
+        assert "synthetic\\&\\*key\\_1" in shown["root"]["props"]["markdown"], shown
+        assert any(n["props"].get("text") == "Saved in the keychain" for n in nodes(shown["root"])), shown
+        view = port.act(session, action(shown, "Back to Networks"))
+        view = port.act(session, action(view, "Copy Password", items(view)[1]))
+        assert notice(view)[0] == "failure" and "did not give out" in notice(view)[1], view
+        shown = port.act(session, action(view, "Show Password", items(view)[1]))
+        assert "User canceled" in shown["root"]["props"]["markdown"], shown
+        tools.put("networksetup", "sys.exit('Wi-Fi service stopped')")
+        view = port.act(session, action(shown, "Back to Networks"))
+        assert "service stopped" in items(view, "List.EmptyView")[0]["description"], view
+    leaked = [p for p in Path(data).rglob("*") if p.is_file() and p.parent != tools.folder and b"key_1" in p.read_bytes()]
+    assert not leaked, leaked
+
+
+DISKUTIL = """
+import pathlib
+path = pathlib.Path(sys.argv[2])
+if sys.argv[1] != "eject" or path.name == "Busy":
+    sys.exit("Volume Busy on disk4 failed to unmount")
+path.rmdir()
+"""
+
+
+@mac_only
+def test_mac_eject_offers_only_other_disks(data):
+    tools = FakeTools(data, diskutil=DISKUTIL)
+    root = tools.folder / "Volumes"
+    root.mkdir()
+    for name in ["Копия 🙂", "Photos", "Busy", "Ignored", ".hidden", "com.apple.TimeMachine.localsnapshots"]:
+        (root / name).mkdir()
+    (root / "Macintosh HD").symlink_to("/")
+    settings = {"ignoredVolumes": "Ignored, Pho"}
+    with Port(BINS, LANE, "single-disk-eject", data, {"host.dialog.confirm": NO}, env=tools.env) as port:
+        session, view = port.open("index", preferences=settings)
+        assert titles(view) == ["Busy", "Photos", "Копия 🙂"], view
+        photos = action(view, "Eject Volume", items(view)[1])
+        assert port.act(session, photos)["mode"] == "unchanged" and tools.calls() == []
+        assert "Every volume on the same disk" in asked(port)[0]["message"], asked(port)
+
+        def swap(_):
+            # Another disk takes the name while the question is on screen.
+            (root / "Photos").rename(data / "old")
+            (root / "Photos").mkdir()
+            return YES
+        port.effects["host.dialog.confirm"] = swap
+        view = port.act(session, photos)
+        assert notice(view)[0] == "failure" and "changed" in notice(view)[1] and tools.calls() == [], view
+        port.effects["host.dialog.confirm"] = YES
+        view = port.act(session, action(view, "Eject Volume", items(view)[0]))
+        assert notice(view)[0] == "failure" and "failed to unmount" in notice(view)[1], view
+        view = port.act(session, action(view, "Eject Volume", items(view)[2]))
+        assert notice(view) == ("success", "Ejected Копия 🙂. You can unplug it."), view
+        assert tools.calls()[-1] == ["diskutil", "eject", str(root / "Копия 🙂")], tools.calls()
+        assert titles(view) == ["Busy", "Photos"], view
 
 
 if __name__ == "__main__":

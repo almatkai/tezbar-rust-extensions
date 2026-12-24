@@ -5,20 +5,13 @@
 #[cfg(feature = "fixture-network")]
 mod fake;
 mod guard;
-#[cfg(all(windows, not(feature = "fixture-network")))]
+#[cfg(not(feature = "fixture-network"))]
 mod hook;
 
 #[cfg(feature = "fixture-network")]
 use fake as keyboard;
-#[cfg(all(windows, not(feature = "fixture-network")))]
+#[cfg(not(feature = "fixture-network"))]
 use hook as keyboard;
-#[cfg(all(not(windows), not(feature = "fixture-network")))]
-mod keyboard {
-    pub fn hold(_: &std::sync::Arc<super::guard::Lock>, ready: &super::guard::Ready) {
-        let _ = ready.send(Err("Locking the keyboard works on Windows only".into()));
-    }
-    pub fn last_resort() {}
-}
 
 use crate::lease;
 use guard::{Ending, Limits, Lock};

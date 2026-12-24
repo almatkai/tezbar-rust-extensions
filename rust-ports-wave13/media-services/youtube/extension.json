@@ -36,7 +36,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.youtube:search-videos",
         "recommendation": 0
@@ -62,7 +62,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.youtube:search-channel",
         "recommendation": 0
@@ -80,7 +80,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.youtube:popular-videos",
         "recommendation": 0
@@ -106,7 +106,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 40000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.youtube:search-live",
         "recommendation": 0
@@ -143,7 +143,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.youtube:quick-search",
         "recommendation": 0
@@ -172,7 +172,7 @@
         "Windows"
       ],
       "concurrency": "serialize",
-      "timeoutMs": 20000,
+      "timeoutMs": 180000,
       "launcher": {
         "id": "extcmd:raycast.youtube:search-selected-text",
         "recommendation": 0

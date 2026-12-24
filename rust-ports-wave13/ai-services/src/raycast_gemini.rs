@@ -287,7 +287,7 @@ async fn capture(ctx: &ExtensionContext, input: Input) -> Result<Option<Vec<Imag
 async fn area(ctx: &ExtensionContext) -> Result<Option<Vec<Image>>, String> {
     let folder = tempfile::tempdir_in(&ctx.paths.temp_dir).map_err(|_| "Could not create a temporary folder.")?;
     let path = folder.path().join("area.png");
-    let shot = tokio::process::Command::new("/usr/sbin/screencapture")
+    let shot = tokio::process::Command::new(tezbar_port_kit::tool::system("/usr/sbin/screencapture"))
         .args(["-i", "-x", "-t", "png"])
         .arg(&path)
         .kill_on_drop(true)

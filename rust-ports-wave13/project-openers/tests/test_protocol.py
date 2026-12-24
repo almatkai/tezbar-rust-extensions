@@ -17,12 +17,15 @@ import zipfile
 
 LANE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LANE.parent / "tools"))
-from harness import Port, action, items, nodes, run, titles  # noqa: E402
+from harness import MAC, Port, action, items, mac_only, nodes, run, titles, windows_only  # noqa: E402
 
 BINS = sys.argv[1]
 GIT = shutil.which("git")
 YES, NO = {"host.dialog.confirm": {"response": 1}}, {"host.dialog.confirm": {"response": 0}}
 AWKWARD = "Проект; один %TEMP% & co"
+SYSTEM = "macOS" if MAC else "Windows"
+SHOW = "Show in Finder" if MAC else "Show in File Explorer"
+TERMINAL = "/System/Applications/Utilities/Terminal.app"
 WORKING = {method: True for method in (
     "host.shell.open", "host.shell.openWithApp", "host.shell.reveal", "host.clipboard.write",
     "host.clipboard.pasteText", "host.window.visibility", "host.settings.open", "host.tray.set",
@@ -30,7 +33,7 @@ WORKING = {method: True for method in (
 WORKING["host.apps.list"] = [
     {"name": "Visual Studio Code", "path": r"C:\Apps\Code.lnk"},
     {"name": "Блокнот", "path": r"shell:AppsFolder\Notepad"},
-    {"name": "Microsoft Edge", "path": r"C:\Apps\Edge.lnk"},
+    {"name": "Google Chrome" if MAC else "Microsoft Edge", "path": r"C:\Apps\Edge.lnk"},
 ]
 WORKING["host.background.retain"] = lambda p: {"retained": True, "key": p["key"]}
 WORKING["host.background.release"] = lambda p: {"retained": False, "key": p["key"]}
@@ -38,7 +41,7 @@ WORKING["host.background.release"] = lambda p: {"retained": False, "key": p["key
 
 def folders(data):
     """The temporary home, local data and program folders of a test."""
-    found = data / "home", data / "home/AppData/Local", data / "bin"
+    found = data / "home", data / ("home/Library/Application Support" if MAC else "home/AppData/Local"), data / "bin"
     for folder in found:
         folder.mkdir(parents=True, exist_ok=True)
     return found
@@ -53,23 +56,28 @@ def start(slug, data, effects=None, git=True):
     port.env |= {"PATH": os.pathsep.join(path), "HOME": str(home), "USERPROFILE": str(home), "LOCALAPPDATA": str(local)}
     for spec in [*port.manifest["preferences"], *(p for c in port.manifest["commands"] for p in c.get("preferences", []))]:
         if isinstance(spec.get("default"), dict):  # Tezbar picks the value for this system
-            spec["default"] = spec["default"]["Windows"]
+            spec["default"] = spec["default"][SYSTEM]
     with port:
         yield port
 
 
 def fake(path, log, extra="", console=False):
-    """A real .exe that writes its arguments and folder to `log`."""
-    from pip._vendor import distlib
+    """A program that writes its arguments and folder to `log`; a real .exe on Windows."""
     code = ("import json, os, sys\n"
             f"with open({str(log)!r}, 'a', encoding='utf-8') as log:\n"
             "    log.write(json.dumps({'args': sys.argv[1:], 'folder': os.getcwd()}) + '\\n')\n" + extra)
+    path.parent.mkdir(parents=True, exist_ok=True)
+    if MAC:
+        path = path.with_suffix("")
+        path.write_text(f"#!{sys.executable} -I\n{code}", encoding="utf-8")
+        path.chmod(0o755)
+        return path
+    from pip._vendor import distlib
     archive = io.BytesIO()
     with zipfile.ZipFile(archive, "w") as bundle:
         bundle.writestr("__main__.py", code)
     stub = Path(distlib.__file__).with_name("t64.exe" if console else "w64.exe").read_bytes()
     python = Path(sys.executable).with_name("python.exe" if console else "pythonw.exe")
-    path.parent.mkdir(parents=True, exist_ok=True)
     path.write_bytes(stub + f'#!"{python}"\r\n'.encode() + archive.getvalue())
     return path
 
@@ -193,7 +201,7 @@ def projects(data):
 def test_projects_are_found_opened_and_remembered(data):
     code = projects(data)
     with start("quick-open-project", data) as port:
-        wanted = {"paths": f"{code}, {code}\\org-*, {data}\\gone", "includeWorkspaces": True}
+        wanted = {"paths": f"{code}, {code / 'org-*'}, {data / 'gone'}", "includeWorkspaces": True}
         session, view = port.open("index", preferences=wanted)
         assert titles(view) == ["all.code-workspace", "alpha", "beta", "inner", "org-x", AWKWARD], titles(view)
         assert "gone" in effect(view)["message"], view
@@ -212,6 +220,19 @@ def test_projects_are_found_opened_and_remembered(data):
         assert titles(view)[:2] == [AWKWARD, "alpha"], titles(view)
 
 
+@mac_only
+def test_a_mac_terminal_opens_in_an_awkward_folder(data):
+    code = projects(data)
+    with start("quick-open-project", data) as port:
+        session, view = port.open("index", preferences={"paths": str(code)})
+        port.act(session, action(view, "Open in Terminal", item(view, AWKWARD)))
+        port.act(session, action(view, "Open in Visual Studio Code and Terminal", item(view, "beta")))
+        assert called(port, "host.shell.openWithApp") == [
+            {"path": str(code / AWKWARD), "appPath": TERMINAL}, {"path": str(code / "beta"), "appPath": TERMINAL},
+            {"path": str(code / "beta"), "appPath": r"C:\Apps\Code.lnk"}], port.calls
+
+
+@windows_only
 def test_a_terminal_opens_in_an_awkward_folder(data):
     code, log = projects(data), data / "log"
     fake(data / "bin/wt.exe", log)
@@ -232,7 +253,7 @@ def test_open_with_reveal_and_copy(data):
     with start("quick-open-project", data) as port:
         session, view = port.open("index", preferences={"paths": str(code)})
         beta = item(view, "beta")
-        port.act(session, action(view, "Show in File Explorer", beta))
+        port.act(session, action(view, SHOW, beta))
         port.act(session, action(view, "Copy Path", beta))
         assert called(port, "host.shell.reveal") == [{"path": str(code / "beta")}], port.calls
         assert str(code / "beta") in json.dumps(called(port, "host.clipboard.write"), ensure_ascii=False).replace("\\\\", "\\")
@@ -251,7 +272,7 @@ def test_missing_paths_and_programs_recover(data):
         assert message(view)[0] == "Choose your project folders", view
         port.act(session, action(view, "Open Settings"))
         assert called(port, "host.settings.open") == [{"section": "extensions"}]
-        session, view = port.open("index", preferences={"paths": f"{data}\\later"})
+        session, view = port.open("index", preferences={"paths": str(data / "later")})
         assert message(view)[0] == "No projects found", view
         (data / "later/one").mkdir(parents=True)
         view = port.act(session, action(view, "Refresh"))
@@ -264,6 +285,11 @@ def test_missing_paths_and_programs_recover(data):
 
 # ---------------------------------------------------------------- fork-repositories
 
+FORK_DATA = "com.DanPristupov.Fork" if MAC else "ForkData"
+# Fork for macOS drops the first request when it was not running, so it is asked twice.
+FORK_CALLS = 2 if MAC else 1
+
+
 def fork_data(data, count=2):
     """Repositories in two folders, and the file in which Fork lists them."""
     _, local, _ = folders(data)
@@ -271,37 +297,39 @@ def fork_data(data, count=2):
     for path in paths:
         path.mkdir(parents=True, exist_ok=True)
     text = "".join(f"[[repository]]\nname = '{p.name.upper()}'\npath = '{p}'\nopened = 1\n" for p in [*paths, data / "gone"])
-    (local / "ForkData").mkdir(exist_ok=True)
-    (local / "ForkData/repositories.toml").write_text(text, encoding="utf-8")
+    (local / FORK_DATA).mkdir(exist_ok=True)
+    (local / FORK_DATA / "repositories.toml").write_text(text, encoding="utf-8")
     return local, paths
 
 
 def install_fork(local):
-    (local / "Fork").mkdir(exist_ok=True)
-    (local / "Fork/Fork.exe").write_bytes(b"")
+    program = local.parents[1] / "Applications/Fork.app" if MAC else local / "Fork/Fork.exe"
+    program.parent.mkdir(exist_ok=True)
+    program.write_bytes(b"")
+    return str(program)
 
 
 def test_fork_repositories_open_in_fork(data):
     local, paths = fork_data(data)
     with start("fork-repositories", data, {"host.apps.list": []}) as port:
         session, view = port.open("fork-repositories")
-        assert "winget install Fork.Fork" in markdown(view), view
+        assert ("brew install --cask fork" if MAC else "winget install Fork.Fork") in markdown(view), view
         port.act(session, action(view, "Download Fork"))
         assert called(port, "host.shell.open") == [{"target": "https://fork.dev/"}]
-        install_fork(local)
+        program = install_fork(local)
         view = port.act(session, action(view, "Refresh"))
         assert titles(view) == ["SITE", AWKWARD.upper()], titles(view)
-        assert titles(view, "List.Section")[0] == "~\\dev (1 repository)", titles(view, "List.Section")
+        assert titles(view, "List.Section")[0] == f"~{os.sep}dev (1 repository)", titles(view, "List.Section")
         port.act(session, action(view, "Open in Fork", item(view, AWKWARD.upper())))
         assert called(port, "host.shell.openWithApp") == [
-            {"path": str(paths[0]), "appPath": str(local / "Fork/Fork.exe")}], port.calls
+            {"path": str(paths[0]), "appPath": program}] * FORK_CALLS, port.calls
         assert titles(port.search(session, "site")) == ["SITE"]
 
 
 def test_a_damaged_fork_list_recovers(data):
     local, _ = fork_data(data)
     install_fork(local)
-    file = local / "ForkData/repositories.toml"
+    file = local / FORK_DATA / "repositories.toml"
     good = file.read_text(encoding="utf-8")
     file.write_text("[[repository", encoding="utf-8")
     with start("fork-repositories", data) as port:
@@ -330,7 +358,7 @@ def click(port, title):
 
 def test_the_fork_menu(data):
     local, paths = fork_data(data)
-    install_fork(local)
+    program = install_fork(local)
     with start("fork-repositories", data) as port:
         port.open("menu-bar")
         top = menu(port)["items"]
@@ -340,7 +368,7 @@ def test_the_fork_menu(data):
         assert lease == {"key": "menu-bar", "durable": True, "data": {"application": "Fork"}}, lease
         click(port, AWKWARD.upper())
         assert called(port, "host.shell.openWithApp") == [
-            {"path": str(paths[0]), "appPath": str(local / "Fork/Fork.exe")}], port.calls
+            {"path": str(paths[0]), "appPath": program}] * FORK_CALLS, port.calls
         shutil.rmtree(paths[0])
         click(port, AWKWARD.upper())
         assert "no longer" in called(port, "host.notifications.show")[0]["body"], port.calls
@@ -395,6 +423,7 @@ def install_terminal(data, settings=SETTINGS):
     return file, log
 
 
+@windows_only
 def test_profiles_open_in_windows_terminal(data):
     file, log = install_terminal(data)
     with start("windows-terminal", data) as port:
@@ -418,6 +447,7 @@ def test_profiles_open_in_windows_terminal(data):
         assert started(log, 3)[2]["args"] == ["-w", "_quake", "new-tab", "-p", "{d}"], started(log, 3)
 
 
+@windows_only
 def test_terminal_problems_recover(data):
     with start("windows-terminal", data) as port:
         session, view = port.open("open-profile")
@@ -431,6 +461,7 @@ def test_terminal_problems_recover(data):
         port.open("open-with-terminal", preferences={"windowsTerminalPath": str(data)}, error="There is no wt.exe in")
 
 
+@windows_only
 def test_the_selected_folder_opens_in_terminal(data):
     folder, log = data / AWKWARD, data / "log"
     folder.mkdir()
@@ -457,7 +488,7 @@ def git(folder, *args):
     for who in ("AUTHOR", "COMMITTER"):
         env |= {f"GIT_{who}_NAME": "Аня Тест", f"GIT_{who}_EMAIL": "anya@example.com"}
     done = subprocess.run([GIT, *args], cwd=folder, env=env, capture_output=True, text=True, encoding="utf-8",
-                          creationflags=subprocess.CREATE_NO_WINDOW)
+                          creationflags=0 if MAC else subprocess.CREATE_NO_WINDOW)
     assert done.returncode == 0, (args, done.stderr)
     return done.stdout.strip()
 
@@ -628,7 +659,11 @@ def test_project_settings(data):
         view = port.act(session, page["root"]["props"]["backActionId"])
         assert item(view, "Инструмент")["subtitle"] == "Does it", view
         go(port, session, view, "Start Development", "Инструмент")
-        assert started(log)[0]["args"][:2] == ["new-tab", "-d"], started(log)
+        if MAC:
+            terminal = {"path": str(tool), "appPath": TERMINAL}
+            port.calls.remove(("host.shell.openWithApp", terminal))
+        else:
+            assert started(log)[0]["args"][:2] == ["new-tab", "-d"], started(log)
         opened = [(call["path"], call["appPath"]) for call in called(port, "host.shell.openWithApp")]
         assert opened == [("http://xn--d1abyof.test/", r"C:\Apps\Edge.lnk"), ("http://localhost:3000/", r"C:\Apps\Edge.lnk"),
                           (str(tool), r"C:\Apps\Code.lnk")], opened
@@ -680,7 +715,7 @@ def test_other_screens_and_the_primary_action(data):
         page = go(port, session, view, "Details", "tool")
         assert "gitlab" in markdown(page) and "pw" not in json.dumps(page), markdown(page)
         view = port.act(session, page["root"]["props"]["backActionId"])
-        go(port, session, view, "Show in File Explorer", "site")
+        go(port, session, view, SHOW, "site")
         port.act(session, action(view, "Reveal Projects Folder"))
         assert called(port, "host.shell.reveal") == [{"path": str(site)}, {"path": str(data / "home/dev")}], port.calls
 
@@ -709,7 +744,8 @@ def test_the_stored_list_and_missing_folders(data):
         view = port.act(session, action(view, "Refresh Repositories"))
         assert titles(view) == ["tool", "site"]
         (home / "dev/late/.git").mkdir(parents=True)
-        shutil.rmtree(home / "dev/Клиент; А", ignore_errors=False, onexc=lambda f, p, _: (os.chmod(p, 0o700), f(p)))
+        # Windows does not delete the read-only files of Git.
+        shutil.rmtree(home / "dev/Клиент; А", **({} if MAC else {"onexc": lambda f, p, _: (os.chmod(p, 0o700), f(p))}))
         session, view = port.open("list", preferences=quiet)
         assert titles(view) == ["tool"], "the stored list, without what is gone"
         view = port.act(session, action(view, "Clear Cache"))
@@ -719,6 +755,7 @@ def test_the_stored_list_and_missing_folders(data):
         assert titles(view) == ["late", "newer", "tool"], titles(view)
 
 
+@windows_only  # macOS always has /usr/bin/git, which offers to install the tools
 def test_repositories_without_git(data):
     repositories(data)
     with start("repository-manager", data, git=False) as port:

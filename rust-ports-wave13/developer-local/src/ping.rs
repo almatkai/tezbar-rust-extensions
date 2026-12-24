@@ -169,7 +169,7 @@ fn decode(bytes: &[u8]) -> String {
 }
 
 /// The system's own program by full path, so that nothing else called `ping` is started.
-fn program() -> PathBuf {
+fn program(host: &str) -> PathBuf {
     #[cfg(feature = "fixture-network")]
     if let Some(fake) = std::env::var_os("TEZBAR_PORT_FIXTURE_PING") {
         return fake.into();
@@ -178,17 +178,14 @@ fn program() -> PathBuf {
         let root = std::env::var_os("SystemRoot").unwrap_or_else(|| r"C:\Windows".into());
         PathBuf::from(root).join("System32").join("ping.exe")
     } else if cfg!(target_os = "macos") {
-        "/sbin/ping".into()
+        tezbar_port_kit::tool::system(if host.contains(':') { "/sbin/ping6" } else { "/sbin/ping" })
     } else {
         "ping".into()
     }
 }
 
 async fn ping(host: &str) -> Result<String, String> {
-    let mut command = tokio::process::Command::new(program());
-    if cfg!(target_os = "macos") && host.contains(':') {
-        command = tokio::process::Command::new("/sbin/ping6");
-    }
+    let mut command = tokio::process::Command::new(program(host));
     command
         .arg(if cfg!(windows) { "-n" } else { "-c" })
         .arg(COUNT.to_string())
@@ -400,6 +397,6 @@ mod tests {
     #[cfg(windows)]
     #[test]
     fn the_system_program_is_used() {
-        assert!(program().is_file());
+        assert!(program("192.0.2.1").is_file());
     }
 }

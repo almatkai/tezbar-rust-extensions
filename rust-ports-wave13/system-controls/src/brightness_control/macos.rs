@@ -3,9 +3,11 @@
 use super::{Change, Display};
 use crate::mac::run;
 use serde_json::Value;
+use std::path::PathBuf;
+use tezbar_port_kit::tool;
 
 pub struct Lunar {
-    tool: String,
+    tool: PathBuf,
     name: String,
     pub serial: String,
     pub brightness: u32,
@@ -31,7 +33,7 @@ pub fn choose(listing: &str, cursor: &str) -> Result<Lunar, String> {
             () => 2,
         })
         .map(|(serial, display)| Lunar {
-            tool: String::new(),
+            tool: PathBuf::new(),
             name: display["name"].as_str().unwrap_or_default().into(),
             serial: serial.clone(),
             brightness: display["brightness"].as_f64().unwrap_or_default().clamp(0.0, 100.0) as u32,
@@ -67,11 +69,14 @@ impl Display for Lunar {
 }
 
 pub fn displays() -> Result<Vec<Box<dyn Display>>, String> {
-    let tool = dirs::home_dir().unwrap_or_default().join(".local/bin/lunar");
+    let tool = if cfg!(feature = "fixture-network") {
+        tool::system("lunar")
+    } else {
+        dirs::home_dir().unwrap_or_default().join(".local/bin/lunar")
+    };
     if !tool.is_file() {
         return Err("Install Lunar from https://lunar.fyi, then choose Install CLI in its settings.".into());
     }
-    let tool = tool.to_string_lossy().into_owned();
     let listing = run(&tool, &["displays", "--json"], 8)?;
     let cursor = run(&tool, &["displays", "cursor", "serial"], 5).unwrap_or_default();
     Ok(vec![Box::new(Lunar { tool, ..choose(&listing, &cursor)? })])

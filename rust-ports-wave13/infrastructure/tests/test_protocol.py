@@ -10,16 +10,16 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
 import ssl
+import subprocess
 import sys
 from threading import Thread
 from urllib.parse import parse_qsl, unquote
 
 LANE = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(LANE.parent / "tools"))
-from harness import Port, action, items, run, titles, web  # noqa: E402
+from harness import MAC, Port, action, items, run, titles, web  # noqa: E402
 
 BINS = sys.argv[1]
-WINDOWS = sys.platform == "win32"
 
 
 def ago(**time):
@@ -371,13 +371,10 @@ def test_bitbucket_notifications(data):
         port.request("background.activate", key="notifications", data={})
         pump(port, "host.tray.set", 1)
         menu = menus(port)[-1]
-        if WINDOWS:
-            assert menu["title"] == "3", menu
-            click(port, "Mark All as Read")
-            pump(port, "host.tray.set", 2)
-            assert "No New Notifications" in [i["title"] for i in menus(port)[-1]["items"]], menus(port)[-1]
-        else:
-            assert "Run the Notifications command" in menu["items"][0]["title"], menu
+        assert menu["title"] == "3", menu
+        click(port, "Mark All as Read")
+        pump(port, "host.tray.set", 2)
+        assert "No New Notifications" in [i["title"] for i in menus(port)[-1]["items"]], menus(port)[-1]
         click(port, "Remove This Item")
         assert port.calls[-1] == ("host.tray.remove", {"resourceId": "notifications"}), port.calls[-1]
 
@@ -900,7 +897,7 @@ def test_proxmox_servers(data):
     site, second = proxmox(), "pve-secret-two"
     site.table |= {"GET pve2.local/api2/json/version": {"data": {"version": "8.4"}},
                    "GET pve2.local/api2/json/cluster/resources": (500, {"message": "нет кворума"})}
-    with drive(data, "proxmox", site, [PVE_SECRET, *([second] if WINDOWS else [])]) as port:
+    with drive(data, "proxmox", site, [PVE_SECRET, second]) as port:
         session, view = port.open("manage-servers", preferences=PVE)
         assert titles(view) == ["pve.local"], view
         assert "Remove Server" not in [a["title"] for a in view["actions"]], "It comes from the settings"
@@ -937,6 +934,11 @@ def test_proxmox_servers(data):
 def test_proxmox_rejects_unknown_certificates(data):
     """A certificate nobody vouches for: no request, and so no token, may reach the server."""
     pair = Path(sys.base_prefix) / "Lib/test/certdata/keycert.pem"
+    if MAC:  # Python from Homebrew comes without it.
+        key, pair = data / "key.pem", data / "pair.pem"
+        subprocess.run(["/usr/bin/openssl", "req", "-x509", "-newkey", "rsa:2048", "-nodes", "-days", "2",
+                        "-subj", "/CN=localhost", "-keyout", str(key), "-out", str(pair)], check=True, capture_output=True)
+        pair.write_bytes(key.read_bytes() + pair.read_bytes())
     assert pair.is_file(), f"This test needs the certificate that comes with Python: {pair}"
     seen = []
 

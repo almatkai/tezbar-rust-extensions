@@ -2,6 +2,7 @@
 #![cfg_attr(not(target_os = "macos"), allow(dead_code))]
 use super::{Key, Network};
 use crate::mac::run;
+use tezbar_port_kit::tool;
 
 /// The Wi-Fi device in `networksetup -listallhardwareports`.
 pub fn interface(ports: &str) -> &str {
@@ -27,14 +28,14 @@ pub fn saved(output: &str) -> Vec<String> {
 }
 
 pub fn networks() -> Result<Vec<String>, String> {
-    const TOOL: &str = "/usr/sbin/networksetup";
-    let ports = run(TOOL, &["-listallhardwareports"], 10).unwrap_or_default();
-    run(TOOL, &["-listpreferredwirelessnetworks", interface(&ports)], 10).map(|text| saved(&text))
+    let tool = tool::system("/usr/sbin/networksetup");
+    let ports = run(&tool, &["-listallhardwareports"], 10).unwrap_or_default();
+    run(&tool, &["-listpreferredwirelessnetworks", interface(&ports)], 10).map(|text| saved(&text))
 }
 
 pub fn network(name: &str) -> Result<Network, String> {
     let arguments = ["find-generic-password", "-D", "AirPort network password", "-a", name, "-w"];
-    let output = run("/usr/bin/security", &arguments, 90)
+    let output = run(&tool::system("/usr/bin/security"), &arguments, 90)
         .map_err(|reason| format!("The keychain did not give out a password. {reason}"))?;
     let key = output.strip_suffix('\n').unwrap_or(&output);
     Ok(Network { security: "Saved in the keychain".into(), key: Key::Password(key.into()) })

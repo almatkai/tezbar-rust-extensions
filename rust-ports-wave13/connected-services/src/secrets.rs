@@ -126,7 +126,40 @@ mod platform {
     }
 }
 
-#[cfg(target_os = "macos")]
+/// Test builds never touch the login keychain: a scrambled file stands in for it.
+#[cfg(all(target_os = "macos", any(test, feature = "fixture-network")))]
+mod platform {
+    use std::{fs, io::ErrorKind, path::Path};
+
+    fn scramble(bytes: &[u8]) -> Vec<u8> {
+        bytes.iter().map(|byte| byte ^ 0xa5).collect()
+    }
+
+    pub fn load(path: &Path) -> Result<Option<Vec<u8>>, String> {
+        match fs::read(path) {
+            Ok(bytes) => Ok(Some(scramble(&bytes))),
+            Err(error) if error.kind() == ErrorKind::NotFound => Ok(None),
+            Err(_) => Err("Could not read the saved private data from the keychain".into()),
+        }
+    }
+
+    pub fn save(path: &Path, bytes: &[u8]) -> Result<(), String> {
+        fs::create_dir_all(path.parent().unwrap_or(Path::new(".")))
+            .and_then(|()| fs::write(path, scramble(bytes)))
+            .map_err(|_| "Could not save the private data to the keychain".into())
+    }
+
+    pub fn remove(path: &Path) -> Result<(), String> {
+        match fs::remove_file(path) {
+            Err(error) if error.kind() != ErrorKind::NotFound => {
+                Err("Could not delete the saved private data from the keychain".into())
+            }
+            _ => Ok(()),
+        }
+    }
+}
+
+#[cfg(all(target_os = "macos", not(any(test, feature = "fixture-network"))))]
 mod platform {
     use security_framework::passwords::{delete_generic_password, get_generic_password, set_generic_password};
     use std::path::Path;

@@ -7,13 +7,14 @@ use serde_json::{json, Value};
 use tezbar_extension_sdk::{self as sdk, CoreResult, ExtensionContext};
 use tezbar_port_kit::ui;
 
-#[cfg(feature = "fixture-network")]
+#[cfg(all(windows, feature = "fixture-network"))]
 #[path = "wifi_password_reveal/fake.rs"]
 mod system;
 #[cfg(any(target_os = "macos", test))]
 #[path = "wifi_password_reveal/macos.rs"]
 mod macos;
-#[cfg(all(target_os = "macos", not(feature = "fixture-network")))]
+/// Test builds use the same code with stand-ins for the system's programs and disks.
+#[cfg(target_os = "macos")]
 use macos as system;
 #[cfg(all(windows, not(feature = "fixture-network")))]
 #[path = "wifi_password_reveal/windows.rs"]
@@ -21,6 +22,8 @@ mod system;
 
 const ROW_LIMIT: usize = 500;
 
+/// The macOS keychain only knows passwords.
+#[cfg_attr(not(windows), allow(dead_code))]
 #[derive(Clone, PartialEq)]
 enum Key {
     Password(String),
@@ -221,6 +224,7 @@ pub async fn handle(
 mod tests {
     use super::*;
 
+    #[cfg(windows)]
     fn profile(security: &str) -> Result<Network, String> {
         parse_profile(&format!(
             r#"<?xml version="1.0"?>
@@ -229,14 +233,17 @@ mod tests {
         ))
     }
 
+    #[cfg(windows)]
     fn auth(authentication: &str, encryption: &str, one_x: bool) -> String {
         format!("<authEncryption><authentication>{authentication}</authentication><encryption>{encryption}</encryption><useOneX>{one_x}</useOneX></authEncryption>")
     }
 
+    #[cfg(windows)]
     fn shared(protected: bool, key: &str) -> String {
         format!("<sharedKey><keyType>passPhrase</keyType><protected>{protected}</protected><keyMaterial>{key}</keyMaterial></sharedKey>")
     }
 
+    #[cfg(windows)]
     #[test]
     fn passwords_keep_every_character() {
         let xml = auth("WPA2PSK", "AES", false) + &shared(false, " a&amp;b&lt;c&gt; пароль 🙂 ");
@@ -245,6 +252,7 @@ mod tests {
         assert_eq!(network.security, "WPA2 Personal");
     }
 
+    #[cfg(windows)]
     #[test]
     fn networks_without_a_readable_password_say_why() {
         let hidden = profile(&(auth("WPA3SAE", "AES", false) + &shared(true, "01000000D08C"))).ok().unwrap();
