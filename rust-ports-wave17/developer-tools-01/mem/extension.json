@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mem",
+  "slug": "mem",
+  "name": "Mem",
+  "version": "0.1.0",
+  "description": "Saves notes written in Markdown to Mem.",
+  "author": "brianfakhoury",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mem/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Create Mem",
+      "subtitle": "Creates a new mem",
+      "description": "Write a note in Markdown and save it to Mem",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mem:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "API key of your Mem account",
+      "placeholder": "2442-3412-42-412-42"
+    }
+  ],
+  "replaces": [
+    "raycast.mem",
+    "ca17f715-9542-4d73-8095-77439c5c55cf"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

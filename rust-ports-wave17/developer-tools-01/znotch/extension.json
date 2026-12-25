@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.znotch",
+  "slug": "znotch",
+  "name": "Manage Macbook's Notch",
+  "version": "0.1.0",
+  "description": "Hides, shows or toggles the MacBook notch with the free zNotch app.",
+  "author": "zkondor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/znotch/",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "hide",
+      "title": "Hide Notch",
+      "description": "Hide the notch",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.znotch:hide",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show",
+      "title": "Show Notch",
+      "description": "Show the notch",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.znotch:show",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle",
+      "title": "Toggle Notch",
+      "description": "Hide the notch if it is shown, or show it if it is hidden",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.znotch:toggle",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.znotch",
+    "bc7817bd-5d34-4b6e-967e-2188e0a1ec3d"
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

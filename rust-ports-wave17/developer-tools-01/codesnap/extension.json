@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.codesnap",
+  "slug": "codesnap",
+  "name": "CodeSnap",
+  "version": "0.1.0",
+  "description": "Opens the code on your clipboard in the CodeSnap.dev editor, where you can make a picture of it.",
+  "author": "Mokkapps",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/codesnap/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Create Image From Code",
+      "description": "Open code from the clipboard in the CodeSnap.dev editor",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.codesnap:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.codesnap",
+    "4d89626f-511e-47cd-93d8-93f54ecc33b5"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

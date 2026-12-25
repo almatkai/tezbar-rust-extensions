@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hypersonic",
+  "slug": "hypersonic",
+  "name": "Hypersonic",
+  "version": "0.1.0",
+  "description": "Finds, creates and completes the tasks of a Notion database.",
+  "author": "reboot.studio",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hypersonic/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "My Tasks",
+      "subtitle": "Hypersonic",
+      "description": "Find, create and complete tasks in your Notion database",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.hypersonic:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "active-todos",
+      "title": "Active Tasks",
+      "subtitle": "Hypersonic",
+      "description": "Show your active tasks in the menu bar or notification area",
+      "mode": "menu-bar",
+      "interval": "5m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.hypersonic:active-todos",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "Notion Integration Secret",
+      "description": "Secret of a Notion internal integration. Share your task database with the integration.",
+      "placeholder": "ntn_…"
+    }
+  ],
+  "replaces": [
+    "raycast.hypersonic",
+    "baa4a90b-4452-4213-b1c0-315edd746652"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm",
+    "apps.list",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

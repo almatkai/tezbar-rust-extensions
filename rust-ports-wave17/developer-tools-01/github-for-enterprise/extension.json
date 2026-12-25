@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.github-for-enterprise",
+  "slug": "github-for-enterprise",
+  "name": "GitHub Enterprise",
+  "version": "0.1.0",
+  "description": "Issues, pull requests, repositories and notifications of your GitHub Enterprise server.",
+  "author": "Kinbaum",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/github-for-enterprise/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "issues-create",
+      "title": "Create Issue",
+      "subtitle": "GitHub Enterprise",
+      "description": "Choose a repository and create an issue in it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.github-for-enterprise:issues-create",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "issues-open",
+      "title": "Open Issues",
+      "subtitle": "GitHub Enterprise",
+      "description": "Show your open issues",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.github-for-enterprise:issues-open",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "issues-search",
+      "title": "Search Issues",
+      "subtitle": "GitHub Enterprise",
+      "description": "Search the issues of your server",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.github-for-enterprise:issues-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "prs-open",
+      "title": "Open Pull Requests",
+      "subtitle": "GitHub Enterprise",
+      "description": "Show, review and merge your open pull requests",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.github-for-enterprise:prs-open",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "prs",
+      "title": "My Pull Requests",
+      "subtitle": "GitHub Enterprise",
+      "description": "Show the pull requests you created",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.github-for-enterprise:prs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-repositories",
+      "title": "Search Repositories",
+      "subtitle": "GitHub Enterprise",
+      "description": "Find a repository by name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.github-for-enterprise:search-repositories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notifications",
+      "title": "Notifications",
+      "description": "Read and clear your notifications",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.github-for-enterprise:notifications",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unread-notifications",
+      "title": "Unread Notifications",
+      "description": "Show unread notifications in the menu bar or notification area",
+      "mode": "menu-bar",
+      "interval": "5m",
+      "preferences": [
+        {
+          "name": "alwaysShow",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Always Show",
+          "description": "Show the menu bar extra even when you don't have any unread notifications."
+        },
+        {
+          "name": "showUnreadCount",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show unread count",
+          "description": "Show the unread count in the menu bar."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.github-for-enterprise:unread-notifications",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "graphqlEndpoint",
+      "type": "textfield",
+      "required": true,
+      "title": "GraphQL API",
+      "description": "Address of your server's GraphQL API, for example https://github.mycompany.com/api/graphql",
+      "placeholder": "https://github.mycompany.com/api/graphql"
+    },
+    {
+      "name": "restApiEndpoint",
+      "type": "textfield",
+      "required": false,
+      "title": "REST API",
+      "description": "Address of your server's REST API. Leave it empty to use the one next to the GraphQL API.",
+      "placeholder": "https://github.mycompany.com/api/v3"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "Your GitHub Enterprise username",
+      "placeholder": "Kinbaum"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Token",
+      "description": "Personal access token of your GitHub Enterprise account",
+      "placeholder": "Enter your personal access token"
+    },
+    {
+      "name": "unsafeHttps",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Unsafe HTTPS",
+      "label": "Enable",
+      "description": "Accept a certificate the server signed itself. Turn this on only in a network you trust."
+    }
+  ],
+  "replaces": [
+    "raycast.github-for-enterprise",
+    "0086f8ed-7198-4d81-8c24-3b5abe21217d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

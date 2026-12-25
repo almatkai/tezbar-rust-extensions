@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.github-copilot",
+  "slug": "github-copilot",
+  "name": "GitHub Copilot",
+  "version": "0.1.0",
+  "description": "Gives tasks and issues to the GitHub Copilot coding agent, shows how they go and what your plan has left.",
+  "author": "timrogers",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/github-copilot/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-tasks",
+      "title": "View Tasks",
+      "subtitle": "GitHub Copilot",
+      "description": "Show the tasks of the Copilot coding agent and their logs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.github-copilot:view-tasks",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "subtitle": "GitHub Copilot",
+      "description": "Give the Copilot coding agent a task to work on in the background",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.github-copilot:create-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "assign-issue",
+      "title": "Assign Issue to Copilot",
+      "subtitle": "GitHub Copilot",
+      "description": "Assign an open issue to the Copilot coding agent",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.github-copilot:assign-issue",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copilot-usage",
+      "title": "Copilot Usage",
+      "subtitle": "GitHub Copilot",
+      "description": "Show how much of your Copilot plan is used",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.github-copilot:copilot-usage",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "github-copilot-tasks",
+      "title": "Menu Bar Tasks",
+      "subtitle": "GitHub Copilot",
+      "description": "Show open Copilot tasks in the menu bar or notification area",
+      "mode": "menu-bar",
+      "interval": "30m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.github-copilot:github-copilot-tasks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "GitHub Token",
+      "description": "Personal access token of an account with Copilot. It needs access to agent tasks, issues and the contents of your repositories.",
+      "placeholder": "github_pat_…"
+    }
+  ],
+  "replaces": [
+    "raycast.github-copilot",
+    "62ba118b-1895-4c2f-9d04-b1830d4b501d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

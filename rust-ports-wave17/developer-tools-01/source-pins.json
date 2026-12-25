@@ -1,0 +1,122 @@
+[
+  {
+    "slug": "hypersonic",
+    "storeId": "baa4a90b-4452-4213-b1c0-315edd746652",
+    "storeUrl": "https://www.raycast.com/reboot/hypersonic",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hypersonic/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "active-todos": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "github-copilot",
+    "storeId": "62ba118b-1895-4c2f-9d04-b1830d4b501d",
+    "storeUrl": "https://www.raycast.com/github/github-copilot",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/github-copilot/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "view-tasks": "view",
+      "create-task": "view",
+      "assign-issue": "view",
+      "copilot-usage": "view",
+      "github-copilot-tasks": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "create-task",
+      "search-repositories"
+    ]
+  },
+  {
+    "slug": "github-for-enterprise",
+    "storeId": "0086f8ed-7198-4d81-8c24-3b5abe21217d",
+    "storeUrl": "https://www.raycast.com/Kinbaum/github-for-enterprise",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/github-for-enterprise/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "issues-create": "view",
+      "issues-open": "view",
+      "issues-search": "view",
+      "prs-open": "view",
+      "prs": "view",
+      "search-repositories": "view",
+      "notifications": "view",
+      "unread-notifications": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "codesnap",
+    "storeId": "4d89626f-511e-47cd-93d8-93f54ecc33b5",
+    "storeUrl": "https://www.raycast.com/Mokkapps/codesnap",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/codesnap/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "prettier",
+    "storeId": "1db44e93-ca6d-43e4-8a3f-4a336af759d5",
+    "storeUrl": "https://www.raycast.com/lin/prettier",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/prettier/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "formatJavaScript": "no-view",
+      "formatTypeScript": "no-view",
+      "formatJSON": "no-view",
+      "formatCSS": "no-view",
+      "formatHTML": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "znotch",
+    "storeId": "bc7817bd-5d34-4b6e-967e-2188e0a1ec3d",
+    "storeUrl": "https://www.raycast.com/zkondor/znotch",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/znotch/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "hide": "no-view",
+      "show": "no-view",
+      "toggle": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mem",
+    "storeId": "ca17f715-9542-4d73-8095-77439c5c55cf",
+    "storeUrl": "https://www.raycast.com/brianfakhoury/mem",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mem/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

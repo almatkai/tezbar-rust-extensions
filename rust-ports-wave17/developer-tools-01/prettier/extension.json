@@ -1,0 +1,291 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.prettier",
+  "slug": "prettier",
+  "name": "Prettier Code",
+  "version": "0.1.0",
+  "description": "Formats JavaScript, TypeScript, JSON, CSS or HTML from your clipboard and copies or pastes the result.",
+  "author": "lin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/prettier/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "formatJavaScript",
+      "title": "Format JavaScript",
+      "description": "Format the JavaScript code on the clipboard, then copy or paste it",
+      "mode": "no-view",
+      "keywords": [
+        "js",
+        "javascript"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.prettier:formatJavaScript",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "formatTypeScript",
+      "title": "Format TypeScript",
+      "description": "Format the TypeScript code on the clipboard, then copy or paste it",
+      "mode": "no-view",
+      "keywords": [
+        "ts",
+        "typescript"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.prettier:formatTypeScript",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "formatJSON",
+      "title": "Format JSON",
+      "description": "Format the JSON code on the clipboard, then copy or paste it",
+      "mode": "no-view",
+      "keywords": [
+        "json"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.prettier:formatJSON",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "formatCSS",
+      "title": "Format CSS",
+      "description": "Format the CSS code on the clipboard, then copy or paste it",
+      "mode": "no-view",
+      "keywords": [
+        "css"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.prettier:formatCSS",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "formatHTML",
+      "title": "Format HTML",
+      "description": "Format the HTML code on the clipboard, then copy or paste it",
+      "mode": "no-view",
+      "keywords": [
+        "html"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.prettier:formatHTML",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "copyImmediately",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Clipboard",
+      "label": "Copy formatted code to clipboard",
+      "description": "Copies the formatted code to the clipboard immediately."
+    },
+    {
+      "name": "pasteImmediately",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Paste formatted code to active window",
+      "description": "Pastes the formatted code to the active window."
+    },
+    {
+      "name": "formatAsMarkdownCodeBlock",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Markdown",
+      "label": "Format as Markdown code block",
+      "description": "Wraps the code so it can be easily pasted as a code block within a Markdown document."
+    },
+    {
+      "name": "jsParser",
+      "type": "dropdown",
+      "required": false,
+      "default": "babel",
+      "title": "Select JavaScript parser",
+      "description": "Specify which parser to use for JavaScript.",
+      "data": [
+        {
+          "title": "flow",
+          "value": "flow"
+        },
+        {
+          "title": "babel",
+          "value": "babel"
+        },
+        {
+          "title": "babel-flow",
+          "value": "babel-flow"
+        },
+        {
+          "title": "babel-ts",
+          "value": "babel-ts"
+        },
+        {
+          "title": "typescript",
+          "value": "typescript"
+        }
+      ]
+    },
+    {
+      "name": "tsParser",
+      "type": "dropdown",
+      "required": false,
+      "default": "babel-ts",
+      "title": "Select TypeScript parser",
+      "description": "Specify which parser to use for TypeScript.",
+      "data": [
+        {
+          "title": "flow",
+          "value": "flow"
+        },
+        {
+          "title": "babel",
+          "value": "babel"
+        },
+        {
+          "title": "babel-flow",
+          "value": "babel-flow"
+        },
+        {
+          "title": "babel-ts",
+          "value": "babel-ts"
+        },
+        {
+          "title": "typescript",
+          "value": "typescript"
+        }
+      ]
+    },
+    {
+      "name": "jsonParser",
+      "type": "dropdown",
+      "required": false,
+      "default": "json",
+      "title": "Select JSON parser",
+      "description": "Specify which parser to use for JSON.",
+      "data": [
+        {
+          "title": "json",
+          "value": "json"
+        },
+        {
+          "title": "json5",
+          "value": "json5"
+        },
+        {
+          "title": "json-stringify",
+          "value": "json-stringify"
+        }
+      ]
+    },
+    {
+      "name": "cssParser",
+      "type": "dropdown",
+      "required": false,
+      "default": "css",
+      "title": "Select CSS parser",
+      "description": "Specify which parser to use for CSS.",
+      "data": [
+        {
+          "title": "css",
+          "value": "css"
+        },
+        {
+          "title": "less",
+          "value": "less"
+        },
+        {
+          "title": "scss",
+          "value": "scss"
+        }
+      ]
+    },
+    {
+      "name": "htmlParser",
+      "type": "dropdown",
+      "required": false,
+      "default": "html",
+      "title": "Select HTML parser",
+      "description": "Specify which parser to use for HTML.",
+      "data": [
+        {
+          "title": "html",
+          "value": "html"
+        },
+        {
+          "title": "angular",
+          "value": "angular"
+        },
+        {
+          "title": "vue",
+          "value": "vue"
+        },
+        {
+          "title": "lwc",
+          "value": "lwc"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.prettier",
+    "1db44e93-ca6d-43e4-8a3f-4a336af759d5"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}
