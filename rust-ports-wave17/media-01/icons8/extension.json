@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.icons8",
+  "slug": "icons8",
+  "name": "Icons8",
+  "version": "0.1.0",
+  "description": "Finds icons on Icons8, recolors and pads them, and saves them as SVG, PNG, JPG or WEBP.",
+  "author": "yug2005",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/icons8/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-icons",
+      "title": "Search Icons",
+      "subtitle": "Icons8",
+      "description": "Find, look at and save icons",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.icons8:search-icons",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "textfield",
+      "required": true,
+      "default": "",
+      "title": "API Key",
+      "description": "Your key from developers.icons8.com"
+    },
+    {
+      "name": "gridSize",
+      "type": "dropdown",
+      "required": false,
+      "default": "small",
+      "title": "Grid Size",
+      "description": "How large the icons are shown",
+      "data": [
+        {
+          "value": "small",
+          "title": "Small"
+        },
+        {
+          "value": "medium",
+          "title": "Medium"
+        }
+      ]
+    },
+    {
+      "name": "numResults",
+      "type": "dropdown",
+      "required": false,
+      "default": "512",
+      "title": "Number of Results",
+      "description": "How many icons a search asks for",
+      "data": [
+        {
+          "value": "256",
+          "title": "256"
+        },
+        {
+          "value": "512",
+          "title": "512"
+        },
+        {
+          "value": "1024",
+          "title": "1024"
+        },
+        {
+          "value": "2048",
+          "title": "2048"
+        }
+      ]
+    },
+    {
+      "name": "numRecentRows",
+      "type": "dropdown",
+      "required": false,
+      "default": "2",
+      "title": "Number of Recent Icon Rows",
+      "description": "How many rows of recently used icons are shown",
+      "data": [
+        {
+          "value": "0",
+          "title": "0"
+        },
+        {
+          "value": "1",
+          "title": "1"
+        },
+        {
+          "value": "2",
+          "title": "2"
+        },
+        {
+          "value": "3",
+          "title": "3"
+        },
+        {
+          "value": "4",
+          "title": "4"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.icons8",
+    "930b7a34-ed08-495c-aac0-2c2b49d41ec1"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

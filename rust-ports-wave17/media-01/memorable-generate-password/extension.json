@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.memorable-generate-password",
+  "slug": "memorable-generate-password",
+  "name": "Memorable Password Generator",
+  "version": "0.1.0",
+  "description": "Makes strong passwords from real words, in English or Chinese or from your own list.",
+  "author": "gandli",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/memorable-generate-password/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Memorable Password Generator",
+      "description": "Make several passwords from random words",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "wordCount",
+          "placeholder": "Number of words",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "passwordCount",
+          "placeholder": "Number of passwords",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "separator",
+          "placeholder": "Separator (e.g. -)",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.memorable-generate-password:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultWordCount",
+      "type": "textfield",
+      "required": false,
+      "default": "3",
+      "title": "Default Word Count",
+      "description": "How many words a password has"
+    },
+    {
+      "name": "defaultPasswordCount",
+      "type": "textfield",
+      "required": false,
+      "default": "6",
+      "title": "Default Password Count",
+      "description": "How many passwords are shown"
+    },
+    {
+      "name": "separator",
+      "type": "textfield",
+      "required": false,
+      "default": "-",
+      "title": "Default Separator",
+      "description": "What stands between the words"
+    },
+    {
+      "name": "casing",
+      "type": "dropdown",
+      "required": false,
+      "default": "lowercase",
+      "title": "Casing Mode",
+      "description": "Which letters are capitals",
+      "data": [
+        {
+          "title": "Lowercase",
+          "value": "lowercase"
+        },
+        {
+          "title": "Uppercase",
+          "value": "uppercase"
+        },
+        {
+          "title": "Pascal Case",
+          "value": "pascalcase"
+        },
+        {
+          "title": "Random",
+          "value": "random"
+        }
+      ]
+    },
+    {
+      "name": "wordList",
+      "type": "dropdown",
+      "required": false,
+      "default": "oxford",
+      "title": "Preferred Word List",
+      "description": "Where the words come from",
+      "data": [
+        {
+          "title": "Common English Words",
+          "value": "oxford"
+        },
+        {
+          "title": "Chinese Idioms (成语)",
+          "value": "idioms"
+        },
+        {
+          "title": "Chinese Poetry (诗词)",
+          "value": "poetry"
+        },
+        {
+          "title": "Technology",
+          "value": "tech"
+        },
+        {
+          "title": "Nature",
+          "value": "nature"
+        },
+        {
+          "title": "Custom File",
+          "value": "custom"
+        }
+      ]
+    },
+    {
+      "name": "customWordListPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom Word List Path",
+      "description": "Full path of a text file with one word on each line"
+    },
+    {
+      "name": "useLeetSpeak",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Enable Leet Speak",
+      "description": "Replaces some letters with digits and symbols"
+    },
+    {
+      "name": "prefix",
+      "type": "textfield",
+      "required": false,
+      "title": "Global Prefix",
+      "description": "Text at the start of every password"
+    },
+    {
+      "name": "suffix",
+      "type": "textfield",
+      "required": false,
+      "title": "Global Suffix",
+      "description": "Text at the end of every password"
+    }
+  ],
+  "replaces": [
+    "raycast.memorable-generate-password",
+    "65517670-4c36-407c-827a-33688ce71d15"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

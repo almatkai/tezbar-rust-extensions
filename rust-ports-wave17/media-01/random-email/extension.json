@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.random-email",
+  "slug": "random-email",
+  "name": "Random Email",
+  "version": "0.1.0",
+  "description": "Makes a random email address and copies or pastes it.",
+  "author": "rkjaer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/random-email/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-copy",
+      "title": "Copy Random Email",
+      "subtitle": "Random Email",
+      "description": "Copy a new random address",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.random-email:generate-copy",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-paste",
+      "title": "Paste Random Email",
+      "subtitle": "Random Email",
+      "description": "Paste a new random address into the app in front",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.random-email:generate-paste",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "domain",
+      "type": "textfield",
+      "required": true,
+      "default": "mailinator.com",
+      "title": "Email domain",
+      "description": "The part after the @",
+      "placeholder": "example.com"
+    },
+    {
+      "name": "prefix",
+      "type": "textfield",
+      "required": false,
+      "title": "Email prefix",
+      "description": "Text before the random part",
+      "placeholder": "myprefix+"
+    }
+  ],
+  "replaces": [
+    "raycast.random-email",
+    "891d0888-9dbb-4e29-90a9-165fd27f2060"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

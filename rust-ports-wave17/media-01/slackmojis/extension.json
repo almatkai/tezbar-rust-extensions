@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.slackmojis",
+  "slug": "slackmojis",
+  "name": "Slackmojis",
+  "version": "0.1.0",
+  "description": "Finds custom emojis on slackmojis.com to copy or save.",
+  "author": "timoransky",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/slackmojis/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "slackmojis-search",
+      "title": "Slackmojis Search",
+      "description": "Find an emoji and copy or save it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.slackmojis:slackmojis-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.slackmojis",
+    "173c32a6-4df3-4569-96d6-ebadac7b03ff"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "shell.reveal",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

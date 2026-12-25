@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.two-factor-authentication-code-generator",
+  "slug": "two-factor-authentication-code-generator",
+  "name": "Two-Factor Authentication Code Generator",
+  "version": "0.1.0",
+  "description": "Shows the time-based 2FA codes of your accounts and copies or pastes them. Secrets are stored encrypted.",
+  "author": "cjdenio",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/two-factor-authentication-code-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Generate 2FA Code",
+      "description": "Show, copy and paste the current codes of your accounts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.two-factor-authentication-code-generator:index",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    },
+    {
+      "name": "backup",
+      "title": "Backup 2FA Codes",
+      "description": "Save your accounts to an unencrypted text file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.two-factor-authentication-code-generator:backup",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "restore",
+      "title": "Restore 2FA Codes",
+      "description": "Add the accounts from a backup file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.two-factor-authentication-code-generator:restore",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "copy",
+      "title": "Default Action",
+      "description": "What Enter does with a code.",
+      "data": [
+        {
+          "title": "Copy",
+          "value": "copy"
+        },
+        {
+          "title": "Paste",
+          "value": "paste"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.two-factor-authentication-code-generator",
+    "df3ec9d0-7173-48e2-8d55-0e6baacf9b5a"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "shell.reveal",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

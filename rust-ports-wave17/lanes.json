@@ -24,6 +24,20 @@
     "dashlane",
     "typographer"
   ],
+  "media-01": [
+    "ai-gen",
+    "youtube-thumbnail",
+    "fetch-youtube-transcript",
+    "two-factor-authentication-code-generator",
+    "obsidian-tasks",
+    "memorable-generate-password",
+    "slackmojis",
+    "passphrase-generator",
+    "icons8",
+    "pixabay",
+    "jira-search-self-hosted",
+    "random-email"
+  ],
   "developer-tools-02": [
     "cyberchef",
     "text-shortcuts",

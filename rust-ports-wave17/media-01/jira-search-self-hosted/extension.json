@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jira-search-self-hosted",
+  "slug": "jira-search-self-hosted",
+  "name": "Jira Search (Self-Hosted)",
+  "version": "0.1.0",
+  "description": "Finds issues, boards and projects on your own Jira server.",
+  "author": "emanguy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/jira-search-self-hosted/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "issue",
+      "title": "Search Issues",
+      "subtitle": "Jira Search (Self-Hosted)",
+      "description": "Find issues by words, project, type, status or assignee",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-search-self-hosted:issue",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-issues",
+      "title": "Open Issues",
+      "subtitle": "Jira Search (Self-Hosted)",
+      "description": "Find open issues that are assigned to you",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-search-self-hosted:open-issues",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "board",
+      "title": "Search Boards",
+      "subtitle": "Jira Search (Self-Hosted)",
+      "description": "Find boards by name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-search-self-hosted:board",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "project",
+      "title": "Search Projects",
+      "subtitle": "Jira Search (Self-Hosted)",
+      "description": "Find projects by name or key",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-search-self-hosted:project",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "domain",
+      "type": "textfield",
+      "required": true,
+      "title": "Jira Domain",
+      "description": "Address of your Jira without https://, for example jira.example.com or example.com/jira",
+      "placeholder": "my.atlassian.net"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Personal Access Token",
+      "description": "A personal access token from your Jira profile"
+    },
+    {
+      "name": "unsafeHTTPS",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Unsafe HTTPS",
+      "label": "Enable",
+      "description": "Accepts any certificate, also a forged one. Only for a server with a self-signed certificate in your own network."
+    },
+    {
+      "name": "defaultIncludeProjects",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Included Projects",
+      "description": "Only these projects, separated by commas. Used until you type @project in the search.",
+      "placeholder": "DEV, IT"
+    },
+    {
+      "name": "defaultExcludeProjects",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Excluded Projects",
+      "description": "Never these projects, separated by commas. Used until you type @project in the search.",
+      "placeholder": "OPS, ARCHIVE"
+    },
+    {
+      "name": "defaultIncludeStatuses",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Included Statuses",
+      "description": "Only these statuses, separated by commas. Used until you type !status in the search.",
+      "placeholder": "In Progress, To Do"
+    },
+    {
+      "name": "defaultExcludeStatuses",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Excluded Statuses",
+      "description": "Never these statuses, separated by commas. Used until you type !status in the search.",
+      "placeholder": "Done, Closed"
+    },
+    {
+      "name": "defaultIncludeIssueTypes",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Included Issue Types",
+      "description": "Only these issue types, separated by commas. Used until you type #type in the search.",
+      "placeholder": "Bug, Story"
+    },
+    {
+      "name": "defaultExcludeIssueTypes",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Excluded Issue Types",
+      "description": "Never these issue types, separated by commas. Used until you type #type in the search.",
+      "placeholder": "Epic, Spike"
+    },
+    {
+      "name": "defaultIncludeAssignees",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Included Assignees",
+      "description": "Only these assignees, separated by commas. Used until you type %assignee in the search.",
+      "placeholder": "dev@example.com, Jane Doe"
+    },
+    {
+      "name": "defaultExcludeAssignees",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Excluded Assignees",
+      "description": "Never these assignees, separated by commas. Used until you type %assignee in the search.",
+      "placeholder": "bot@example.com, Automation User"
+    }
+  ],
+  "replaces": [
+    "raycast.jira-search-self-hosted",
+    "29b59faa-ea2c-41d0-ae88-ac5415cb335e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

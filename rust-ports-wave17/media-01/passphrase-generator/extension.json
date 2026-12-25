@@ -1,0 +1,107 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.passphrase-generator",
+  "slug": "passphrase-generator",
+  "name": "Passphrase Generator",
+  "version": "0.1.0",
+  "description": "Makes passwords of a chosen strength or length: words, letters, digits or hexadecimal.",
+  "author": "omBratteng",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/passphrase-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "strength",
+      "title": "Generate Password by Strength",
+      "description": "Make passwords that are at least this strong",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.passphrase-generator:strength",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "length",
+      "title": "Generate Password by Length",
+      "description": "Make passwords with this many characters",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.passphrase-generator:length",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "specialCharacters",
+      "type": "textfield",
+      "required": false,
+      "default": "!\"#$%&'()*+,-./:;<=>?@[]^_`{|}~",
+      "title": "Special Characters",
+      "description": "Symbols that may occur in a password"
+    },
+    {
+      "name": "length",
+      "type": "textfield",
+      "required": false,
+      "default": "20",
+      "title": "Default password length",
+      "description": "Default number of characters"
+    },
+    {
+      "name": "strength",
+      "type": "textfield",
+      "required": false,
+      "default": "3",
+      "title": "Default password strength",
+      "description": "Default strength. Each step adds 32 bits."
+    },
+    {
+      "name": "delimiter",
+      "type": "textfield",
+      "required": false,
+      "default": "-",
+      "title": "Word delimiter",
+      "description": "What stands between words"
+    },
+    {
+      "name": "maxWordLength",
+      "type": "textfield",
+      "required": false,
+      "default": "8",
+      "title": "Max word length",
+      "description": "The most letters a word may have"
+    }
+  ],
+  "replaces": [
+    "raycast.passphrase-generator",
+    "d8fd232b-0a19-4d41-a04e-271739a6e137"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.youtube-thumbnail",
+  "slug": "youtube-thumbnail",
+  "name": "YouTube Thumbnail",
+  "version": "0.1.0",
+  "description": "Shows every size of a YouTube video's thumbnail to save or link to.",
+  "author": "bensomething",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/youtube-thumbnail/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-thumbnail",
+      "title": "Get Thumbnail",
+      "subtitle": "YouTube",
+      "description": "Save a video's thumbnail or copy its address",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "downloadLocation",
+          "type": "directory",
+          "required": true,
+          "default": "~/Downloads",
+          "title": "Download Location",
+          "description": "Folder for saved thumbnails. Empty means Downloads."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube-thumbnail:get-thumbnail",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.youtube-thumbnail",
+    "8c678aca-da47-4a8b-a3f9-f736c2d1a34f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.read",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

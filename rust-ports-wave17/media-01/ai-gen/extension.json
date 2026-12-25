@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ai-gen",
+  "slug": "ai-gen",
+  "name": "OpenAI Generator",
+  "version": "0.1.0",
+  "description": "Make and edit images and complete text with your own OpenAI API key.",
+  "author": "josephschmitt",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ai-gen/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "createImage",
+      "title": "Create Image",
+      "subtitle": "OpenAI Images",
+      "description": "Make images from a description",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-gen:createImage",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createImageVariation",
+      "title": "Create Image Variation",
+      "subtitle": "OpenAI Images",
+      "description": "Make images that resemble one of yours",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-gen:createImageVariation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createImageEdit",
+      "title": "Create Image Edit",
+      "subtitle": "OpenAI Images",
+      "description": "Change the masked part of an image as you describe",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-gen:createImageEdit",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "completeText",
+      "title": "Complete Text",
+      "subtitle": "OpenAI Text",
+      "description": "Continue a text or answer a prompt",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-gen:completeText",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "textfield",
+      "required": true,
+      "title": "API Key",
+      "description": "Your key from platform.openai.com. OpenAI charges your account for each request."
+    },
+    {
+      "name": "enableDrafts",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Drafts",
+      "label": "Enable drafts",
+      "description": "Keeps a prompt you have not sent yet for the next time."
+    },
+    {
+      "name": "storeValue",
+      "type": "checkbox",
+      "required": true,
+      "default": false,
+      "title": "Prompts",
+      "label": "Store prompt",
+      "description": "Starts with the prompt you sent last."
+    }
+  ],
+  "replaces": [
+    "raycast.ai-gen",
+    "092b2139-ba30-436d-a0fc-5452a6c23ba9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeImage",
+    "shell.reveal",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

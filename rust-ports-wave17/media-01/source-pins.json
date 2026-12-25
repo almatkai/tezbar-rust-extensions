@@ -1,0 +1,202 @@
+[
+  {
+    "slug": "ai-gen",
+    "storeId": "092b2139-ba30-436d-a0fc-5452a6c23ba9",
+    "storeUrl": "https://www.raycast.com/josephschmitt/ai-gen",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ai-gen/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "createImage": "view",
+      "createImageVariation": "view",
+      "createImageEdit": "view",
+      "completeText": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "youtube-thumbnail",
+    "storeId": "8c678aca-da47-4a8b-a3f9-f736c2d1a34f",
+    "storeUrl": "https://www.raycast.com/bensomething/youtube-thumbnail",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/youtube-thumbnail/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-thumbnail": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fetch-youtube-transcript",
+    "storeId": "068d32a2-db04-46f7-ad86-fde45650a7bb",
+    "storeUrl": "https://www.raycast.com/apoorv_khandelwal/fetch-youtube-transcript",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fetch-youtube-transcript/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "fetch-youtube-transcript": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "fetch-transcript"
+    ]
+  },
+  {
+    "slug": "two-factor-authentication-code-generator",
+    "storeId": "df3ec9d0-7173-48e2-8d55-0e6baacf9b5a",
+    "storeUrl": "https://www.raycast.com/cjdenio/two-factor-authentication-code-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/two-factor-authentication-code-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "backup": "view",
+      "restore": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "obsidian-tasks",
+    "storeId": "a7a454c5-e043-4d78-89d3-1f5a436b3b13",
+    "storeUrl": "https://www.raycast.com/ozencb/obsidian-tasks",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/obsidian-tasks/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-tasks": "view",
+      "add-task": "view",
+      "quick-add-task": "no-view",
+      "edit-task": "view",
+      "mark-done": "view",
+      "menubar-item": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "colorify",
+    "storeId": "b10d14c4-8725-441c-ab54-a5d35d4eef07",
+    "storeUrl": "https://www.raycast.com/EvanZhouDev/colorify",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/colorify/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-theme": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "memorable-generate-password",
+    "storeId": "65517670-4c36-407c-827a-33688ce71d15",
+    "storeUrl": "https://www.raycast.com/gandli/memorable-generate-password",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/memorable-generate-password/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "slackmojis",
+    "storeId": "173c32a6-4df3-4569-96d6-ebadac7b03ff",
+    "storeUrl": "https://www.raycast.com/timoransky/slackmojis",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/slackmojis/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "slackmojis-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "passphrase-generator",
+    "storeId": "d8fd232b-0a19-4d41-a04e-271739a6e137",
+    "storeUrl": "https://www.raycast.com/omBratteng/passphrase-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/passphrase-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "strength": "view",
+      "length": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "icons8",
+    "storeId": "930b7a34-ed08-495c-aac0-2c2b49d41ec1",
+    "storeUrl": "https://www.raycast.com/yug2005/icons8",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/icons8/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-icons": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pixabay",
+    "storeId": "dd8b2f85-83a1-47da-b20e-5e2e94e1ae56",
+    "storeUrl": "https://www.raycast.com/tonka3000/pixabay",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pixabay/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "searchimages": "view",
+      "searchvideos": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jira-search-self-hosted",
+    "storeId": "29b59faa-ea2c-41d0-ae88-ac5415cb335e",
+    "storeUrl": "https://www.raycast.com/emanguy/jira-search-self-hosted",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jira-search-self-hosted/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "issue": "view",
+      "open-issues": "view",
+      "board": "view",
+      "project": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "random-email",
+    "storeId": "891d0888-9dbb-4e29-90a9-165fd27f2060",
+    "storeUrl": "https://www.raycast.com/rkjaer/random-email",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/random-email/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-copy": "no-view",
+      "generate-paste": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

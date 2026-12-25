@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pixabay",
+  "slug": "pixabay",
+  "name": "Pixabay",
+  "version": "0.1.0",
+  "description": "Finds free photos and videos on Pixabay to look at, save or copy.",
+  "author": "tonka3000",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pixabay/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchimages",
+      "title": "Search Images",
+      "subtitle": "Pixabay",
+      "description": "Find photos, illustrations and vector images",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.pixabay:searchimages",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchvideos",
+      "title": "Search Videos",
+      "subtitle": "Pixabay",
+      "description": "Find films and animations",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.pixabay:searchvideos",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apikey",
+      "type": "password",
+      "required": true,
+      "title": "API key",
+      "description": "Your free key from pixabay.com/api/docs",
+      "placeholder": "API key from pixabay.com"
+    },
+    {
+      "name": "downloadFolder",
+      "type": "directory",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Download Folder",
+      "label": "Download Folder",
+      "description": "Folder for saved images and videos"
+    },
+    {
+      "name": "showinfinder",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show In Finder after Download",
+      "description": "Shows a saved file in its folder"
+    },
+    {
+      "name": "safeSearch",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Enable Safe Search",
+      "description": "Leaves out results that are not suitable for all ages"
+    },
+    {
+      "name": "resultsPerPage",
+      "type": "textfield",
+      "required": false,
+      "default": "50",
+      "title": "Results per Page",
+      "label": "Results per Page",
+      "description": "How many results are loaded at once, from 3 to 200"
+    }
+  ],
+  "replaces": [
+    "raycast.pixabay",
+    "dd8b2f85-83a1-47da-b20e-5e2e94e1ae56"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.writeImage",
+    "shell.reveal",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

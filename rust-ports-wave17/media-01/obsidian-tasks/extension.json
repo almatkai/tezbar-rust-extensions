@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.obsidian-tasks",
+  "slug": "obsidian-tasks",
+  "name": "Obsidian Tasks",
+  "version": "0.1.0",
+  "description": "Lists, adds, edits and completes the tasks of an Obsidian note in the format of the Tasks plugin.",
+  "author": "ozencb",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/obsidian-tasks/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-tasks",
+      "title": "List Tasks",
+      "description": "Show the open tasks in your file",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "showDescriptionInDetails",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Show Description",
+          "label": "Show description in details panel",
+          "description": "Shows the full text of the task in the panel"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.obsidian-tasks:list-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-task",
+      "title": "Add Task",
+      "description": "Add a task with dates, priority and tags",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.obsidian-tasks:add-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-add-task",
+      "title": "Quick Add Task",
+      "description": "Add a task without opening a form",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "description",
+          "placeholder": "Reminder",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "date",
+          "placeholder": "Date",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "tags",
+          "placeholder": "Tags",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.obsidian-tasks:quick-add-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "edit-task",
+      "title": "Edit Task",
+      "description": "Choose a task and change it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.obsidian-tasks:edit-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "mark-done",
+      "title": "Mark Task Done",
+      "description": "Choose a task and mark it as done",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.obsidian-tasks:mark-done",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menubar-item",
+      "title": "Toggle Menubar",
+      "description": "Show your most important task in the menu bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.obsidian-tasks:menubar-item",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "filePath",
+      "type": "file",
+      "required": true,
+      "title": "Tasks File In Your Vault",
+      "description": "The Markdown file that holds your tasks"
+    },
+    {
+      "name": "showDueDate",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show Due Date in Menubar",
+      "label": "Show due date",
+      "description": "Adds the due date to the task in the menu bar"
+    },
+    {
+      "name": "menubarTaskCount",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show Task Count in Menubar",
+      "label": "Show task count",
+      "description": "Shows how many tasks are open in place of the task"
+    },
+    {
+      "name": "showIcon",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show Icon in Menubar",
+      "label": "Show icon",
+      "description": "Shows the priority sign in front of the task"
+    },
+    {
+      "name": "sortByPriority",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Sort by Priority",
+      "label": "Sort by priority",
+      "description": "Puts the most important tasks first"
+    },
+    {
+      "name": "showOnlyCurrent",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show Only Current Tasks",
+      "label": "Show only current tasks",
+      "description": "Leaves out tasks that are not due or scheduled yet"
+    },
+    {
+      "name": "maxMenubarDescriptionLength",
+      "type": "textfield",
+      "required": true,
+      "default": "30",
+      "title": "Max Description Length",
+      "description": "How many characters of a task the menu shows",
+      "placeholder": "30"
+    },
+    {
+      "name": "refreshIntervalInMinutes",
+      "type": "textfield",
+      "required": true,
+      "default": "1",
+      "title": "Refresh Interval",
+      "description": "How many minutes pass before the file is read again",
+      "placeholder": "1"
+    }
+  ],
+  "replaces": [
+    "raycast.obsidian-tasks",
+    "a7a454c5-e043-4d78-89d3-1f5a436b3b13"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "window.launchCommand",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

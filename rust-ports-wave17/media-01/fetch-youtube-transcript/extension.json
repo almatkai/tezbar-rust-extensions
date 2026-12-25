@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fetch-youtube-transcript",
+  "slug": "fetch-youtube-transcript",
+  "name": "Fetch YouTube Transcript",
+  "version": "0.1.0",
+  "description": "Save or copy the transcript of a YouTube video as plain text with yt-dlp.",
+  "author": "apoorv_khandelwal",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fetch-youtube-transcript/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "fetch-youtube-transcript",
+      "title": "Fetch YouTube Transcript",
+      "description": "Save or copy the transcript of a video",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "videoUrl",
+          "type": "text",
+          "required": true,
+          "placeholder": "Enter YouTube video URL"
+        },
+        {
+          "name": "action",
+          "type": "dropdown",
+          "required": false,
+          "placeholder": "Default Action",
+          "default": "save",
+          "data": [
+            {
+              "title": "Save to txt file",
+              "value": "save"
+            },
+            {
+              "title": "Copy to clipboard",
+              "value": "copy"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.fetch-youtube-transcript:fetch-youtube-transcript",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "ytDlpPath",
+      "type": "file",
+      "required": false,
+      "title": "yt-dlp Path",
+      "description": "Where yt-dlp is. Leave empty to look for it in the usual places."
+    },
+    {
+      "name": "defaultDownloadFolder",
+      "type": "directory",
+      "required": false,
+      "title": "Default Download Folder",
+      "description": "Folder for saved transcripts. Empty means Downloads.",
+      "placeholder": "~/Downloads"
+    },
+    {
+      "name": "defaultLanguage",
+      "type": "dropdown",
+      "required": true,
+      "default": "en",
+      "title": "Default Language",
+      "description": "Language of the transcript, if the video has it.",
+      "data": [
+        {
+          "title": "English",
+          "value": "en"
+        },
+        {
+          "title": "Arabic",
+          "value": "ar"
+        },
+        {
+          "title": "Bengali",
+          "value": "bn"
+        },
+        {
+          "title": "Chinese",
+          "value": "zh"
+        },
+        {
+          "title": "French",
+          "value": "fr"
+        },
+        {
+          "title": "German",
+          "value": "de"
+        },
+        {
+          "title": "Hindi",
+          "value": "hi"
+        },
+        {
+          "title": "Italian",
+          "value": "it"
+        },
+        {
+          "title": "Japanese",
+          "value": "ja"
+        },
+        {
+          "title": "Korean",
+          "value": "ko"
+        },
+        {
+          "title": "Marathi",
+          "value": "mr"
+        },
+        {
+          "title": "Portuguese",
+          "value": "pt"
+        },
+        {
+          "title": "Russian",
+          "value": "ru"
+        },
+        {
+          "title": "Spanish",
+          "value": "es"
+        },
+        {
+          "title": "Tamil",
+          "value": "ta"
+        },
+        {
+          "title": "Urdu",
+          "value": "ur"
+        }
+      ]
+    },
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "save",
+      "title": "Default Action",
+      "description": "What happens when you choose no action.",
+      "placeholder": "The default action used in the command",
+      "data": [
+        {
+          "title": "Save to txt file",
+          "value": "save"
+        },
+        {
+          "title": "Copy to clipboard",
+          "value": "copy"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.fetch-youtube-transcript",
+    "068d32a2-db04-46f7-ad86-fde45650a7bb"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}
