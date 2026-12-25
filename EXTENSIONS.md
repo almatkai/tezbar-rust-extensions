@@ -1,4 +1,4 @@
-# 989 extensions
+# 992 extensions
 
 | Extension | What it does | Source |
 | --- | --- | --- |
@@ -21,6 +21,7 @@
 | [Anki](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/anki-v0.1.0) | Browse, study, add and edit Anki cards and view collection stats through AnkiConnect. | [rust-ports-legacy/knowledge-and-study](rust-ports-legacy/knowledge-and-study) |
 | [Antd](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/antd-open-browser-v0.1.0) | Browse the components of Ant Design with a preview, and open their documentation. | [rust-ports-wave16/docs-d](rust-ports-wave16/docs-d) |
 | [Anybox](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/anybox-v0.1.0) | Search and save bookmarks in Anybox: save the current browser tab, clipboard or notes with tags and folders, and toggle Anydock. | [rust-ports-legacy/local-app-tools](rust-ports-legacy/local-app-tools) |
+| [Anytype](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/anytype-v0.1.0) | Work with channels, objects, types and collections of the Anytype app on this computer. | [rust-ports-wave17/applications-03](rust-ports-wave17/applications-03) |
 | [Apify](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/apify-v0.1.0) | Look at your Apify Actors and their runs. | [rust-ports-wave14/team-work](rust-ports-wave14/team-work) |
 | [APIs Guru Search](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/apis-guru-search-v0.1.0) | Browse the APIs.guru directory of public APIs, read their details and copy links to OpenAPI specs. | [rust-ports-wave14/names-packages](rust-ports-wave14/names-packages) |
 | [App Icon Generator](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/app-icon-generator-v0.1.0) | Turn one image into app icons in every size for iOS, macOS, Android, Windows, watchOS, tvOS, Chrome and game stores. | [rust-ports-wave13/file-tools](rust-ports-wave13/file-tools) |
@@ -63,6 +64,7 @@
 | [Bitrise](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/bitrise-v0.1.0) | Follow your Bitrise builds, start new ones, list your apps and search the Step Library. | [rust-ports-wave16/ops-b](rust-ports-wave16/ops-b) |
 | [Blackr](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/blackr-v0.1.0) | Makes the main display black for a while, so you can clean it and see dust and smudges. | [rust-ports-wave15/windows-system](rust-ports-wave15/windows-system) |
 | [Blockchain Gas Tracker](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/blockchain-gas-tracker-v0.1.0) | See current gas prices on Ethereum, Polygon and BNB Smart Chain and what a transaction would cost. | [rust-ports-wave16/markets](rust-ports-wave16/markets) |
+| [Bluesky](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/bluesky-v0.1.0) | Read, write and search on Bluesky, with new notifications in the menu bar. | [rust-ports-wave17/applications-03](rust-ports-wave17/applications-03) |
 | [Board Game Geek](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/board-game-geek-v0.1.0) | Search BoardGameGeek and read about a game: players, playing time and description. Needs a BoardGameGeek access token. | [rust-ports-wave14/games-info](rust-ports-wave14/games-info) |
 | [Bootstrap Icons](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/bootstrap-icons-v0.1.0) | Search Bootstrap Icons and copy a name, SVG, sprite, image or font tag. AI can suggest icons. | [rust-ports-wave14/icons-design](rust-ports-wave14/icons-design) |
 | [Botpress](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/botpress-v0.1.0) | List your Botpress chatbots and open them in Botpress Studio or the dashboard. | [rust-ports-wave15/ai-services-b](rust-ports-wave15/ai-services-b) |
@@ -819,6 +821,7 @@
 | [Teamwork](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/teamwork-v0.1.0) | Find the Teamwork.com tasks assigned to you and control your timers. | [rust-ports-wave14/team-work](rust-ports-wave14/team-work) |
 | [TechCrunch](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/techcrunch-v0.1.0) | The newest articles about startups and technology from TechCrunch. | [rust-ports-wave16/news-b](rust-ports-wave16/news-b) |
 | [Techmeme](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/techmeme-v0.1.0) | Tech news from the Techmeme front page and its newest-first River, with all related coverage. | [rust-ports-wave15/news](rust-ports-wave15/news) |
+| [Telegram](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/telegram-v0.1.0) | Read your Telegram chats, send messages and files, and keep notes in Saved Messages. | [rust-ports-wave17/applications-03](rust-ports-wave17/applications-03) |
 | [TempMail](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/tempmail-v0.1.0) | Temporary Mail.tm addresses that can renew themselves, with message reading and attachment downloads. | [rust-ports-wave13/mail-and-images](rust-ports-wave13/mail-and-images) |
 | [Temporary Email](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/temporary-email-v0.1.0) | Create a disposable temporary email address with maildrop.cc or harakirimail.com and copy it. | [rust-ports-legacy/service-lookup](rust-ports-legacy/service-lookup) |
 | [Terminal](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/terminal-v0.1.0) | Open a new window or new tab in the macOS Terminal app with a hotkey. | [rust-ports-legacy/terminal-utilities](rust-ports-legacy/terminal-utilities) |

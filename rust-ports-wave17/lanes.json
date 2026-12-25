@@ -49,6 +49,11 @@
     "svgr",
     "quick-latex"
   ],
+  "applications-03": [
+    "anytype",
+    "bluesky",
+    "telegram"
+  ],
   "other-01": [
     "lark",
     "flutter-documentation-search",

@@ -1,0 +1,149 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.telegram",
+  "slug": "telegram",
+  "name": "Telegram",
+  "version": "0.1.0",
+  "description": "Read your Telegram chats, send messages and files, and keep notes in Saved Messages.",
+  "author": "ikupenov",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/telegram/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "authenticate",
+      "title": "Authenticate with Telegram",
+      "description": "Sign in with a QR code, or sign out.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.telegram:authenticate",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "browse-chats",
+      "title": "Browse Chats",
+      "description": "See your chats and read their messages.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.telegram:browse-chats",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "send-message",
+      "title": "Send Message",
+      "description": "Send text or files to a chat.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.telegram:send-message",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "view-saved-messages",
+      "title": "View Saved Messages",
+      "description": "Read and search your Saved Messages.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.telegram:view-saved-messages",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    },
+    {
+      "name": "send-saved-message",
+      "title": "Send to Saved Messages",
+      "description": "Put text or files into your Saved Messages.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.telegram:send-saved-message",
+        "recommendation": 0
+      },
+      "refreshMs": 2000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiId",
+      "type": "textfield",
+      "required": true,
+      "title": "API ID",
+      "description": "The number of your own app. Create one at https://my.telegram.org/apps under API development tools.",
+      "placeholder": "12345678"
+    },
+    {
+      "name": "apiHash",
+      "type": "password",
+      "required": true,
+      "title": "API Hash",
+      "description": "The API hash of the same app, 32 letters and digits.",
+      "placeholder": "abcdef1234567890abcdef1234567890"
+    },
+    {
+      "name": "openRouterApiKey",
+      "type": "password",
+      "required": false,
+      "title": "OpenRouter API Key",
+      "description": "Not used by this version. It belongs to the AI tools of the original extension.",
+      "placeholder": "sk-or-v1-..."
+    }
+  ],
+  "replaces": [
+    "raycast.telegram",
+    "9ba553f3-58be-42f1-9a74-736504733a41"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

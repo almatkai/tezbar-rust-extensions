@@ -1,0 +1,78 @@
+[
+  {
+    "slug": "anytype",
+    "storeId": "ab307318-3602-482d-b93c-688bbe6b8c20",
+    "storeUrl": "https://www.raycast.com/any/anytype",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/anytype/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "create-object": "view",
+      "browse-spaces": "view",
+      "search-anytype": "view",
+      "add-to-list": "view",
+      "create-type": "view"
+    },
+    "aiToolsNotPorted": [
+      "add-to-list",
+      "create-object",
+      "get-members",
+      "get-object",
+      "get-list-items",
+      "get-spaces",
+      "get-types",
+      "remove-from-list",
+      "search-anytype",
+      "search-space",
+      "solve-challenge",
+      "start-challenge"
+    ]
+  },
+  {
+    "slug": "bluesky",
+    "storeId": "818cfc13-c5bb-4f15-b14c-fcb7ed51dbae",
+    "storeUrl": "https://www.raycast.com/dharamkapila/bluesky",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bluesky/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "menu-bar-notifications": "menu-bar",
+      "home": "view",
+      "timeline": "view",
+      "search": "view",
+      "new-post": "view",
+      "notifications": "view",
+      "recent-posts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "telegram",
+    "storeId": "9ba553f3-58be-42f1-9a74-736504733a41",
+    "storeUrl": "https://www.raycast.com/ikupenov/telegram",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/telegram/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "authenticate": "view",
+      "browse-chats": "view",
+      "send-message": "view",
+      "view-saved-messages": "view",
+      "send-saved-message": "view"
+    },
+    "aiToolsNotPorted": [
+      "browse-chats",
+      "read-messages",
+      "send-message",
+      "analyze-messages"
+    ]
+  }
+]

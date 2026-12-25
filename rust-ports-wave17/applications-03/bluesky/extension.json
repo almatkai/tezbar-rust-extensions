@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bluesky",
+  "slug": "bluesky",
+  "name": "Bluesky",
+  "version": "0.1.0",
+  "description": "Read, write and search on Bluesky, with new notifications in the menu bar.",
+  "author": "dharamkapila",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bluesky/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "menu-bar-notifications",
+      "title": "Menu Bar Notifications",
+      "description": "Shows the number of new notifications in the menu bar or tray.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bluesky:menu-bar-notifications",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "home",
+      "title": "Home",
+      "description": "Everything this extension can show, in one list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bluesky:home",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "timeline",
+      "title": "Timeline",
+      "description": "Posts from the accounts you follow.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bluesky:timeline",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search",
+      "description": "Find people and posts.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "searchTerm",
+          "placeholder": "person or entity",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bluesky:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "new-post",
+      "title": "New Post",
+      "description": "Write a public post.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bluesky:new-post",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notifications",
+      "title": "Notifications",
+      "description": "See likes, replies and new followers.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bluesky:notifications",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-posts",
+      "title": "Recent Posts",
+      "description": "The latest posts of an account, or your own.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "handle",
+          "placeholder": "@handle",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bluesky:recent-posts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "service",
+      "type": "textfield",
+      "required": true,
+      "default": "https://bsky.social",
+      "title": "Bluesky Service URL",
+      "description": "The address of your server. Most accounts use https://bsky.social.",
+      "placeholder": "https://bsky.social"
+    },
+    {
+      "name": "accountId",
+      "type": "textfield",
+      "required": true,
+      "title": "Bluesky Email or Handle",
+      "description": "The handle or email address of your account.",
+      "placeholder": "bsky.app"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "App Password",
+      "description": "An app password from the Bluesky settings, not the password of your account.",
+      "placeholder": "xxxx-xxxx-xxxx-xxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.bluesky",
+    "818cfc13-c5bb-4f15-b14c-fcb7ed51dbae"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}
