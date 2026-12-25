@@ -8,5 +8,16 @@
     "prompt-stash",
     "markdown-to-rich-text",
     "unitex"
+  ],
+  "developer-tools-02": [
+    "cyberchef",
+    "text-shortcuts",
+    "transform",
+    "hexlify",
+    "exif",
+    "skills",
+    "sesh",
+    "svgr",
+    "quick-latex"
   ]
 }

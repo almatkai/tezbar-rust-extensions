@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hexlify",
+  "slug": "hexlify",
+  "name": "Hexlify",
+  "version": "0.1.0",
+  "description": "Turn copied text into hexadecimal digits, or hexadecimal digits back into text.",
+  "author": "gkpln3",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hexlify/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "hexlify",
+      "title": "Hexlify",
+      "description": "Turn the copied text into hexadecimal digits",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hexlify:hexlify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unhexlify",
+      "title": "Unhexlify",
+      "description": "Turn copied hexadecimal digits back into text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hexlify:unhexlify",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.hexlify",
+    "91c9f179-2956-4d07-9f2f-a5e27ffb8ac5"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

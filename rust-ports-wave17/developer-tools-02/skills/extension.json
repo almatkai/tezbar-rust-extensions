@@ -1,0 +1,138 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.skills",
+  "slug": "skills",
+  "name": "Skills",
+  "version": "0.1.0",
+  "description": "Find and install skills for AI agents from skills.sh, manage installed skills and plugins, and check skill packages.",
+  "author": "keito4",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/skills/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-skills",
+      "title": "Search Skills",
+      "subtitle": "Skills",
+      "description": "Search skills.sh, read a skill and install it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.skills:search-skills",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-skills",
+      "title": "Manage Skills",
+      "subtitle": "Skills",
+      "description": "See installed skills, their updates and sources, and remove them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.skills:manage-skills",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-plugins",
+      "title": "Manage Plugins",
+      "subtitle": "Skills",
+      "description": "See, switch and remove the plugins of Claude Code and Codex",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.skills:manage-plugins",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "inspect-agent-package",
+      "title": "Inspect Agent Package",
+      "subtitle": "Skills",
+      "description": "Check the folder of a skill or plugin for mistakes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.skills:inspect-agent-package",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "customNpxPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom npx Path",
+      "description": "The npx program to use if it is not found by itself",
+      "placeholder": "e.g., /opt/homebrew/bin/npx or ~/.local/bin/npx"
+    },
+    {
+      "name": "githubToken",
+      "type": "password",
+      "required": false,
+      "title": "GitHub Personal Access Token",
+      "description": "Raises the number of requests that GitHub allows from 60 to 5,000 an hour"
+    },
+    {
+      "name": "disableSkillsCliTelemetry",
+      "type": "checkbox",
+      "required": false,
+      "title": "Disable Skills CLI Telemetry",
+      "label": "Opt out of Skills CLI telemetry",
+      "description": "Asks the Skills program not to send anonymous usage data"
+    },
+    {
+      "name": "defaultAgents",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Agents",
+      "description": "Names of agents that are chosen at first when you install a skill, with commas between them, such as Claude Code, Windsurf",
+      "placeholder": "e.g., Claude Code, Windsurf"
+    }
+  ],
+  "replaces": [
+    "raycast.skills",
+    "dda1492b-5cff-4f5b-a1ee-75c6b9361138"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

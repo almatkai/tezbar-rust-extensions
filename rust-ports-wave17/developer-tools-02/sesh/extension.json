@@ -1,0 +1,145 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sesh",
+  "slug": "sesh",
+  "name": "Sesh",
+  "version": "0.1.0",
+  "description": "Switch between tmux sessions and windows with sesh, and open Git worktrees for GitHub issues and pull requests.",
+  "author": "joshmedeski",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sesh/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "cmd-connect",
+      "title": "Connect to Session",
+      "subtitle": "Sesh",
+      "description": "Find a session, a folder or an alias and connect to it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.sesh:cmd-connect",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cmd-connect-window",
+      "title": "Connect to Window",
+      "subtitle": "Sesh",
+      "description": "Find a tmux window in any session and go to it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.sesh:cmd-connect-window",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cmd-search",
+      "title": "Search Sessions and Windows",
+      "subtitle": "Sesh",
+      "description": "Search sessions and all their windows in one list",
+      "mode": "view",
+      "keywords": [
+        "everything",
+        "all"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.sesh:cmd-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cmd-connect-browser-worktree",
+      "title": "Connect to Worktree from Browser",
+      "subtitle": "Sesh",
+      "description": "Open the worktree for the GitHub issue or pull request in the browser",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.sesh:cmd-connect-browser-worktree",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cmd-connect-clipboard-worktree",
+      "title": "Connect to Worktree from Clipboard",
+      "subtitle": "Sesh",
+      "description": "Open the worktree for a copied link to a GitHub issue or pull request",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.sesh:cmd-connect-clipboard-worktree",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openWithApp",
+      "type": "appPicker",
+      "required": true,
+      "default": "Terminal",
+      "title": "Open With",
+      "description": "The terminal that comes to the front after connecting (macOS)"
+    },
+    {
+      "name": "environmentPath",
+      "type": "textfield",
+      "required": true,
+      "default": "/usr/local/bin:/usr/bin:/opt/homebrew/bin:/run/current-system/sw/bin",
+      "title": "Environment Path",
+      "description": "More folders to look for sesh and tmux, separated by a colon, or by a semicolon on Windows"
+    }
+  ],
+  "replaces": [
+    "raycast.sesh",
+    "4348760b-934a-4803-9a0b-973d56dabfa5"
+  ],
+  "capabilities": [
+    "window.visibility",
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

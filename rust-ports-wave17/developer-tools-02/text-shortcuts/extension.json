@@ -1,0 +1,430 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.text-shortcuts",
+  "slug": "text-shortcuts",
+  "name": "Text Shortcuts",
+  "version": "0.1.0",
+  "description": "Change selected or copied text with ready and own shortcuts: letter case, Markdown, encoding, formatting and more.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/text-shortcuts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "run-shortcut-now",
+      "title": "Run Shortcut Now",
+      "subtitle": "Text Shortcuts",
+      "description": "Build a shortcut and run it on the selected or copied text at once",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "primaryAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "Paste",
+          "title": "Primary Action",
+          "description": "What happens with the result first",
+          "data": [
+            {
+              "title": "Paste to Active App",
+              "value": "Paste"
+            },
+            {
+              "title": "Copy to Clipboard",
+              "value": "Copy"
+            }
+          ]
+        },
+        {
+          "name": "closeMainWindow",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Window",
+          "label": "Keep Tezbar closed afterwards",
+          "description": "Turn this off to see Tezbar again after a shortcut has run"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.text-shortcuts:run-shortcut-now",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shortcut-library",
+      "title": "Shortcut Library",
+      "subtitle": "Text Shortcuts",
+      "description": "Find, run, edit and remove text shortcuts",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "layout",
+          "type": "dropdown",
+          "required": true,
+          "default": "Grid",
+          "title": "Layout",
+          "description": "Whether the library is a grid or a list",
+          "data": [
+            {
+              "title": "Grid",
+              "value": "Grid"
+            },
+            {
+              "title": "List",
+              "value": "List"
+            }
+          ]
+        },
+        {
+          "name": "columns",
+          "type": "dropdown",
+          "required": false,
+          "default": "8",
+          "title": "Grid Columns",
+          "description": "How many shortcuts stand in a row of the grid",
+          "data": [
+            {
+              "title": "1",
+              "value": "1"
+            },
+            {
+              "title": "2",
+              "value": "2"
+            },
+            {
+              "title": "3",
+              "value": "3"
+            },
+            {
+              "title": "4",
+              "value": "4"
+            },
+            {
+              "title": "5",
+              "value": "5"
+            },
+            {
+              "title": "6",
+              "value": "6"
+            },
+            {
+              "title": "7",
+              "value": "7"
+            },
+            {
+              "title": "8",
+              "value": "8"
+            }
+          ]
+        },
+        {
+          "name": "itemInset",
+          "type": "dropdown",
+          "required": false,
+          "default": "sm",
+          "title": "Grid Icon Margin",
+          "description": "The space around the icons of the grid",
+          "data": [
+            {
+              "title": "No Inset",
+              "value": ""
+            },
+            {
+              "title": "Small",
+              "value": "sm"
+            },
+            {
+              "title": "Medium",
+              "value": "md"
+            },
+            {
+              "title": "Large",
+              "value": "lg"
+            }
+          ]
+        },
+        {
+          "name": "primaryAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "Paste",
+          "title": "Primary Action",
+          "description": "What happens with the result first",
+          "data": [
+            {
+              "title": "Paste to Active App",
+              "value": "Paste"
+            },
+            {
+              "title": "Copy to Clipboard",
+              "value": "Copy"
+            }
+          ]
+        },
+        {
+          "name": "closeMainWindow",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Window",
+          "label": "Keep Tezbar closed afterwards",
+          "description": "Turn this off to see Tezbar again after a shortcut has run"
+        },
+        {
+          "name": "rememberTag",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Remember the tag filter",
+          "description": "Opens the library with the tag that was chosen last"
+        },
+        {
+          "name": "showDetail",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show a preview",
+          "description": "Shows beside the list what a shortcut makes of the copied text"
+        },
+        {
+          "name": "showTag",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Show tags",
+          "description": "Shows the first tag of each shortcut in the list"
+        },
+        {
+          "name": "annotation",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Built-in Shortcuts",
+          "label": "Annotation",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "caser",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Case",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "coder",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Encode & Decode",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "deletion",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Deletion",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "format",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Format",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "markdown",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Markdown",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "time",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Time",
+          "description": "Shows the built-in shortcuts of this group"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.text-shortcuts:shortcut-library",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shortcut-library-menu-bar",
+      "title": "Shortcut Library Menu Bar",
+      "subtitle": "Text Shortcuts",
+      "description": "Run text shortcuts from the menu bar or the system tray",
+      "mode": "menu-bar",
+      "preferences": [
+        {
+          "name": "primaryAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "Paste",
+          "title": "Primary Action",
+          "description": "What happens with the result first",
+          "data": [
+            {
+              "title": "Paste to Active App",
+              "value": "Paste"
+            },
+            {
+              "title": "Copy to Clipboard",
+              "value": "Copy"
+            }
+          ]
+        },
+        {
+          "name": "annotation",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Built-in Shortcuts",
+          "label": "Annotation",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "caser",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Case",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "coder",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Encode & Decode",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "deletion",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Deletion",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "format",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Format",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "markdown",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Markdown",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "replacement",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Replacement",
+          "description": "Shows your own shortcuts of this group"
+        },
+        {
+          "name": "time",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Time",
+          "description": "Shows the built-in shortcuts of this group"
+        },
+        {
+          "name": "other",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Other",
+          "description": "Shows your own shortcuts of this group"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.text-shortcuts:shortcut-library-menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-shortcut",
+      "title": "Create Shortcut",
+      "subtitle": "Text Shortcuts",
+      "description": "Save a new shortcut made of several steps",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.text-shortcuts:create-shortcut",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.text-shortcuts",
+    "2afe774b-feb8-460f-abe9-ca46314c2678"
+  ],
+  "capabilities": [
+    "window.visibility",
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

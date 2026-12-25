@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.exif",
+  "slug": "exif",
+  "name": "Exif Viewer",
+  "version": "0.1.0",
+  "description": "See the EXIF and other metadata of a copied image, a file, a web address or the image in the browser.",
+  "author": "j3lte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/exif/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-exif-data-for-image",
+      "title": "Show Metadata for Image",
+      "subtitle": "Exif Viewer",
+      "description": "Show the metadata of a copied image, a file or a web address",
+      "mode": "view",
+      "arguments": [
+        {
+          "type": "text",
+          "name": "url",
+          "description": "The web address or the full path of an image",
+          "placeholder": "Address or path (optional)",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.exif:show-exif-data-for-image",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-exif-data-for-image-browser",
+      "title": "Show Metadata for Image (Browser Extension)",
+      "subtitle": "Exif Viewer",
+      "description": "Show the metadata of the image that is open in the browser",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.exif:show-exif-data-for-image-browser",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.exif",
+    "17a77a44-7645-4669-a083-fd640daf2866"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

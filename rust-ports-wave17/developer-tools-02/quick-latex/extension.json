@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quick-latex",
+  "slug": "quick-latex",
+  "name": "LaTeX to Image",
+  "version": "0.1.0",
+  "description": "Type a LaTeX formula, see it at once and copy it as a picture file.",
+  "author": "Noamko",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/quick-latex/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "quick-latex",
+      "title": "Quick LaTeX",
+      "subtitle": "Quick LaTeX",
+      "description": "Type a formula and copy it as a picture",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "latex",
+          "type": "text",
+          "required": false,
+          "placeholder": "LaTeX"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "background",
+          "type": "textfield",
+          "required": true,
+          "default": "transparent",
+          "title": "Background Color",
+          "description": "A colour name such as white, or transparent"
+        },
+        {
+          "name": "svgWidth",
+          "type": "textfield",
+          "required": false,
+          "default": "500",
+          "title": "SVG Width",
+          "description": "The width written into a copied SVG; empty keeps its own"
+        },
+        {
+          "name": "svgHeight",
+          "type": "textfield",
+          "required": false,
+          "default": "500",
+          "title": "SVG Height",
+          "description": "The height written into a copied SVG; empty keeps its own"
+        },
+        {
+          "name": "svgViewbox",
+          "type": "textfield",
+          "required": false,
+          "default": "0 0 50 50",
+          "title": "SVG View Box",
+          "description": "The view box written into a copied SVG; empty keeps its own"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-latex:quick-latex",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.quick-latex",
+    "891cd7b9-8c3d-4fb0-9223-4e202867c069"
+  ],
+  "capabilities": [
+    "clipboard.writeFiles"
+  ],
+  "artifacts": {},
+  "files": {}
+}

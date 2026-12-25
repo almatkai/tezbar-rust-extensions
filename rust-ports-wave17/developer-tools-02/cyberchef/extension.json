@@ -1,0 +1,1098 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cyberchef",
+  "slug": "cyberchef",
+  "name": "CyberChef",
+  "version": "0.1.0",
+  "description": "Open selected or copied text in CyberChef with a ready recipe: encode, decode, convert, hash, format and extract.",
+  "author": "mblode",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cyberchef/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search CyberChef",
+      "description": "Find any CyberChef operation and open it with your text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "to-base64",
+      "title": "Encode Base64",
+      "description": "Encode text as Base64: hello becomes aGVsbG8=",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:to-base64",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "from-base64",
+      "title": "Decode Base64",
+      "description": "Decode Base64: aGVsbG8= becomes hello",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:from-base64",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "csv-to-json",
+      "title": "CSV to JSON",
+      "description": "Turn comma-separated rows into JSON",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:csv-to-json",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-csv",
+      "title": "JSON to CSV",
+      "description": "Turn a JSON list into comma-separated rows",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:json-to-csv",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "jwt-decode",
+      "title": "Decode JWT",
+      "description": "Show what a JSON Web Token holds, without checking its signature",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:jwt-decode",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "url-encode",
+      "title": "Encode URL",
+      "description": "Replace special characters of an address with percent codes",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:url-encode",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "url-decode",
+      "title": "Decode URL",
+      "description": "Turn percent codes back into characters",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:url-decode",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-uuid",
+      "title": "Generate UUID",
+      "description": "Make a random version 4 UUID",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:generate-uuid",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-qr-code",
+      "title": "Generate QR Code",
+      "description": "Draw a QR code for the text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:generate-qr-code",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-lorem-ipsum",
+      "title": "Generate Lorem Ipsum",
+      "description": "Make placeholder text of any length",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:generate-lorem-ipsum",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-area",
+      "title": "Convert Area",
+      "description": "Convert a number between units of area",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:convert-area",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-mass",
+      "title": "Convert Mass",
+      "description": "Convert a number between units of mass",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:convert-mass",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "parse-color-code",
+      "title": "Parse Color Code",
+      "description": "Show a colour in HEX, RGB, HSL and other forms",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:parse-color-code",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unescape-string",
+      "title": "Unescape String",
+      "description": "Turn escapes such as \\n back into characters",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:unescape-string",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "escape-string",
+      "title": "Escape String",
+      "description": "Escape quotes, line breaks and other special characters",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:escape-string",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pseudo",
+      "title": "Pseudo-Random Number Generator",
+      "description": "Make random bytes",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:pseudo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-speed",
+      "title": "Convert Speed",
+      "description": "Convert a number between units of speed",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:convert-speed",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-distance",
+      "title": "Convert Distance",
+      "description": "Convert a number between units of length",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:convert-distance",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "to-upper-case",
+      "title": "To Upper Case",
+      "description": "Make all letters capital",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:to-upper-case",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "regular-expression",
+      "title": "Regular Expression",
+      "description": "Search the text with a regular expression",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:regular-expression",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "find-replace",
+      "title": "Find/Replace",
+      "description": "Replace a text or a pattern everywhere",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:find-replace",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pad-lines",
+      "title": "Pad Lines",
+      "description": "Add characters before or after every line",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:pad-lines",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sort",
+      "title": "Sort Strings",
+      "description": "Sort lines or other parts of the text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:sort",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "count-occurrences",
+      "title": "Count Occurrences",
+      "description": "Count how often a text occurs",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:count-occurrences",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unique",
+      "title": "Unique Strings",
+      "description": "Drop repeated lines or parts",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:unique",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tail",
+      "title": "Tail",
+      "description": "Keep the last lines",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:tail",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "head",
+      "title": "Head",
+      "description": "Keep the first lines",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:head",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "split",
+      "title": "Split Strings",
+      "description": "Split the text at a mark",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:split",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shuffle",
+      "title": "Shuffle Strings",
+      "description": "Put lines or parts in random order",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:shuffle",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "reverse",
+      "title": "Reverse Strings",
+      "description": "Turn the text around",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:reverse",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "to-table",
+      "title": "To Table",
+      "description": "Draw separated values as a table",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:to-table",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-line-numbers",
+      "title": "Add Line Numbers",
+      "description": "Put a number before every line",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:add-line-numbers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "remove-line-numbers",
+      "title": "Remove Line Numbers",
+      "description": "Remove the numbers before lines",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:remove-line-numbers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "swap-case",
+      "title": "Swap Case",
+      "description": "Swap capital and small letters",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:swap-case",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "to-lower-case",
+      "title": "To Lower Case",
+      "description": "Make all letters small",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:to-lower-case",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "remove-whitespace",
+      "title": "Remove Whitespace",
+      "description": "Remove spaces, tabs and line breaks",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:remove-whitespace",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "translate-date-time-format",
+      "title": "Translate DateTime Format",
+      "description": "Write a date and time in another format",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:translate-date-time-format",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-time",
+      "title": "Get Time",
+      "description": "Show the current UNIX time",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:get-time",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "to-unix-timestamp",
+      "title": "To UNIX Timestamp",
+      "description": "Turn a date and time into a UNIX timestamp",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:to-unix-timestamp",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "from-unix-timestamp",
+      "title": "From UNIX Timestamp",
+      "description": "Turn a UNIX timestamp into a date and time",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:from-unix-timestamp",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "parse-date-time",
+      "title": "Parse DateTime",
+      "description": "Show everything about a date and time",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:parse-date-time",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "extract-file-paths",
+      "title": "Extract File Paths",
+      "description": "Find file paths in the text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:extract-file-paths",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "extract-dates",
+      "title": "Extract Dates",
+      "description": "Find dates in the text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:extract-dates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "extract-email-addresses",
+      "title": "Extract Email Addresses",
+      "description": "Find email addresses in the text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:extract-email-addresses",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "extract-domains",
+      "title": "Extract Domains",
+      "description": "Find domain names in the text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:extract-domains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "extract-ip-addresses",
+      "title": "Extract IP Addresses",
+      "description": "Find IPv4 and IPv6 addresses in the text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:extract-ip-addresses",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generic-code-beautify",
+      "title": "Generic Code Beautify",
+      "description": "Indent code of C-like languages",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:generic-code-beautify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "md5",
+      "title": "MD5 Hash",
+      "description": "Calculate the MD5 hash, which is not safe for passwords",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:md5",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "syntax-highlighter",
+      "title": "Syntax Highlighter",
+      "description": "Colour source code",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:syntax-highlighter",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "render-markdown",
+      "title": "Render Markdown",
+      "description": "Show Markdown as a formatted page",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:render-markdown",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "javascript-minify",
+      "title": "Minify JavaScript",
+      "description": "Make JavaScript as short as possible",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:javascript-minify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "javascript-beautify",
+      "title": "Beautify JavaScript",
+      "description": "Indent JavaScript or JSON",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:javascript-beautify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-beautify",
+      "title": "Beautify JSON",
+      "description": "Indent JSON",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:json-beautify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-minify",
+      "title": "Minify JSON",
+      "description": "Remove the spaces from JSON",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:json-minify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sql-beautify",
+      "title": "Beautify SQL",
+      "description": "Indent SQL",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:sql-beautify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "css-beautify",
+      "title": "Beautify CSS",
+      "description": "Indent CSS",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:css-beautify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "css-minify",
+      "title": "Minify CSS",
+      "description": "Remove the spaces from CSS",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:css-minify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "diff",
+      "title": "Diff Inputs",
+      "description": "Compare two texts and mark the differences",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:diff",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "to-snake-case",
+      "title": "To Snake Case",
+      "description": "Write names as snake_case",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:to-snake-case",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "to-kebab-case",
+      "title": "To Kebab Case",
+      "description": "Write names as kebab-case",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:to-kebab-case",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "to-camel-case",
+      "title": "To Camel Case",
+      "description": "Write names as camelCase",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.cyberchef:to-camel-case",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "cyberChefUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "https://gchq.github.io/CyberChef",
+      "title": "CyberChef Instance URL",
+      "description": "The CyberChef that opens. Change it if you run your own copy.",
+      "placeholder": "https://cyberchef.example.com"
+    }
+  ],
+  "replaces": [
+    "raycast.cyberchef",
+    "2fa7c5dc-73c6-4f14-b53b-64e9baeaf31e"
+  ],
+  "capabilities": [
+    "window.visibility",
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

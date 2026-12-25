@@ -1,0 +1,236 @@
+[
+  {
+    "slug": "cyberchef",
+    "storeId": "2fa7c5dc-73c6-4f14-b53b-64e9baeaf31e",
+    "storeUrl": "https://www.raycast.com/mblode/cyberchef",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cyberchef/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "to-base64": "no-view",
+      "from-base64": "no-view",
+      "csv-to-json": "no-view",
+      "json-to-csv": "no-view",
+      "jwt-decode": "no-view",
+      "url-encode": "no-view",
+      "url-decode": "no-view",
+      "generate-uuid": "no-view",
+      "generate-qr-code": "no-view",
+      "generate-lorem-ipsum": "no-view",
+      "convert-area": "no-view",
+      "convert-mass": "no-view",
+      "parse-color-code": "no-view",
+      "unescape-string": "no-view",
+      "escape-string": "no-view",
+      "pseudo": "no-view",
+      "convert-speed": "no-view",
+      "convert-distance": "no-view",
+      "to-upper-case": "no-view",
+      "regular-expression": "no-view",
+      "find-replace": "no-view",
+      "pad-lines": "no-view",
+      "sort": "no-view",
+      "count-occurrences": "no-view",
+      "unique": "no-view",
+      "tail": "no-view",
+      "head": "no-view",
+      "split": "no-view",
+      "shuffle": "no-view",
+      "reverse": "no-view",
+      "to-table": "no-view",
+      "add-line-numbers": "no-view",
+      "remove-line-numbers": "no-view",
+      "swap-case": "no-view",
+      "to-lower-case": "no-view",
+      "remove-whitespace": "no-view",
+      "translate-date-time-format": "no-view",
+      "get-time": "no-view",
+      "to-unix-timestamp": "no-view",
+      "from-unix-timestamp": "no-view",
+      "parse-date-time": "no-view",
+      "extract-file-paths": "no-view",
+      "extract-dates": "no-view",
+      "extract-email-addresses": "no-view",
+      "extract-domains": "no-view",
+      "extract-ip-addresses": "no-view",
+      "generic-code-beautify": "no-view",
+      "md5": "no-view",
+      "syntax-highlighter": "no-view",
+      "render-markdown": "no-view",
+      "javascript-minify": "no-view",
+      "javascript-beautify": "no-view",
+      "json-beautify": "no-view",
+      "json-minify": "no-view",
+      "sql-beautify": "no-view",
+      "css-beautify": "no-view",
+      "css-minify": "no-view",
+      "diff": "no-view",
+      "to-snake-case": "no-view",
+      "to-kebab-case": "no-view",
+      "to-camel-case": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "text-shortcuts",
+    "storeId": "2afe774b-feb8-460f-abe9-ca46314c2678",
+    "storeUrl": "https://www.raycast.com/koinzhang/text-shortcuts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/text-shortcuts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "run-shortcut-now": "view",
+      "shortcut-library": "view",
+      "shortcut-library-menu-bar": "menu-bar",
+      "create-shortcut": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "transform",
+    "storeId": "c52f93e2-c4be-4a7c-b2c1-cc35c596537b",
+    "storeUrl": "https://www.raycast.com/Idered/transform",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/transform/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "css-to-js": "view",
+      "html-to-jsx": "view",
+      "html-to-markdown": "view",
+      "html-to-pug": "view",
+      "markdown-to-pug": "view",
+      "js-object-to-json": "view",
+      "json-to-big-query": "view",
+      "json-to-go-bson": "view",
+      "json-to-go-struct": "view",
+      "json-to-graphql": "view",
+      "json-to-js-object": "view",
+      "json-to-jsdoc": "view",
+      "json-to-json-schema": "view",
+      "json-to-kotlin": "view",
+      "json-to-toml": "view",
+      "json-to-typescript-type": "view",
+      "json-to-typescript-interface": "view",
+      "json-to-yaml": "view",
+      "json-to-string": "view",
+      "markdown-to-html": "view",
+      "pug-to-html": "view",
+      "pug-to-markdown": "view",
+      "string-to-color": "view",
+      "string-to-regex": "view",
+      "string-to-json": "view",
+      "toml-to-json": "view",
+      "toml-to-yaml": "view",
+      "yaml-to-json": "view",
+      "yaml-to-toml": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hexlify",
+    "storeId": "91c9f179-2956-4d07-9f2f-a5e27ffb8ac5",
+    "storeUrl": "https://www.raycast.com/gkpln3/hexlify",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hexlify/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "hexlify": "no-view",
+      "unhexlify": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "exif",
+    "storeId": "17a77a44-7645-4669-a083-fd640daf2866",
+    "storeUrl": "https://www.raycast.com/j3lte/exif",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/exif/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "show-exif-data-for-image": "view",
+      "show-exif-data-for-image-browser": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "skills",
+    "storeId": "dda1492b-5cff-4f5b-a1ee-75c6b9361138",
+    "storeUrl": "https://www.raycast.com/keito4/skills",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/skills/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-skills": "view",
+      "manage-skills": "view",
+      "manage-plugins": "view",
+      "inspect-agent-package": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-skills",
+      "read-skill",
+      "list-installed-skills",
+      "install-skill",
+      "remove-skill"
+    ]
+  },
+  {
+    "slug": "sesh",
+    "storeId": "4348760b-934a-4803-9a0b-973d56dabfa5",
+    "storeUrl": "https://www.raycast.com/joshmedeski/sesh",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sesh/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "cmd-connect": "view",
+      "cmd-connect-window": "view",
+      "cmd-search": "view",
+      "cmd-connect-browser-worktree": "no-view",
+      "cmd-connect-clipboard-worktree": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "svgr",
+    "storeId": "ec0363b6-3aaf-4e6a-9753-4ffc88c04ece",
+    "storeUrl": "https://www.raycast.com/rickMcGavin/svgr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/svgr/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "quick-latex",
+    "storeId": "891cd7b9-8c3d-4fb0-9223-4e202867c069",
+    "storeUrl": "https://www.raycast.com/Noamko/quick-latex",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/quick-latex/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "quick-latex": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

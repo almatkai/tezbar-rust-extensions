@@ -1,0 +1,554 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.transform",
+  "slug": "transform",
+  "name": "Transform",
+  "version": "0.1.0",
+  "description": "Convert code and data while you type: JSON to types, YAML or TOML, HTML to JSX, Pug or Markdown, CSS to objects and more.",
+  "author": "Idered",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/transform/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "css-to-js",
+      "title": "CSS to JS Object",
+      "subtitle": "Transform",
+      "description": "Convert CSS to JS Object",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:css-to-js",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "html-to-jsx",
+      "title": "HTML to JSX",
+      "subtitle": "Transform",
+      "description": "Convert HTML to JSX",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:html-to-jsx",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "html-to-markdown",
+      "title": "HTML to Markdown",
+      "subtitle": "Transform",
+      "description": "Convert HTML to Markdown",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:html-to-markdown",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "html-to-pug",
+      "title": "HTML to Pug",
+      "subtitle": "Transform",
+      "description": "Convert HTML to Pug",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:html-to-pug",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "markdown-to-pug",
+      "title": "Markdown to Pug",
+      "subtitle": "Transform",
+      "description": "Convert Markdown to Pug",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:markdown-to-pug",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "js-object-to-json",
+      "title": "JS Object to JSON",
+      "subtitle": "Transform",
+      "description": "Convert JS Object to JSON",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:js-object-to-json",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-big-query",
+      "title": "JSON to BigQuery Schema",
+      "subtitle": "Transform",
+      "description": "Convert JSON to BigQuery Schema",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-big-query",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-go-bson",
+      "title": "JSON to Go BSON",
+      "subtitle": "Transform",
+      "description": "Convert JSON to Go BSON",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-go-bson",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-go-struct",
+      "title": "JSON to Go Struct",
+      "subtitle": "Transform",
+      "description": "Convert JSON to Go Struct",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-go-struct",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-graphql",
+      "title": "JSON to GraphQL",
+      "subtitle": "Transform",
+      "description": "Convert JSON to GraphQL",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-graphql",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-js-object",
+      "title": "JSON to JS Object",
+      "subtitle": "Transform",
+      "description": "Convert JSON to JS Object",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-js-object",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-jsdoc",
+      "title": "JSON to JSDoc",
+      "subtitle": "Transform",
+      "description": "Convert JSON to JSDoc",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-jsdoc",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-json-schema",
+      "title": "JSON to JSON Schema",
+      "subtitle": "Transform",
+      "description": "Convert JSON to JSON Schema",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-json-schema",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-kotlin",
+      "title": "JSON to Kotlin",
+      "subtitle": "Transform",
+      "description": "Convert JSON to Kotlin",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-kotlin",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-toml",
+      "title": "JSON to TOML",
+      "subtitle": "Transform",
+      "description": "Convert JSON to TOML",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-toml",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-typescript-type",
+      "title": "JSON to TypeScript Type",
+      "subtitle": "Transform",
+      "description": "Convert JSON to TypeScript Type",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-typescript-type",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-typescript-interface",
+      "title": "JSON to TypeScript Interface",
+      "subtitle": "Transform",
+      "description": "Convert JSON to TypeScript Interface",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-typescript-interface",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-yaml",
+      "title": "JSON to YAML",
+      "subtitle": "Transform",
+      "description": "Convert JSON to YAML",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-yaml",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json-to-string",
+      "title": "JSON to String",
+      "subtitle": "Transform",
+      "description": "Convert JSON to String",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:json-to-string",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "markdown-to-html",
+      "title": "Markdown to HTML",
+      "subtitle": "Transform",
+      "description": "Convert Markdown to HTML",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:markdown-to-html",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pug-to-html",
+      "title": "Pug to HTML",
+      "subtitle": "Transform",
+      "description": "Convert Pug to HTML",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:pug-to-html",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pug-to-markdown",
+      "title": "Pug to Markdown",
+      "subtitle": "Transform",
+      "description": "Convert Pug to Markdown",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:pug-to-markdown",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "string-to-color",
+      "title": "String to Color",
+      "subtitle": "Transform",
+      "description": "Convert String to Color",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:string-to-color",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "string-to-regex",
+      "title": "String to Regex",
+      "subtitle": "Transform",
+      "description": "Convert String to Regex",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:string-to-regex",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "string-to-json",
+      "title": "String to JSON",
+      "subtitle": "Transform",
+      "description": "Convert String to JSON",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:string-to-json",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toml-to-json",
+      "title": "TOML to JSON",
+      "subtitle": "Transform",
+      "description": "Convert TOML to JSON",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:toml-to-json",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toml-to-yaml",
+      "title": "TOML to YAML",
+      "subtitle": "Transform",
+      "description": "Convert TOML to YAML",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:toml-to-yaml",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "yaml-to-json",
+      "title": "YAML to JSON",
+      "subtitle": "Transform",
+      "description": "Convert YAML to JSON",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:yaml-to-json",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "yaml-to-toml",
+      "title": "YAML to TOML",
+      "subtitle": "Transform",
+      "description": "Convert YAML to TOML",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.transform:yaml-to-toml",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.transform",
+    "c52f93e2-c4be-4a7c-b2c1-cc35c596537b"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}
