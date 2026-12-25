@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.iptv",
+  "slug": "iptv",
+  "name": "IPTV",
+  "version": "0.1.0",
+  "description": "Search the channel lists of the iptv-org project by category and open or copy the streams.",
+  "author": "Aayush9029",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/iptv/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search IPTV Channels",
+      "description": "Search channels by category and open their streams",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 25000,
+      "launcher": {
+        "id": "extcmd:raycast.iptv:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.iptv",
+    "2f920122-8769-4787-ad2a-ae2b6b8b6294"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

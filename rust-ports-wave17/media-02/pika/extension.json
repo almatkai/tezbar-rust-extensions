@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pika",
+  "slug": "pika",
+  "name": "Pika",
+  "version": "0.1.0",
+  "description": "Beautify screenshots with pika.style: open an image file, image URL or website URL in Pika.",
+  "author": "rishi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pika/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "openFromURL",
+      "title": "Open URL in Pika",
+      "subtitle": "Pika",
+      "description": "Open a website or picture address in Pika",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pika:openFromURL",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "openImage",
+      "title": "Open Image in Pika",
+      "subtitle": "Pika",
+      "description": "Upload a picture file and open it in Pika",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pika:openImage",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.pika",
+    "7c57a8fb-6299-498b-a966-030ccdde037e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

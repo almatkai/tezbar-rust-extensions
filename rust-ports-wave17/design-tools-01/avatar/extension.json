@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.avatar",
+  "slug": "avatar",
+  "name": "Avatar",
+  "version": "0.1.0",
+  "description": "Turn any text into avatars in 18 styles from DiceBear and Multiavatar, and copy or save them as SVG or PNG. The text is sent to DiceBear.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/avatar/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-avatar",
+      "title": "Generate Avatar",
+      "subtitle": "Avatar",
+      "description": "Type a text and see the avatars made from it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.avatar:generate-avatar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "layout",
+      "type": "dropdown",
+      "required": true,
+      "default": "Grid",
+      "title": "Avatar Layout",
+      "description": "Pictures side by side, or a list with details.",
+      "data": [
+        {
+          "title": "Grid",
+          "value": "Grid"
+        },
+        {
+          "title": "List",
+          "value": "List"
+        }
+      ]
+    },
+    {
+      "name": "columns",
+      "type": "dropdown",
+      "required": false,
+      "default": "7",
+      "title": "Avatar Item Columns",
+      "description": "How many pictures are side by side in the grid. Tezbar shows at least 2.",
+      "data": [
+        {
+          "title": "1",
+          "value": "1"
+        },
+        {
+          "title": "2",
+          "value": "2"
+        },
+        {
+          "title": "3",
+          "value": "3"
+        },
+        {
+          "title": "4",
+          "value": "4"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "6",
+          "value": "6"
+        },
+        {
+          "title": "7",
+          "value": "7"
+        },
+        {
+          "title": "8",
+          "value": "8"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.avatar",
+    "335d9f3b-e0d3-43c2-8749-e1b6923ffdeb"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.writeImage",
+    "clipboard.writeFiles",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

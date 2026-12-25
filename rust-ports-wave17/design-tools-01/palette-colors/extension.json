@@ -1,0 +1,142 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.palette-colors",
+  "slug": "palette-colors",
+  "name": "Color Palette Manager",
+  "version": "0.1.0",
+  "description": "Keep color palettes of up to 15 HEX colors: type them, paste a list, or let Tezbar AI suggest colors. Copy them as JSON, CSS and more.",
+  "author": "elibattistoni",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/palette-colors/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "save-color-palette",
+      "title": "Save Color Palette",
+      "subtitle": "Color Palette Manager",
+      "description": "Type up to 15 HEX colors and save them as a palette",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.palette-colors:save-color-palette",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-color-palettes",
+      "title": "Manage Color Palettes",
+      "subtitle": "Color Palette Manager",
+      "description": "Find, copy, change or delete a saved palette",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.palette-colors:manage-color-palettes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import-color-palette",
+      "title": "Import Color Palette",
+      "subtitle": "Color Palette Manager",
+      "description": "Paste a list of HEX colors and save it as a palette",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.palette-colors:import-color-palette",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-colors-with-ai",
+      "title": "Create Colors with AI",
+      "subtitle": "Color Palette Manager",
+      "description": "Describe an idea, pick from the colors Tezbar AI suggests, and save them",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "prompt",
+          "placeholder": "Prompt*",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "totalColors",
+          "placeholder": "Total Colors (max 15)",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "creativity",
+          "placeholder": "Creativity",
+          "type": "dropdown",
+          "data": [
+            {
+              "title": "Low",
+              "value": "low"
+            },
+            {
+              "title": "Medium",
+              "value": "medium"
+            },
+            {
+              "title": "High",
+              "value": "high"
+            },
+            {
+              "title": "Maximum",
+              "value": "maximum"
+            }
+          ],
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.palette-colors:create-colors-with-ai",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.palette-colors",
+    "97a8a636-a146-4aba-89a4-c7688685ee9c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

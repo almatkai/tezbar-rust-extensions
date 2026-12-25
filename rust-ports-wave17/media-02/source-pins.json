@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "goodreads",
+    "storeId": "ec791b3a-f1f8-4c06-8ebe-2b8438caefce",
+    "storeUrl": "https://www.raycast.com/puneeth/goodreads",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/goodreads/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-books-page": "view",
+      "search-people-page": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "arxiv",
+    "storeId": "7ddd6a26-674a-4851-a6d3-c34feb6486ee",
+    "storeUrl": "https://www.raycast.com/koayon/arxiv",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/arxiv/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "select-citation-style": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sportssync",
+    "storeId": "b63e1b74-165c-4fed-9c90-a85d129f859b",
+    "storeUrl": "https://www.raycast.com/daniyal_master/sportssync",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sportssync/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "nhl-scores-and-schedule": "view",
+      "nhl-standings": "view",
+      "nhl-tracker": "view",
+      "basketball-scores-and-schedule": "view",
+      "basketball-standings": "view",
+      "basketball-tracker": "view",
+      "football-scores-and-schedule": "view",
+      "football-standings": "view",
+      "football-tracker": "view",
+      "mlb-scores-and-schedule": "view",
+      "mlb-standings": "view",
+      "mlb-tracker": "view",
+      "soccer-scores-and-schedule": "view",
+      "soccer-standings": "view",
+      "soccer-news": "view",
+      "f1-results-and-schedule": "view",
+      "f1-standings": "view",
+      "f1-news": "view",
+      "favorite-team-dashboard": "view",
+      "live-scores-menubar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "iptv",
+    "storeId": "2f920122-8769-4787-ad2a-ae2b6b8b6294",
+    "storeUrl": "https://www.raycast.com/Aayush9029/iptv",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/iptv/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "image-flow",
+    "storeId": "eba1f99c-5a40-41cd-b282-34fb4a3b334c",
+    "storeUrl": "https://www.raycast.com/Godruoyi/image-flow",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/image-flow/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "process-image": "view",
+      "process-file": "view",
+      "process-all": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tabler",
+    "storeId": "e9707981-da92-4b68-8527-15706d878b8b",
+    "storeUrl": "https://www.raycast.com/zavbala/tabler",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tabler/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pika",
+    "storeId": "7c57a8fb-6299-498b-a966-030ccdde037e",
+    "storeUrl": "https://www.raycast.com/rishi/pika",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pika/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "openFromURL": "view",
+      "openImage": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

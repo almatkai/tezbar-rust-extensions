@@ -664,7 +664,11 @@ def test_copilot_menu(data):
         click(port, names[1])
         assert opened(port) == ["https://github.com/a/c/tasks/task-3"]
         site.table[TASKS] = {"tasks": []}
-        click(port, "Refresh Now")
+        try:
+            click(port, "Refresh Now")
+        except AssertionError as error:
+            # The first click also refreshes in the background, which may hide the item before this one arrives.
+            assert "no longer available" in str(error), error
         assert port.calls[-1][0] == "host.tray.remove", "without open tasks the item is hidden"
 
 

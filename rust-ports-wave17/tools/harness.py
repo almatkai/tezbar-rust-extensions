@@ -163,6 +163,11 @@ class Port:
                     assert error and error in said, frame  # an empty text would match anything
                     return None
                 assert "error" not in frame, frame
+                for effect in (frame["result"] or {}).get("effects") or [] if isinstance(frame["result"], dict) else []:
+                    if effect.get("style") == "failure":
+                        # Not an error of the test by itself, but nobody asked for it with `error=`.
+                        test = next((f.name for f in traceback.extract_stack() if f.name.startswith("test_")), "?")
+                        print("UNEXPECTED NOTICE", self.slug, test, json.dumps([effect.get("title"), effect.get("message")], ensure_ascii=True)[:300], flush=True)
                 return check_view(frame["result"]) if isinstance(frame["result"], dict) else frame["result"]
             else:
                 self.events.append(frame)

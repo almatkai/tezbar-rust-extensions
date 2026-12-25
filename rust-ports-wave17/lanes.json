@@ -186,6 +186,15 @@
     "switchhosts",
     "instapaper"
   ],
+  "design-tools-01": [
+    "palette-colors",
+    "iconpark",
+    "avatar",
+    "trakt-manager",
+    "paper",
+    "ssh-tunnel-manager",
+    "vueuse-functions"
+  ],
   "developer-tools-05": [
     "tmux-cheatsheet",
     "winget",
@@ -194,6 +203,15 @@
     "laravel-valet",
     "create-link",
     "recent-excel"
+  ],
+  "media-02": [
+    "goodreads",
+    "arxiv",
+    "sportssync",
+    "iptv",
+    "image-flow",
+    "tabler",
+    "pika"
   ],
   "documentation-01": [
     "docsearch",

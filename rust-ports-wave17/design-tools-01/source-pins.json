@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "palette-colors",
+    "storeId": "97a8a636-a146-4aba-89a4-c7688685ee9c",
+    "storeUrl": "https://www.raycast.com/elibattistoni/palette-colors",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/palette-colors/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "save-color-palette": "view",
+      "manage-color-palettes": "view",
+      "import-color-palette": "view",
+      "create-colors-with-ai": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "iconpark",
+    "storeId": "bb7d1981-bb45-499b-83ae-5278ced6c95b",
+    "storeUrl": "https://www.raycast.com/koinzhang/iconpark",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/iconpark/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-icons": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "avatar",
+    "storeId": "335d9f3b-e0d3-43c2-8749-e1b6923ffdeb",
+    "storeUrl": "https://www.raycast.com/koinzhang/avatar",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/avatar/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-avatar": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "trakt-manager",
+    "storeId": "20606318-9344-4ae0-b4ca-535501621fae",
+    "storeUrl": "https://www.raycast.com/thesobercoder/trakt-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/trakt-manager/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-media": "view",
+      "movies": "view",
+      "shows": "view",
+      "episodes": "view",
+      "watchlist": "view",
+      "up-next": "view",
+      "lists": "view",
+      "dropped-shows": "view",
+      "calendar": "view",
+      "history": "view",
+      "discover": "view",
+      "search-people": "view",
+      "recommendations": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-movies",
+      "search-shows",
+      "get-watchlist",
+      "get-up-next",
+      "get-calendar",
+      "get-show-progress",
+      "add-to-watchlist",
+      "remove-from-watchlist",
+      "mark-movie-watched",
+      "mark-episode-watched",
+      "mark-show-watched",
+      "check-in",
+      "stop-check-in",
+      "drop-show",
+      "restore-show",
+      "rate-media",
+      "get-history",
+      "remove-from-history",
+      "get-related",
+      "get-recommendations",
+      "get-ratings",
+      "remove-rating",
+      "get-season-episodes",
+      "get-user-stats",
+      "get-lists",
+      "create-list",
+      "update-list",
+      "delete-list",
+      "add-to-list",
+      "remove-from-list"
+    ]
+  },
+  {
+    "slug": "paper",
+    "storeId": "64c244af-0794-4216-a985-17e7bb5adf74",
+    "storeUrl": "https://www.raycast.com/luctst/paper",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/paper/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "create-paper": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ssh-tunnel-manager",
+    "storeId": "26f8bad7-d314-4e3d-804d-515ed9b6a6bc",
+    "storeUrl": "https://www.raycast.com/MinatoHikari/ssh-tunnel-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ssh-tunnel-manager/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "vueuse-functions",
+    "storeId": "a56a03fe-9664-42b6-80b6-2b10b99e693c",
+    "storeUrl": "https://www.raycast.com/noopurphalak/vueuse-functions",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vueuse-functions/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

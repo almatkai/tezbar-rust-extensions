@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.arxiv",
+  "slug": "arxiv",
+  "name": "ArXiv Search",
+  "version": "0.1.0",
+  "description": "Search arXiv papers by title, author or abstract, filter by category, open PDF, TeX or HTML versions, and copy citations in academic styles.",
+  "author": "koayon",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/arxiv/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search ArXiv",
+      "description": "Search papers, open them and copy citations",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 25000,
+      "launcher": {
+        "id": "extcmd:raycast.arxiv:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "select-citation-style",
+      "title": "Select Citation Style",
+      "subtitle": "ArXiv",
+      "description": "Choose the citation format for arXiv papers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 25000,
+      "launcher": {
+        "id": "extcmd:raycast.arxiv:select-citation-style",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessoryDisplay",
+      "type": "dropdown",
+      "required": false,
+      "default": "timeAgo",
+      "title": "Search Result Info Display",
+      "description": "Choose what information to show on the right side of search results",
+      "data": [
+        {
+          "title": "Time Since Published",
+          "value": "timeAgo"
+        },
+        {
+          "title": "Publication Details",
+          "value": "publicationInfo"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.arxiv",
+    "7ddd6a26-674a-4851-a6d3-c34feb6486ee"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

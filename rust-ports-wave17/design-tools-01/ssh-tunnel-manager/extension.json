@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ssh-tunnel-manager",
+  "slug": "ssh-tunnel-manager",
+  "name": "SSH Tunnel Manager",
+  "version": "0.1.0",
+  "description": "Save SSH port forwardings and open or close them with one key. Uses the ssh of this computer; tunnels stay open after Tezbar closes.",
+  "author": "MinatoHikari",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ssh-tunnel-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Manage Tunnels",
+      "subtitle": "SSH",
+      "description": "Open, close, add or delete SSH tunnels",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ssh-tunnel-manager:index",
+        "recommendation": 0
+      },
+      "refreshMs": 3000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ssh-tunnel-manager",
+    "26f8bad7-d314-4e3d-804d-515ed9b6a6bc"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

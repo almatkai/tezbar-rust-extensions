@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.image-flow",
+  "slug": "image-flow",
+  "name": "Imageflow",
+  "version": "0.1.0",
+  "description": "Resize, compress with TinyPNG, convert, rename and upload images to S3 using your own image processing workflows.",
+  "author": "Godruoyi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/image-flow/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "process-image",
+      "title": "Process Image",
+      "description": "Run your default workflow on the selected or copied picture",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 1000,
+      "launcher": {
+        "id": "extcmd:raycast.image-flow:process-image",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "process-file",
+      "title": "Process File",
+      "description": "Run your file workflow on the selected files",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 1000,
+      "launcher": {
+        "id": "extcmd:raycast.image-flow:process-file",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "process-all",
+      "title": "Process with Specific Workflow",
+      "description": "Choose a workflow for the selected file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 1000,
+      "launcher": {
+        "id": "extcmd:raycast.image-flow:process-all",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "workflow",
+      "type": "file",
+      "required": true,
+      "title": "Workflow YAML File",
+      "description": "Your configuration for the workflow"
+    }
+  ],
+  "replaces": [
+    "raycast.image-flow",
+    "eba1f99c-5a40-41cd-b282-34fb4a3b334c"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "dialog.confirm",
+    "shell.reveal",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,301 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.trakt-manager",
+  "slug": "trakt-manager",
+  "name": "Trakt Manager",
+  "version": "0.1.0",
+  "description": "Find movies and shows on Trakt, keep your watchlist, lists, ratings and history, and see what comes next. Needs a free Trakt app of your own.",
+  "author": "thesobercoder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/trakt-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-media",
+      "title": "Search Media",
+      "subtitle": "Trakt Manager",
+      "description": "Find a movie or a show by its title",
+      "mode": "view",
+      "keywords": [
+        "movies",
+        "shows",
+        "trakt",
+        "search"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:search-media",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "movies",
+      "title": "Search Movies",
+      "subtitle": "Trakt Manager",
+      "description": "Find a movie by its title",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:movies",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "shows",
+      "title": "Search Shows",
+      "subtitle": "Trakt Manager",
+      "description": "Find a show by its title",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:shows",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "episodes",
+      "title": "Search Episodes",
+      "subtitle": "Trakt Manager",
+      "description": "Find an episode by its title",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:episodes",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "watchlist",
+      "title": "Watchlist",
+      "subtitle": "Trakt Manager",
+      "description": "The movies and shows you want to watch",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:watchlist",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "up-next",
+      "title": "Continue Watching",
+      "subtitle": "Trakt Manager",
+      "description": "The next episodes of your shows, and the movies you paused",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:up-next",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "lists",
+      "title": "Lists",
+      "subtitle": "Trakt Manager",
+      "description": "Your own lists: make, change and delete them, and see what is on them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:lists",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "dropped-shows",
+      "title": "Dropped Shows",
+      "subtitle": "Trakt Manager",
+      "description": "The shows you gave up on, with a way to bring them back",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:dropped-shows",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "calendar",
+      "title": "Calendar",
+      "subtitle": "Trakt Manager",
+      "description": "New episodes of your shows and new movies, day by day",
+      "mode": "view",
+      "keywords": [
+        "upcoming",
+        "airing",
+        "schedule"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:calendar",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "history",
+      "title": "History",
+      "subtitle": "Trakt Manager",
+      "description": "What you watched, newest first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:history",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "discover",
+      "title": "Discover",
+      "subtitle": "Trakt Manager",
+      "description": "Movies and shows that are trending, popular or eagerly awaited",
+      "mode": "view",
+      "keywords": [
+        "trending",
+        "popular",
+        "anticipated"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:discover",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "search-people",
+      "title": "Search People",
+      "subtitle": "Trakt Manager",
+      "description": "Find an actor or crew member and see their movies and shows",
+      "mode": "view",
+      "keywords": [
+        "actor",
+        "director",
+        "cast",
+        "crew"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:search-people",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "recommendations",
+      "title": "Recommendations",
+      "subtitle": "Trakt Manager",
+      "description": "Movies and shows that Trakt suggests to you",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.trakt-manager:recommendations",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.trakt-manager",
+    "20606318-9344-4ae0-b4ca-535501621fae"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

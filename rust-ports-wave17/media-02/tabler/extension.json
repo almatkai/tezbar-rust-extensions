@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tabler",
+  "slug": "tabler",
+  "name": "Tabler",
+  "version": "0.1.0",
+  "description": "Search Tabler Icons in outline or filled style, and copy or download the SVG, HTML character or icon name.",
+  "author": "zavbala",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tabler/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Tabler Icons",
+      "description": "Browse and search the icons",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tabler:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.tabler",
+    "e9707981-da92-4b68-8527-15706d878b8b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}
