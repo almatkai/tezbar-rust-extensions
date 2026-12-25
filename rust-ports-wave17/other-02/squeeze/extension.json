@@ -1,0 +1,190 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.squeeze",
+  "slug": "squeeze",
+  "name": "Squeeze",
+  "version": "0.1.0",
+  "description": "Clean up clipboard text: remove line breaks and extra whitespace, trim spaces, rejoin hyphenated words, and keep paragraphs when you want.",
+  "author": "daniel_ac",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/squeeze/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "advanced-squeeze",
+      "title": "Advanced Squeeze",
+      "description": "Choose which spaces and line breaks to remove, with a preview.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.squeeze:advanced-squeeze",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "natural-speech",
+      "title": "Natural Speech",
+      "subtitle": "Clipboard",
+      "description": "Turn copied text into running text: rejoins words split at a line end, replaces line breaks with spaces and removes extra spaces.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "preserveParagraphs",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Behavior",
+          "label": "Preserve Paragraphs",
+          "description": "Keep empty lines between paragraphs."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.squeeze:natural-speech",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "brute-squeeze",
+      "title": "Brute Squeeze",
+      "subtitle": "Clipboard",
+      "description": "Remove every space and line break from the copied text.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.squeeze:brute-squeeze",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "trim-leading-whitespace",
+      "title": "Trim Leading Whitespace",
+      "subtitle": "Clipboard",
+      "description": "Remove spaces and tabs at the start of each paragraph of the copied text.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.squeeze:trim-leading-whitespace",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "trim-trailing-whitespace",
+      "title": "Trim Trailing Whitespace",
+      "subtitle": "Clipboard",
+      "description": "Remove spaces and tabs at the end of each paragraph of the copied text.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.squeeze:trim-trailing-whitespace",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "trim-both-whitespace",
+      "title": "Trim Leading & Trailing Whitespace",
+      "subtitle": "Clipboard",
+      "description": "Remove spaces and tabs around each paragraph of the copied text.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.squeeze:trim-both-whitespace",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "remove-line-breaks",
+      "title": "Remove Line Breaks",
+      "subtitle": "Clipboard",
+      "description": "Replace the line breaks in the copied text with spaces.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "preserveParagraphs",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Behavior",
+          "label": "Preserve Paragraphs",
+          "description": "Keep empty lines between paragraphs."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.squeeze:remove-line-breaks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "autoPaste",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Output Behavior",
+      "label": "Paste After Squeeze",
+      "description": "Paste the result into the app you are using instead of copying it."
+    }
+  ],
+  "replaces": [
+    "raycast.squeeze",
+    "1beb0526-2e0e-4881-bf4c-a64486f4a833"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

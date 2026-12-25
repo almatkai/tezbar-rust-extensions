@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.openstreetmap-search",
+  "slug": "openstreetmap-search",
+  "name": "OpenStreetMap Search",
+  "version": "0.1.0",
+  "description": "Search places on OpenStreetMap and open directions to a destination or to your home address.",
+  "author": "crisboarna",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/openstreetmap-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "travel-home",
+      "title": "Travel Home",
+      "subtitle": "OpenStreetMaps",
+      "description": "Open directions to your home address.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.openstreetmap-search:travel-home",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "travel-to",
+      "title": "Travel To",
+      "subtitle": "OpenStreetMaps",
+      "description": "Open directions to a place.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.openstreetmap-search:travel-to",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Maps",
+      "subtitle": "OpenStreetMaps",
+      "description": "Look a place up on the map in your browser.",
+      "mode": "no-view",
+      "keywords": [
+        "search location"
+      ],
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Location or Category",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.openstreetmap-search:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "homeAddress",
+      "type": "textfield",
+      "required": true,
+      "title": "Home Address",
+      "description": "Your address the way you would type it into the map.",
+      "placeholder": "Street Address, City, State, ZIP Code"
+    },
+    {
+      "name": "preferredMode",
+      "type": "dropdown",
+      "required": true,
+      "default": "transit",
+      "title": "Preferred Mode of Travel",
+      "description": "How you usually travel. OSRM and GraphHopper are two route planners.",
+      "data": [
+        {
+          "title": "🚗 Car(OSRM)",
+          "value": "fossgis_osrm_car"
+        },
+        {
+          "title": "🚗 Car(GraphHopper)",
+          "value": "graphhopper_car"
+        },
+        {
+          "title": "🚶‍♀️ Walk(OSRM)",
+          "value": "fossgis_osrm_foot"
+        },
+        {
+          "title": "🚶‍♀️ Walk(GraphHopper)",
+          "value": "graphhopper_foot"
+        },
+        {
+          "title": "🚲 Bike(OSRM)",
+          "value": "fossgis_osrm_bike"
+        },
+        {
+          "title": "🚲 Bike(GraphHopper)",
+          "value": "graphhopper_bicycle"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.openstreetmap-search",
+    "aca5281a-b8f6-498f-bf4c-9521a6f310c3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "window.visibility",
+    "settings.open",
+    "host.navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

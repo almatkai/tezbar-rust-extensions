@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gitlab-docs",
+  "slug": "gitlab-docs",
+  "name": "GitLab Docs",
+  "version": "0.1.0",
+  "description": "Search GitLab Docs, the GitLab Handbook, Pajamas Design System components and GitLab SVG icons.",
+  "author": "saschaeggi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gitlab-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Handbook",
+      "description": "Find pages of the GitLab handbook.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.gitlab-docs:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "docs",
+      "title": "Search Documentation",
+      "description": "Find pages of the GitLab documentation.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.gitlab-docs:docs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pajamas",
+      "title": "Search Design System",
+      "description": "Find components and guidelines of the Pajamas design system.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.gitlab-docs:pajamas",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "svgs",
+      "title": "Search Icons",
+      "description": "Find a GitLab icon and copy its name or SVG.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.gitlab-docs:svgs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.gitlab-docs",
+    "dc7857fb-801f-47fe-9c2f-b95c98383e7c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

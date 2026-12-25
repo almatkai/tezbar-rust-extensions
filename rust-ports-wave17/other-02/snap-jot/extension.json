@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.snap-jot",
+  "slug": "snap-jot",
+  "name": "SnapJot",
+  "version": "0.1.0",
+  "description": "Jot down timestamped memos into your notes files, add to or search your daily note, and search notes in a folder.",
+  "author": "k41531",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/snap-jot/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "memo",
+      "title": "Jot Down",
+      "subtitle": "Create a memo with a timestamp",
+      "description": "Write a short memo into today's note.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.snap-jot:memo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "dailyNote",
+      "title": "Daily Note",
+      "description": "Search today's memos, or type a new one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.snap-jot:dailyNote",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "listFiles",
+      "title": "Search Notes",
+      "description": "Find a file in your notes folder and read its memos.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.snap-jot:listFiles",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "directory",
+      "type": "directory",
+      "required": true,
+      "default": "~/Documents",
+      "title": "Specify a folder to save the memo",
+      "description": "The folder that holds your notes."
+    },
+    {
+      "name": "template",
+      "type": "file",
+      "required": false,
+      "title": "Memo template",
+      "description": "A text file that every new daily note starts with. {{date:YYYY-MM-DD}} in it becomes the date."
+    },
+    {
+      "name": "format",
+      "type": "textfield",
+      "required": false,
+      "default": "YYYY-MM-DD.md",
+      "title": "File name format",
+      "description": "YYYY-MM-DD.md gives names like 2024-01-31.md. A / puts the notes into subfolders.",
+      "placeholder": "YYYY-MM-DD.md"
+    },
+    {
+      "name": "timeFormat",
+      "type": "dropdown",
+      "required": true,
+      "default": "24",
+      "title": "Time format",
+      "description": "Hours from 0 to 23, or 12 hours with AM and PM.",
+      "placeholder": "24",
+      "data": [
+        {
+          "title": "24",
+          "value": "24"
+        },
+        {
+          "title": "12",
+          "value": "12"
+        }
+      ]
+    },
+    {
+      "name": "prefix",
+      "type": "textfield",
+      "required": false,
+      "default": "- HH:mm ",
+      "title": "Memo prefix",
+      "description": "What a memo starts with. The time is written with YYYY, MM, DD, HH, mm and ss; A is AM or PM with the 12-hour format.",
+      "placeholder": "- HH:mm"
+    }
+  ],
+  "replaces": [
+    "raycast.snap-jot",
+    "c8c21724-6b76-460f-bd4a-b6d5012c0812"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "host.navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

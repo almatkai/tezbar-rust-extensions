@@ -1,0 +1,229 @@
+[
+  {
+    "slug": "popcorn",
+    "storeId": "7e5e26dd-5ca3-40c1-acf8-01118b0277de",
+    "storeUrl": "https://www.raycast.com/martipops/popcorn",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/popcorn/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-streams": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "must",
+    "storeId": "e8ba79b8-bbb0-4d36-96d9-1fe9d337e216",
+    "storeUrl": "https://www.raycast.com/eggsy/must",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/must/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "canvascast",
+    "storeId": "1098e759-c5e9-4b5d-9905-c4efbff25d65",
+    "storeUrl": "https://www.raycast.com/Yoda/canvascast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/canvascast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "feed": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "phind-search",
+    "storeId": "03e48fb4-06b6-4328-ba2d-a42e4b692d50",
+    "storeUrl": "https://www.raycast.com/Chuck/phind-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/phind-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "checksum",
+    "storeId": "e34e5eea-9647-4327-b67e-5dfb2c784e1e",
+    "storeUrl": "https://www.raycast.com/Ek217/checksum",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/checksum/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "checksum": "view",
+      "hashfile": "view",
+      "hashtext": "view",
+      "menubar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kaalam",
+    "storeId": "194020f3-9545-4bf0-b030-b3a6ee3d4cde",
+    "storeUrl": "https://www.raycast.com/heerthees/kaalam",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kaalam/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "now": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "squeeze",
+    "storeId": "1beb0526-2e0e-4881-bf4c-a64486f4a833",
+    "storeUrl": "https://www.raycast.com/daniel_ac/squeeze",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/squeeze/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "advanced-squeeze": "view",
+      "natural-speech": "no-view",
+      "brute-squeeze": "no-view",
+      "trim-leading-whitespace": "no-view",
+      "trim-trailing-whitespace": "no-view",
+      "trim-both-whitespace": "no-view",
+      "remove-line-breaks": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "gitlab-docs",
+    "storeId": "dc7857fb-801f-47fe-9c2f-b95c98383e7c",
+    "storeUrl": "https://www.raycast.com/saschaeggi/gitlab-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gitlab-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "docs": "view",
+      "pajamas": "view",
+      "svgs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "readwise-to-tana",
+    "storeId": "598991f8-8d13-49b2-ac2c-c2fe13892a2e",
+    "storeUrl": "https://www.raycast.com/believer/readwise-to-tana",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/readwise-to-tana/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cpf-cnpj-generator",
+    "storeId": "79924544-8e40-4759-a272-0083d6cb98ea",
+    "storeUrl": "https://www.raycast.com/gstvds/cpf-cnpj-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cpf-cnpj-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "cpf": "no-view",
+      "cnpj": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sabnzbd",
+    "storeId": "1b1e7a51-cb26-467c-840a-e080bd1c37ed",
+    "storeUrl": "https://www.raycast.com/jns/sabnzbd",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sabnzbd/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "show-queue": "view",
+      "pause-queue": "no-view",
+      "resume-queue": "no-view",
+      "history": "view",
+      "shutdown": "no-view",
+      "restart": "no-view",
+      "change-complete-action": "no-view",
+      "show-warnings": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "codegeex",
+    "storeId": "dee95146-57f1-4c32-b1d5-3ef973ec5444",
+    "storeUrl": "https://www.raycast.com/MBearo/codegeex",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/codegeex/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate": "view",
+      "translate": "view",
+      "translateform": "view",
+      "explain": "view",
+      "explainform": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "snap-jot",
+    "storeId": "c8c21724-6b76-460f-bd4a-b6d5012c0812",
+    "storeUrl": "https://www.raycast.com/k41531/snap-jot",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/snap-jot/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "memo": "view",
+      "dailyNote": "view",
+      "listFiles": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "openstreetmap-search",
+    "storeId": "aca5281a-b8f6-498f-bf4c-9521a6f310c3",
+    "storeUrl": "https://www.raycast.com/crisboarna/openstreetmap-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/openstreetmap-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "travel-home": "view",
+      "travel-to": "view",
+      "search": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

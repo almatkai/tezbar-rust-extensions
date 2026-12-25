@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cpf-cnpj-generator",
+  "slug": "cpf-cnpj-generator",
+  "name": "CPF/CNPJ Generator",
+  "version": "0.1.0",
+  "description": "Generate valid random CPF and CNPJ numbers (Brazilian tax IDs) for testing, and copy or paste them into the frontmost app.",
+  "author": "gstvds",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cpf-cnpj-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "cpf",
+      "title": "Generate CPF",
+      "description": "Copy a random valid number for a person, for test data.",
+      "mode": "no-view",
+      "keywords": [
+        "cpf"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cpf-cnpj-generator:cpf",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cnpj",
+      "title": "Generate CNPJ",
+      "description": "Copy a random valid number for a company, for test data.",
+      "mode": "no-view",
+      "keywords": [
+        "cnpj"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cpf-cnpj-generator:cnpj",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "pasteToApplication",
+      "type": "checkbox",
+      "required": false,
+      "label": "Paste to frontmost Application",
+      "description": "Also paste the copied number into the app you are using."
+    }
+  ],
+  "replaces": [
+    "raycast.cpf-cnpj-generator",
+    "79924544-8e40-4759-a272-0083d6cb98ea"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.checksum",
+  "slug": "checksum",
+  "name": "Checksum",
+  "version": "0.1.0",
+  "description": "Verify file checksums and calculate MD5, SHA-1, SHA-256 or SHA-512 hashes of files and text to check download integrity.",
+  "author": "Ek217",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/checksum/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "checksum",
+      "title": "Verify File Checksum",
+      "description": "Compare a file with the checksum its publisher gives.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.checksum:checksum",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "hashfile",
+      "title": "Get File Hash",
+      "description": "Calculate the hash of a file and copy it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.checksum:hashfile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "hashtext",
+      "title": "Get Text Hash",
+      "description": "Calculate the hash of a text and copy it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.checksum:hashtext",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menubar",
+      "title": "Show in Menubar",
+      "description": "Keep shortcuts to these commands in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.checksum:menubar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "popRootAfterSubmit",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Options",
+      "label": "Pop to root after submit",
+      "description": "Leave the command once a hash is copied. Turned off, the calculated hash is shown."
+    }
+  ],
+  "replaces": [
+    "raycast.checksum",
+    "e34e5eea-9647-4327-b67e-5dfb2c784e1e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "host.navigation.popToRoot",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

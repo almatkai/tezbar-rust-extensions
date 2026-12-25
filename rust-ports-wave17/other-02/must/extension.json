@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.must",
+  "slug": "must",
+  "name": "Must",
+  "version": "0.1.0",
+  "description": "Show the Want to Watch list of movies and TV series for any user of the Must movie tracking app.",
+  "author": "eggsy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/must/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Watch List",
+      "subtitle": "Must",
+      "description": "Browse the movies and series on your Must watch list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.must:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Your Must username",
+      "description": "The name in the address of your Must profile. The profile has to be public.",
+      "placeholder": "Enter your Must username"
+    }
+  ],
+  "replaces": [
+    "raycast.must",
+    "e8ba79b8-bbb0-4d36-96d9-1fe9d337e216"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

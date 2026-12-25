@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.readwise-to-tana",
+  "slug": "readwise-to-tana",
+  "name": "Readwise to Tana",
+  "version": "0.1.0",
+  "description": "Search your Readwise highlights by book and copy them to Tana in Tana Paste format.",
+  "author": "believer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/readwise-to-tana/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Highlights",
+      "description": "Choose a source from Readwise and copy its highlights for Tana.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "readwiseToken",
+          "type": "password",
+          "required": true,
+          "title": "Readwise API token",
+          "description": "Get it at readwise.io/access_token."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.readwise-to-tana:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.readwise-to-tana",
+    "598991f8-8d13-49b2-ac2c-c2fe13892a2e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

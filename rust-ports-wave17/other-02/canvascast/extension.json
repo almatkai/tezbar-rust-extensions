@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.canvascast",
+  "slug": "canvascast",
+  "name": "CanvasCast",
+  "version": "0.1.0",
+  "description": "View your Canvas LMS courses, modules, assignments, quizzes and announcements, plus a feed of upcoming to-dos and events.",
+  "author": "Yoda",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/canvascast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "My Courses",
+      "description": "Browse your courses with their modules, coming assignments and announcements.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.canvascast:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "feed",
+      "title": "Canvas Feed",
+      "description": "Assignments, quizzes and announcements day by day.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.canvascast:feed",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "textfield",
+      "required": true,
+      "title": "Token",
+      "description": "Create one in Canvas under Account → Settings → New Access Token.",
+      "placeholder": "Paste the access token here"
+    },
+    {
+      "name": "domain",
+      "type": "textfield",
+      "required": true,
+      "title": "Domain",
+      "description": "The domain of your school's Canvas site.",
+      "placeholder": "canvas.instructure.com"
+    },
+    {
+      "name": "showRecent",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Recent Module Items",
+      "label": "Show Recent Items",
+      "description": "Lists what you opened last above the modules of a course."
+    },
+    {
+      "name": "numRecent",
+      "type": "dropdown",
+      "required": false,
+      "default": "3",
+      "title": "Number of Recent Items",
+      "description": "How many recent items to keep for each course.",
+      "data": [
+        {
+          "title": "1",
+          "value": "1"
+        },
+        {
+          "title": "2",
+          "value": "2"
+        },
+        {
+          "title": "3",
+          "value": "3"
+        },
+        {
+          "title": "4",
+          "value": "4"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.canvascast",
+    "1098e759-c5e9-4b5d-9905-c4efbff25d65"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

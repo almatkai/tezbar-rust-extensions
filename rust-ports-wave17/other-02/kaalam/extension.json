@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kaalam",
+  "slug": "kaalam",
+  "name": "Kaalam",
+  "version": "0.1.0",
+  "description": "Show the current date and time in many formats (12-hour, 24-hour, ISO 8601) to copy, or paste a formatted date into the current app.",
+  "author": "heerthees",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kaalam/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Time",
+      "description": "See the current date and time in several formats and copy one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.kaalam:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "now",
+      "title": "Now",
+      "description": "Paste the current date into the app you are using.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.kaalam:now",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "nowTimeFormat",
+      "type": "textfield",
+      "required": false,
+      "default": "YYYY-MM-DD",
+      "title": "Now Default Format",
+      "description": "The format that Now pastes, for example DD.MM.YYYY HH:mm. Text in [brackets] stays as it is."
+    }
+  ],
+  "replaces": [
+    "raycast.kaalam",
+    "194020f3-9545-4bf0-b030-b3a6ee3d4cde"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -248,5 +248,18 @@
     "random-us-phone-number",
     "roll-d20",
     "cuid-generator"
+  ],
+  "other-02": [
+    "must",
+    "canvascast",
+    "checksum",
+    "kaalam",
+    "squeeze",
+    "gitlab-docs",
+    "readwise-to-tana",
+    "cpf-cnpj-generator",
+    "sabnzbd",
+    "snap-jot",
+    "openstreetmap-search"
   ]
 }
