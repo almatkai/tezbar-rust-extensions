@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.blockchain-explorer-search",
+  "slug": "blockchain-explorer-search",
+  "name": "Blockchain Explorer Search",
+  "version": "0.1.0",
+  "description": "Open addresses, transactions, blocks, tokens and ENS names on Etherscan and other blockchain explorers, using input from your clipboard.",
+  "author": "Namaskar",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/blockchain-explorer-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Explorer",
+      "description": "Open an address, transaction, block, token or ENS name on an explorer site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.blockchain-explorer-search:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-explorers",
+      "title": "List Explorers",
+      "description": "Choose the network that searches use",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.blockchain-explorer-search:list-explorers",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.blockchain-explorer-search",
+    "2f4ecdaa-65ea-4bc4-9307-600ed9c5f4f0"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

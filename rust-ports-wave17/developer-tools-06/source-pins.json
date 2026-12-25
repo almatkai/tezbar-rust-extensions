@@ -1,0 +1,120 @@
+[
+  {
+    "slug": "kubernetes",
+    "storeId": "94d4fdfa-cc12-407d-8491-71d0416f012a",
+    "storeUrl": "https://www.raycast.com/justin0u0/kubernetes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kubernetes/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-pods": "view",
+      "get-deployments": "view",
+      "get-statefulsets": "view",
+      "get-nodes": "view",
+      "get-daemonsets": "view",
+      "get-services": "view",
+      "get-configmaps": "view",
+      "get-endpoints": "view",
+      "get-namespaces": "view",
+      "get-persistentvolumes": "view",
+      "get-persistentvolumeclaims": "view",
+      "get-events": "view",
+      "get-limitranges": "view",
+      "get-podtemplates": "view",
+      "get-replicationcontrollers": "view",
+      "get-resourcequotas": "view",
+      "get-replicasets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "osint-web-check",
+    "storeId": "d03984e6-c808-42ef-bea8-c27e11811442",
+    "storeUrl": "https://www.raycast.com/gksander/osint-web-check",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/osint-web-check/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "osint-web-check": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "blockchain-explorer-search",
+    "storeId": "2f4ecdaa-65ea-4bc4-9307-600ed9c5f4f0",
+    "storeUrl": "https://www.raycast.com/Namaskar/blockchain-explorer-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/blockchain-explorer-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "list-explorers": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "google-cloud-run",
+    "storeId": "0791d33c-bf92-4d37-92a0-403eebc25344",
+    "storeUrl": "https://www.raycast.com/bhavya_muni/google-cloud-run",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/google-cloud-run/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "xcode-cloud",
+    "storeId": "a2ba0142-4a4c-48f7-bb07-8156c551e526",
+    "storeUrl": "https://www.raycast.com/yuta24/xcode-cloud",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/xcode-cloud/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "builds.command": "view",
+      "start-build.command": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "codegrepper",
+    "storeId": "d66c7e36-4540-482f-ae38-3cf47a93878d",
+    "storeUrl": "https://www.raycast.com/emircanerkul/codegrepper",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/codegrepper/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fibonacci-sequence",
+    "storeId": "2ec77cdf-316f-49ae-b26b-26e2745f2069",
+    "storeUrl": "https://www.raycast.com/adambutler/fibonacci-sequence",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fibonacci-sequence/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

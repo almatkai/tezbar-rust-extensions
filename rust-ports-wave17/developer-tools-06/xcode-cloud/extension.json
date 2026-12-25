@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.xcode-cloud",
+  "slug": "xcode-cloud",
+  "name": "Xcode Cloud",
+  "version": "0.1.0",
+  "description": "View Xcode Cloud builds and start new builds for your apps using the App Store Connect API.",
+  "author": "yuta24",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/xcode-cloud/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "builds.command",
+      "title": "View Builds",
+      "description": "See the newest builds of a product and how they ended",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.xcode-cloud:builds.command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-build.command",
+      "title": "Start Build",
+      "description": "Choose a workflow and a branch and let Xcode Cloud build it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.xcode-cloud:start-build.command",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "issuerId",
+      "type": "textfield",
+      "required": true,
+      "title": "Issuer ID",
+      "description": "Shown above the list of keys in App Store Connect"
+    },
+    {
+      "name": "keyId",
+      "type": "textfield",
+      "required": true,
+      "title": "Key ID",
+      "description": "The ID of your App Store Connect API key"
+    },
+    {
+      "name": "privateKey",
+      "type": "textfield",
+      "required": true,
+      "title": "Private Key's file path",
+      "description": "Where the .p8 file of the key is saved"
+    }
+  ],
+  "replaces": [
+    "raycast.xcode-cloud",
+    "a2ba0142-4a4c-48f7-bb07-8156c551e526"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

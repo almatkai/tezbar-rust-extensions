@@ -261,5 +261,13 @@
     "sabnzbd",
     "snap-jot",
     "openstreetmap-search"
+  ],
+  "developer-tools-06": [
+    "kubernetes",
+    "osint-web-check",
+    "blockchain-explorer-search",
+    "google-cloud-run",
+    "xcode-cloud",
+    "fibonacci-sequence"
   ]
 }

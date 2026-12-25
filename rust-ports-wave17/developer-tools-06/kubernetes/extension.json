@@ -1,0 +1,345 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kubernetes",
+  "slug": "kubernetes",
+  "name": "Kubernetes",
+  "version": "0.1.0",
+  "description": "List pods, deployments, services, nodes, namespaces, ConfigMaps, events and other resources in your Kubernetes cluster.",
+  "author": "justin0u0",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kubernetes/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-pods",
+      "title": "Get Pods",
+      "subtitle": "Kubernetes",
+      "description": "See your pods, how many containers are ready, and their YAML",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-pods",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-deployments",
+      "title": "Get Deployments",
+      "subtitle": "Kubernetes",
+      "description": "See your deployments and go on to their ReplicaSets",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-deployments",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-statefulsets",
+      "title": "Get StatefulSets",
+      "subtitle": "Kubernetes",
+      "description": "See your StatefulSets and go on to their pods",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-statefulsets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-nodes",
+      "title": "Get Nodes",
+      "subtitle": "Kubernetes",
+      "description": "See the machines of a cluster with status, role and age",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-nodes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-daemonsets",
+      "title": "Get Daemonsets",
+      "subtitle": "Kubernetes",
+      "description": "See your DaemonSets and go on to their pods",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-daemonsets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-services",
+      "title": "Get Services",
+      "subtitle": "Kubernetes",
+      "description": "See services with type, address and ports, and go on to their pods",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-services",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-configmaps",
+      "title": "Get ConfigMaps",
+      "subtitle": "Kubernetes",
+      "description": "See your ConfigMaps and what is in them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-configmaps",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-endpoints",
+      "title": "Get Endpoints",
+      "subtitle": "Kubernetes",
+      "description": "See the addresses and ports behind your services",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-endpoints",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-namespaces",
+      "title": "Get Namespaces",
+      "subtitle": "Kubernetes",
+      "description": "See the namespaces of a cluster with phase and age",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-namespaces",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-persistentvolumes",
+      "title": "Get PersistentVolumes",
+      "subtitle": "Kubernetes",
+      "description": "See the volumes of a cluster, their size and who claimed them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-persistentvolumes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-persistentvolumeclaims",
+      "title": "Get PersistentVolumeClaims",
+      "subtitle": "Kubernetes",
+      "description": "See the claims for storage and the volumes they got",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-persistentvolumeclaims",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-events",
+      "title": "Get Events",
+      "subtitle": "Kubernetes",
+      "description": "See what happened lately and to which object",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-events",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-limitranges",
+      "title": "Get LimitRanges",
+      "subtitle": "Kubernetes",
+      "description": "See the limits that apply to single pods and containers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-limitranges",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-podtemplates",
+      "title": "Get PodTemplates",
+      "subtitle": "Kubernetes",
+      "description": "See pod templates with their containers and images",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-podtemplates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-replicationcontrollers",
+      "title": "Get ReplicationControllers",
+      "subtitle": "Kubernetes",
+      "description": "See replication controllers with wanted and ready pods",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-replicationcontrollers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-resourcequotas",
+      "title": "Get ResourceQuotas",
+      "subtitle": "Kubernetes",
+      "description": "See how much CPU and memory of a quota is used",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-resourcequotas",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-replicasets",
+      "title": "Get ReplicaSets",
+      "subtitle": "Kubernetes",
+      "description": "See your ReplicaSets and go on to their pods",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.kubernetes:get-replicasets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "availableNamespaces",
+      "type": "textfield",
+      "required": false,
+      "title": "Available Namespaces",
+      "description": "The namespaces to offer for each context, as JSON. Use it when you may not list all namespaces or want a shorter menu.",
+      "placeholder": "{\"ctx1\": [\"ns1\", \"ns2\"], \"ctx2\": [\"ns3\"]}"
+    }
+  ],
+  "replaces": [
+    "raycast.kubernetes",
+    "94d4fdfa-cc12-407d-8491-71d0416f012a"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

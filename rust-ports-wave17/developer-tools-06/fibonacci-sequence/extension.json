@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fibonacci-sequence",
+  "slug": "fibonacci-sequence",
+  "name": "Fibonacci Sequence",
+  "version": "0.1.0",
+  "description": "Show the Fibonacci sequence for estimating story points on engineering tickets.",
+  "author": "adambutler",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fibonacci-sequence/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Fibonacci Sequence",
+      "description": "Copy or paste a Fibonacci number as story points",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fibonacci-sequence:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.fibonacci-sequence",
+    "2ec77cdf-316f-49ae-b26b-26e2745f2069"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

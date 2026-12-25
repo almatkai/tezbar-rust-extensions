@@ -1,0 +1,227 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-cloud-run",
+  "slug": "google-cloud-run",
+  "name": "Google Cloud Run",
+  "version": "0.1.0",
+  "description": "Migrate traffic to a specific revision for your Google Cloud Run services.",
+  "author": "bhavya_muni",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/google-cloud-run/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Migrate Traffic",
+      "description": "See the newest revisions of a service and send all of its traffic to one of them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.google-cloud-run:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "gcloudPath",
+      "type": "textfield",
+      "required": true,
+      "title": "Google Cloud CLI Path",
+      "description": "Where gcloud is installed. The word gcloud is enough when it is on the search path.",
+      "placeholder": "/opt/homebrew/bin/gcloud"
+    },
+    {
+      "name": "region",
+      "type": "dropdown",
+      "required": true,
+      "title": "Google Cloud Run Region",
+      "description": "The region whose services are listed",
+      "data": [
+        {
+          "value": "africa-south1",
+          "title": "africa-south1"
+        },
+        {
+          "value": "asia-east1",
+          "title": "asia-east1"
+        },
+        {
+          "value": "asia-east2",
+          "title": "asia-east2"
+        },
+        {
+          "value": "asia-northeast1",
+          "title": "asia-northeast1"
+        },
+        {
+          "value": "asia-northeast2",
+          "title": "asia-northeast2"
+        },
+        {
+          "value": "asia-northeast3",
+          "title": "asia-northeast3"
+        },
+        {
+          "value": "asia-south1",
+          "title": "asia-south1"
+        },
+        {
+          "value": "asia-south2",
+          "title": "asia-south2"
+        },
+        {
+          "value": "asia-southeast1",
+          "title": "asia-southeast1"
+        },
+        {
+          "value": "asia-southeast2",
+          "title": "asia-southeast2"
+        },
+        {
+          "value": "australia-southeast1",
+          "title": "australia-southeast1"
+        },
+        {
+          "value": "australia-southeast2",
+          "title": "australia-southeast2"
+        },
+        {
+          "value": "europe-central2",
+          "title": "europe-central2"
+        },
+        {
+          "value": "europe-north1",
+          "title": "europe-north1"
+        },
+        {
+          "value": "europe-southwest1",
+          "title": "europe-southwest1"
+        },
+        {
+          "value": "europe-west1",
+          "title": "europe-west1"
+        },
+        {
+          "value": "europe-west10",
+          "title": "europe-west10"
+        },
+        {
+          "value": "europe-west12",
+          "title": "europe-west12"
+        },
+        {
+          "value": "europe-west2",
+          "title": "europe-west2"
+        },
+        {
+          "value": "europe-west3",
+          "title": "europe-west3"
+        },
+        {
+          "value": "europe-west4",
+          "title": "europe-west4"
+        },
+        {
+          "value": "europe-west6",
+          "title": "europe-west6"
+        },
+        {
+          "value": "europe-west8",
+          "title": "europe-west8"
+        },
+        {
+          "value": "europe-west9",
+          "title": "europe-west9"
+        },
+        {
+          "value": "me-central1",
+          "title": "me-central1"
+        },
+        {
+          "value": "me-central2",
+          "title": "me-central2"
+        },
+        {
+          "value": "me-west1",
+          "title": "me-west1"
+        },
+        {
+          "value": "northamerica-northeast1",
+          "title": "northamerica-northeast1"
+        },
+        {
+          "value": "northamerica-northeast2",
+          "title": "northamerica-northeast2"
+        },
+        {
+          "value": "southamerica-east1",
+          "title": "southamerica-east1"
+        },
+        {
+          "value": "southamerica-west1",
+          "title": "southamerica-west1"
+        },
+        {
+          "value": "us-central1",
+          "title": "us-central1"
+        },
+        {
+          "value": "us-east1",
+          "title": "us-east1"
+        },
+        {
+          "value": "us-east4",
+          "title": "us-east4"
+        },
+        {
+          "value": "us-east5",
+          "title": "us-east5"
+        },
+        {
+          "value": "us-south1",
+          "title": "us-south1"
+        },
+        {
+          "value": "us-west1",
+          "title": "us-west1"
+        },
+        {
+          "value": "us-west2",
+          "title": "us-west2"
+        },
+        {
+          "value": "us-west3",
+          "title": "us-west3"
+        },
+        {
+          "value": "us-west4",
+          "title": "us-west4"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.google-cloud-run",
+    "0791d33c-bf92-4d37-92a0-403eebc25344"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.osint-web-check",
+  "slug": "osint-web-check",
+  "name": "OSINT Web Check",
+  "version": "0.1.0",
+  "description": "Run OSINT checks on a URL: SSL, Whois, DNS, crawl rules and more, plus lookups on VirusTotal, Shodan and other OSINT platforms.",
+  "author": "gksander",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/osint-web-check/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "osint-web-check",
+      "title": "OSINT Web Check",
+      "description": "Check a website and look up an address, domain, URL or file hash in outside sources",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "URL, domain, IP, or hash",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.osint-web-check:osint-web-check",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "enable_virustotal",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable VirusTotal",
+      "label": "Enabled",
+      "description": "Show VirusTotal among the sources"
+    },
+    {
+      "name": "enable_alienvault",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable AlienVault OTX",
+      "label": "Enabled",
+      "description": "Show AlienVault OTX among the sources"
+    },
+    {
+      "name": "enable_pulsedive",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable Pulsedive",
+      "label": "Enabled",
+      "description": "Show Pulsedive among the sources"
+    },
+    {
+      "name": "enable_opentip",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable Kaspersky OpenTIP",
+      "label": "Enabled",
+      "description": "Show Kaspersky OpenTIP among the sources"
+    },
+    {
+      "name": "enable_abuseipdb",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable AbuseIPDB",
+      "label": "Enabled",
+      "description": "Show AbuseIPDB among the sources"
+    },
+    {
+      "name": "enable_shodan",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable Shodan",
+      "label": "Enabled",
+      "description": "Show Shodan among the sources"
+    },
+    {
+      "name": "enable_ipinfo",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable ipinfo.io",
+      "label": "Enabled",
+      "description": "Show ipinfo.io among the sources"
+    },
+    {
+      "name": "enable_greynoise",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable GreyNoise",
+      "label": "Enabled",
+      "description": "Show GreyNoise among the sources"
+    },
+    {
+      "name": "enable_urlscan",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable URLScan.io",
+      "label": "Enabled",
+      "description": "Show URLScan.io among the sources"
+    },
+    {
+      "name": "enable_webcheck",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable WebCheck",
+      "label": "Enabled",
+      "description": "Show WebCheck among the sources"
+    },
+    {
+      "name": "enable_whois",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable WHOIS",
+      "label": "Enabled",
+      "description": "Show WHOIS among the sources"
+    },
+    {
+      "name": "enable_malwarebazaar",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable MalwareBazaar",
+      "label": "Enabled",
+      "description": "Show MalwareBazaar among the sources"
+    },
+    {
+      "name": "enable_censys",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable Censys",
+      "label": "Enabled",
+      "description": "Show Censys among the sources"
+    },
+    {
+      "name": "enable_crtsh",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable crt.sh",
+      "label": "Enabled",
+      "description": "Show crt.sh among the sources"
+    },
+    {
+      "name": "copy_on_open",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Copy IOC on Open",
+      "label": "Enabled",
+      "description": "Opening a source also copies what you looked up"
+    }
+  ],
+  "replaces": [
+    "raycast.osint-web-check",
+    "d03984e6-c808-42ef-bea8-c27e11811442"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
