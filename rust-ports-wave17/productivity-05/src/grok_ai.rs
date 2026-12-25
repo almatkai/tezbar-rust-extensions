@@ -86,8 +86,10 @@ async fn send(ctx: &ExtensionContext, payload: &Value, state: &mut Value, text: 
 /// Ends the answer. What has arrived is kept; without any text the question goes back into the
 /// search field.
 async fn stop(ctx: &ExtensionContext, payload: &Value, state: &mut Value) -> Result<(), String> {
-    let Some(run) = task::run(payload).filter(|run| run.working()) else { return Ok(()) };
-    run.stop().await;
+    let Some(run) = task::run(payload) else { return Ok(()) };
+    if !run.stop().await {
+        return Ok(());
+    }
     let now = run.snapshot();
     if now.phase != Phase::Stopped {
         return Ok(());

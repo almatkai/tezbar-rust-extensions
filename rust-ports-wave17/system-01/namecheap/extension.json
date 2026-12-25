@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.namecheap",
+  "slug": "namecheap",
+  "name": "Namecheap",
+  "version": "0.1.0",
+  "description": "Lists the domains of a Namecheap account with their DNS records and name servers. It changes nothing.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/namecheap/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "domains",
+      "title": "List Domains",
+      "subtitle": "Namecheap",
+      "description": "See your domains, when they expire and their DNS",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.namecheap:domains",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "ApiUser",
+      "type": "textfield",
+      "required": true,
+      "title": "API User",
+      "description": "The user name the API key belongs to",
+      "placeholder": "ncuser"
+    },
+    {
+      "name": "ApiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The key from Profile, Tools, Namecheap API Access",
+      "placeholder": "API key"
+    },
+    {
+      "name": "UserName",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "The account whose domains are listed; usually the same as API User",
+      "placeholder": "ncuser"
+    },
+    {
+      "name": "ClientIp",
+      "type": "textfield",
+      "required": true,
+      "title": "Client IP",
+      "description": "The public IPv4 address of this computer. It must also be on the list of allowed addresses at Namecheap.",
+      "placeholder": "192.168.1.109"
+    },
+    {
+      "name": "Sandbox",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Sandbox",
+      "description": "Use the test system of Namecheap, which has its own accounts"
+    }
+  ],
+  "replaces": [
+    "raycast.namecheap",
+    "208cd14a-abb2-49e7-b15a-3156c6b065b1"
+  ],
+  "capabilities": [
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

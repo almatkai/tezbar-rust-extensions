@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cider",
+  "slug": "cider",
+  "name": "Cider",
+  "version": "0.1.0",
+  "description": "Control the Cider Apple Music client: play, pause, skip, change volume, see the queue, view synced lyrics and add tracks to your library.",
+  "author": "feyli",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cider/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "now-playing",
+      "title": "Now Playing",
+      "subtitle": "Cider",
+      "description": "Shows information about the current track",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:now-playing",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    },
+    {
+      "name": "next-track",
+      "title": "Next Track",
+      "subtitle": "Cider",
+      "description": "Skips to the next track",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:next-track",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "previous-track",
+      "title": "Previous Track",
+      "subtitle": "Cider",
+      "description": "Goes back to the previous track",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:previous-track",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "adjust-volume",
+      "title": "Adjust Volume",
+      "subtitle": "Cider",
+      "description": "Adjusts Cider's volume",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "volume",
+          "type": "text",
+          "placeholder": "Volume (0-100)",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:adjust-volume",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-autoplay",
+      "title": "Toggle Autoplay",
+      "subtitle": "Cider",
+      "description": "Toggles autoplay in Cider",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:toggle-autoplay",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-to-library",
+      "title": "Add to Library",
+      "subtitle": "Cider",
+      "description": "Adds the current playing track to the library",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:add-to-library",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite-track",
+      "title": "Favorite Track",
+      "subtitle": "Cider",
+      "description": "Favorites the currently playing track",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:favorite-track",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "play-pause",
+      "title": "Play/Pause",
+      "subtitle": "Cider",
+      "description": "Alternates between play and pause in Cider",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:play-pause",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "seek",
+      "title": "Seek",
+      "subtitle": "Cider",
+      "description": "Seeks to a certain timestamp in Cider",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "timestamp",
+          "type": "text",
+          "placeholder": "Timestamp (mm:ss)",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:seek",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-playback",
+      "title": "Stop Playback",
+      "subtitle": "Cider",
+      "description": "Completely stops playing anything in Cider",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:stop-playback",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-queue",
+      "title": "Queue",
+      "subtitle": "Cider",
+      "description": "Shows the current queue in Cider",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:show-queue",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    },
+    {
+      "name": "synced-lyrics",
+      "title": "Synced Lyrics",
+      "subtitle": "Cider",
+      "description": "Shows synced lyrics for the current track",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cider:synced-lyrics",
+        "recommendation": 0
+      },
+      "refreshMs": 500
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "textfield",
+      "required": false,
+      "title": "Cider Token",
+      "label": "Your Cider token",
+      "description": "This can be generated from the Cider connectivity settings"
+    },
+    {
+      "name": "exitOnSuccess",
+      "type": "checkbox",
+      "required": false,
+      "title": "Options",
+      "label": "Exit on success",
+      "description": "Closes the Tezbar window when a command succeeds"
+    }
+  ],
+  "replaces": [
+    "raycast.cider",
+    "e885e130-9480-42d0-ab7a-396f7e4ea01d"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

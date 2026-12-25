@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.qrcp",
+  "slug": "qrcp",
+  "name": "QRCP",
+  "version": "0.1.0",
+  "description": "Moves files between this computer and a phone in the same network with a QR code.",
+  "author": "yohann84l",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/qrcp/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "receive",
+      "title": "Receive Files",
+      "description": "Show a code that lets a phone upload files while this view is open",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.qrcp:receive",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send",
+      "title": "Send Files",
+      "description": "Show a code that lets a phone download the selected files while this view is open",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.qrcp:send",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "downloadDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Download Directory",
+      "description": "The folder for received files"
+    },
+    {
+      "name": "openFinderOnReceive",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Open Finder After Receive",
+      "description": "Opens that folder in Finder or Explorer when files have arrived"
+    }
+  ],
+  "replaces": [
+    "raycast.qrcp",
+    "b4f606b0-382a-4730-aa1d-1aaa80d871fc"
+  ],
+  "capabilities": ["clipboard.write", "selection.read", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

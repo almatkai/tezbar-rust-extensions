@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.pokedex",
   "slug": "pokedex",
   "name": "Pokédex",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Look up Pokémon, their stats, moves, evolutions and places, plus types, weaknesses, abilities, natures and items.",
   "author": "anhthang",
   "icon": "resources/icon.png",

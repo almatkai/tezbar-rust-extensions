@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gemini-cli",
+  "slug": "gemini-cli",
+  "name": "Gemini CLI",
+  "version": "0.1.0",
+  "description": "Lists the sessions of Gemini CLI by project. Copy the command that continues one, open its project or delete it.",
+  "author": "SandeepBaskaran",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gemini-cli/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "sessions",
+      "title": "Sessions",
+      "description": "Find an earlier Gemini CLI session",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.gemini-cli:sessions",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.gemini-cli",
+    "02b7932e-babb-4aa8-92bd-6182787e0373"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "apps.list",
+    "shell.openWithApp"
+  ],
+  "artifacts": {},
+  "files": {}
+}

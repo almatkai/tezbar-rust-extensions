@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.remove-background---replicate-api",
+  "slug": "remove-background---replicate-api",
+  "name": "Remove Background",
+  "version": "0.1.0",
+  "description": "Cuts the subject out of a PNG or JPG picture with the Bria model on Replicate.",
+  "author": "NathanThomassin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/remove-background---replicate-api/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "remove-background",
+      "title": "Remove Background",
+      "subtitle": "Remove image backgrounds using AI Powered by Replicate",
+      "description": "Take the background away from the selected or a chosen picture",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.remove-background---replicate-api:remove-background",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "replicateApiToken",
+      "type": "password",
+      "required": true,
+      "title": "Replicate API Token",
+      "description": "Make one at https://replicate.com/account/api-tokens"
+    }
+  ],
+  "replaces": [
+    "raycast.remove-background---replicate-api",
+    "7a6b0205-34dc-4896-90b9-b941438b32fa"
+  ],
+  "capabilities": ["clipboard.pasteText", "clipboard.write", "clipboard.writeImage", "selection.read", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

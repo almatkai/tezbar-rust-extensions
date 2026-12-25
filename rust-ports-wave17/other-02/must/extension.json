@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.must",
   "slug": "must",
   "name": "Must",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Show the Want to Watch list of movies and TV series for any user of the Must movie tracking app.",
   "author": "eggsy",
   "icon": "resources/icon.png",

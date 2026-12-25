@@ -1,0 +1,209 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.govee",
+  "slug": "govee",
+  "name": "Govee",
+  "version": "0.1.0",
+  "description": "Control Govee lights over LAN or the cloud, set colors and brightness, apply snapshots and music modes, and run scenarios.",
+  "author": "j3lte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/govee/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "control-govee-lights",
+      "title": "Control Govee Lights",
+      "subtitle": "Govee",
+      "description": "Control your Govee Lights",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.govee:control-govee-lights",
+        "recommendation": 0
+      },
+      "refreshMs": 4000
+    },
+    {
+      "name": "govee-menu-bar",
+      "title": "Govee Menu Bar",
+      "subtitle": "Govee",
+      "description": "Your lights, scenarios and snapshots in the menu bar (notification area on Windows). Off until you run this command.",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.govee:govee-menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "deviceDiscoveryTimeout",
+      "type": "textfield",
+      "required": false,
+      "title": "Device discovery timeout",
+      "description": "Timeout in milliseconds for device discovery (default: 5000)"
+    },
+    {
+      "name": "devicesPosition",
+      "type": "dropdown",
+      "required": false,
+      "default": "1",
+      "title": "Devices Section",
+      "description": "Where the Devices section appears in the list, or Hidden to remove it. If two sections share a position, they keep the default order (Devices, Scenarios, Snapshots, Music Modes).",
+      "data": [
+        {
+          "title": "1st",
+          "value": "1"
+        },
+        {
+          "title": "2nd",
+          "value": "2"
+        },
+        {
+          "title": "3rd",
+          "value": "3"
+        },
+        {
+          "title": "4th",
+          "value": "4"
+        },
+        {
+          "title": "Hidden",
+          "value": "hidden"
+        }
+      ]
+    },
+    {
+      "name": "scenariosPosition",
+      "type": "dropdown",
+      "required": false,
+      "default": "2",
+      "title": "Scenarios Section",
+      "description": "Where the Scenarios section appears in the list, or Hidden to remove it.",
+      "data": [
+        {
+          "title": "1st",
+          "value": "1"
+        },
+        {
+          "title": "2nd",
+          "value": "2"
+        },
+        {
+          "title": "3rd",
+          "value": "3"
+        },
+        {
+          "title": "4th",
+          "value": "4"
+        },
+        {
+          "title": "Hidden",
+          "value": "hidden"
+        }
+      ]
+    },
+    {
+      "name": "snapshotsPosition",
+      "type": "dropdown",
+      "required": false,
+      "default": "3",
+      "title": "Snapshots Section",
+      "description": "Where the Snapshots section appears in the list, or Hidden to remove it.",
+      "data": [
+        {
+          "title": "1st",
+          "value": "1"
+        },
+        {
+          "title": "2nd",
+          "value": "2"
+        },
+        {
+          "title": "3rd",
+          "value": "3"
+        },
+        {
+          "title": "4th",
+          "value": "4"
+        },
+        {
+          "title": "Hidden",
+          "value": "hidden"
+        }
+      ]
+    },
+    {
+      "name": "musicPosition",
+      "type": "dropdown",
+      "required": false,
+      "default": "4",
+      "title": "Music Modes Section",
+      "description": "Where the Music Modes section appears in the list, or Hidden to remove it.",
+      "data": [
+        {
+          "title": "1st",
+          "value": "1"
+        },
+        {
+          "title": "2nd",
+          "value": "2"
+        },
+        {
+          "title": "3rd",
+          "value": "3"
+        },
+        {
+          "title": "4th",
+          "value": "4"
+        },
+        {
+          "title": "Hidden",
+          "value": "hidden"
+        }
+      ]
+    },
+    {
+      "name": "goveeApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Govee API Key (optional)",
+      "description": "Lets you control lights without LAN Control (e.g. bulbs) and use snapshots, music modes and white temperature through the Govee cloud. Lights on LAN still use LAN. How to get a key (with screenshots): https://developer.govee.com/reference/apply-you-govee-api-key",
+      "placeholder": "Your Govee API key"
+    }
+  ],
+  "replaces": [
+    "raycast.govee",
+    "4d916d65-00f6-43d9-b1a2-696f0709dabf"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

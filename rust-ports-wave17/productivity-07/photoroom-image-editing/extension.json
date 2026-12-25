@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.photoroom-image-editing",
+  "slug": "photoroom-image-editing",
+  "name": "Photoroom Image Editing",
+  "version": "0.1.0",
+  "description": "Changes backgrounds, shadows and sizes of many pictures at once with your Photoroom key.",
+  "author": "ubuntudroid",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/photoroom-image-editing/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Edit Images",
+      "subtitle": "Photoroom Image Editing v2 API",
+      "description": "Choose pictures and what to change; the results go to your Desktop",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.photoroom-image-editing:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "photoroomApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Photoroom API Key",
+      "description": "Make one at https://app.photoroom.com/api-dashboard"
+    }
+  ],
+  "replaces": [
+    "raycast.photoroom-image-editing",
+    "e5a75ed1-c028-4a3a-b02e-15020fce4812"
+  ],
+  "capabilities": ["settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

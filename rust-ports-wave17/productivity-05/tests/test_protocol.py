@@ -2,11 +2,13 @@
 
 Nothing real is touched. The home and Downloads folders are temporary, the voice is a stand-in, and
 every request goes to a local server."""
+from contextlib import contextmanager
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
 from pathlib import Path
 import sys
-from threading import Event
+from threading import Event, Thread
 import time
 from urllib.parse import parse_qs, urlsplit
 
@@ -622,6 +624,53 @@ def test_grok_can_be_stopped_and_speaks(data):
         assert "Stop Speaking" in buttons(view, row(view, "Первый"))
         view = do(port, session, view, "Stop Speaking", "Первый")
         assert "Speak Answer" in buttons(view, row(view, "Первый"))
+
+
+@contextmanager
+def slow_answer(piece):
+    """A server that sends one piece of an answer and then nothing until the test is over."""
+    over = Event()
+
+    class Handler(BaseHTTPRequestHandler):
+        def do_GET(self):
+            self.send_response(503)
+            self.end_headers()
+
+        def do_POST(self):
+            self.rfile.read(int(self.headers["Content-Length"]))
+            self.send_response(200)
+            self.send_header("Content-Type", "text/event-stream")
+            self.end_headers()
+            self.wfile.write(sse(piece, end=None)[1].encode())
+            self.wfile.flush()
+            over.wait(60)
+
+        def log_message(self, *_):
+            pass
+    server = ThreadingHTTPServer(("127.0.0.1", 0), Handler)
+    server.daemon_threads = True
+    server.handle_error = lambda *_: None
+    Thread(target=server.serve_forever, daemon=True).start()
+    try:
+        yield f"http://127.0.0.1:{server.server_port}"
+    finally:
+        over.set()
+        server.shutdown()
+        server.server_close()
+
+
+def test_grok_keeps_what_arrived_when_its_window_closes(data):
+    own = {"apiKey": KEY, "useStream": True}
+    with slow_answer("Начало") as origin, port_of("grok-ai", data, origin) as port:
+        session, view = port.open("ask", preferences=own)
+        port.search(session, "Долго?")
+        do(port, session, view, "Get Answer")
+        until(port, session, lambda view: "Долго?" in titles(view) and "Начало" in aside(view, "Долго?"))
+        begun = time.monotonic()
+        port.dispose(session)
+        assert time.monotonic() - begun < 2, "Tezbar waits no longer"
+        _, view = port.open("history", preferences=own)
+        assert titles(view) == ["Долго?"] and "Начало" in aside(view, "Долго?") and "Stopped" in aside(view, "Долго?")
 
 
 def test_grok_models_are_managed(data):

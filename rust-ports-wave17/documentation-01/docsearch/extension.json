@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.docsearch",
   "slug": "docsearch",
   "name": "DocSearch",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search the documentation of 45 developer tools, among them React, Vue, Next.js, Tailwind CSS, TypeScript, Vite, Supabase, Laravel and Deno.",
   "author": "Fatpandac",
   "icon": "resources/icon.png",

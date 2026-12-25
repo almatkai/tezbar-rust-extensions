@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jotoba",
+  "slug": "jotoba",
+  "name": "Jotoba — Japanese Dictionary",
+  "version": "0.1.0",
+  "description": "Japanese dictionary: words, kanji, readings and meanings from Jotoba.",
+  "author": "clnhs",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/jotoba/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Jotoba",
+      "subtitle": "Search Jotoba",
+      "description": "Look up a word or a kanji",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "term",
+          "placeholder": "word or kanji",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "commonWordsFirst",
+          "type": "checkbox",
+          "required": true,
+          "default": true,
+          "label": "Display common words first.",
+          "description": "Puts common words above rare ones"
+        },
+        {
+          "name": "showDetailsInList",
+          "type": "dropdown",
+          "required": false,
+          "default": "list",
+          "title": "Display result details...",
+          "label": "Display results details...",
+          "description": "Where the details of a result appear",
+          "data": [
+            {
+              "title": "alongside results list",
+              "value": "list"
+            },
+            {
+              "title": "in a separate view",
+              "value": "details"
+            }
+          ]
+        },
+        {
+          "name": "userLanguage",
+          "type": "dropdown",
+          "required": false,
+          "default": "English",
+          "title": "Display results in...",
+          "description": "The language of the meanings",
+          "data": [
+            {
+              "title": "English",
+              "value": "English"
+            },
+            {
+              "title": "German (deutsch)",
+              "value": "German"
+            },
+            {
+              "title": "Spanish (español)",
+              "value": "Spanish"
+            },
+            {
+              "title": "French (français)",
+              "value": "French"
+            },
+            {
+              "title": "Dutch (nederlands)",
+              "value": "Dutch"
+            },
+            {
+              "title": "Swedish (svenska)",
+              "value": "Swedish"
+            },
+            {
+              "title": "Russian (русский язык)",
+              "value": "Russian"
+            },
+            {
+              "title": "Hungarian (magyar nyelv)",
+              "value": "Hungarian"
+            },
+            {
+              "title": "Slovenian (slovenski jezik)",
+              "value": "Slovenian"
+            }
+          ]
+        },
+        {
+          "name": "useEnglishFallback",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "",
+          "label": "Keep English search results.",
+          "description": "Shows English meanings as well, for words that your language lacks"
+        },
+        {
+          "name": "posDisplayType",
+          "type": "dropdown",
+          "required": false,
+          "default": "short",
+          "title": "In search results, display parts of speech in...",
+          "description": "How words such as noun and adverb are written in the list",
+          "data": [
+            {
+              "title": "short form (e.g. \"ku adj.\")",
+              "value": "short"
+            },
+            {
+              "title": "long form (e.g. \"ku adjective\")",
+              "value": "long"
+            },
+            {
+              "title": "kana long form (e.g. \"く adjective\")",
+              "value": "klong"
+            },
+            {
+              "title": "kana short form (e.g. \"く adj.\")",
+              "value": "kshort"
+            }
+          ]
+        },
+        {
+          "name": "detailsPosDisplayType",
+          "type": "dropdown",
+          "required": false,
+          "default": "long",
+          "title": "In definitions, display parts of speech in...",
+          "description": "How words such as noun and adverb are written in the details",
+          "data": [
+            {
+              "title": "short form (e.g. \"ku adj.\")",
+              "value": "short"
+            },
+            {
+              "title": "long form (e.g. \"ku adjective\")",
+              "value": "long"
+            },
+            {
+              "title": "kana long form (e.g. \"く adjective\")",
+              "value": "klong"
+            },
+            {
+              "title": "kana short form (e.g. \"く adj.\")",
+              "value": "kshort"
+            }
+          ]
+        },
+        {
+          "name": "kanjiDetailsTitleDisplayType",
+          "type": "dropdown",
+          "required": false,
+          "default": "long",
+          "title": "Show \"On\"/\"Kun\" titles as...",
+          "description": "How the two kinds of kanji readings are named",
+          "data": [
+            {
+              "title": "long form (e.g. \"on reading\")",
+              "value": "long"
+            },
+            {
+              "title": "short form (e.g. \"on\")",
+              "value": "short"
+            },
+            {
+              "title": "romaji",
+              "value": "romaji"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jotoba:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.jotoba",
+    "93e616f5-1927-49f2-a866-f7011d7aadac"
+  ],
+  "capabilities": ["shell.open"],
+  "artifacts": {},
+  "files": {}
+}

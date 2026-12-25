@@ -1,0 +1,140 @@
+[
+  {
+    "slug": "cider",
+    "storeId": "e885e130-9480-42d0-ab7a-396f7e4ea01d",
+    "storeUrl": "https://www.raycast.com/feyli/cider",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cider/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "now-playing": "view",
+      "next-track": "no-view",
+      "previous-track": "no-view",
+      "adjust-volume": "no-view",
+      "toggle-autoplay": "no-view",
+      "add-to-library": "no-view",
+      "favorite-track": "no-view",
+      "play-pause": "no-view",
+      "seek": "no-view",
+      "stop-playback": "no-view",
+      "show-queue": "view",
+      "synced-lyrics": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sonarr",
+    "storeId": "884f54df-e5f6-48cc-8750-4ac13ee2cece",
+    "storeUrl": "https://www.raycast.com/Aayush9029/sonarr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sonarr/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "search-series": "view",
+      "series-library": "view",
+      "download-queue": "view",
+      "history": "view",
+      "blocklist": "view",
+      "missing-episodes": "view",
+      "unmonitored-series": "view",
+      "instance-status": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "govee",
+    "storeId": "4d916d65-00f6-43d9-b1a2-696f0709dabf",
+    "storeUrl": "https://www.raycast.com/j3lte/govee",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/govee/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "control-govee-lights": "view",
+      "govee-menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hyper-focus",
+    "storeId": "70a9fec7-b36d-416b-9396-9c6a393e7508",
+    "storeUrl": "https://www.raycast.com/iloveitaly/hyper-focus",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hyper-focus/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-monkeytype-theme",
+    "storeId": "5ee91927-f221-49aa-848c-759152affe41",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/raycast-monkeytype-theme",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-monkeytype-theme/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "raycast-monkeytype-theme": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "prism-launcher",
+    "storeId": "40db6b39-60e3-4034-a063-e92ec1cac190",
+    "storeUrl": "https://www.raycast.com/lockieluke3389/prism-launcher",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/prism-launcher/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "join-server": "view",
+      "favorite-servers": "view",
+      "minecraft-screenshots": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nippon-colors",
+    "storeId": "99e04542-f7f0-4853-afbc-dcba31ebd664",
+    "storeUrl": "https://www.raycast.com/nagauta/nippon-colors",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nippon-colors/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "headlines",
+    "storeId": "13d37f4e-b71f-4c3d-8fa7-37bebcd8437d",
+    "storeUrl": "https://www.raycast.com/Aayush9029/headlines",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/headlines/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

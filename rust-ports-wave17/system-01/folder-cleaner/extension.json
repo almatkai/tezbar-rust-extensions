@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.folder-cleaner",
+  "slug": "folder-cleaner",
+  "name": "Folder Cleaner",
+  "version": "0.1.0",
+  "description": "Tidies a folder: moves its files to other folders by file extension, after showing where each one goes.",
+  "author": "StereoPT",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/folder-cleaner/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "cleanFolder",
+      "title": "Clean Folder",
+      "description": "See where the files of a folder belong and move them there",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "folderToClean",
+          "type": "directory",
+          "required": true,
+          "title": "Folder to Clean",
+          "description": "The folder whose files are sorted. Folders inside it are left alone."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.folder-cleaner:cleanFolder",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.folder-cleaner",
+    "ce06a9ae-5965-4d46-bd80-45a1b13c081d"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

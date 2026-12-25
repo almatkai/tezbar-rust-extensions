@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.johnny-decimal",
+  "slug": "johnny-decimal",
+  "name": "Johnny.Decimal",
+  "version": "0.1.0",
+  "description": "Finds the areas, categories and IDs of a Johnny.Decimal folder and writes its index file.",
+  "author": "x0ba",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/johnny-decimal/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-areas",
+      "title": "Search Johnny.Decimal Areas",
+      "description": "Find an area and open its folder",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.johnny-decimal:search-areas",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-categories",
+      "title": "Search Johnny.Decimal Categories",
+      "description": "Find a category and open its folder",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.johnny-decimal:search-categories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-ids",
+      "title": "Search Johnny.Decimal IDs",
+      "description": "Find an ID and open its folder",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.johnny-decimal:search-ids",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "rebuild-index",
+      "title": "Rebuild Johnny.Decimal Index",
+      "description": "Write the index file again from the folders",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.johnny-decimal:rebuild-index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "rootFolder",
+      "type": "directory",
+      "required": true,
+      "title": "Johnny.Decimal Folder",
+      "description": "The folder that holds your areas"
+    },
+    {
+      "name": "indexFilePath",
+      "type": "file",
+      "required": false,
+      "title": "Index File Path",
+      "description": "Where the index is written. Without a choice it is index.md in the folder above"
+    }
+  ],
+  "replaces": [
+    "raycast.johnny-decimal",
+    "2d28626e-97d6-4c12-ad02-cddf0aaec170"
+  ],
+  "capabilities": ["settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

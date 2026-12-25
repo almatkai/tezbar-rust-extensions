@@ -1,0 +1,121 @@
+[
+  {
+    "slug": "folder-cleaner",
+    "storeId": "ce06a9ae-5965-4d46-bd80-45a1b13c081d",
+    "storeUrl": "https://www.raycast.com/StereoPT/folder-cleaner",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/folder-cleaner/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "cleanFolder": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "gemini-cli",
+    "storeId": "02b7932e-babb-4aa8-92bd-6182787e0373",
+    "storeUrl": "https://www.raycast.com/SandeepBaskaran/gemini-cli",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gemini-cli/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "sessions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "codex-manager",
+    "storeId": "2c22dc21-af0b-4011-bd76-fa3ee42cca82",
+    "storeUrl": "https://www.raycast.com/jose_de_freitas/codex-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/codex-manager/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "mcp-servers": "view",
+      "skills": "view",
+      "doctor": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "figma-variables",
+    "storeId": "999c2dcc-3eed-498a-90eb-49ab530c6ce9",
+    "storeUrl": "https://www.raycast.com/martin_molcrette/figma-variables",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/figma-variables/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "putio",
+    "storeId": "c8783b75-a7ca-45d6-a746-9e7120f03cce",
+    "storeUrl": "https://www.raycast.com/putio/putio",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/putio/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "files": "view",
+      "search-files": "view",
+      "new-transfer": "view",
+      "transfers": "view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "buildkite",
+    "storeId": "a33e297f-a3e7-4ee3-9ab4-457629846e38",
+    "storeUrl": "https://www.raycast.com/mskelton/buildkite",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/buildkite/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-pipelines": "view",
+      "my-builds": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "not-diamond",
+    "storeId": "6cace00a-ea1a-4c11-a3dd-d72506339fe1",
+    "storeUrl": "https://www.raycast.com/dragos_nedelcu/not-diamond",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/not-diamond/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "not-diamond": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "namecheap",
+    "storeId": "208cd14a-abb2-49e7-b15a-3156c6b065b1",
+    "storeUrl": "https://www.raycast.com/xmok/namecheap",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/namecheap/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "domains": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

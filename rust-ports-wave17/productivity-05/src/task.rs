@@ -5,7 +5,10 @@ use serde_json::{json, Value};
 use std::{
     collections::HashMap,
     future::Future,
-    sync::{Arc, Mutex, MutexGuard, OnceLock},
+    sync::{
+        atomic::{AtomicBool, Ordering},
+        Arc, Mutex, MutexGuard, OnceLock,
+    },
     time::{Duration, Instant},
 };
 use tezbar_extension_sdk::ExtensionContext;
@@ -59,6 +62,8 @@ pub struct Snapshot {
 pub struct Run {
     now: Mutex<Snapshot>,
     stop: Notify,
+    /// Its window closed while it was working, and nobody has dealt with what had arrived.
+    cut: AtomicBool,
 }
 
 impl Run {
@@ -87,13 +92,34 @@ impl Run {
         self.change(|now| now.extra[name] = value.into());
     }
 
-    /// Ends the task and waits until it is over.
-    pub async fn stop(&self) {
-        self.stop.notify_one();
-        let limit = Instant::now() + Duration::from_secs(5);
-        while self.working() && Instant::now() < limit {
-            tokio::time::sleep(Duration::from_millis(5)).await;
+    /// Ends the task and waits until it is over. Whether there was something to end: also true, once,
+    /// for a task that was cut off because its window closed.
+    pub async fn stop(&self) -> bool {
+        let open = self.working() || self.cut.load(Ordering::SeqCst);
+        if open {
+            self.stop.notify_one();
+            let limit = Instant::now() + Duration::from_secs(5);
+            while self.working() && Instant::now() < limit {
+                tokio::time::sleep(Duration::from_millis(5)).await;
+            }
+            self.cut.store(false, Ordering::SeqCst);
         }
+        open
+    }
+}
+
+/// When a window closes, its tasks are dropped before the extension hears of it. What has arrived
+/// can still be kept then.
+struct Ending(Arc<Run>);
+
+impl Drop for Ending {
+    fn drop(&mut self) {
+        self.0.change(|now| {
+            if now.phase == Phase::Working {
+                self.0.cut.store(true, Ordering::SeqCst);
+                now.phase = Phase::Stopped;
+            }
+        });
     }
 }
 
@@ -124,10 +150,12 @@ where
         return Ok(run);
     }
     forget(payload);
-    let run = Arc::new(Run { now: Mutex::new(Snapshot { text: String::new(), phase: Phase::Working, extra: json!({}) }), stop: Notify::new() });
+    let run = Arc::new(Run { now: Mutex::new(Snapshot { text: String::new(), phase: Phase::Working, extra: json!({}) }), stop: Notify::new(), cut: AtomicBool::new(false) });
     let (own, session) = (run.clone(), ctx.clone());
     let work = job(ctx.clone(), run.clone());
+    let ending = Ending(run.clone());
     ctx.spawn(async move {
+        let _ending = ending;
         let phase = tokio::select! {
             biased;
             _ = own.stop.notified() => Phase::Stopped,

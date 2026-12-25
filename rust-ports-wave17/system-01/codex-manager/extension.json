@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.codex-manager",
+  "slug": "codex-manager",
+  "name": "Codex Manager",
+  "version": "0.1.0",
+  "description": "Manages the MCP servers and skills of OpenAI Codex, and checks both for mistakes. Asks before config.toml is changed and never shows stored keys.",
+  "author": "jose_de_freitas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/codex-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "mcp-servers",
+      "title": "Manage MCP Servers",
+      "subtitle": "Codex Manager",
+      "description": "Add, change, import or remove the MCP servers of Codex",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.codex-manager:mcp-servers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "skills",
+      "title": "Manage Skills",
+      "subtitle": "Codex Manager",
+      "description": "Create, import and edit Codex skills and their files",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.codex-manager:skills",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "doctor",
+      "title": "Check Configuration",
+      "subtitle": "Codex Manager",
+      "description": "Find mistakes in config.toml and in the skills",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.codex-manager:doctor",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "configPath",
+      "type": "file",
+      "required": true,
+      "default": "~/.codex/config.toml",
+      "title": "MCP Config Path",
+      "description": "Where Codex keeps its config.toml."
+    },
+    {
+      "name": "skillsDir",
+      "type": "directory",
+      "required": true,
+      "default": "~/.codex/skills/",
+      "title": "Skills Folder",
+      "description": "The folder with one folder for each skill."
+    },
+    {
+      "name": "editorPreference",
+      "type": "dropdown",
+      "required": true,
+      "default": "default",
+      "title": "Preferred Editor",
+      "description": "The program that opens files: the usual one of the system, or VS Code. Scripts open in a text editor.",
+      "data": [
+        {
+          "title": "Default",
+          "value": "default"
+        },
+        {
+          "title": "VS Code (code)",
+          "value": "code"
+        }
+      ]
+    },
+    {
+      "name": "argsFormat",
+      "type": "dropdown",
+      "required": true,
+      "default": "lines",
+      "title": "Args Format",
+      "description": "Type the arguments of a server one on each line, or as a JSON array.",
+      "data": [
+        {
+          "title": "Lines",
+          "value": "lines"
+        },
+        {
+          "title": "JSON",
+          "value": "json"
+        }
+      ]
+    },
+    {
+      "name": "createBackup",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "label": "Create Backup",
+      "description": "Keep a copy of config.toml with the date in its name before each change."
+    }
+  ],
+  "replaces": [
+    "raycast.codex-manager",
+    "2c22dc21-af0b-4011-bd76-fa3ee42cca82"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.read",
+    "dialog.confirm",
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal",
+    "apps.list",
+    "window.launchCommand",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

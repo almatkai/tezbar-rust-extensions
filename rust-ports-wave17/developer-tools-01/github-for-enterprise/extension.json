@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.github-for-enterprise",
   "slug": "github-for-enterprise",
   "name": "GitHub Enterprise",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Issues, pull requests, repositories and notifications of your GitHub Enterprise server.",
   "author": "Kinbaum",
   "icon": "resources/icon.png",

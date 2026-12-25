@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hyper-focus",
+  "slug": "hyper-focus",
+  "name": "Hyper Focus",
+  "version": "0.1.0",
+  "description": "Control the hyper-focus daemon that blocks distracting websites and apps: view the current schedule, pause focus and set overrides.",
+  "author": "iloveitaly",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hyper-focus/",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Hyper Focus",
+      "description": "View currently applied schedule, pause focus, and schedule overrides",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hyper-focus:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.hyper-focus",
+    "70a9fec7-b36d-416b-9396-9c6a393e7508"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -29,8 +29,10 @@ MenuBarExtra.Submenu MenuBarExtra.Separator Tezbar.PreferenceSetup""".split())
 
 
 def nodes(root):
-    """Every node of a view, depth first."""
+    """Every node of a view, depth first, with the menu in the search bar."""
     yield root
+    if (root.get("props") or {}).get("searchBarAccessory"):
+        yield from nodes(root["props"]["searchBarAccessory"])
     for child in root.get("children") or []:
         yield from nodes(child)
     if root.get("metadata"):
@@ -60,11 +62,16 @@ def check_view(reply):
         return reply
     known = {a["id"] for a in reply["actions"]}
     assert len(known) == len(reply["actions"]), "Duplicate action id"
+    menu = (reply["root"].get("props") or {}).get("searchBarAccessory")
+    if menu:  # the app leaves it out without a word when it cannot read it
+        strange = {n["type"] for n in nodes(menu)} - {"List.Dropdown", "List.Dropdown.Section", "List.Dropdown.Item"}
+        assert not strange and (menu.get("props") or {}).get("actionId"), f"The app cannot show this menu: {strange or 'no actionId'}"
     fields, count, size = set(), 0, 0
     for node in nodes(reply["root"]):
         count += 1
         size += len(json.dumps(node.get("props") or {}, ensure_ascii=False).encode())
         assert node["type"] in NODES, f"Unknown node {node['type']}"
+        assert not any(c["type"] == "List.Dropdown" for c in node.get("children") or []), "The app shows the menu of a list only as props.searchBarAccessory, not as a child"
         props = node.get("props") or {}
         for key in props.get("actionIds") or []:
             assert key in known, f"{node['type']} refers to missing action {key}"

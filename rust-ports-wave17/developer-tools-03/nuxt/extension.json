@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.nuxt",
   "slug": "nuxt",
   "name": "Nuxt",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search the Nuxt documentation, components and modules, create Nuxt files and watch development servers.",
   "author": "HugoRCD",
   "icon": "resources/icon.png",

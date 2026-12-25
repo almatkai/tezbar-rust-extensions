@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.knowyourmeme",
+  "slug": "knowyourmeme",
+  "name": "KnowYourMeme",
+  "version": "0.1.0",
+  "description": "Finds memes on Know Your Meme, with their story, details and pictures.",
+  "author": "muhammadrizo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/knowyourmeme/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Memes",
+      "subtitle": "KnowYourMeme",
+      "description": "Find a meme and read about it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.knowyourmeme:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "viewType",
+      "type": "dropdown",
+      "required": false,
+      "default": "grid",
+      "title": "Layout",
+      "description": "Whether results appear as pictures or as rows",
+      "data": [
+        {
+          "title": "Grid",
+          "value": "grid"
+        },
+        {
+          "title": "List",
+          "value": "list"
+        }
+      ]
+    },
+    {
+      "name": "maxResults",
+      "type": "textfield",
+      "required": false,
+      "default": "10",
+      "title": "Max Results",
+      "description": "How many results a search shows at most",
+      "placeholder": "10"
+    },
+    {
+      "name": "nsfwImages",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "NSFW Images",
+      "description": "Also shows pictures that may not suit everyone"
+    },
+    {
+      "name": "downloadPath",
+      "type": "directory",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Download Path",
+      "description": "The folder for downloaded pictures"
+    },
+    {
+      "name": "showDownloadedImageInFinder",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show Downloaded Image in Finder/File Explorer",
+      "description": "Shows where a picture was saved"
+    }
+  ],
+  "replaces": [
+    "raycast.knowyourmeme",
+    "6db29669-3525-42db-9a5e-4ff3876512b3"
+  ],
+  "capabilities": ["clipboard.write", "clipboard.writeImage", "shell.open", "shell.reveal"],
+  "artifacts": {},
+  "files": {}
+}

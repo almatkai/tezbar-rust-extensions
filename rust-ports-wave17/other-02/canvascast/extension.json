@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.canvascast",
   "slug": "canvascast",
   "name": "CanvasCast",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "View your Canvas LMS courses, modules, assignments, quizzes and announcements, plus a feed of upcoming to-dos and events.",
   "author": "Yoda",
   "icon": "resources/icon.png",

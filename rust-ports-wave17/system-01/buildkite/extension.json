@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.buildkite",
+  "slug": "buildkite",
+  "name": "Buildkite",
+  "version": "0.1.0",
+  "description": "Finds Buildkite pipelines, shows their builds and yours step by step, and unblocks waiting steps after asking.",
+  "author": "mskelton",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/buildkite/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-pipelines",
+      "title": "Search Pipelines",
+      "subtitle": "Buildkite",
+      "description": "Find a pipeline of your organization and see its builds",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "org",
+          "type": "textfield",
+          "required": true,
+          "title": "Organization Slug",
+          "description": "The name of the organization as it stands in Buildkite addresses",
+          "placeholder": "Enter your Buildkite organization slug."
+        },
+        {
+          "name": "favoriteBranches",
+          "type": "textfield",
+          "required": false,
+          "default": "main, master",
+          "title": "Favorite Branches",
+          "description": "Branches whose builds come first, with commas between them",
+          "placeholder": "Enter your favorite branches."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.buildkite:search-pipelines",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-builds",
+      "title": "My Builds",
+      "subtitle": "Buildkite",
+      "description": "See the builds you started last",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.buildkite:my-builds",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "An API access token with GraphQL API access, from your personal settings at Buildkite",
+      "placeholder": "Enter your Buildkite API token."
+    }
+  ],
+  "replaces": [
+    "raycast.buildkite",
+    "a33e297f-a3e7-4ee3-9ab4-457629846e38"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

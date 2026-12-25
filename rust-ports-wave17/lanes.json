@@ -304,6 +304,27 @@
     "ruby-evaluate",
     "zalgo-text"
   ],
+  "applications-04": [
+    "cider",
+    "sonarr",
+    "govee",
+    "hyper-focus",
+    "prism-launcher",
+    "nippon-colors"
+  ],
+  "productivity-07": [
+    "remove-background---replicate-api",
+    "qrcp",
+    "photoroom-image-editing",
+    "send-to-kindle",
+    "knowyourmeme",
+    "emojis-com",
+    "key-value",
+    "repo-launcher",
+    "jotoba",
+    "johnny-decimal",
+    "scratchpad"
+  ],
   "fun-02": [
     "wordle",
     "ipa-translator",
@@ -318,5 +339,14 @@
     "snapzy",
     "thock",
     "twitch-chat"
+  ],
+  "system-01": [
+    "folder-cleaner",
+    "gemini-cli",
+    "codex-manager",
+    "figma-variables",
+    "putio",
+    "buildkite",
+    "namecheap"
   ]
 }

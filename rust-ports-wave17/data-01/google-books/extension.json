@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.google-books",
   "slug": "google-books",
   "name": "Google Books",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search Google Books and see author, publisher, ISBN, pages, rating and price, as a list or as covers.",
   "author": "aparandeh",
   "icon": "resources/icon.png",

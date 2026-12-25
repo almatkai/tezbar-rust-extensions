@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.send-to-kindle",
+  "slug": "send-to-kindle",
+  "name": "Send to Kindle",
+  "version": "0.1.0",
+  "description": "Turns the article in your browser into an e-book and sends it to your Kindle by e-mail or with Amazon's app.",
+  "author": "lemikeone",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/send-to-kindle/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "send-to-kindle",
+      "title": "Send to Kindle",
+      "description": "Send the open article without a preview",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.send-to-kindle:send-to-kindle",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "preview-and-send-to-kindle",
+      "title": "Preview and Send to Kindle",
+      "description": "See, clean up or edit the article, then send it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.send-to-kindle:preview-and-send-to-kindle",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-filter",
+      "title": "Add a Skill",
+      "description": "Say what to leave out of the articles of a website",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.send-to-kindle:add-filter",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-filters",
+      "title": "My Skills",
+      "description": "Edit, delete, import and export your rules for websites",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.send-to-kindle:my-filters",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "Send to Kindle History",
+      "description": "See which articles you have sent",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.send-to-kindle:history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "set-change-sending-method",
+      "title": "Set / Change Sending Method",
+      "description": "Set up e-mail or Amazon's app for sending",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.send-to-kindle:set-change-sending-method",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "shareEpubCover",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "EPUB Cover",
+      "label": "Share EPUB cover image",
+      "description": "Gives the e-book a cover picture from the article"
+    },
+    {
+      "name": "disableArticleLinks",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "",
+      "label": "Disable article links",
+      "description": "Keeps the words of links but not their addresses"
+    }
+  ],
+  "replaces": [
+    "raycast.send-to-kindle",
+    "b8691c81-7eb5-4b47-9a97-b513d0b4d8b4"
+  ],
+  "capabilities": [
+    "apps.list",
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

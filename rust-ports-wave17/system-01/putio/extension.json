@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.putio",
+  "slug": "putio",
+  "name": "put.io",
+  "version": "0.1.0",
+  "description": "Browses, searches, renames and deletes your files at put.io, starts transfers and shows transfers and history.",
+  "author": "altaywtf",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/putio/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "files",
+      "title": "View Your Files",
+      "description": "Browse the folders of your put.io account",
+      "mode": "view",
+      "keywords": [
+        "putio",
+        "files"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.putio:files",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-files",
+      "title": "Search in put.io",
+      "description": "Find files at put.io by name",
+      "mode": "view",
+      "keywords": [
+        "putio",
+        "files",
+        "search"
+      ],
+      "arguments": [
+        {
+          "name": "query",
+          "required": false,
+          "type": "text",
+          "placeholder": "big buck bunny"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.putio:search-files",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "new-transfer",
+      "title": "New Transfer",
+      "description": "Have put.io download links",
+      "mode": "view",
+      "keywords": [
+        "putio",
+        "transfer",
+        "new"
+      ],
+      "arguments": [
+        {
+          "name": "links",
+          "required": false,
+          "type": "text",
+          "placeholder": "magnet:?xt=urn:btih..."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 3000,
+      "launcher": {
+        "id": "extcmd:raycast.putio:new-transfer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "transfers",
+      "title": "View Transfers",
+      "description": "Follow what put.io is downloading",
+      "mode": "view",
+      "keywords": [
+        "putio",
+        "files"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 3000,
+      "launcher": {
+        "id": "extcmd:raycast.putio:transfers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "View History",
+      "description": "See what happened in your put.io account",
+      "mode": "view",
+      "keywords": [
+        "putio",
+        "history"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.putio:history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "App-specific password",
+      "description": "Sign in at put.io, open put.io/raycast and copy the password made there. It is only for this extension and can be revoked; do not enter the password of your account.",
+      "placeholder": "Get this from put.io/raycast"
+    }
+  ],
+  "replaces": [
+    "raycast.putio",
+    "c8783b75-a7ca-45d6-a746-9e7120f03cce"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.openWithApp",
+    "clipboard.write",
+    "dialog.confirm",
+    "apps.list",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

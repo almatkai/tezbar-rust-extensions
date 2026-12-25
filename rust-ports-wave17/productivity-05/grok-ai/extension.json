@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.grok-ai",
   "slug": "grok-ai",
   "name": "Grok AI",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ask Grok, xAI's assistant, with your own API key. Keeps your conversations and your own models.",
   "author": "andrei_ciobotar",
   "icon": "resources/icon.png",

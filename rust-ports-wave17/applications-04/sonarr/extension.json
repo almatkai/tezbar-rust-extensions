@@ -1,0 +1,372 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sonarr",
+  "slug": "sonarr",
+  "name": "Sonarr",
+  "version": "0.1.0",
+  "description": "Manage your Sonarr TV library: search and add series, view upcoming episodes, the download queue, history and missing episodes.",
+  "author": "Aayush9029",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sonarr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "View Upcoming Shows",
+      "subtitle": "Sonarr",
+      "description": "View calendar of upcoming episodes with search and monitoring actions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sonarr:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-series",
+      "title": "Search Series",
+      "subtitle": "Sonarr",
+      "description": "Search and add new TV series to your Sonarr library",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sonarr:search-series",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "series-library",
+      "title": "Series Library",
+      "subtitle": "Sonarr",
+      "description": "Browse your entire series collection with filters",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sonarr:series-library",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "download-queue",
+      "title": "Download Queue",
+      "subtitle": "Sonarr",
+      "description": "Monitor active downloads and manage the queue",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sonarr:download-queue",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "history",
+      "title": "History",
+      "subtitle": "Sonarr",
+      "description": "Review recent Sonarr activity like grabs, imports, and failures",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sonarr:history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "blocklist",
+      "title": "Blocklist",
+      "subtitle": "Sonarr",
+      "description": "Inspect blocked releases in your Sonarr instance",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sonarr:blocklist",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "missing-episodes",
+      "title": "Missing Episodes",
+      "subtitle": "Sonarr",
+      "description": "View monitored episodes without files and search for them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sonarr:missing-episodes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unmonitored-series",
+      "title": "Unmonitored Series",
+      "subtitle": "Sonarr",
+      "description": "View series that are not being monitored",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sonarr:unmonitored-series",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "instance-status",
+      "title": "Instance Status",
+      "subtitle": "Sonarr",
+      "description": "View connection status, system health, and quick actions for your Sonarr instance",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sonarr:instance-status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "instanceName",
+      "type": "textfield",
+      "required": false,
+      "default": "Main",
+      "title": "Instance Name",
+      "description": "A friendly name for your primary Sonarr instance",
+      "placeholder": "Main"
+    },
+    {
+      "name": "host",
+      "type": "textfield",
+      "required": true,
+      "default": "localhost",
+      "title": "Host",
+      "description": "Hostname or IP of the Sonarr server, without the port (e.g. 192.168.0.25)"
+    },
+    {
+      "name": "port",
+      "type": "textfield",
+      "required": true,
+      "default": "8989",
+      "title": "Port",
+      "description": "Port of the Sonarr server (e.g. 8989)"
+    },
+    {
+      "name": "base",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "URL Base (Optional)",
+      "description": "Optional Sonarr URL base path (e.g. sonarr if your URL is /sonarr)"
+    },
+    {
+      "name": "http",
+      "type": "dropdown",
+      "required": true,
+      "default": "http",
+      "title": "Connection Type",
+      "description": "Change the connection type for the Sonarr server",
+      "data": [
+        {
+          "value": "http",
+          "title": "HTTP"
+        },
+        {
+          "value": "https",
+          "title": "HTTPS"
+        }
+      ]
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "API Key",
+      "description": "The API key of the Sonarr server",
+      "placeholder": "Enter your API key"
+    },
+    {
+      "name": "enableSecondaryInstance",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Second Instance",
+      "label": "Enable second Sonarr instance",
+      "description": "Add a second Sonarr instance you can switch to from any command"
+    },
+    {
+      "name": "secondaryInstanceName",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Second Instance Name",
+      "description": "A friendly name for your second Sonarr instance",
+      "placeholder": "Remote Server"
+    },
+    {
+      "name": "secondaryHost",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Second Instance Host",
+      "description": "Hostname or IP of the second Sonarr server, without the port (e.g. 192.168.0.30)",
+      "placeholder": "sonarr.example.com"
+    },
+    {
+      "name": "secondaryPort",
+      "type": "textfield",
+      "required": false,
+      "default": "8989",
+      "title": "Second Instance Port",
+      "description": "Port of the second Sonarr server (e.g. 8989)",
+      "placeholder": "8989"
+    },
+    {
+      "name": "secondaryBase",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Second Instance URL Base (Optional)",
+      "description": "Optional URL base path of the second Sonarr server (e.g. sonarr if your URL is /sonarr)"
+    },
+    {
+      "name": "secondaryHttp",
+      "type": "dropdown",
+      "required": false,
+      "default": "http",
+      "title": "Second Instance Connection Type",
+      "description": "Change the connection type for the second Sonarr server",
+      "data": [
+        {
+          "value": "http",
+          "title": "HTTP"
+        },
+        {
+          "value": "https",
+          "title": "HTTPS"
+        }
+      ]
+    },
+    {
+      "name": "secondaryApiKey",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "Second Instance API Key",
+      "description": "The API key of the second Sonarr server",
+      "placeholder": "Enter the second API key"
+    },
+    {
+      "name": "activeInstance",
+      "type": "dropdown",
+      "required": false,
+      "default": "primary",
+      "title": "Active Instance",
+      "description": "Which instance commands start on. Switching from a command overrides it until you change this preference again.",
+      "data": [
+        {
+          "value": "primary",
+          "title": "Primary Instance"
+        },
+        {
+          "value": "secondary",
+          "title": "Second Instance"
+        }
+      ]
+    },
+    {
+      "name": "futureDays",
+      "type": "dropdown",
+      "required": false,
+      "default": "14",
+      "title": "Future Days",
+      "description": "The number of days from now to show upcoming shows for",
+      "data": [
+        {
+          "value": "7",
+          "title": "Next week"
+        },
+        {
+          "value": "14",
+          "title": "Next 2 weeks"
+        },
+        {
+          "value": "30",
+          "title": "Next month"
+        },
+        {
+          "value": "180",
+          "title": "Next 3 months"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.sonarr",
+    "884f54df-e5f6-48cc-8750-4ac13ee2cece"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

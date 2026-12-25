@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "remove-background---replicate-api",
+    "storeId": "7a6b0205-34dc-4896-90b9-b941438b32fa",
+    "storeUrl": "https://www.raycast.com/NathanThomassin/remove-background---replicate-api",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/remove-background---replicate-api/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "remove-background": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "corcel",
+    "storeId": "a8b6e7c7-88bf-42eb-a753-79cd86efee68",
+    "storeUrl": "https://www.raycast.com/corcel.io/corcel",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/corcel/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "chat": "view",
+      "chats": "view",
+      "images": "view",
+      "image": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "qrcp",
+    "storeId": "b4f606b0-382a-4730-aa1d-1aaa80d871fc",
+    "storeUrl": "https://www.raycast.com/yohann84l/qrcp",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/qrcp/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "receive": "view",
+      "send": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "photoroom-image-editing",
+    "storeId": "e5a75ed1-c028-4a3a-b02e-15020fce4812",
+    "storeUrl": "https://www.raycast.com/ubuntudroid/photoroom-image-editing",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/photoroom-image-editing/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "send-to-kindle",
+    "storeId": "b8691c81-7eb5-4b47-9a97-b513d0b4d8b4",
+    "storeUrl": "https://www.raycast.com/lemikeone/send-to-kindle",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/send-to-kindle/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "send-to-kindle": "no-view",
+      "preview-and-send-to-kindle": "view",
+      "add-filter": "view",
+      "my-filters": "view",
+      "history": "view",
+      "set-change-sending-method": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "knowyourmeme",
+    "storeId": "6db29669-3525-42db-9a5e-4ff3876512b3",
+    "storeUrl": "https://www.raycast.com/muhammadrizo/knowyourmeme",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/knowyourmeme/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "emojis-com",
+    "storeId": "ddd29b86-316d-4e38-b101-f3e3500b4761",
+    "storeUrl": "https://www.raycast.com/pondorasti/emojis-com",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/emojis-com/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-emojis": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "key-value",
+    "storeId": "4481a51e-bda9-4626-a1a4-bc4e6384ce6a",
+    "storeUrl": "https://www.raycast.com/NirLevy/key-value",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/key-value/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "reload-url-no-view": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "repo-launcher",
+    "storeId": "f1ed0510-2f50-412e-8f5d-110450ebfc53",
+    "storeUrl": "https://www.raycast.com/gksander/repo-launcher",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/repo-launcher/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "settings": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jotoba",
+    "storeId": "93e616f5-1927-49f2-a866-f7011d7aadac",
+    "storeUrl": "https://www.raycast.com/clnhs/jotoba",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jotoba/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "johnny-decimal",
+    "storeId": "2d28626e-97d6-4c12-ad02-cddf0aaec170",
+    "storeUrl": "https://www.raycast.com/x0ba/johnny-decimal",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/johnny-decimal/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-areas": "view",
+      "search-categories": "view",
+      "search-ids": "view",
+      "rebuild-index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "scratchpad",
+    "storeId": "14421605-9a33-4ca2-8964-93c79708ef2d",
+    "storeUrl": "https://www.raycast.com/asnimansari/scratchpad",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/scratchpad/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.repo-launcher",
+  "slug": "repo-launcher",
+  "name": "Repo Launcher",
+  "version": "0.1.0",
+  "description": "Finds the Git repositories on this computer and opens them in the apps you choose, or on GitHub.",
+  "author": "gksander",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/repo-launcher/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Launch Repo",
+      "description": "Find a repository and open it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.repo-launcher:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "settings",
+      "title": "Launch Repo: Settings",
+      "description": "Choose the folders to look in and what opens a repository",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.repo-launcher:settings",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.repo-launcher",
+    "f1ed0510-2f50-412e-8f5d-110450ebfc53"
+  ],
+  "capabilities": ["apps.list", "clipboard.write", "dialog.confirm", "shell.open", "shell.openWithApp", "shell.reveal"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.prism-launcher",
+  "slug": "prism-launcher",
+  "name": "Prism Launcher",
+  "version": "0.1.0",
+  "description": "Launch Minecraft instances in Prism Launcher, join and favorite servers, and browse instance screenshots.",
+  "author": "lockieluke3389",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/prism-launcher/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Launch Instance",
+      "subtitle": "Prism Launcher",
+      "description": "Action for launching a Prism Launcher instance",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prism-launcher:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "join-server",
+      "title": "Join Server",
+      "subtitle": "Prism Launcher",
+      "description": "Browse servers in instances and join directly",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prism-launcher:join-server",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorite-servers",
+      "title": "Favorite Servers",
+      "subtitle": "Prism Launcher",
+      "description": "View and manage favorite servers from all instances",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prism-launcher:favorite-servers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "minecraft-screenshots",
+      "title": "Minecraft Screenshots",
+      "subtitle": "Prism Launcher",
+      "description": "Browse, copy, save and manage screenshots from an instance",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prism-launcher:minecraft-screenshots",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "installPath",
+      "type": "appPicker",
+      "required": true,
+      "default": {
+        "Windows": "~\\AppData\\Local\\Programs\\PrismLauncher\\prismlauncher.exe",
+        "macOS": "/Applications/Prism Launcher.app"
+      },
+      "title": "Prism Launcher location",
+      "description": "Path to the Prism Launcher"
+    },
+    {
+      "name": "instancesPath",
+      "type": "directory",
+      "required": true,
+      "default": {
+        "Windows": "~\\AppData\\Roaming\\PrismLauncher\\instances",
+        "macOS": "~/Library/Application Support/PrismLauncher/instances"
+      },
+      "title": "Instances location",
+      "description": "Path to the Prism Launcher instances folder"
+    }
+  ],
+  "replaces": [
+    "raycast.prism-launcher",
+    "40db6b39-60e3-4034-a063-e92ec1cac190"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.writeImage",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "shell.reveal",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -71,7 +71,7 @@ impl Extension for Adapter {
 
     fn version(&self) -> &'static str {
         match self.0 {
-            "parrot-translate" => "0.1.1",
+            "parrot-translate" | "docsearch" | "statamic-docs" => "0.1.1",
             _ => env!("CARGO_PKG_VERSION"),
         }
     }

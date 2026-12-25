@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.code-stash",
   "slug": "code-stash",
   "name": "Code Stash",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Keep code snippets and copy, change, import or export them.",
   "author": "ben-greenwood",
   "icon": "resources/icon.png",

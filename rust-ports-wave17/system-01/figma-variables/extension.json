@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.figma-variables",
+  "slug": "figma-variables",
+  "name": "Figma Variables",
+  "version": "0.1.0",
+  "description": "Shows the variables of a Figma file with their value in every mode, and copies their code syntax. Figma allows this only for Enterprise organizations.",
+  "author": "martin_molcrette",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/figma-variables/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Explore Figma Variables",
+      "description": "Look up the variables of a Figma file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.figma-variables:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "textfield",
+      "required": true,
+      "title": "Access Token",
+      "description": "A personal access token with the scope file_variables:read. Create it in the Figma settings under Security."
+    },
+    {
+      "name": "fileKey",
+      "type": "textfield",
+      "required": true,
+      "title": "File Key",
+      "description": "The part of the file's address after /design/ or /file/."
+    }
+  ],
+  "replaces": [
+    "raycast.figma-variables",
+    "999c2dcc-3eed-498a-90eb-49ab530c6ce9"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

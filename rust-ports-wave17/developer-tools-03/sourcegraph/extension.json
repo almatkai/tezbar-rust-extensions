@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.sourcegraph",
   "slug": "sourcegraph",
   "name": "Sourcegraph",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search code, ask Deep Search and follow batch changes and notifications on Sourcegraph.",
   "author": "bobheadxi",
   "icon": "resources/icon.png",

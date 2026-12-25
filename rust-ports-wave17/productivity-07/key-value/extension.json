@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.key-value",
+  "slug": "key-value",
+  "name": "Key Value",
+  "version": "0.1.0",
+  "description": "Finds and copies pairs of keys and values from a JSON file, from either side.",
+  "author": "NirLevy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/key-value/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Find Value by Key",
+      "description": "Search the pairs and copy the other half",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.key-value:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "reload-url-no-view",
+      "title": "Reload from URL",
+      "description": "Fetch a JSON list and save its pairs to the Downloads folder",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "jsonURLPath",
+          "type": "textfield",
+          "required": true,
+          "title": "Key Value Json URL",
+          "description": "The address of a JSON list of objects"
+        },
+        {
+          "name": "jsonKeyForKey",
+          "type": "textfield",
+          "required": true,
+          "title": "Key",
+          "description": "The name of the member that becomes the key"
+        },
+        {
+          "name": "jsonKeyForValue",
+          "type": "textfield",
+          "required": true,
+          "title": "Value",
+          "description": "The name of the member that becomes the value"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.key-value:reload-url-no-view",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "jsonFilePath",
+      "type": "file",
+      "required": true,
+      "title": "Key Value Json File",
+      "description": "A file with one JSON object. Pairs loaded from a URL come before it"
+    }
+  ],
+  "replaces": [
+    "raycast.key-value",
+    "4481a51e-bda9-4626-a1a4-bc4e6384ce6a"
+  ],
+  "capabilities": ["clipboard.write", "settings.open", "shell.reveal"],
+  "artifacts": {},
+  "files": {}
+}

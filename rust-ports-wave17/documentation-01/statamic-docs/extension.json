@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.statamic-docs",
   "slug": "statamic-docs",
   "name": "Statamic Documentation Search",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Search the Statamic documentation by version and open the matching docs page.",
   "author": "andrebreia",
   "icon": "resources/icon.png",

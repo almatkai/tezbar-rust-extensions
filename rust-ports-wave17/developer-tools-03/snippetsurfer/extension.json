@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.snippetsurfer",
   "slug": "snippetsurfer",
   "name": "Snippet Surfer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Find snippets in your Markdown, text and YAML files, then copy or paste them.",
   "author": "astronight",
   "icon": "resources/icon.png",

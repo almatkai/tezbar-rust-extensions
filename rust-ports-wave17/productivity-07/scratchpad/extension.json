@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.scratchpad",
+  "slug": "scratchpad",
+  "name": "Scratchpad",
+  "version": "0.1.0",
+  "description": "Makes an empty file of the type you need and opens it in your text editor.",
+  "author": "asnimansari",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/scratchpad/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Create Scratchpad",
+      "description": "Choose a type, a folder and an editor for a new file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.scratchpad:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.scratchpad",
+    "14421605-9a33-4ca2-8964-93c79708ef2d"
+  ],
+  "capabilities": ["apps.list", "shell.openWithApp"],
+  "artifacts": {},
+  "files": {}
+}
