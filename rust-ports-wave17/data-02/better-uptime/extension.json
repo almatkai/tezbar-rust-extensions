@@ -1,0 +1,240 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.better-uptime",
+  "slug": "better-uptime",
+  "name": "Better Stack",
+  "version": "0.1.0",
+  "description": "Watch and manage the monitors, heartbeats and incidents of Better Stack (formerly Better Uptime), and see who is on call.",
+  "author": "andreaselia",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/better-uptime/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "monitors",
+      "title": "Show Monitors",
+      "subtitle": "Better Stack",
+      "description": "See your monitors and their state.",
+      "mode": "view",
+      "keywords": [
+        "better uptime"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.better-uptime:monitors",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-monitor",
+      "title": "Add Monitor",
+      "subtitle": "Better Stack",
+      "description": "Watch a website, server or port.",
+      "mode": "view",
+      "keywords": [
+        "better uptime"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.better-uptime:add-monitor",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "monitor-current-tab",
+      "title": "Monitor Current Tab",
+      "subtitle": "Better Stack",
+      "description": "Watch the page in the front tab of your browser.",
+      "mode": "view",
+      "keywords": [
+        "better uptime"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.better-uptime:monitor-current-tab",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "incidents",
+      "title": "Show Incidents",
+      "subtitle": "Better Stack",
+      "description": "See, acknowledge and resolve incidents.",
+      "mode": "view",
+      "keywords": [
+        "better uptime"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.better-uptime:incidents",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-incident",
+      "title": "Add Incident",
+      "subtitle": "Better Stack",
+      "description": "Report an incident to your team.",
+      "mode": "view",
+      "keywords": [
+        "better uptime"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.better-uptime:add-incident",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "heartbeats",
+      "title": "Show Heartbeats",
+      "subtitle": "Better Stack",
+      "description": "See your heartbeats and their state.",
+      "mode": "view",
+      "keywords": [
+        "better uptime"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.better-uptime:heartbeats",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-heartbeat",
+      "title": "Add Heartbeat",
+      "subtitle": "Better Stack",
+      "description": "Make an address that a regular job has to call.",
+      "mode": "view",
+      "keywords": [
+        "better uptime"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.better-uptime:add-heartbeat",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "on-call-schedule",
+      "title": "On-Call Schedule",
+      "subtitle": "Better Stack",
+      "description": "See who is on call now and who is next.",
+      "mode": "view",
+      "keywords": [
+        "better uptime",
+        "oncall"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.better-uptime:on-call-schedule",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "switch-team",
+      "title": "Switch Team",
+      "subtitle": "Better Stack",
+      "description": "Choose the team that all commands show.",
+      "mode": "view",
+      "keywords": [
+        "better uptime",
+        "team"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.better-uptime:switch-team",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Better Stack API Token",
+      "description": "An Uptime API token or a global API token, from the API tokens page of Better Stack."
+    },
+    {
+      "name": "teamId",
+      "type": "textfield",
+      "required": false,
+      "title": "Team ID",
+      "description": "Only needed when your token reaches several teams and you want one of them. It follows /team/ in the address of your dashboard. A team chosen with Switch Team comes first.",
+      "placeholder": "t123"
+    }
+  ],
+  "replaces": [
+    "raycast.better-uptime",
+    "a30ccb28-b0bd-4fed-94f5-b9cd5ec3bb3a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

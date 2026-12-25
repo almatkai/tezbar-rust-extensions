@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.james-webb-space-telescope",
+  "slug": "james-webb-space-telescope",
+  "name": "James Webb Space Telescope",
+  "version": "0.1.0",
+  "description": "Browse the public pictures and data files of the James Webb Space Telescope by program or by file type.",
+  "author": "Infonautica",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/james-webb-space-telescope/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "james-webb-space-telescope",
+      "title": "Search James Webb Space Telescope",
+      "description": "Go through the observations of the telescope and open their files.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.james-webb-space-telescope:james-webb-space-telescope", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "JWST API Key",
+      "description": "The service jwstapi.com needs a key of your own. It is free: ask for it on that website.",
+      "placeholder": "API key"
+    }
+  ],
+  "replaces": ["raycast.james-webb-space-telescope", "53651fe5-eab1-43f7-bb0e-fd8f842bcf5b"],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

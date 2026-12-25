@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.firebase-import-export",
+  "slug": "firebase-import-export",
+  "name": "Manage Firebase Firestore Collections",
+  "version": "0.1.0",
+  "description": "Save Firestore collections to JSON files and write such files back. It needs no paid Firebase plan.",
+  "author": "mguyard",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/firebase-import-export/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "firebase-export",
+      "title": "Export Firebase",
+      "subtitle": "Export Collection(s)",
+      "description": "Save collections with their subcollections as JSON.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "exportFileStorage",
+          "type": "directory",
+          "required": true,
+          "title": "Storage location for export",
+          "description": "The folder for the exported files."
+        },
+        {
+          "name": "collectionList",
+          "type": "textfield",
+          "required": false,
+          "default": "",
+          "title": "Collections to export",
+          "description": "Names separated by commas. Leave it empty for all collections.",
+          "placeholder": "collection1,collection2,collection3"
+        },
+        {
+          "name": "fileByCollection",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "label": "One file for each collection",
+          "description": "Write a file per collection, not one for everything."
+        },
+        {
+          "name": "limitDocumentExport",
+          "type": "textfield",
+          "required": false,
+          "title": "Limit of exported documents",
+          "description": "The most documents to take from a collection. Leave it empty for all.",
+          "placeholder": "0"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": { "id": "extcmd:raycast.firebase-import-export:firebase-export", "recommendation": 0 }
+    },
+    {
+      "name": "firebase-import",
+      "title": "Import Firebase Collection(s)",
+      "subtitle": "Import Collections from a previous exported file",
+      "description": "Write the export file that is selected in Finder or File Explorer to Firestore.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": { "id": "extcmd:raycast.firebase-import-export:firebase-import", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "firebaseAuth",
+      "type": "file",
+      "required": true,
+      "title": "Firebase Authentication File",
+      "description": "The JSON file with a private key, from Project settings → Service accounts in the Firebase console."
+    }
+  ],
+  "replaces": ["raycast.firebase-import-export", "759d6006-1fa6-4c9f-872c-a4c3005cf757"],
+  "capabilities": ["selection.read", "dialog.confirm", "shell.reveal"],
+  "artifacts": {},
+  "files": {}
+}

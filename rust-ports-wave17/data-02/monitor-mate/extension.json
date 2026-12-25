@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.monitor-mate",
+  "slug": "monitor-mate",
+  "name": "MonitorMate",
+  "version": "0.1.0",
+  "description": "Keep a list of websites and servers and see which of them answer.",
+  "author": "MuhaddiMu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/monitor-mate/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Dashboard",
+      "subtitle": "See your Monitoring dashboard",
+      "description": "See all your websites and servers with their last checks.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.monitor-mate:index", "recommendation": 0 }
+    },
+    {
+      "name": "add-resource",
+      "title": "Add Resource",
+      "subtitle": "Add a new resource to monitor",
+      "description": "Add a website, server or port to the list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.monitor-mate:add-resource", "recommendation": 0 }
+    },
+    {
+      "name": "check-status",
+      "title": "Check Status",
+      "subtitle": "Check the status of a monitoring resources",
+      "description": "Check everything on the list now and say what is down.",
+      "mode": "no-view",
+      "interval": "2m",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.monitor-mate:check-status", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "alertSound",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Alert Sound",
+      "label": "Play sound when a resource is down",
+      "description": "Play a system sound when a check finds something down."
+    }
+  ],
+  "replaces": ["raycast.monitor-mate", "32da2cea-e99a-454f-bdac-e03547a8a526"],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

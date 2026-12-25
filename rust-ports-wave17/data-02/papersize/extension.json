@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.papersize",
+  "slug": "papersize",
+  "name": "Paper Search",
+  "version": "0.1.0",
+  "description": "Look up the size of ISO, US and architectural paper in millimeters and inches, and copy it.",
+  "author": "mihaeltomic",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/papersize/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "papersize",
+      "title": "Paper Search",
+      "description": "Find a paper format and copy its size.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": { "id": "extcmd:raycast.papersize:papersize", "recommendation": 0 }
+    }
+  ],
+  "preferences": [],
+  "replaces": ["raycast.papersize", "4de4e729-9240-4593-96d2-a4bf073b4ad9"],
+  "capabilities": ["clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.minion-ipsum",
+  "slug": "minion-ipsum",
+  "name": "Minion Ipsum",
+  "version": "0.1.0",
+  "description": "Copy paragraphs of cheerful nonsense to fill a layout with.",
+  "author": "vigosan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/minion-ipsum/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "minion-ipsum",
+      "title": "Generate Minion Ipsum",
+      "description": "Copies as many paragraphs of filler text as you ask for.",
+      "mode": "no-view",
+      "arguments": [{ "name": "numberOfParagraphs", "type": "text", "required": false, "placeholder": "1" }],
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": { "id": "extcmd:raycast.minion-ipsum:minion-ipsum", "recommendation": 0 }
+    }
+  ],
+  "preferences": [],
+  "replaces": ["raycast.minion-ipsum", "5552f7db-ff23-44e3-ab7d-dc97103aa131"],
+  "capabilities": ["clipboard.write", "window.visibility"],
+  "artifacts": {},
+  "files": {}
+}

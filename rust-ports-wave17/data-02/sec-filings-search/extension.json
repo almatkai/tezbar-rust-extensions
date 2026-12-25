@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sec-filings-search",
+  "slug": "sec-filings-search",
+  "name": "SEC Filings Search",
+  "version": "0.1.0",
+  "description": "Find a company by name or ticker and open its 8-K and 10-K filings at the SEC.",
+  "author": "chewhx",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sec-filings-search/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search SEC Filings",
+      "description": "Find a company and open its filings.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.sec-filings-search:index", "recommendation": 0 }
+    }
+  ],
+  "preferences": [],
+  "replaces": ["raycast.sec-filings-search", "ad44c461-d950-4e48-aaf6-6ed03a002c23"],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

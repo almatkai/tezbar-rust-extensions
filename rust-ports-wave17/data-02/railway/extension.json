@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.railway",
+  "slug": "railway",
+  "name": "Railway Project Search",
+  "version": "0.1.0",
+  "description": "Manage your Railway projects: services, deployments, logs, variables, domains, metrics and costs. Find templates, and keep the last deployments in the menu bar.",
+  "author": "coffee-cup",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/railway/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "railway-projects",
+      "title": "Search Projects",
+      "subtitle": "Railway",
+      "description": "Find a project and manage its services.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "refreshMs": 5000,
+      "launcher": {
+        "id": "extcmd:raycast.railway:railway-projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "railway-templates",
+      "title": "Search Templates",
+      "subtitle": "Railway",
+      "description": "Find a template and deploy it on the Railway website.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.railway:railway-templates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "railway-usage",
+      "title": "Show Usage",
+      "subtitle": "Railway",
+      "description": "See what a workspace has used, what it will probably cost, and its limits.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "refreshMs": 5000,
+      "launcher": {
+        "id": "extcmd:raycast.railway:railway-usage",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "railway-last-deploy",
+      "title": "Last Deploy",
+      "subtitle": "Railway",
+      "description": "Keep your last deployments and their state in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "interval": "5m",
+      "preferences": [
+        {
+          "name": "showServiceName",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Menu Bar Title",
+          "label": "Show service name in the menu bar",
+          "description": "Put the name of the service beside the icon."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.railway:railway-last-deploy",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "railwayApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Railway API Token",
+      "description": "Make an account or workspace token at railway.com/account/tokens, or a project token in the settings of a project. Search Templates works without one.",
+      "placeholder": "API token"
+    },
+    {
+      "name": "tokenType",
+      "type": "dropdown",
+      "required": false,
+      "default": "account",
+      "title": "Token Type",
+      "description": "A project token reaches one environment of one project.",
+      "data": [
+        {
+          "title": "Account or Workspace Token",
+          "value": "account"
+        },
+        {
+          "title": "Project Token",
+          "value": "project"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.railway",
+    "d5192564-9e1e-48ee-a247-7ddf17b3ef5f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

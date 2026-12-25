@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fathom-analytics",
+  "slug": "fathom-analytics",
+  "name": "Fathom Analytics",
+  "version": "0.1.0",
+  "description": "Find your Fathom Analytics sites, open their statistics, and create or delete sites.",
+  "author": "danielferguson",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fathom-analytics/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-sites",
+      "title": "Check Website Stats",
+      "subtitle": "Fathom Analytics",
+      "description": "Find a site and open its statistics in the browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics:list-sites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-site",
+      "title": "Create Site",
+      "subtitle": "Fathom Analytics",
+      "description": "Add a site and copy its ID.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics:create-site",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "delete-site",
+      "title": "Delete Site",
+      "subtitle": "Fathom Analytics",
+      "description": "Choose a site and delete it with its statistics.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics:delete-site",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-dashboard",
+      "title": "Open Dashboard",
+      "subtitle": "Fathom Analytics",
+      "description": "Open the Fathom website.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics:open-dashboard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create it in the settings of your Fathom account, under API.",
+      "placeholder": "API token"
+    }
+  ],
+  "replaces": [
+    "raycast.fathom-analytics",
+    "bb325e4a-2a26-41ec-8ef1-4b280225bc96"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,194 @@
+[
+  {
+    "slug": "better-uptime",
+    "storeId": "a30ccb28-b0bd-4fed-94f5-b9cd5ec3bb3a",
+    "storeUrl": "https://www.raycast.com/andreaselia/better-uptime",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/better-uptime/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "monitors": "view",
+      "add-monitor": "view",
+      "monitor-current-tab": "view",
+      "incidents": "view",
+      "add-incident": "view",
+      "heartbeats": "view",
+      "add-heartbeat": "view",
+      "on-call-schedule": "view",
+      "switch-team": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-monitors",
+      "get-incidents",
+      "get-heartbeats",
+      "get-on-call",
+      "acknowledge-incident",
+      "resolve-incident",
+      "create-monitor"
+    ]
+  },
+  {
+    "slug": "monitor-mate",
+    "storeId": "32da2cea-e99a-454f-bdac-e03547a8a526",
+    "storeUrl": "https://www.raycast.com/MuhaddiMu/monitor-mate",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/monitor-mate/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "add-resource": "view",
+      "check-status": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "railway",
+    "storeId": "d5192564-9e1e-48ee-a247-7ddf17b3ef5f",
+    "storeUrl": "https://www.raycast.com/coffee-cup/railway",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/railway/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "railway-projects": "view",
+      "railway-templates": "view",
+      "railway-usage": "view",
+      "railway-last-deploy": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "abstract-api",
+    "storeId": "842e565b-e257-43bb-9490-4b4b7d5b1d1d",
+    "storeUrl": "https://www.raycast.com/andreaselia/abstract-api",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/abstract-api/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ip-geolocation": "view",
+      "holidays": "view",
+      "exchange-rates": "view",
+      "company-enrichment": "view",
+      "timezone": "view",
+      "avatars": "view",
+      "screenshot": "view",
+      "scrape": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "minion-ipsum",
+    "storeId": "5552f7db-ff23-44e3-ab7d-dc97103aa131",
+    "storeUrl": "https://www.raycast.com/vigosan/minion-ipsum",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/minion-ipsum/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "minion-ipsum": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "james-webb-space-telescope",
+    "storeId": "53651fe5-eab1-43f7-bb0e-fd8f842bcf5b",
+    "storeUrl": "https://www.raycast.com/Infonautica/james-webb-space-telescope",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/james-webb-space-telescope/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "james-webb-space-telescope": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "metabase",
+    "storeId": "b206db8f-f0a1-4a59-abbd-ed54459bd2cc",
+    "storeUrl": "https://www.raycast.com/vimtor/metabase",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/metabase/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-questions": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-databases",
+      "get-questions",
+      "run-query",
+      "run-question"
+    ]
+  },
+  {
+    "slug": "firebase-import-export",
+    "storeId": "759d6006-1fa6-4c9f-872c-a4c3005cf757",
+    "storeUrl": "https://www.raycast.com/mguyard/firebase-import-export",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/firebase-import-export/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "firebase-export": "no-view",
+      "firebase-import": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sec-filings-search",
+    "storeId": "ad44c461-d950-4e48-aaf6-6ed03a002c23",
+    "storeUrl": "https://www.raycast.com/chewhx/sec-filings-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sec-filings-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fathom-analytics",
+    "storeId": "bb325e4a-2a26-41ec-8ef1-4b280225bc96",
+    "storeUrl": "https://www.raycast.com/danielferguson/fathom-analytics",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fathom-analytics/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-sites": "view",
+      "create-site": "view",
+      "delete-site": "view",
+      "open-dashboard": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "papersize",
+    "storeId": "4de4e729-9240-4593-96d2-a4bf073b4ad9",
+    "storeUrl": "https://www.raycast.com/mihaeltomic/papersize",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/papersize/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "papersize": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

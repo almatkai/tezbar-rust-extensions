@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.metabase",
+  "slug": "metabase",
+  "name": "Metabase",
+  "version": "0.1.0",
+  "description": "Find the saved questions of your Metabase and open them in the browser.",
+  "author": "vimtor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/metabase/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "search-questions",
+      "title": "Search Questions",
+      "subtitle": "Metabase",
+      "description": "Find a saved question and open it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.metabase:search-questions", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "instanceUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Metabase URL",
+      "description": "The address at which you open Metabase.",
+      "placeholder": "https://metabase.example.com"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "An API key. An administrator makes it in the admin settings of Metabase, under Authentication → API keys.",
+      "placeholder": "API key"
+    }
+  ],
+  "replaces": ["raycast.metabase", "b206db8f-f0a1-4a59-abbd-ed54459bd2cc"],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open", "host.quicklinks.create"],
+  "artifacts": {},
+  "files": {}
+}
