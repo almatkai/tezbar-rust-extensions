@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wise-accounts",
+  "slug": "wise-accounts",
+  "name": "Wise Accounts",
+  "version": "0.1.0",
+  "description": "See the profiles, balances and recent payments of your Wise account, also in the menu bar. It only reads.",
+  "author": "robsel118",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wise-accounts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-profiles",
+      "title": "Get Profiles",
+      "subtitle": "Wise",
+      "description": "See your personal and business profiles and copy their IDs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wise-accounts:get-profiles",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-balances",
+      "title": "Get Balances",
+      "subtitle": "Wise",
+      "description": "See the currencies and savings of a profile",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "profileId",
+          "type": "text",
+          "placeholder": "Profile ID",
+          "description": "Which profile to show. Empty means your main profile.",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wise-accounts:get-balances",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-transactions",
+      "title": "Get Transactions",
+      "subtitle": "Wise",
+      "description": "See the last 100 payments of a profile",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "profileId",
+          "type": "text",
+          "placeholder": "Profile ID",
+          "description": "Which profile to show. Empty means your main profile.",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wise-accounts:get-transactions",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "display-balances",
+      "title": "Display Balances and Today's Transactions",
+      "subtitle": "Wise",
+      "description": "Keep your balances and the payments of today in the menu bar",
+      "mode": "menu-bar",
+      "keywords": [
+        "wise",
+        "balance",
+        "payments"
+      ],
+      "arguments": [
+        {
+          "name": "profileId",
+          "type": "text",
+          "placeholder": "Profile ID",
+          "description": "Which profile to show. Empty means your main profile.",
+          "required": false
+        }
+      ],
+      "interval": "5m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.wise-accounts:display-balances",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "wiseReadApiToken",
+      "type": "password",
+      "required": false,
+      "title": "Wise API Key",
+      "label": "Wise API Key",
+      "description": "Create a token with read-only access at https://wise.com/settings/"
+    },
+    {
+      "name": "mainProfileId",
+      "type": "textfield",
+      "required": false,
+      "title": "Main Profile ID",
+      "label": "Main Profile ID",
+      "description": "The profile for the menu bar and for commands without an ID"
+    },
+    {
+      "name": "displayEmptyBalances",
+      "type": "checkbox",
+      "required": false,
+      "title": "Display Empty Balances",
+      "label": "Display balances with 0 amount",
+      "description": "Also list balances that hold no money"
+    }
+  ],
+  "replaces": [
+    "raycast.wise-accounts",
+    "cdbafb16-a9df-4d04-b571-5146a3f14682"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

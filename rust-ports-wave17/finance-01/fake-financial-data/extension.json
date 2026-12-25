@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fake-financial-data",
+  "slug": "fake-financial-data",
+  "name": "Fake Financial Data",
+  "version": "0.1.0",
+  "description": "Make up bank details for test forms: IBAN, SWIFT code, account number and sort code, also from the menu bar.",
+  "author": "andre-rd-rodrigues",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fake-financial-data/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "copy-account-number",
+      "title": "Copy Account Number",
+      "description": "Copy a random account number of 15 digits",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fake-financial-data:copy-account-number",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-iban",
+      "title": "Copy IBAN",
+      "description": "Copy a random IBAN with a valid checksum",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fake-financial-data:copy-iban",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-sort-code",
+      "title": "Copy Sort Code",
+      "description": "Copy a random sort code of 6 digits",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fake-financial-data:copy-sort-code",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-swift",
+      "title": "Copy SWIFT Code",
+      "description": "Copy a random SWIFT code of 8 letters",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fake-financial-data:copy-swift",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar-commands",
+      "title": "Generate Financial Data",
+      "description": "Keep all four generators in the menu bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fake-financial-data:menu-bar-commands",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.fake-financial-data",
+    "75c539c1-2513-4d8c-ae57-535620109ba8"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

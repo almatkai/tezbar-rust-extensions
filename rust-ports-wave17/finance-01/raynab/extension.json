@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raynab",
+  "slug": "raynab",
+  "name": "Raynab — Manage Your Budgets",
+  "version": "0.1.0",
+  "description": "Work with your YNAB budget: find, add, edit and schedule transactions, see accounts and categories, and keep unreviewed transactions in the menu bar.",
+  "author": "CodetaroMiura",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raynab/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "activeBudget",
+      "title": "Select Active Budget",
+      "subtitle": "YNAB",
+      "description": "Choose the budget that all commands work with",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.raynab:activeBudget",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "transactions",
+      "title": "List Transactions",
+      "subtitle": "YNAB",
+      "description": "Search, sort, approve, edit and delete transactions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.raynab:transactions",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "transaction",
+      "title": "Create Transaction",
+      "subtitle": "YNAB",
+      "description": "Add income, spending or a transfer to your budget",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.raynab:transaction",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "scheduleTransaction",
+      "title": "Schedule Transaction",
+      "subtitle": "YNAB",
+      "description": "Plan a transaction for a later day, once or repeated",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.raynab:scheduleTransaction",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "accounts",
+      "title": "List Accounts",
+      "subtitle": "YNAB",
+      "description": "See the accounts of your budget and their balances",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.raynab:accounts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "budget",
+      "title": "View Active Budget",
+      "subtitle": "YNAB",
+      "description": "See the categories of this month and change their amounts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.raynab:budget",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unreviewed",
+      "title": "Unreviewed Transactions",
+      "subtitle": "YNAB",
+      "description": "Show in the menu bar how many transactions wait for a review",
+      "mode": "menu-bar",
+      "interval": "2h",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.raynab:unreviewed",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "Token",
+      "description": "A personal access token from the developer settings of YNAB",
+      "placeholder": "Enter your Personal access token"
+    },
+    {
+      "name": "quickRevalidate",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Quick Revalidate",
+      "label": "Enable Quick Revalidate",
+      "description": "Fetch the list again after every change. Turn this off if YNAB often says that you ask too much."
+    },
+    {
+      "name": "liveDistribute",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Live Distribute",
+      "label": "Enable Live Distribute",
+      "description": "With two categories, typing one share fills in the other"
+    }
+  ],
+  "replaces": [
+    "raycast.raynab",
+    "319782b6-6050-4568-89b5-194c84709f83"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "settings.open",
+    "window.launchCommand",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.monzo",
+  "slug": "monzo",
+  "name": "Monzo",
+  "version": "0.1.0",
+  "description": "See your Monzo accounts, pots and the payments of the last 90 days, and move money between an account and a pot.",
+  "author": "danpalmer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/monzo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show_accounts",
+      "title": "View Accounts",
+      "subtitle": "Monzo",
+      "description": "See balances, pots and payments. The first start explains how to connect Monzo.",
+      "mode": "view",
+      "keywords": [
+        "show"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.monzo:show_accounts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "transfer_money",
+      "title": "Transfer Money",
+      "subtitle": "Monzo",
+      "description": "Move money from an account to a pot or back",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.monzo:transfer_money",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "oauthClientId",
+      "type": "textfield",
+      "required": true,
+      "title": "OAuth Client ID",
+      "description": "The client ID from the Monzo developer portal",
+      "placeholder": "oauth2client_XYZ..."
+    },
+    {
+      "name": "oauthClientSecret",
+      "type": "password",
+      "required": true,
+      "title": "OAuth Client Secret",
+      "description": "The client secret from the same page. Keep it to yourself.",
+      "placeholder": "mnzconf..."
+    }
+  ],
+  "replaces": [
+    "raycast.monzo",
+    "d6fee59d-ac45-44e4-bd8d-1e0acdbba91f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -223,5 +223,15 @@
     "raycast-manual",
     "mldocs",
     "chatwith"
+  ],
+  "finance-01": [
+    "raynab",
+    "mercury",
+    "wise-accounts",
+    "monzo",
+    "fake-financial-data",
+    "hide-mail",
+    "shell-alias",
+    "just-breathe"
   ]
 }

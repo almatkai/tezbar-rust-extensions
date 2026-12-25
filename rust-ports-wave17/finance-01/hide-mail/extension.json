@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hide-mail",
+  "slug": "hide-mail",
+  "name": "HideMail - Email Relay Service",
+  "version": "0.1.0",
+  "description": "Give out random HideMail addresses instead of your own: create and copy them, add notes, and switch them on or off.",
+  "author": "Flatroy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hide-mail/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Quick Create Random Email Alias",
+      "subtitle": "HideMail",
+      "description": "Make a new address and copy it at once",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "note",
+          "placeholder": "Note",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.hide-mail:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create",
+      "title": "Create Random Email Alias",
+      "subtitle": "HideMail",
+      "description": "Write a note, then make a new address and copy it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.hide-mail:create",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-emails",
+      "title": "List All Emails",
+      "subtitle": "HideMail",
+      "description": "Search your addresses, change notes, and switch addresses on or off",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.hide-mail:list-emails",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "HideMail API Key",
+      "description": "A token from https://hidemail.app/user/api-tokens",
+      "placeholder": "API Key"
+    },
+    {
+      "name": "host",
+      "type": "textfield",
+      "required": false,
+      "default": "https://hidemail.app",
+      "title": "HideMail Host",
+      "description": "The address of another HideMail server, if you use one. It is always reached over HTTPS.",
+      "placeholder": "https://hidemail.app"
+    }
+  ],
+  "replaces": [
+    "raycast.hide-mail",
+    "d8581db4-782f-4ec3-96ab-b2fcf8a8f54c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

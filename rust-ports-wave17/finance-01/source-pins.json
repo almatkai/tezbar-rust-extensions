@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "raynab",
+    "storeId": "319782b6-6050-4568-89b5-194c84709f83",
+    "storeUrl": "https://www.raycast.com/CodetaroMiura/raynab",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raynab/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "activeBudget": "view",
+      "transactions": "view",
+      "transaction": "view",
+      "scheduleTransaction": "view",
+      "accounts": "view",
+      "budget": "view",
+      "unreviewed": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "add-transaction",
+      "get-transactions",
+      "get-accounts",
+      "get-account-details",
+      "get-big-numbers",
+      "get-budget"
+    ]
+  },
+  {
+    "slug": "mercury",
+    "storeId": "7b3ae08c-2703-420f-9b93-ff753be59e93",
+    "storeUrl": "https://www.raycast.com/atkinsmatt101/mercury",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mercury/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view-transactions": "view",
+      "search-transactions": "view",
+      "view-cards": "view",
+      "view-statements": "view",
+      "menu-bar-balance": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "get-accounts",
+      "get-transactions",
+      "analyze-finances",
+      "get-treasury",
+      "get-cards"
+    ]
+  },
+  {
+    "slug": "wise-accounts",
+    "storeId": "cdbafb16-a9df-4d04-b571-5146a3f14682",
+    "storeUrl": "https://www.raycast.com/robsel118/wise-accounts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wise-accounts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-profiles": "view",
+      "get-balances": "view",
+      "get-transactions": "view",
+      "display-balances": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "monzo",
+    "storeId": "d6fee59d-ac45-44e4-bd8d-1e0acdbba91f",
+    "storeUrl": "https://www.raycast.com/danpalmer/monzo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/monzo/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "show_accounts": "view",
+      "transfer_money": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fake-financial-data",
+    "storeId": "75c539c1-2513-4d8c-ae57-535620109ba8",
+    "storeUrl": "https://www.raycast.com/andre-rd-rodrigues/fake-financial-data",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fake-financial-data/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "copy-account-number": "no-view",
+      "copy-iban": "no-view",
+      "copy-sort-code": "no-view",
+      "copy-swift": "no-view",
+      "menu-bar-commands": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hide-mail",
+    "storeId": "d8581db4-782f-4ec3-96ab-b2fcf8a8f54c",
+    "storeUrl": "https://www.raycast.com/Flatroy/hide-mail",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hide-mail/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "no-view",
+      "create": "view",
+      "list-emails": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shell-alias",
+    "storeId": "896e4974-e676-4c17-9307-4960469b8273",
+    "storeUrl": "https://www.raycast.com/clement_cloux/shell-alias",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shell-alias/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "alias": "view",
+      "create-alias": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "just-breathe",
+    "storeId": "e4ce05dd-cf0e-4ca6-96f1-96fbb031b5c2",
+    "storeUrl": "https://www.raycast.com/khlebobul/just-breathe",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/just-breathe/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "start-breathing": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]
