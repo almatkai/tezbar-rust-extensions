@@ -24,6 +24,17 @@
     "dashlane",
     "typographer"
   ],
+  "productivity-02": [
+    "groq",
+    "openclaw",
+    "read-ai",
+    "elevenlabs-tts",
+    "tl-dr-ai-summary-tool",
+    "note-in-google-doc",
+    "parse",
+    "openai-speak",
+    "chatgpt-search"
+  ],
   "developer-tools-01": [
     "hypersonic",
     "github-copilot",

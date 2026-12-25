@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.parse",
+  "slug": "parse",
+  "name": "Parse - Speed Reader",
+  "version": "0.1.0",
+  "description": "Shows copied text one word at a time, so that you can read it at 300 to 900 words a minute.",
+  "author": "traf",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/parse/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Parse Text",
+      "description": "Read the copied text one word at a time",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "wpm",
+          "type": "dropdown",
+          "required": false,
+          "default": "400",
+          "title": "Words Per Minute",
+          "description": "How fast a new text starts.",
+          "data": [
+            {
+              "title": "300 WPM",
+              "value": "300"
+            },
+            {
+              "title": "400 WPM (Default)",
+              "value": "400"
+            },
+            {
+              "title": "500 WPM",
+              "value": "500"
+            },
+            {
+              "title": "600 WPM",
+              "value": "600"
+            },
+            {
+              "title": "700 WPM",
+              "value": "700"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.parse:index",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.parse",
+    "497d75cb-d07d-424d-8cf9-c4d3b6ecd68f"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

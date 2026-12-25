@@ -1,0 +1,177 @@
+[
+  {
+    "slug": "raycast-bard-ai",
+    "storeId": "2721b586-71c1-459d-868c-8de1af29d345",
+    "storeUrl": "https://www.raycast.com/EvanZhouDev/raycast-bard-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-bard-ai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "aiChat": "view",
+      "summarize": "view",
+      "explain": "view",
+      "comment": "view",
+      "friendly": "view",
+      "professional": "view",
+      "synonym": "view",
+      "grammar": "view",
+      "longer": "view",
+      "shorter": "view",
+      "askAI": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "groq",
+    "storeId": "84dc4851-f421-47ba-8487-5c21edde44e4",
+    "storeUrl": "https://www.raycast.com/ilian/groq",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/groq/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "aiChat": "view",
+      "summarize": "view",
+      "grammar": "view",
+      "shorter": "view",
+      "longer": "view",
+      "improve": "view",
+      "ask": "view",
+      "coding": "view",
+      "casual": "view",
+      "synonyms": "view",
+      "professional": "view",
+      "custom": "view",
+      "translate": "view",
+      "taskBreakdown": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "openclaw",
+    "storeId": "dda4203e-7165-420a-969b-41937c1bb1cb",
+    "storeUrl": "https://www.raycast.com/leveragedrobot/openclaw",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/openclaw/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "local-gateway": "view",
+      "control-center": "view",
+      "ask": "view",
+      "chat": "view",
+      "clipboard": "view",
+      "selected-text": "view",
+      "status": "view",
+      "open-webchat": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "read-ai",
+    "storeId": "8aeff9db-9d2d-40b4-9128-e9cc8f35618d",
+    "storeUrl": "https://www.raycast.com/JungHoonGhae/read-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/read-ai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "read-selected-text-audio-only": "no-view",
+      "read-selected-text-script": "view",
+      "read-clipboard-image": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "elevenlabs-tts",
+    "storeId": "9852635a-962e-4179-bbfc-027244a6e0ca",
+    "storeUrl": "https://www.raycast.com/lachie_james/elevenlabs-tts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/elevenlabs-tts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "speak-selected": "no-view",
+      "speak-copied": "no-view",
+      "stop-speaking": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tl-dr-ai-summary-tool",
+    "storeId": "2a1d52f8-43e5-4e0c-889a-a78af970b7e8",
+    "storeUrl": "https://www.raycast.com/chessjoe/tl-dr-ai-summary-tool",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tl-dr-ai-summary-tool/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "note-in-google-doc",
+    "storeId": "4559143a-a023-4fb8-aad2-65b764bd0db3",
+    "storeUrl": "https://www.raycast.com/tatermohit/note-in-google-doc",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/note-in-google-doc/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "parse",
+    "storeId": "497d75cb-d07d-424d-8cf9-c4d3b6ecd68f",
+    "storeUrl": "https://www.raycast.com/traf/parse",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/parse/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "openai-speak",
+    "storeId": "e7f3ffed-4bb7-4729-9df0-3ba7622d1462",
+    "storeUrl": "https://www.raycast.com/jian_chao_man/openai-speak",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/openai-speak/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chatgpt-search",
+    "storeId": "0d65e0fe-8951-4e71-a01e-68c810a8e6c6",
+    "storeUrl": "https://www.raycast.com/kopach/chatgpt-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chatgpt-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "chatgpt-search": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

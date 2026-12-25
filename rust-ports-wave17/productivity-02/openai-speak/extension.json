@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.openai-speak",
+  "slug": "openai-speak",
+  "name": "OpenAI Speak",
+  "version": "0.1.0",
+  "description": "Reads the selected text aloud with a voice from OpenAI.",
+  "author": "jian_chao_man",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/openai-speak/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Speak Selected Text",
+      "subtitle": "OpenAI Speak",
+      "description": "Read the selected text aloud, or stop reading",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.openai-speak:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "OpenAI API Key",
+      "description": "Create a key at platform.openai.com/api-keys."
+    },
+    {
+      "name": "defaultVoice",
+      "type": "dropdown",
+      "required": true,
+      "title": "Voice",
+      "description": "The voice that reads.",
+      "data": [
+        {
+          "value": "alloy",
+          "title": "Alloy"
+        },
+        {
+          "value": "echo",
+          "title": "Echo"
+        },
+        {
+          "value": "fable",
+          "title": "Fable"
+        },
+        {
+          "value": "onyx",
+          "title": "Onyx"
+        },
+        {
+          "value": "nova",
+          "title": "Nova"
+        },
+        {
+          "value": "shimmer",
+          "title": "Shimmer"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.openai-speak",
+    "e7f3ffed-4bb7-4729-9df0-3ba7622d1462"
+  ],
+  "capabilities": [
+    "selection.read",
+    "background.retain",
+    "background.release",
+    "notifications.show"
+  ],
+  "artifacts": {},
+  "files": {}
+}

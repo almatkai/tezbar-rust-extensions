@@ -1,0 +1,477 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.read-ai",
+  "slug": "read-ai",
+  "name": "Read AI - Text to Speech",
+  "version": "0.1.0",
+  "description": "Turns the selected text into a script in the style and language you choose and reads it aloud. Also describes a copied picture.",
+  "author": "JungHoonGhae",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/read-ai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "read-selected-text-audio-only",
+      "title": "Read Selected Text | Background Audio",
+      "subtitle": "Read AI - Text to Speech",
+      "description": "Hear the selected text without a window, or stop reading",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.read-ai:read-selected-text-audio-only",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "read-selected-text-script",
+      "title": "Read Selected Text | with Script",
+      "subtitle": "Read AI - Text to Speech",
+      "description": "Hear the selected text and see its script",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.read-ai:read-selected-text-script",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "read-clipboard-image",
+      "title": "Read Clipboard Image | Background Audio",
+      "subtitle": "Read AI - Text to Speech",
+      "description": "Hear what a copied picture shows, or stop reading",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.read-ai:read-clipboard-image",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "OpenAI API Key",
+      "label": "API Key",
+      "description": "Create a key at platform.openai.com/api-keys."
+    },
+    {
+      "name": "directRead",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Direct Read",
+      "label": "Direct Read",
+      "description": "Reads the text itself, without a script or a translation."
+    },
+    {
+      "name": "subtitlesToggle",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Subtitles",
+      "label": "Subtitles",
+      "description": "Shows the sentence being read beside the script."
+    },
+    {
+      "name": "defaultVoice",
+      "type": "dropdown",
+      "required": true,
+      "default": "alloy",
+      "title": "Default Voice",
+      "description": "The voice that reads.",
+      "data": [
+        {
+          "value": "alloy",
+          "title": "Alloy (male)"
+        },
+        {
+          "value": "echo",
+          "title": "Echo (male)"
+        },
+        {
+          "value": "fable",
+          "title": "Fable (male-british)"
+        },
+        {
+          "value": "onyx",
+          "title": "Onyx (male)"
+        },
+        {
+          "value": "nova",
+          "title": "Nova (female)"
+        },
+        {
+          "value": "shimmer",
+          "title": "Shimmer (female)"
+        }
+      ]
+    },
+    {
+      "name": "readingStyle",
+      "type": "dropdown",
+      "required": true,
+      "default": "autoDetect",
+      "title": "Reading Style",
+      "label": "Reading Style",
+      "description": "How the script presents the text.",
+      "data": [
+        {
+          "value": "autoDetect",
+          "title": "Auto Detect"
+        },
+        {
+          "value": "summary",
+          "title": "Summary"
+        },
+        {
+          "value": "detailed",
+          "title": "Detailed"
+        },
+        {
+          "value": "audioBook",
+          "title": "Audio Book"
+        },
+        {
+          "value": "educational",
+          "title": "Educational"
+        },
+        {
+          "value": "explainCode",
+          "title": "Explain Code"
+        },
+        {
+          "value": "codeReview",
+          "title": "Code Review"
+        },
+        {
+          "value": "podcast",
+          "title": "Podcast"
+        },
+        {
+          "value": "news",
+          "title": "News"
+        },
+        {
+          "value": "tweet",
+          "title": "Tweet"
+        },
+        {
+          "value": "sparkNotes",
+          "title": "SparkNotes"
+        }
+      ]
+    },
+    {
+      "name": "gptModel",
+      "type": "dropdown",
+      "required": true,
+      "default": "gpt-6.1-terra",
+      "title": "Script Model",
+      "label": "GPT Model",
+      "description": "The OpenAI model that writes the script.",
+      "data": [
+        {
+          "value": "gpt-6.1-terra",
+          "title": "GPT-6.1 Terra"
+        },
+        {
+          "value": "gpt-6.2-sol",
+          "title": "GPT-6.2 Sol"
+        },
+        {
+          "value": "gpt-6-luna",
+          "title": "GPT-6 Luna"
+        }
+      ]
+    },
+    {
+      "name": "speed",
+      "type": "textfield",
+      "required": false,
+      "default": "1.0",
+      "title": "Speed",
+      "label": "Speed",
+      "description": "From 0.25 to 4. Normal is 1."
+    },
+    {
+      "name": "outputLanguage",
+      "type": "dropdown",
+      "required": true,
+      "default": "English",
+      "title": "Output Language",
+      "label": "Output Language",
+      "description": "The language of the script.",
+      "data": [
+        {
+          "value": "Afrikaans",
+          "title": "Afrikaans"
+        },
+        {
+          "value": "Arabic",
+          "title": "Arabic"
+        },
+        {
+          "value": "Armenian",
+          "title": "Armenian"
+        },
+        {
+          "value": "Azerbaijani",
+          "title": "Azerbaijani"
+        },
+        {
+          "value": "Belarusian",
+          "title": "Belarusian"
+        },
+        {
+          "value": "Bosnian",
+          "title": "Bosnian"
+        },
+        {
+          "value": "Bulgarian",
+          "title": "Bulgarian"
+        },
+        {
+          "value": "Catalan",
+          "title": "Catalan"
+        },
+        {
+          "value": "Chinese",
+          "title": "Chinese"
+        },
+        {
+          "value": "Croatian",
+          "title": "Croatian"
+        },
+        {
+          "value": "Czech",
+          "title": "Czech"
+        },
+        {
+          "value": "Danish",
+          "title": "Danish"
+        },
+        {
+          "value": "Dutch",
+          "title": "Dutch"
+        },
+        {
+          "value": "English",
+          "title": "English"
+        },
+        {
+          "value": "Estonian",
+          "title": "Estonian"
+        },
+        {
+          "value": "Finnish",
+          "title": "Finnish"
+        },
+        {
+          "value": "French",
+          "title": "French"
+        },
+        {
+          "value": "Galician",
+          "title": "Galician"
+        },
+        {
+          "value": "German",
+          "title": "German"
+        },
+        {
+          "value": "Greek",
+          "title": "Greek"
+        },
+        {
+          "value": "Hebrew",
+          "title": "Hebrew"
+        },
+        {
+          "value": "Hindi",
+          "title": "Hindi"
+        },
+        {
+          "value": "Hungarian",
+          "title": "Hungarian"
+        },
+        {
+          "value": "Icelandic",
+          "title": "Icelandic"
+        },
+        {
+          "value": "Indonesian",
+          "title": "Indonesian"
+        },
+        {
+          "value": "Italian",
+          "title": "Italian"
+        },
+        {
+          "value": "Japanese",
+          "title": "Japanese"
+        },
+        {
+          "value": "Kannada",
+          "title": "Kannada"
+        },
+        {
+          "value": "Kazakh",
+          "title": "Kazakh"
+        },
+        {
+          "value": "Korean",
+          "title": "Korean"
+        },
+        {
+          "value": "Latvian",
+          "title": "Latvian"
+        },
+        {
+          "value": "Lithuanian",
+          "title": "Lithuanian"
+        },
+        {
+          "value": "Macedonian",
+          "title": "Macedonian"
+        },
+        {
+          "value": "Malay",
+          "title": "Malay"
+        },
+        {
+          "value": "Marathi",
+          "title": "Marathi"
+        },
+        {
+          "value": "Maori",
+          "title": "Maori"
+        },
+        {
+          "value": "Nepali",
+          "title": "Nepali"
+        },
+        {
+          "value": "Norwegian",
+          "title": "Norwegian"
+        },
+        {
+          "value": "Persian",
+          "title": "Persian"
+        },
+        {
+          "value": "Polish",
+          "title": "Polish"
+        },
+        {
+          "value": "Portuguese",
+          "title": "Portuguese"
+        },
+        {
+          "value": "Romanian",
+          "title": "Romanian"
+        },
+        {
+          "value": "Russian",
+          "title": "Russian"
+        },
+        {
+          "value": "Serbian",
+          "title": "Serbian"
+        },
+        {
+          "value": "Slovak",
+          "title": "Slovak"
+        },
+        {
+          "value": "Slovenian",
+          "title": "Slovenian"
+        },
+        {
+          "value": "Spanish",
+          "title": "Spanish"
+        },
+        {
+          "value": "Swahili",
+          "title": "Swahili"
+        },
+        {
+          "value": "Swedish",
+          "title": "Swedish"
+        },
+        {
+          "value": "Tagalog",
+          "title": "Tagalog"
+        },
+        {
+          "value": "Tamil",
+          "title": "Tamil"
+        },
+        {
+          "value": "Thai",
+          "title": "Thai"
+        },
+        {
+          "value": "Turkish",
+          "title": "Turkish"
+        },
+        {
+          "value": "Ukrainian",
+          "title": "Ukrainian"
+        },
+        {
+          "value": "Urdu",
+          "title": "Urdu"
+        },
+        {
+          "value": "Vietnamese",
+          "title": "Vietnamese"
+        },
+        {
+          "value": "Welsh",
+          "title": "Welsh"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.read-ai",
+    "8aeff9db-9d2d-40b4-9128-e9cc8f35618d"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "settings.open",
+    "background.retain",
+    "background.release",
+    "notifications.show"
+  ],
+  "artifacts": {},
+  "files": {}
+}

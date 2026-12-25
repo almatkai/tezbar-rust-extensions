@@ -1,0 +1,910 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.groq",
+  "slug": "groq",
+  "name": "Groq",
+  "version": "0.1.0",
+  "description": "Rewrites, translates or explains the selected text with fast models on Groq, and keeps conversations with them.",
+  "author": "ilian",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/groq/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "aiChat",
+      "title": "AI Chat",
+      "description": "Talk with a model and continue earlier conversations",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "model_chat",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:aiChat",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "summarize",
+      "title": "Summarize",
+      "description": "Get the main points of the selected text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_summarize",
+          "type": "textfield",
+          "required": false,
+          "default": "Summarize all relevant aspects from the following selected_text concisely.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_summarize",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:summarize",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "grammar",
+      "title": "Fix Grammar and Spelling",
+      "description": "Correct spelling and grammar in the selected text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_grammar",
+          "type": "textfield",
+          "required": false,
+          "default": "Fix spelling, grammar, and punctuation of the selected_text. Only write the corrected version without explanations and without wrapping it in quotation marks.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_grammar",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:grammar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shorter",
+      "title": "Make Shorter",
+      "description": "Say the selected text in fewer words",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_shorter",
+          "type": "textfield",
+          "required": false,
+          "default": "Make the following selected_text shorter with the following instructions: Use the same style and tone of voice, reduce repetition, keep key information.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_shorter",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:shorter",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "longer",
+      "title": "Make Longer",
+      "description": "Add detail to the selected text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_longer",
+          "type": "textfield",
+          "required": false,
+          "default": "Act as a world class content writer. Expand the selected_text with the following instructions: Use the same style and tone of voice, expand the key information and concepts, avoid repetition, stay factual close to the provided selected_text.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_longer",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:longer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "improve",
+      "title": "Improve Text",
+      "description": "Make the selected text read better",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_improve",
+          "type": "textfield",
+          "required": false,
+          "default": "You are an expert in writing charismatic texts. Improve the selected_text by following these instructions: Improve clarity, Break up overly long sentences, Reduce repetition, Keep the meaning and tone of voice same. Only write the corrected version without explanations and without wrapping it in quotation marks.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_improve",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:improve",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ask",
+      "title": "Ask AI",
+      "description": "Ask a question, with or without the selected text",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "ask_sys_prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "You are a helpful assistant.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "ask_default_question",
+          "type": "textfield",
+          "required": false,
+          "default": "Explain the selected_text as concise and simple as possible.",
+          "title": "Default Question",
+          "description": "Asked about the selected text when you type no question."
+        },
+        {
+          "name": "model_ask",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:ask",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "coding",
+      "title": "Coding Assistant",
+      "description": "Ask about the selected code",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "coding_sys_prompt",
+          "type": "textfield",
+          "required": false,
+          "default": "You are a world class software engineer with deep understanding of any programming language.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "coding_default_question",
+          "type": "textfield",
+          "required": false,
+          "default": "Explain the following code in detail. Start with a high-level overview.",
+          "title": "Default Question",
+          "description": "Asked about the selected text when you type no question."
+        },
+        {
+          "name": "model_coding",
+          "type": "dropdown",
+          "required": false,
+          "default": "codellama-70b-instruct",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:coding",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "casual",
+      "title": "Change Tone to Casual",
+      "description": "Rewrite the selected text in a relaxed tone",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_casual",
+          "type": "textfield",
+          "required": false,
+          "default": "Rewrite the selected_text using an everyday, casual tone, correct spelling and grammar, keep meaning unchanged.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_casual",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:casual",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "synonyms",
+      "title": "Find Synonyms",
+      "description": "Find other words for the selected one",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_synonyms",
+          "type": "textfield",
+          "required": false,
+          "default": "Find synonyms for the given word in selected_text and format the output as a markdown list. Do NOT write any explanations. Do NOT include the original word in the list. The list should not have any duplicates.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_synonyms",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:synonyms",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "professional",
+      "title": "Change Tone to Professional",
+      "description": "Rewrite the selected text in a businesslike tone",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_professional",
+          "type": "textfield",
+          "required": false,
+          "default": "Rewrite the selected_text using a professional tone of voice, formal language, concise phrasing, meaning unchanged.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_professional",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:professional",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "custom",
+      "title": "Custom Action",
+      "description": "Run your own prompt on the selected text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_custom",
+          "type": "textfield",
+          "required": false,
+          "default": "Write a custom prompt here.",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_custom",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:custom",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "translate",
+      "title": "Translate Text",
+      "description": "Translate the selected text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_translate",
+          "type": "textfield",
+          "required": false,
+          "default": "Act as translator and translate the selected_text. If English, to German. If German, to English. Maintain tone. Start with: '### Translated from .. to .. :'",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_translate",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:translate",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "taskBreakdown",
+      "title": "Task Generator",
+      "description": "Split the selected project idea into tasks",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "prompt_task",
+          "type": "textfield",
+          "required": false,
+          "default": "Turn the following project title or project description in selected_text into a concise list of todos. Each todo starts with '- [ ] ' and ends with a period. Example: '- [ ] Write a summary of the project.'",
+          "title": "Prompt",
+          "description": "What the model is told to do."
+        },
+        {
+          "name": "model_task",
+          "type": "dropdown",
+          "required": false,
+          "default": "global",
+          "title": "Model",
+          "description": "Uses this model for this command only.",
+          "data": [
+            {
+              "title": "Same as Everywhere",
+              "value": "global"
+            },
+            {
+              "value": "openai/gpt-oss-120b",
+              "title": "GPT OSS 120B 131k"
+            },
+            {
+              "value": "openai/gpt-oss-20b",
+              "title": "GPT OSS 20B 131k"
+            },
+            {
+              "value": "qwen/qwen3.6-27b",
+              "title": "Qwen 3.6 27B 131k"
+            },
+            {
+              "value": "qwen/qwen3.8-27b",
+              "title": "Qwen 3.8 27B 131k"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.groq:taskBreakdown",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apikey",
+      "type": "password",
+      "required": true,
+      "title": "Groq API Key",
+      "description": "Create a free key at console.groq.com/keys.",
+      "placeholder": "gsk-XXX"
+    },
+    {
+      "name": "model",
+      "type": "dropdown",
+      "required": true,
+      "default": "openai/gpt-oss-120b",
+      "title": "Model",
+      "description": "The model for every command that has none of its own.",
+      "data": [
+        {
+          "value": "openai/gpt-oss-120b",
+          "title": "GPT OSS 120B 131k"
+        },
+        {
+          "value": "openai/gpt-oss-20b",
+          "title": "GPT OSS 20B 131k"
+        },
+        {
+          "value": "qwen/qwen3.6-27b",
+          "title": "Qwen 3.6 27B 131k"
+        },
+        {
+          "value": "qwen/qwen3.8-27b",
+          "title": "Qwen 3.8 27B 131k"
+        }
+      ]
+    },
+    {
+      "name": "enableStreaming",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Response Streaming",
+      "label": "Enabled",
+      "description": "Shows the answer while it is being written."
+    },
+    {
+      "name": "showMetadata",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Details",
+      "label": "Enabled",
+      "description": "Shows the model, tokens, cost and time beside an answer."
+    }
+  ],
+  "replaces": [
+    "raycast.groq",
+    "84dc4851-f421-47ba-8487-5c21edde44e4"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

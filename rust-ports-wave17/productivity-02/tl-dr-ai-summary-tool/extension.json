@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tl-dr-ai-summary-tool",
+  "slug": "tl-dr-ai-summary-tool",
+  "name": "TL;DR (Too Long; Didn't Read)",
+  "version": "0.1.0",
+  "description": "Sums up a web article with a model of Zhipu and answers questions about it.",
+  "author": "chessjoe",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tl-dr-ai-summary-tool/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Article Summarizer",
+      "description": "Sum up an article and ask about it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tl-dr-ai-summary-tool:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "zhipuApiKey",
+      "type": "textfield",
+      "required": true,
+      "title": "Zhipu API Key",
+      "description": "Looks like xxx.yy. Create one at open.bigmodel.cn/usercenter/apikeys.",
+      "placeholder": "xxx.yy"
+    },
+    {
+      "name": "useStream",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Response Streaming",
+      "label": "Show the answer while it is written",
+      "description": "Turn it off to see only complete answers."
+    }
+  ],
+  "replaces": [
+    "raycast.tl-dr-ai-summary-tool",
+    "2a1d52f8-43e5-4e0c-889a-a78af970b7e8"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

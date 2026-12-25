@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.chatgpt-search",
+  "slug": "chatgpt-search",
+  "name": "ChatGPT Search",
+  "version": "0.1.0",
+  "description": "Sends a question to ChatGPT's web search in your browser, also as a temporary chat.",
+  "author": "kopach",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/chatgpt-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "chatgpt-search",
+      "title": "ChatGPT Search",
+      "description": "Open a question in ChatGPT with web search",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "placeholder": "Search with ChatGPT...",
+          "required": true
+        }
+      ],
+      "preferences": [
+        {
+          "name": "isTemporaryChat",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Options",
+          "label": "Temporary Chat",
+          "description": "Opens the question in a chat that is not saved in your ChatGPT history."
+        },
+        {
+          "name": "extraQueryParams",
+          "type": "textfield",
+          "required": false,
+          "default": "ref=raycast-chatgpt-search",
+          "title": "Extra Address Parameters",
+          "description": "More parameters for the ChatGPT address, separated by commas.",
+          "placeholder": "param1=value1,param2=value2"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chatgpt-search:chatgpt-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.chatgpt-search",
+    "0d65e0fe-8951-4e71-a01e-68c810a8e6c6"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

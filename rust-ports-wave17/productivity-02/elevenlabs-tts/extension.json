@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.elevenlabs-tts",
+  "slug": "elevenlabs-tts",
+  "name": "ElevenLabs TTS",
+  "version": "0.1.0",
+  "description": "Reads the selected or copied text aloud with a voice from ElevenLabs.",
+  "author": "lachie_james",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/elevenlabs-tts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "speak-selected",
+      "title": "Speak Selected Text",
+      "description": "Read the selected text aloud, or stop reading",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.elevenlabs-tts:speak-selected",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "speak-copied",
+      "title": "Speak Copied Text",
+      "description": "Read the copied text aloud, or stop reading",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.elevenlabs-tts:speak-copied",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-speaking",
+      "title": "Stop Speaking",
+      "description": "Stop reading aloud",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.elevenlabs-tts:stop-speaking",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "elevenLabsApiKey",
+      "type": "password",
+      "required": true,
+      "title": "ElevenLabs API Key",
+      "description": "Create a key in your ElevenLabs account under Developers. It needs the permission Text to Speech."
+    },
+    {
+      "name": "voiceId",
+      "type": "dropdown",
+      "required": true,
+      "default": "nPczCjzI2devNBz1zQrb",
+      "title": "Voice",
+      "description": "The voice that reads. It has to be available to your ElevenLabs account.",
+      "data": [
+        {
+          "title": "Brian (Deep, American, Narration)",
+          "value": "nPczCjzI2devNBz1zQrb"
+        },
+        {
+          "title": "Alice (Confident, British)",
+          "value": "Xb7hH8MSUJpSbSDYk0k2"
+        },
+        {
+          "title": "Aria (Expressive, American)",
+          "value": "9BWtsMINqrJLrRacOk9x"
+        },
+        {
+          "title": "Bill (Trustworthy, American)",
+          "value": "pqHfZKP75CvOlQylNhV4"
+        },
+        {
+          "title": "Callum (Intense, Transatlantic)",
+          "value": "N2lVS1w4EtoT3dr4eOWO"
+        },
+        {
+          "title": "Charlie (Natural, Australian)",
+          "value": "IKne3meq5aSn9XLyUdCD"
+        },
+        {
+          "title": "Charlotte (Seductive, Swedish)",
+          "value": "XB0fDUnXU5powFXDhCwa"
+        },
+        {
+          "title": "Chris (Casual, American)",
+          "value": "iP95p4xoKVk53GoZ742B"
+        },
+        {
+          "title": "Daniel (Authoritative, British)",
+          "value": "onwK4e9ZLuTAKqWW03F9"
+        },
+        {
+          "title": "Eric (Friendly, American)",
+          "value": "cjVigY5qzO86Huf0OWal"
+        },
+        {
+          "title": "George (Warm, British)",
+          "value": "JBFqnCBsd6RMkjVDRZzb"
+        },
+        {
+          "title": "Jessica (Expressive, American)",
+          "value": "cgSgspJ2msm6clMCkdW9"
+        },
+        {
+          "title": "Laura (Upbeat, American)",
+          "value": "FGY2WhTYpPnrIDTdsKH5"
+        },
+        {
+          "title": "Liam (Articulate, American)",
+          "value": "TX3LPaxmHKxFdv7VOQHJ"
+        },
+        {
+          "title": "Lily (Warm, British)",
+          "value": "pFZP5JQG7iQjIQuC4Bku"
+        },
+        {
+          "title": "Matilda (Friendly, American)",
+          "value": "XrExE9yKIg1WjnnlVkGX"
+        },
+        {
+          "title": "River (Confident, American)",
+          "value": "SAz9YHcvj6GT2YYXdXww"
+        },
+        {
+          "title": "Roger (Confident, American)",
+          "value": "CwhRBWXzGAHq8TQ4Fs17"
+        },
+        {
+          "title": "Sarah (Soft, American)",
+          "value": "EXAVITQu4vr4xnSDxMaL"
+        },
+        {
+          "title": "Will (Friendly, American)",
+          "value": "bIHbv24MWmeRgasZH58o"
+        }
+      ]
+    },
+    {
+      "name": "stability",
+      "type": "textfield",
+      "required": false,
+      "default": "0.5",
+      "title": "Stability",
+      "description": "From 0 (lively) to 1 (even)."
+    },
+    {
+      "name": "similarityBoost",
+      "type": "textfield",
+      "required": false,
+      "default": "0.75",
+      "title": "Similarity Boost",
+      "description": "From 0 to 1. High values stay closer to the original voice."
+    },
+    {
+      "name": "playbackSpeed",
+      "type": "dropdown",
+      "required": false,
+      "default": "1.00",
+      "title": "Playback Speed",
+      "description": "How fast the voice reads.",
+      "data": [
+        {
+          "title": "0.5x (Slow)",
+          "value": "0.50"
+        },
+        {
+          "title": "0.75x (Slower)",
+          "value": "0.75"
+        },
+        {
+          "title": "1.0x (Normal)",
+          "value": "1.00"
+        },
+        {
+          "title": "1.25x (Faster)",
+          "value": "1.25"
+        },
+        {
+          "title": "1.5x (Fast)",
+          "value": "1.50"
+        },
+        {
+          "title": "1.75x (Very Fast)",
+          "value": "1.75"
+        },
+        {
+          "title": "2.0x (Fastest)",
+          "value": "2.00"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.elevenlabs-tts",
+    "9852635a-962e-4179-bbfc-027244a6e0ca"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "background.retain",
+    "background.release",
+    "notifications.show"
+  ],
+  "artifacts": {},
+  "files": {}
+}

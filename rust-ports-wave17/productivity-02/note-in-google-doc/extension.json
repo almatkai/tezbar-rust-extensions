@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.note-in-google-doc",
+  "slug": "note-in-google-doc",
+  "name": "Notes in Google Docs",
+  "version": "0.1.0",
+  "description": "Adds quick notes to a document in your Google Drive.",
+  "author": "tatermohit",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/note-in-google-doc/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Quick Note",
+      "subtitle": "Notes in Google Docs",
+      "description": "Write a note and add it to your Google document",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.note-in-google-doc:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "googleClientId",
+      "type": "textfield",
+      "required": false,
+      "title": "Google OAuth Client ID",
+      "description": "Client ID of your own OAuth client of the type Desktop app, made in Google Cloud.",
+      "placeholder": "123-abc.apps.googleusercontent.com"
+    }
+  ],
+  "replaces": [
+    "raycast.note-in-google-doc",
+    "4559143a-a023-4fb8-aad2-65b764bd0db3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm",
+    "window.suppressBlur"
+  ],
+  "artifacts": {},
+  "files": {}
+}

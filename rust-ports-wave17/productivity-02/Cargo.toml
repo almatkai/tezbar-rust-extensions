@@ -1,0 +1,54 @@
+[package]
+name = "tezbar-w17-productivity-02"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+
+[workspace]
+
+[features]
+fixture-network = ["tezbar-port-kit/fixture-network"]
+
+[profile.dev]
+debug = 0
+strip = "symbols"
+incremental = false
+
+[profile.test]
+debug = 0
+incremental = false
+
+[profile.release]
+debug = 0
+strip = "symbols"
+incremental = false
+
+[dependencies]
+tezbar-port-kit = { path = "../../rust-ports-wave13/common" }
+tezbar-extension-sdk = { git = "https://github.com/almatkai/tezbar-extension-sdk-rust", rev = "413d0cc6923023d14188315ba405b40b49f68fd1" }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "=1.0.145"
+tokio = { version = "=1.48.0", features = ["rt-multi-thread", "macros", "sync", "time", "process", "io-util", "net", "fs"] }
+reqwest = { version = "=0.12.28", default-features = false, features = ["rustls-tls", "json", "multipart", "stream"] }
+url = "=2.5.8"
+chrono = { version = "=0.4.42", default-features = false, features = ["clock", "std"] }
+base64 = "=0.22.1"
+dirs = "=6.0.0"
+tempfile = "=3.27.0"
+getrandom = "=0.4.4"
+sha2 = "=0.10.9"
+scraper = { version = "=0.23.1", default-features = false }
+html5ever = "=0.29.1"
+ego-tree = "=0.10.0"
+encoding_rs = "=0.8.35"
+json5 = "=1.3.8"
+ring = "=0.17.14"
+futures-util = { version = "=0.3.31", default-features = false, features = ["sink", "std"] }
+tokio-tungstenite = { version = "=0.29.0", default-features = false, features = ["handshake"] }
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_Security_Cryptography"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = "=3.7.0"

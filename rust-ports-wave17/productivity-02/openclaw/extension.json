@@ -1,0 +1,314 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.openclaw",
+  "slug": "openclaw",
+  "name": "OpenClaw",
+  "version": "0.1.0",
+  "description": "Talks with the agents of your OpenClaw Gateway and shows its tasks, sessions, devices, usage and logs.",
+  "author": "leveragedrobot",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/openclaw/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "local-gateway",
+      "title": "Manage Local OpenClaw Gateway",
+      "description": "Read the log of the Gateway on this computer, restart it or tidy up its sessions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.openclaw:local-gateway",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "control-center",
+      "title": "OpenClaw Control Center",
+      "description": "See tasks, sessions, agents, devices, channels and usage",
+      "mode": "view",
+      "keywords": [
+        "dashboard",
+        "status",
+        "tasks",
+        "sessions",
+        "agents",
+        "nodes",
+        "channels",
+        "usage"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.openclaw:control-center",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ask",
+      "title": "Ask OpenClaw",
+      "description": "Ask your agent one question",
+      "mode": "view",
+      "keywords": [
+        "question",
+        "prompt"
+      ],
+      "arguments": [
+        {
+          "name": "question",
+          "placeholder": "Ask anything…",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.openclaw:ask",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "chat",
+      "title": "Chat with OpenClaw",
+      "description": "Talk with your agent and continue earlier conversations",
+      "mode": "view",
+      "keywords": [
+        "conversation",
+        "session",
+        "message"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.openclaw:chat",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clipboard",
+      "title": "Ask About Clipboard",
+      "description": "Ask your agent about the copied text",
+      "mode": "view",
+      "keywords": [
+        "clipboard",
+        "question"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.openclaw:clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "selected-text",
+      "title": "Process Selected Text",
+      "description": "Let your agent explain, translate or rewrite the selected text",
+      "mode": "view",
+      "keywords": [
+        "rewrite",
+        "summarize",
+        "translate",
+        "grammar",
+        "code"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.openclaw:selected-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "status",
+      "title": "Gateway Status",
+      "description": "Check the connection to your Gateway",
+      "mode": "view",
+      "keywords": [
+        "health",
+        "connection",
+        "pairing",
+        "tailscale",
+        "cloudflare"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.openclaw:status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-webchat",
+      "title": "Open OpenClaw Control UI",
+      "description": "Open the web page of your Gateway",
+      "mode": "no-view",
+      "keywords": [
+        "web",
+        "dashboard",
+        "browser"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.openclaw:open-webchat",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "connectionMode",
+      "type": "dropdown",
+      "required": true,
+      "title": "Connection",
+      "description": "Where your Gateway runs and how Tezbar reaches it.",
+      "data": [
+        {
+          "title": "Use OpenClaw Configuration",
+          "value": "config"
+        },
+        {
+          "title": "Local Gateway on This Computer",
+          "value": "local"
+        },
+        {
+          "title": "Local Network Gateway",
+          "value": "network"
+        },
+        {
+          "title": "Tailscale",
+          "value": "tailscale"
+        },
+        {
+          "title": "Cloudflare Tunnel and Access",
+          "value": "cloudflare"
+        }
+      ]
+    },
+    {
+      "name": "endpoint",
+      "type": "textfield",
+      "required": false,
+      "title": "Gateway URL",
+      "description": "The address of a Gateway on another computer. It has to begin with wss:// and have a certificate from a public authority.",
+      "placeholder": "wss://gateway.example.com"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": false,
+      "title": "Gateway Token",
+      "description": "The shared token of the Gateway. Without it Tezbar uses the one in ~/.openclaw/openclaw.json, or asks the Gateway to approve this computer."
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": false,
+      "title": "Gateway Password",
+      "description": "Only for a Gateway that uses a password. The token comes first."
+    },
+    {
+      "name": "agentId",
+      "type": "textfield",
+      "required": false,
+      "default": "main",
+      "title": "Agent ID",
+      "description": "The agent that answers in new conversations."
+    },
+    {
+      "name": "cloudflareAuthMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "browser",
+      "title": "Cloudflare Sign-In",
+      "description": "Only for Cloudflare. The browser sign-in needs the program cloudflared.",
+      "data": [
+        {
+          "title": "Browser Sign-In",
+          "value": "browser"
+        },
+        {
+          "title": "Service Token",
+          "value": "service-token"
+        }
+      ]
+    },
+    {
+      "name": "cloudflareAccessClientId",
+      "type": "textfield",
+      "required": false,
+      "title": "Cloudflare Client ID",
+      "description": "Only for a Cloudflare service token."
+    },
+    {
+      "name": "cloudflareAccessClientSecret",
+      "type": "password",
+      "required": false,
+      "title": "Cloudflare Client Secret",
+      "description": "Only for a Cloudflare service token."
+    }
+  ],
+  "replaces": [
+    "raycast.openclaw",
+    "dda4203e-7165-420a-969b-41937c1bb1cb"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}
