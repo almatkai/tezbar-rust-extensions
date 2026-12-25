@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nanoid",
+  "slug": "nanoid",
+  "name": "Generate Nanoid",
+  "version": "0.1.0",
+  "description": "Makes a Nano ID, a short random id for web addresses and databases, and copies it.",
+  "author": "roelvan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nanoid/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "nanoid",
+      "title": "Generate Nanoid",
+      "description": "Copy a new id, 21 characters long or as long as you say",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "len",
+          "placeholder": "ID Length",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nanoid:nanoid",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.nanoid",
+    "ba85c85b-bce8-4a2a-b8cf-c212062d5ae5"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

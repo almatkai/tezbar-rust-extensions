@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.password-store",
+  "slug": "password-store",
+  "name": "Password Store",
+  "version": "0.1.0",
+  "description": "Browses your pass password store, pastes or copies what is in it, and adds, generates, moves or deletes entries.",
+  "author": "afok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/password-store/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "pass",
+      "title": "Password Store",
+      "description": "Search, use and change the entries of your password store",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.password-store:pass",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "PASSWORDS_PATH",
+      "type": "directory",
+      "required": true,
+      "default": "~/.password-store/",
+      "title": "Password Store Location",
+      "description": "The folder of the password store."
+    },
+    {
+      "name": "GPG_KEY",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "GPG decryption password",
+      "description": "Passphrase of your GnuPG key. Leave it empty to be asked by GnuPG's own window."
+    },
+    {
+      "name": "ADDITIONAL_PATH",
+      "type": "textfield",
+      "required": false,
+      "default": "/opt/homebrew/bin",
+      "title": "Additional paths to append to PATH",
+      "description": "Folders with pass or gpg that Tezbar does not search by itself, separated by colons (semicolons on Windows)."
+    }
+  ],
+  "replaces": [
+    "raycast.password-store",
+    "4d54831b-d27c-4bd9-b98f-1fd4299563c5"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "window.visibility",
+    "shell.open",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

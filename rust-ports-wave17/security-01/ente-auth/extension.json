@@ -1,0 +1,166 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ente-auth",
+  "slug": "ente-auth",
+  "name": "Ente Auth",
+  "version": "0.1.0",
+  "description": "Shows the one-time codes of your Ente Auth account with a countdown. Sign in once to keep them in step with Ente, or import an export of Ente's command line program.",
+  "author": "chkpwd",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ente-auth/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Get TOTP",
+      "description": "Search your accounts and paste or copy the current or the next code",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ente-auth:index",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    },
+    {
+      "name": "sign-in",
+      "title": "Sign in to Ente",
+      "description": "Connect your Ente account, so that new codes appear by themselves",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ente-auth:sign-in",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export",
+      "title": "Export Secrets",
+      "description": "Write a plain text export with Ente's command line program and list what is in it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.ente-auth:export",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import",
+      "title": "Import Secrets",
+      "description": "Take the entries of an export into Tezbar, encrypted",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.ente-auth:import",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "delete",
+      "title": "Delete Export",
+      "description": "Delete the plain text export for good, after a question",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ente-auth:delete",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "cliPath",
+      "type": "textfield",
+      "required": false,
+      "default": "/usr/local/bin/ente",
+      "title": "Ente CLI Path",
+      "description": "The program ente or its folder. Tezbar looks in the usual folders while this is unchanged.",
+      "placeholder": "CLI Path"
+    },
+    {
+      "name": "exportPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Ente CLI Export Location",
+      "description": "Folder for exports. Documents/ente when empty.",
+      "placeholder": "Export Path"
+    },
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "paste",
+      "title": "Primary Action",
+      "description": "What Enter does with the current code.",
+      "data": [
+        {
+          "title": "Copy",
+          "value": "copy"
+        },
+        {
+          "title": "Paste",
+          "value": "paste"
+        }
+      ]
+    },
+    {
+      "name": "deleteExport",
+      "type": "checkbox",
+      "required": false,
+      "title": "Privacy",
+      "label": "Delete Export File After Import",
+      "description": "The export has your secrets in plain text, so it is best deleted once its entries are imported."
+    }
+  ],
+  "replaces": [
+    "raycast.ente-auth",
+    "a50a700e-56a2-4f30-93c1-2e8a718fa1a5"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "shell.open",
+    "shell.reveal",
+    "settings.open",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

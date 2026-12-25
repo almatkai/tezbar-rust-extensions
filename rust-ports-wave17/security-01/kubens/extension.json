@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kubens",
+  "slug": "kubens",
+  "name": "kubens",
+  "version": "0.1.0",
+  "description": "Switches the namespace of your current Kubernetes context.",
+  "author": "ChrisKohler",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kubens/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "kubens",
+      "title": "Switch Namespace",
+      "subtitle": "Kubernetes",
+      "description": "Choose the namespace that kubectl works in",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.kubens:kubens",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.kubens",
+    "bb220c25-c959-471c-b6f9-8d804e509cd4"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "window.visibility",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

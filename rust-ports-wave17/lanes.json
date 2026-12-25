@@ -83,6 +83,19 @@
     "binance",
     "color-hunt"
   ],
+  "security-01": [
+    "ente-auth",
+    "pass",
+    "password-store",
+    "mullvad",
+    "substack",
+    "sourcetree",
+    "speech-to-text",
+    "kubens",
+    "baidu-ocr",
+    "dot-new",
+    "nanoid"
+  ],
   "productivity-03": [
     "obs-clippings",
     "memo",

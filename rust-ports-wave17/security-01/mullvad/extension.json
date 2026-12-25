@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mullvad",
+  "slug": "mullvad",
+  "name": "Mullvad VPN",
+  "version": "0.1.0",
+  "description": "Turns Mullvad VPN on and off, changes its location or server, and shows whether your traffic goes through it.",
+  "author": "0x46616c6b",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mullvad/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "mullvad",
+      "title": "Check Connection",
+      "subtitle": "Mullvad",
+      "description": "See your public address, its place and whether it belongs to Mullvad",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.mullvad:mullvad",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "selectLocation",
+      "title": "Select Mullvad Location",
+      "subtitle": "Mullvad",
+      "description": "Choose the country, city or server for the connection",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "selectByRanking",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Select by Ranking",
+          "label": "Use the highest ranked server for location",
+          "description": "Choosing a location takes the server in it that you used most. Without one, Mullvad picks the server."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mullvad:selectLocation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "connect",
+      "title": "Connect",
+      "subtitle": "Mullvad",
+      "description": "Turn the VPN on",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mullvad:connect",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "disconnect",
+      "title": "Disconnect",
+      "subtitle": "Mullvad",
+      "description": "Turn the VPN off",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mullvad:disconnect",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "reconnect",
+      "title": "Reconnect",
+      "subtitle": "Mullvad",
+      "description": "Connect again, possibly through another server",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mullvad:reconnect",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.mullvad",
+    "2fb9748d-cc56-4ab4-b676-62c85b890bb7"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

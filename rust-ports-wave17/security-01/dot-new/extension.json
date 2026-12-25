@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dot-new",
+  "slug": "dot-new",
+  "name": "dot-new",
+  "version": "0.1.0",
+  "description": "Finds .new addresses, which start something new on a website: a document, a repository, a design.",
+  "author": "natterstefan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dot-new/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": ".new",
+      "subtitle": "Start something new!",
+      "description": "Search all known .new addresses and open one",
+      "mode": "view",
+      "keywords": [
+        "new",
+        "dot-new"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.dot-new:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.dot-new",
+    "7efe603e-2460-44b1-ae2d-dfb8706507a0"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

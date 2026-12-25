@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.baidu-ocr",
+  "slug": "baidu-ocr",
+  "name": "Baidu OCR",
+  "version": "0.1.0",
+  "description": "Reads the text in a picture on the clipboard with the text recognition of Baidu and copies it.",
+  "author": "Humber",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/baidu-ocr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "clipboard-ocr",
+      "title": "Copy Text from Image",
+      "subtitle": "Baidu OCR",
+      "description": "Replace a picture on the clipboard with the text in it",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "baiduOCRAPIKey",
+          "type": "password",
+          "required": true,
+          "title": "Baidu OCR API Key",
+          "description": "API key of your text recognition app in the Baidu AI console."
+        },
+        {
+          "name": "baiduOCRSecretKey",
+          "type": "password",
+          "required": true,
+          "title": "Baidu OCR Secret Key",
+          "description": "Secret key of the same app."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.baidu-ocr:clipboard-ocr",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.baidu-ocr",
+    "fdf68400-ac18-43eb-810b-72570c645886"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

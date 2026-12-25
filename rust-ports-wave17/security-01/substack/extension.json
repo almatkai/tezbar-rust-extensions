@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.substack",
+  "slug": "substack",
+  "name": "Substack",
+  "version": "0.1.0",
+  "description": "Searches posts and writers on Substack, and writes, lists and edits newsletter drafts of your own publications from Markdown.",
+  "author": "j3lte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/substack/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-substack-posts",
+      "title": "Search Posts",
+      "subtitle": "Substack",
+      "description": "Find posts from all of Substack",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.substack:search-substack-posts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-substack-profiles",
+      "title": "Search Profiles",
+      "subtitle": "Substack",
+      "description": "Find writers and publications and see their posts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.substack:search-substack-profiles",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-substack-draft",
+      "title": "Create Draft",
+      "subtitle": "Substack",
+      "description": "Save Markdown as an unpublished draft and open it in Substack",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "publication",
+          "type": "textfield",
+          "required": false,
+          "title": "Publication",
+          "description": "The Substack address of your publication, also when it has its own domain. Taken into Manage Accounts once.",
+          "placeholder": "yourname.substack.com"
+        },
+        {
+          "name": "sessionCookie",
+          "type": "password",
+          "required": false,
+          "title": "Substack Session Cookie",
+          "description": "Value of the browser cookie substack.sid, without the name."
+        },
+        {
+          "name": "connectCookie",
+          "type": "password",
+          "required": false,
+          "title": "Connect Session Cookie",
+          "description": "Value of the browser cookie connect.sid. Most accounts do not need it."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.substack:create-substack-draft",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-accounts",
+      "title": "Manage Accounts",
+      "subtitle": "Substack",
+      "description": "Connect your publications and choose the default one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.substack:manage-accounts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-my-drafts",
+      "title": "List My Drafts",
+      "subtitle": "Substack",
+      "description": "See and edit the unpublished newsletters of an account",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.substack:list-my-drafts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.substack",
+    "166dd249-818b-458f-b412-fe1536379d59"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "dialog.confirm",
+    "window.launchCommand",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

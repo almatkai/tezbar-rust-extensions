@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.speech-to-text",
+  "slug": "speech-to-text",
+  "name": "Speech to Text",
+  "version": "0.1.0",
+  "description": "Turns speech into text with Whisper at Groq: records your microphone or takes a sound file, copies the text and keeps a history.",
+  "author": "facundo_prieto",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/speech-to-text/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "record-transcription",
+      "title": "Record Transcription",
+      "subtitle": "Speech to Text",
+      "description": "Record speech or choose a sound file and get its text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.speech-to-text:record-transcription",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    },
+    {
+      "name": "transcription-history",
+      "title": "Transcription History",
+      "subtitle": "Speech to Text",
+      "description": "Search earlier recordings and their texts, and transcribe them again",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.speech-to-text:transcription-history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Groq API Key",
+      "description": "Your key from console.groq.com."
+    },
+    {
+      "name": "model",
+      "type": "dropdown",
+      "required": true,
+      "default": "whisper-large-v3",
+      "title": "Transcription Model",
+      "description": "The large model hears best, the turbo model answers faster. Groq has switched Distil Whisper off, so Tezbar uses the turbo model for it.",
+      "data": [
+        {
+          "title": "Whisper Large v3",
+          "value": "whisper-large-v3"
+        },
+        {
+          "title": "Whisper Large v3 Turbo",
+          "value": "whisper-large-v3-turbo"
+        },
+        {
+          "title": "Distil Whisper",
+          "value": "distil-whisper-large-v3-en"
+        }
+      ]
+    },
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": true,
+      "default": "auto",
+      "title": "Default Language",
+      "description": "The language you speak. Naming it helps the recognition.",
+      "data": [
+        {
+          "title": "Auto-detect (default)",
+          "value": "auto"
+        },
+        {
+          "title": "English",
+          "value": "en"
+        },
+        {
+          "title": "Spanish",
+          "value": "es"
+        },
+        {
+          "title": "French",
+          "value": "fr"
+        },
+        {
+          "title": "German",
+          "value": "de"
+        },
+        {
+          "title": "Italian",
+          "value": "it"
+        },
+        {
+          "title": "Portuguese",
+          "value": "pt"
+        },
+        {
+          "title": "Chinese",
+          "value": "zh"
+        },
+        {
+          "title": "Japanese",
+          "value": "ja"
+        },
+        {
+          "title": "Korean",
+          "value": "ko"
+        },
+        {
+          "title": "Russian",
+          "value": "ru"
+        }
+      ]
+    },
+    {
+      "name": "promptText",
+      "type": "textfield",
+      "required": false,
+      "default": "Maintain proper sentence structure, punctuation, and paragraphs. Format numbers, currency, and units appropriately. Preserve speaker transitions if multiple speakers are detected.",
+      "title": "Default Prompt",
+      "description": "How the text should be written. You can change it for each recording.",
+      "placeholder": "Enter instructions for the AI transcription"
+    },
+    {
+      "name": "userTerms",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom Terms",
+      "description": "Names and special words that Whisper would misspell, separated by commas.",
+      "placeholder": "e.g., React.js, TypeScript, GraphQL, <names>, etc."
+    },
+    {
+      "name": "enableContext",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Use Highlighted Text",
+      "label": "Use highlighted text as context",
+      "description": "The text that is selected in another app is sent along, which helps with names."
+    }
+  ],
+  "replaces": [
+    "raycast.speech-to-text",
+    "420c20c0-3230-4f48-9cbb-9d3fc43d1096"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal",
+    "dialog.confirm",
+    "selection.read",
+    "window.launchCommand",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

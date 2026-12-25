@@ -1,0 +1,72 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sourcetree",
+  "slug": "sourcetree",
+  "name": "Sourcetree",
+  "version": "0.1.0",
+  "description": "Opens the repositories that you bookmarked in Sourcetree, in Sourcetree or in another app.",
+  "author": "i906",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sourcetree/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Repositories",
+      "subtitle": "Sourcetree",
+      "description": "Search your bookmarks with their branch and changes, and open one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.sourcetree:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "bin",
+      "type": "textfield",
+      "required": false,
+      "default": "/Applications/SourceTree.app/Contents/Resources/stree",
+      "title": "Sourcetree command line tools",
+      "description": "The program stree on macOS. On Windows Tezbar finds Sourcetree by itself while this is unchanged.",
+      "placeholder": "/Applications/SourceTree.app/Contents/Resources/stree"
+    },
+    {
+      "name": "plist",
+      "type": "textfield",
+      "required": false,
+      "default": "~/Library/Application Support/SourceTree/browser.plist",
+      "title": "Sourcetree plist file",
+      "description": "The file with the bookmarks. On Windows Tezbar finds it by itself while this is unchanged.",
+      "placeholder": "~/Library/Application Support/SourceTree/browser.plist"
+    }
+  ],
+  "replaces": [
+    "raycast.sourcetree",
+    "03d9d323-6a8c-4794-bb5a-2d0db9f77f07"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.reveal",
+    "shell.openWithApp",
+    "apps.list",
+    "window.visibility",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

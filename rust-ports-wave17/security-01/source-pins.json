@@ -1,0 +1,190 @@
+[
+  {
+    "slug": "ente-auth",
+    "storeId": "a50a700e-56a2-4f30-93c1-2e8a718fa1a5",
+    "storeUrl": "https://www.raycast.com/chkpwd/ente-auth",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ente-auth/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "sign-in": "view",
+      "export": "view",
+      "import": "no-view",
+      "delete": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pass",
+    "storeId": "7677e602-9b2b-499b-b376-fd9e13045ba2",
+    "storeUrl": "https://www.raycast.com/capipo/pass",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pass/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "password-store",
+    "storeId": "4d54831b-d27c-4bd9-b98f-1fd4299563c5",
+    "storeUrl": "https://www.raycast.com/afok/password-store",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/password-store/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "pass": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mullvad",
+    "storeId": "2fb9748d-cc56-4ab4-b676-62c85b890bb7",
+    "storeUrl": "https://www.raycast.com/0x46616c6b/mullvad",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mullvad/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "mullvad": "view",
+      "selectLocation": "view",
+      "connect": "no-view",
+      "disconnect": "no-view",
+      "reconnect": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "substack",
+    "storeId": "166dd249-818b-458f-b412-fe1536379d59",
+    "storeUrl": "https://www.raycast.com/j3lte/substack",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/substack/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-substack-posts": "view",
+      "search-substack-profiles": "view",
+      "create-substack-draft": "view",
+      "manage-accounts": "view",
+      "list-my-drafts": "view"
+    },
+    "aiToolsNotPorted": [
+      "list-accounts",
+      "list-my-drafts",
+      "create-draft"
+    ]
+  },
+  {
+    "slug": "sourcetree",
+    "storeId": "03d9d323-6a8c-4794-bb5a-2d0db9f77f07",
+    "storeUrl": "https://www.raycast.com/i906/sourcetree",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sourcetree/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "speech-to-text",
+    "storeId": "420c20c0-3230-4f48-9cbb-9d3fc43d1096",
+    "storeUrl": "https://www.raycast.com/facundo_prieto/speech-to-text",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/speech-to-text/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "record-transcription": "view",
+      "transcription-history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kubens",
+    "storeId": "bb220c25-c959-471c-b6f9-8d804e509cd4",
+    "storeUrl": "https://www.raycast.com/ChrisKohler/kubens",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kubens/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "kubens": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "baidu-ocr",
+    "storeId": "fdf68400-ac18-43eb-810b-72570c645886",
+    "storeUrl": "https://www.raycast.com/Humber/baidu-ocr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/baidu-ocr/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "clipboard-ocr": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dot-new",
+    "storeId": "7efe603e-2460-44b1-ae2d-dfb8706507a0",
+    "storeUrl": "https://www.raycast.com/natterstefan/dot-new",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dot-new/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dribbble",
+    "storeId": "d909aad6-d49a-48fb-86b4-d17ff205b274",
+    "storeUrl": "https://www.raycast.com/gebeto/dribbble",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dribbble/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nanoid",
+    "storeId": "ba85c85b-bce8-4a2a-b8cf-c212062d5ae5",
+    "storeUrl": "https://www.raycast.com/roelvan/nanoid",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nanoid/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "nanoid": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]
