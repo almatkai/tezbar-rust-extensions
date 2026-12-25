@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-svg64",
+  "slug": "raycast-svg64",
+  "name": "SVG64 - Convert SVGs to Base64 Strings",
+  "version": "0.1.0",
+  "description": "Turn SVG pictures into Base64 text for places that take no SVG.",
+  "author": "EvanZhouDev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raycast-svg64/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "encode-svg-from-text",
+      "title": "Encode SVG From Text",
+      "description": "Turn SVG code into Base64 text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-svg64:encode-svg-from-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "encode-svg-from-file",
+      "title": "Encode SVG From File",
+      "description": "Turn an SVG file into Base64 text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-svg64:encode-svg-from-file",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.raycast-svg64",
+    "2d05df9f-c60c-4708-aaef-1732f5c0e049"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

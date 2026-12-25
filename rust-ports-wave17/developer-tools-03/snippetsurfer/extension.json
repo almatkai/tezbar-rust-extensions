@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.snippetsurfer",
+  "slug": "snippetsurfer",
+  "name": "Snippet Surfer",
+  "version": "0.1.0",
+  "description": "Find snippets in your Markdown, text and YAML files, then copy or paste them.",
+  "author": "astronight",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/snippetsurfer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-snippets",
+      "title": "Search Snippets",
+      "description": "Search the snippets in your folders.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.snippetsurfer:search-snippets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "folderPath",
+      "type": "directory",
+      "required": true,
+      "title": "Select Primary Snippet Folder",
+      "description": "The folder with your snippet files."
+    },
+    {
+      "name": "secondaryFolderPaths",
+      "type": "textfield",
+      "required": false,
+      "title": "Select Secondary Snippet Folders",
+      "description": "More folders, separated by commas. Example: ~/Desktop/snippets,~/Documents/more"
+    },
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": false,
+      "title": "Select primary action",
+      "description": "What the Return key does with a snippet.",
+      "data": [
+        {
+          "title": "Copy to clipboard",
+          "value": "copyClipboard"
+        },
+        {
+          "title": "Paste to Active App",
+          "value": "pasteToActiveApp"
+        }
+      ]
+    },
+    {
+      "name": "hideFolderInList",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Hide Folder in List",
+      "label": "Hide folder",
+      "description": "Leaves more room for long snippet names."
+    },
+    {
+      "name": "pasteContentScope",
+      "type": "dropdown",
+      "required": false,
+      "default": "pasteScopeFull",
+      "title": "Select Paste Content Scope",
+      "description": "Whether the whole snippet or only its first code block is copied or pasted.",
+      "data": [
+        {
+          "title": "Paste Full Content",
+          "value": "pasteScopeFull"
+        },
+        {
+          "title": "Paste First Code Block",
+          "value": "pasteScopeFirstCodeBlock"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.snippetsurfer",
+    "fdcfd00d-8d51-40ad-9e3a-e4b2a966b4a2"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.let-me-google-that",
+  "slug": "let-me-google-that",
+  "name": "LetMeGoogleThat",
+  "version": "0.1.0",
+  "description": "Make a link that searches the web for a question somebody asked you.",
+  "author": "Ek217",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/let-me-google-that/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Generate Link",
+      "subtitle": "Copy a link that answers a question",
+      "description": "Copy a search link to send to somebody.",
+      "mode": "view",
+      "arguments": [
+        {
+          "type": "text",
+          "placeholder": "How to tie a 👔?",
+          "name": "generate"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.let-me-google-that:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.let-me-google-that",
+    "451bc8e7-ae5d-4002-9819-078eca267b53"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

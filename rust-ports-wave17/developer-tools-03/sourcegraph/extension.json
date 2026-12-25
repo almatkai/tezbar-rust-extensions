@@ -1,0 +1,352 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sourcegraph",
+  "slug": "sourcegraph",
+  "name": "Sourcegraph",
+  "version": "0.1.0",
+  "description": "Search code, ask Deep Search and follow batch changes and notifications on Sourcegraph.",
+  "author": "bobheadxi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sourcegraph/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "deepSearchInstance",
+      "title": "Ask Deep Search",
+      "subtitle": "Sourcegraph",
+      "description": "Ask a question about your code in plain language.",
+      "mode": "view",
+      "keywords": [
+        "sourcegraph",
+        "deep search",
+        "code search",
+        "ai"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sourcegraph:deepSearchInstance",
+        "recommendation": 0
+      },
+      "refreshMs": 1500
+    },
+    {
+      "name": "deepSearchConversationsInstance",
+      "title": "Deep Search Conversations",
+      "subtitle": "Sourcegraph",
+      "description": "Open or delete your Deep Search conversations.",
+      "mode": "view",
+      "keywords": [
+        "sourcegraph",
+        "deep search",
+        "list",
+        "history"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sourcegraph:deepSearchConversationsInstance",
+        "recommendation": 0
+      },
+      "refreshMs": 1500
+    },
+    {
+      "name": "searchInstance",
+      "title": "Search Code",
+      "subtitle": "Sourcegraph",
+      "description": "Search code on your Sourcegraph server.",
+      "mode": "view",
+      "keywords": [
+        "sourcegraph",
+        "search",
+        "code",
+        "code search",
+        "src"
+      ],
+      "preferences": [
+        {
+          "name": "customInstanceDefaultContext",
+          "type": "textfield",
+          "required": false,
+          "title": "Default context",
+          "description": "The search context that new searches start with.",
+          "placeholder": "global"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sourcegraph:searchInstance",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchHistoryInstance",
+      "title": "Code Search History",
+      "subtitle": "Sourcegraph",
+      "description": "Repeat a recent search on your server.",
+      "mode": "view",
+      "keywords": [
+        "sourcegraph",
+        "search",
+        "code",
+        "search code",
+        "history",
+        "recent"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sourcegraph:searchHistoryInstance",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notificationsInstance",
+      "title": "Notifications",
+      "subtitle": "Sourcegraph",
+      "description": "Read and dismiss notifications of your server.",
+      "mode": "view",
+      "keywords": [
+        "sourcegraph",
+        "notifications",
+        "inbox"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sourcegraph:notificationsInstance",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notificationsMenuBarInstance",
+      "title": "Unread Notifications",
+      "subtitle": "Sourcegraph",
+      "description": "Show new notifications of your server in the menu bar.",
+      "mode": "menu-bar",
+      "keywords": [
+        "sourcegraph",
+        "notifications",
+        "menu bar"
+      ],
+      "interval": "5m",
+      "preferences": [
+        {
+          "name": "notificationSource",
+          "type": "dropdown",
+          "required": false,
+          "default": "all",
+          "title": "Show",
+          "description": "Which notifications to show. Only administrators get administrator notifications.",
+          "data": [
+            {
+              "title": "All Notifications",
+              "value": "all"
+            },
+            {
+              "title": "Personal Notifications",
+              "value": "personal"
+            },
+            {
+              "title": "Administrator Notifications",
+              "value": "site"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sourcegraph:notificationsMenuBarInstance",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manageBatchChangesInstance",
+      "title": "Manage Batch Changes",
+      "subtitle": "Sourcegraph",
+      "description": "Follow batch changes and merge, publish or retry their changesets.",
+      "mode": "view",
+      "keywords": [
+        "sourcegraph",
+        "batch",
+        "changes",
+        "bc"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sourcegraph:manageBatchChangesInstance",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchDotCom",
+      "title": "Search Public Code",
+      "subtitle": "Sourcegraph",
+      "description": "Search public code on Sourcegraph.com.",
+      "mode": "view",
+      "keywords": [
+        "sourcegraph",
+        "search",
+        "code",
+        "code search",
+        "src"
+      ],
+      "preferences": [
+        {
+          "name": "cloudDefaultContext",
+          "type": "textfield",
+          "required": false,
+          "title": "Default search context",
+          "description": "The search context that new searches start with.",
+          "placeholder": "global"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sourcegraph:searchDotCom",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchHistoryDotCom",
+      "title": "Search Public Code History",
+      "subtitle": "Sourcegraph",
+      "description": "Repeat a recent search of public code.",
+      "mode": "view",
+      "keywords": [
+        "sourcegraph",
+        "search",
+        "code",
+        "search code",
+        "history",
+        "recent"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.sourcegraph:searchHistoryDotCom",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "customInstance",
+      "type": "textfield",
+      "required": true,
+      "title": "Sourcegraph URL",
+      "description": "The address of your Sourcegraph server. If you only search public code, enter https://sourcegraph.com.",
+      "placeholder": "https://example.sourcegraph.app"
+    },
+    {
+      "name": "customInstanceToken",
+      "type": "password",
+      "required": false,
+      "title": "Sourcegraph access token (optional)",
+      "description": "Needed for every command that uses your server, except the search history. Create one on your server under Settings, Access tokens."
+    },
+    {
+      "name": "customInstanceProxy",
+      "type": "textfield",
+      "required": false,
+      "title": "Sourcegraph connection proxy",
+      "description": "The path of a Unix socket that leads to your server. Works only on a Mac."
+    },
+    {
+      "name": "cloudToken",
+      "type": "password",
+      "required": false,
+      "title": "Public code search access token (optional)",
+      "description": "Used only to search public code. It works without one too. Create one on Sourcegraph.com under Settings, Access tokens."
+    },
+    {
+      "name": "featureSearchPatternDropdown",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Additional features",
+      "label": "Search pattern dropdown",
+      "description": "Lets you choose how a query is read."
+    },
+    {
+      "name": "featureDisableTelemetry",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Disable telemetry",
+      "description": "Tezbar never reports the use of this extension to Sourcegraph, with or without this setting."
+    }
+  ],
+  "replaces": [
+    "raycast.sourcegraph",
+    "6c7c18c7-7bb7-439a-b848-7725ea05ccf4"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "window.launchCommand",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

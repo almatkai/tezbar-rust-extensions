@@ -104,5 +104,14 @@
     "zsh-aliases",
     "text-format-improver",
     "lodash"
+  ],
+  "developer-tools-03": [
+    "sourcegraph",
+    "code-stash",
+    "snippetsurfer",
+    "claude-code-config-switcher",
+    "nuxt",
+    "raycast-svg64",
+    "let-me-google-that"
   ]
 }

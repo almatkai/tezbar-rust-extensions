@@ -1,0 +1,126 @@
+[
+  {
+    "slug": "sourcegraph",
+    "storeId": "6c7c18c7-7bb7-439a-b848-7725ea05ccf4",
+    "storeUrl": "https://www.raycast.com/bobheadxi/sourcegraph",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sourcegraph/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "deepSearchInstance": "view",
+      "deepSearchConversationsInstance": "view",
+      "searchInstance": "view",
+      "searchHistoryInstance": "view",
+      "notificationsInstance": "view",
+      "notificationsMenuBarInstance": "menu-bar",
+      "manageBatchChangesInstance": "view",
+      "searchDotCom": "view",
+      "searchHistoryDotCom": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "code-stash",
+    "storeId": "2f9a8d45-ed50-4ed1-b03e-2e5c763c2f55",
+    "storeUrl": "https://www.raycast.com/ben-greenwood/code-stash",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/code-stash/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "snippetsurfer",
+    "storeId": "fdcfd00d-8d51-40ad-9e3a-e4b2a966b4a2",
+    "storeUrl": "https://www.raycast.com/astronight/snippetsurfer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/snippetsurfer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-snippets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "claude-code-config-switcher",
+    "storeId": "47b2b6ed-24cf-4888-9064-9b5453400fae",
+    "storeUrl": "https://www.raycast.com/lavatorywang/claude-code-config-switcher",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/claude-code-config-switcher/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "switch-profile": "view",
+      "manage-mcp": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nuxt",
+    "storeId": "ffb5eef5-f047-4757-b723-45d912def63d",
+    "storeUrl": "https://www.raycast.com/HugoRCD/nuxt",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nuxt/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-component-theme": "no-view",
+      "search-components": "view",
+      "search-modules": "view",
+      "search-nuxt-docs": "view",
+      "quick-create": "view",
+      "nuxt-dev-server": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "get-component-documentation",
+      "get-nuxt-documentation-by-path",
+      "get-nuxt-docs-page-list",
+      "get-component-theme",
+      "get-available-components",
+      "get-module-categories",
+      "get-modules-by-category",
+      "get-module-by-name"
+    ]
+  },
+  {
+    "slug": "raycast-svg64",
+    "storeId": "2d05df9f-c60c-4708-aaef-1732f5c0e049",
+    "storeUrl": "https://www.raycast.com/EvanZhouDev/raycast-svg64",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-svg64/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "encode-svg-from-text": "view",
+      "encode-svg-from-file": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "let-me-google-that",
+    "storeId": "451bc8e7-ae5d-4002-9819-078eca267b53",
+    "storeUrl": "https://www.raycast.com/Ek217/let-me-google-that",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/let-me-google-that/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

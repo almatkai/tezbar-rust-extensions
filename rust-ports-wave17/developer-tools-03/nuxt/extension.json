@@ -1,0 +1,168 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nuxt",
+  "slug": "nuxt",
+  "name": "Nuxt",
+  "version": "0.1.0",
+  "description": "Search the Nuxt documentation, components and modules, create Nuxt files and watch development servers.",
+  "author": "HugoRCD",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nuxt/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-component-theme",
+      "title": "Search Component Theme",
+      "description": "Open the theme page of a component you type or select.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "componentName",
+          "type": "text",
+          "placeholder": "button, input, etc..."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.nuxt:search-component-theme",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-components",
+      "title": "Search Components",
+      "description": "Browse the components of Nuxt UI.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.nuxt:search-components",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-modules",
+      "title": "Search Modules",
+      "description": "Browse the modules for Nuxt.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.nuxt:search-modules",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-nuxt-docs",
+      "title": "Nuxt Documentation",
+      "description": "Browse the documentation of Nuxt.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.nuxt:search-nuxt-docs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-create",
+      "title": "Quick Create",
+      "description": "Create a component, page, API route, layout or composable.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.nuxt:quick-create",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "nuxt-dev-server",
+      "title": "Nuxt Dev Server",
+      "description": "Show and stop running Nuxt development servers.",
+      "mode": "menu-bar",
+      "interval": "30s",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.nuxt:nuxt-dev-server",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "prefix",
+      "type": "textfield",
+      "required": false,
+      "default": "U",
+      "title": "Prefix",
+      "description": "The prefix of the Nuxt UI components in your project.",
+      "placeholder": "U"
+    },
+    {
+      "name": "customTemplatesPath",
+      "type": "directory",
+      "required": false,
+      "title": "Custom Templates Directory",
+      "description": "A folder with your own templates: .vue files in components, pages and layouts, .ts files in api and composables. One named template or default can replace the built-in one."
+    }
+  ],
+  "replaces": [
+    "raycast.nuxt",
+    "ffb5eef5-f047-4757-b723-45d912def63d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "selection.read",
+    "window.visibility",
+    "window.launchCommand",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

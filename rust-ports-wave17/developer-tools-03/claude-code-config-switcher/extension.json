@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.claude-code-config-switcher",
+  "slug": "claude-code-config-switcher",
+  "name": "Claude Code Switcher",
+  "version": "0.1.0",
+  "description": "Switch Claude Code between the profiles of CC Switch and manage its MCP servers.",
+  "author": "lavatorywang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/claude-code-config-switcher/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Manage Profiles",
+      "description": "Create, change and switch the Claude Code profiles of CC Switch.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.claude-code-config-switcher:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "switch-profile",
+      "title": "Switch Profile",
+      "description": "Choose the profile Claude Code uses.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.claude-code-config-switcher:switch-profile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-mcp",
+      "title": "Manage MCP Servers",
+      "description": "Add, change and turn off MCP servers of Claude Code.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.claude-code-config-switcher:manage-mcp",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "configPath",
+      "type": "textfield",
+      "required": false,
+      "default": "~/.claude/settings.json",
+      "title": "Config File Path",
+      "description": "The settings.json of Claude Code that a switch changes.",
+      "placeholder": "~/.claude/settings.json"
+    },
+    {
+      "name": "autoBackup",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Auto Backup",
+      "label": "Create backup before switching profiles",
+      "description": "Keeps a copy of the file next to it."
+    },
+    {
+      "name": "confirmSwitch",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Confirm Switch",
+      "label": "Show confirmation dialog",
+      "description": "Asks before the file is changed."
+    }
+  ],
+  "replaces": [
+    "raycast.claude-code-config-switcher",
+    "47b2b6ed-24cf-4888-9064-9b5453400fae"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
