@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.node-js-evaluate",
+  "slug": "node-js-evaluate",
+  "name": "Node.js Evaluate",
+  "version": "0.1.0",
+  "description": "Run JavaScript with your own Node.js and see the result.",
+  "author": "Selfish",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/node-js-evaluate/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Evaluate Code",
+      "subtitle": "Evaluate Javascript (Node.js) code",
+      "description": "Run JavaScript with Node.js",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.node-js-evaluate:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "fastEvaluation",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Evaluation Mode",
+      "label": "Use Fast Evaluation (⚠️)",
+      "description": "Runs the code while you type. Half-typed code runs too, so leave this off when code can change files."
+    }
+  ],
+  "replaces": [
+    "raycast.node-js-evaluate",
+    "c9f65edc-afc4-4c94-8adf-0b2d9bdbb268"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

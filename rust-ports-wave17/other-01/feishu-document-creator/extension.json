@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.feishu-document-creator",
+  "slug": "feishu-document-creator",
+  "name": "Feishu Document Creator",
+  "version": "0.1.0",
+  "description": "Start a new Feishu or Lark document, sheet, base or mind note in your browser.",
+  "author": "rokcso",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/feishu-document-creator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "docx",
+      "title": "New Docs",
+      "description": "Create a new document",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.feishu-document-creator:docx",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "base",
+      "title": "New Base",
+      "description": "Create a new base",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.feishu-document-creator:base",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sheet",
+      "title": "New Sheet",
+      "description": "Create a new sheet",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.feishu-document-creator:sheet",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "mindnote",
+      "title": "New Mindnote",
+      "description": "Create a new mind note",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.feishu-document-creator:mindnote",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "appType",
+      "type": "dropdown",
+      "required": true,
+      "title": "App",
+      "description": "The app you use",
+      "data": [
+        {
+          "title": "Feishu",
+          "value": "feishu"
+        },
+        {
+          "title": "Lark",
+          "value": "lark"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.feishu-document-creator",
+    "682989e4-9f94-42f3-9c99-e2b771c2f55b"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

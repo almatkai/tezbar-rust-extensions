@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.flutter-documentation-search",
+  "slug": "flutter-documentation-search",
+  "name": "Flutter Documentation Search",
+  "version": "0.1.0",
+  "description": "Find classes, members and libraries in the Flutter API documentation.",
+  "author": "MattisBrizard",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/flutter-documentation-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Documentation",
+      "subtitle": "Flutter",
+      "description": "Search the Flutter API documentation",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.flutter-documentation-search:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.flutter-documentation-search",
+    "48ab5d79-35bc-44c3-ac46-67e79e00953a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

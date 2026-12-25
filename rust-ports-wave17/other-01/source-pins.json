@@ -1,0 +1,219 @@
+[
+  {
+    "slug": "lark",
+    "storeId": "61ebe773-dc56-4616-acdf-22c61145d0d3",
+    "storeUrl": "https://www.raycast.com/tmk/lark",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lark/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-docs": "view",
+      "search-minutes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dia-skills",
+    "storeId": "0c87afbc-c15e-474d-b45e-fd26693b47d9",
+    "storeUrl": "https://www.raycast.com/Visual-Studio-Coder/dia-skills",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dia-skills/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "import-dia-skill": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "flutter-documentation-search",
+    "storeId": "48ab5d79-35bc-44c3-ac46-67e79e00953a",
+    "storeUrl": "https://www.raycast.com/MattisBrizard/flutter-documentation-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/flutter-documentation-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sketch",
+    "storeId": "d180dc05-14f8-4f61-91a1-a1997faef157",
+    "storeUrl": "https://www.raycast.com/aesign/sketch",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sketch/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "searchDocuments": "view",
+      "searchProjects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "feishu-document-creator",
+    "storeId": "682989e4-9f94-42f3-9c99-e2b771c2f55b",
+    "storeUrl": "https://www.raycast.com/rokcso/feishu-document-creator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/feishu-document-creator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "docx": "no-view",
+      "base": "no-view",
+      "sheet": "no-view",
+      "mindnote": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lark-applink",
+    "storeId": "149728d9-2d30-48f4-92ac-62aa76786028",
+    "storeUrl": "https://www.raycast.com/chyroc/lark-applink",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lark-applink/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open_calender": "no-view",
+      "open_calender_account": "no-view",
+      "open_calender_create": "no-view",
+      "open_calender_view_meeting": "no-view",
+      "open_calender_view_week": "no-view",
+      "open_chat": "no-view",
+      "open_lark_app": "no-view",
+      "open_todo": "no-view",
+      "open_todo_tab_all": "no-view",
+      "open_todo_tab_assign_from_me": "no-view",
+      "open_todo_tab_followed": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "clash",
+    "storeId": "02357f0f-722f-4ddb-a7a3-4744910cf85d",
+    "storeUrl": "https://www.raycast.com/Go2SheeP/clash",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/clash/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "mode": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "airport",
+    "storeId": "6a85fdb8-09a0-4899-a720-622d6efaba15",
+    "storeUrl": "https://www.raycast.com/siddharthsharma94/airport",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/airport/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "node-js-evaluate",
+    "storeId": "c9f65edc-afc4-4c94-8adf-0b2d9bdbb268",
+    "storeUrl": "https://www.raycast.com/Selfish/node-js-evaluate",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/node-js-evaluate/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kubectx",
+    "storeId": "95e9d90d-d59a-41ef-8058-a7884e6e0591",
+    "storeUrl": "https://www.raycast.com/oktay/kubectx",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kubectx/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "context": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "huggingcast",
+    "storeId": "a9b45ce8-e88b-49aa-a675-786a863d5bdb",
+    "storeUrl": "https://www.raycast.com/ragnor/huggingcast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/huggingcast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "summarize": "view",
+      "ask-question": "view",
+      "conversations": "view",
+      "models": "view",
+      "import-data": "view",
+      "export-data": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "binance",
+    "storeId": "f3e758e0-883f-4ca8-8914-06d66d5ca8b9",
+    "storeUrl": "https://www.raycast.com/grzegorzkrukowski/binance",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/binance/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "color-hunt",
+    "storeId": "96be6387-7e3d-450f-a916-dd699d589405",
+    "storeUrl": "https://www.raycast.com/Lemon/color-hunt",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/color-hunt/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "designer-news",
+    "storeId": "7c42fe3c-22bc-4011-9584-26d00b3346c4",
+    "storeUrl": "https://www.raycast.com/itsnwa/designer-news",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/designer-news/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

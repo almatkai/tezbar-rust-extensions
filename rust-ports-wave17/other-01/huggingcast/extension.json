@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.huggingcast",
+  "slug": "huggingcast",
+  "name": "Huggingcast",
+  "version": "0.1.0",
+  "description": "Summarize texts and chat with models that Hugging Face runs.",
+  "author": "ragnor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/huggingcast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "summarize",
+      "title": "Summarize",
+      "subtitle": "Huggingcast",
+      "description": "Make a short version of a text",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "models",
+          "type": "textfield",
+          "required": true,
+          "default": "facebook/bart-large-cnn,sshleifer/distilbart-cnn-12-6",
+          "title": "Summarization Models",
+          "description": "The summarization models to choose from, separated by commas"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.huggingcast:summarize",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ask-question",
+      "title": "Ask Question",
+      "description": "Chat with a model",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.huggingcast:ask-question",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "conversations",
+      "title": "Conversations",
+      "description": "Go back to earlier chats",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.huggingcast:conversations",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "models",
+      "title": "Models",
+      "description": "Models with your own instructions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.huggingcast:models",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import-data",
+      "title": "Import Data",
+      "description": "Load chats and models from a file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.huggingcast:import-data",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export-data",
+      "title": "Export Data",
+      "description": "Save chats and models to a file",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.huggingcast:export-data",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Token",
+      "description": "An access token from huggingface.co/settings/tokens that may call Inference Providers"
+    }
+  ],
+  "replaces": [
+    "raycast.huggingcast",
+    "a9b45ce8-e88b-49aa-a675-786a863d5bdb"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "selection.read",
+    "window.visibility",
+    "clipboard.pasteText",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

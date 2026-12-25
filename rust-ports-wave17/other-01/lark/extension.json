@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lark",
+  "slug": "lark",
+  "name": "Lark Documents",
+  "version": "0.1.0",
+  "description": "Find your recent Lark or Feishu documents and minutes, and search for more. You sign in with a QR code.",
+  "author": "tmk",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lark/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-docs",
+      "title": "Search Documents",
+      "subtitle": "Lark",
+      "description": "Find documents, sheets and wiki pages",
+      "mode": "view",
+      "keywords": [
+        "lark",
+        "feishu",
+        "docs",
+        "document"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.lark:search-docs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-minutes",
+      "title": "Search Minutes",
+      "subtitle": "Lark",
+      "description": "Find recorded meetings",
+      "mode": "view",
+      "keywords": [
+        "lark",
+        "feishu",
+        "minutes",
+        "miaoji"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.lark:search-minutes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "type",
+      "type": "dropdown",
+      "required": true,
+      "title": "Type",
+      "description": "The service you use",
+      "data": [
+        {
+          "title": "Feishu",
+          "value": "feishu"
+        },
+        {
+          "title": "Lark",
+          "value": "lark"
+        },
+        {
+          "title": "Self-hosted",
+          "value": "self-hosted"
+        }
+      ]
+    },
+    {
+      "name": "selfHostedDomain",
+      "type": "textfield",
+      "required": false,
+      "title": "Self-hosted domain",
+      "description": "The domain of your company's own installation, such as mycompany.com",
+      "placeholder": "Only needed if you opt for self-hosted"
+    },
+    {
+      "name": "recentListCount",
+      "type": "textfield",
+      "required": false,
+      "default": "15",
+      "title": "Recent List Count",
+      "description": "How many recent items are listed, up to 100",
+      "placeholder": "Enter recent list count"
+    }
+  ],
+  "replaces": [
+    "raycast.lark",
+    "61ebe773-dc56-4616-acdf-22c61145d0d3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

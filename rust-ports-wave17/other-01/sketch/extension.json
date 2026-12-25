@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sketch",
+  "slug": "sketch",
+  "name": "Sketch",
+  "version": "0.1.0",
+  "description": "Browse the documents and projects of your Sketch workspaces.",
+  "author": "aesign",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sketch/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchDocuments",
+      "title": "Documents",
+      "subtitle": "Sketch",
+      "description": "Find documents in a workspace",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.sketch:searchDocuments",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchProjects",
+      "title": "Projects",
+      "subtitle": "Sketch",
+      "description": "Find projects and their documents",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.sketch:searchProjects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": true,
+      "title": "Email",
+      "description": "The email of your Sketch account",
+      "placeholder": "Insert your Sketch email"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "The password of your Sketch account. Accounts that sign in through a company do not work.",
+      "placeholder": "Insert your Sketch password"
+    }
+  ],
+  "replaces": [
+    "raycast.sketch",
+    "d180dc05-14f8-4f61-91a1-a1997faef157"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

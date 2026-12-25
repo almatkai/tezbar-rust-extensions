@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lark-applink",
+  "slug": "lark-applink",
+  "name": "Lark AppLink",
+  "version": "0.1.0",
+  "description": "Jump to the calendar, chats and to-dos of the Lark or Feishu app.",
+  "author": "chyroc",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lark-applink/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open_calender",
+      "title": "Open Lark Calender",
+      "subtitle": "Lark AppLink",
+      "description": "Show the calendar",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_calender",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_calender_account",
+      "title": "Open Lark Calender Account",
+      "subtitle": "Lark AppLink",
+      "description": "Show the calendar accounts",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_calender_account",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_calender_create",
+      "title": "Open Lark Calender Create",
+      "subtitle": "Lark AppLink",
+      "description": "Create an event",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_calender_create",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_calender_view_meeting",
+      "title": "Open Lark Calender View With Meeting Mode",
+      "subtitle": "Lark AppLink",
+      "description": "Show the calendar as meetings",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_calender_view_meeting",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_calender_view_week",
+      "title": "Open Lark Calender View With Week Mode",
+      "subtitle": "Lark AppLink",
+      "description": "Show the calendar as a week",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_calender_view_week",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_chat",
+      "title": "Open Lark Chat",
+      "subtitle": "Lark AppLink",
+      "description": "Show your chats",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_chat",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_lark_app",
+      "title": "Open Lark App",
+      "subtitle": "Lark AppLink",
+      "description": "Bring up the app",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_lark_app",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_todo",
+      "title": "Open Lark TODO",
+      "subtitle": "Lark AppLink",
+      "description": "Show your to-dos",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_todo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_todo_tab_all",
+      "title": "Open Lark TODO Tab With All Mode",
+      "subtitle": "Lark AppLink",
+      "description": "Show all to-dos",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_todo_tab_all",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_todo_tab_assign_from_me",
+      "title": "Open Lark TODO Tab With Assign From Me Mode",
+      "subtitle": "Lark AppLink",
+      "description": "Show the to-dos you gave to others",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_todo_tab_assign_from_me",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open_todo_tab_followed",
+      "title": "Open Lark TODO Tab With Followed Mode",
+      "subtitle": "Lark AppLink",
+      "description": "Show the to-dos you follow",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lark-applink:open_todo_tab_followed",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "type",
+      "type": "dropdown",
+      "required": true,
+      "title": "Type",
+      "description": "The app you use",
+      "data": [
+        {
+          "title": "Feishu",
+          "value": "feishu"
+        },
+        {
+          "title": "Lark",
+          "value": "lark"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.lark-applink",
+    "149728d9-2d30-48f4-92ac-62aa76786028"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -48,5 +48,18 @@
     "sesh",
     "svgr",
     "quick-latex"
+  ],
+  "other-01": [
+    "lark",
+    "flutter-documentation-search",
+    "sketch",
+    "feishu-document-creator",
+    "lark-applink",
+    "clash",
+    "node-js-evaluate",
+    "kubectx",
+    "huggingcast",
+    "binance",
+    "color-hunt"
   ]
 }

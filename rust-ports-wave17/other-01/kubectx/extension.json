@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kubectx",
+  "slug": "kubectx",
+  "name": "kubectx",
+  "version": "0.1.0",
+  "description": "See your Kubernetes contexts and switch between them.",
+  "author": "oktay",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kubectx/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "context",
+      "title": "Switch Cluster",
+      "subtitle": "Kubernetes",
+      "description": "Switch to another Kubernetes context",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "kubectxPath",
+          "type": "textfield",
+          "required": false,
+          "title": "Kubectx Installation Path",
+          "description": "Where kubectx is, if Tezbar does not find it by itself"
+        },
+        {
+          "name": "kubeConfig",
+          "type": "textfield",
+          "required": false,
+          "title": "KUBECONFIG enviroment variable path",
+          "description": "Your configuration files, if you do not use the usual one. Separate several as in the KUBECONFIG variable; ~ stands for your home folder."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.kubectx:context",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.kubectx",
+    "95e9d90d-d59a-41ef-8058-a7884e6e0591"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "window.visibility",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

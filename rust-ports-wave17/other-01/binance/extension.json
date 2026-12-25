@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.binance",
+  "slug": "binance",
+  "name": "Binance Portfolio",
+  "version": "0.1.0",
+  "description": "See the coins of your Binance spot account and what they are worth in USDT. It only reads.",
+  "author": "grzegorzkrukowski",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/binance/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "My Portfolio",
+      "subtitle": "Binance",
+      "description": "See your coins and their value",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.binance:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "binance_api_key",
+      "type": "password",
+      "required": true,
+      "title": "Binance API Key",
+      "description": "A key from API Management on binance.com. Only reading has to be allowed.",
+      "placeholder": "www.binance.com/en/my/settings/api-management"
+    },
+    {
+      "name": "binance_api_secret",
+      "type": "password",
+      "required": true,
+      "title": "Binance API Secret",
+      "description": "The secret that Binance shows once when it creates the key",
+      "placeholder": "www.binance.com/en/my/settings/api-management"
+    }
+  ],
+  "replaces": [
+    "raycast.binance",
+    "f3e758e0-883f-4ca8-8914-06d66d5ca8b9"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
