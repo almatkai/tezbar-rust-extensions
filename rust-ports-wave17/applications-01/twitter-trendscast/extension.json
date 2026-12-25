@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.twitter-trendscast",
+  "slug": "twitter-trendscast",
+  "name": "Show Trends From Twitter",
+  "version": "0.1.0",
+  "description": "Open useful searches on X (Twitter).",
+  "author": "pradeepb28",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/twitter-trendscast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "twitter-trendscast",
+      "title": "Show Trends",
+      "subtitle": "Twitter",
+      "description": "Popular posts, media and verified accounts on X.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.twitter-trendscast:twitter-trendscast",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.twitter-trendscast",
+    "40364dd7-c76c-48b0-a4e6-5b881021f618"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.microsoft-teams-calling",
+  "slug": "microsoft-teams-calling",
+  "name": "Microsoft Teams Meeting",
+  "version": "0.1.0",
+  "description": "Control the running Microsoft Teams meeting from the keyboard.",
+  "author": "sven",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/microsoft-teams-calling/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "controlMeeting",
+      "title": "Control Meeting",
+      "description": "Microphone, camera, blur, reactions and leaving in one list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-teams-calling:controlMeeting",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggleMute",
+      "title": "Toggle Microphone",
+      "description": "Turns your microphone on or off.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-teams-calling:toggleMute",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggleVideo",
+      "title": "Toggle Camera",
+      "description": "Turns your camera on or off.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-teams-calling:toggleVideo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "leaveCall",
+      "title": "Leave Call",
+      "description": "Leaves the current call.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-teams-calling:leaveCall",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.microsoft-teams-calling",
+    "928b83e3-a75b-4b99-9985-d92de8cdcc62"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

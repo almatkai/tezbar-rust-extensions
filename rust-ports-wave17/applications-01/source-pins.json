@@ -1,0 +1,232 @@
+[
+  {
+    "slug": "microsoft-teams",
+    "storeId": "1dad559e-6c6a-4ca0-b0b2-92a1abe71f2e",
+    "storeUrl": "https://www.raycast.com/sven/microsoft-teams",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/microsoft-teams/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "findChat": "view",
+      "findUser": "view",
+      "setPresence": "view",
+      "setStatus": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-users",
+      "search-chats",
+      "get-presence",
+      "get-current-presence",
+      "set-presence",
+      "set-status",
+      "clear-status",
+      "get-current-user",
+      "list-recent-chats",
+      "get-chat-messages",
+      "create-chat-link",
+      "create-call-link"
+    ]
+  },
+  {
+    "slug": "microsoft-teams-calling",
+    "storeId": "928b83e3-a75b-4b99-9985-d92de8cdcc62",
+    "storeUrl": "https://www.raycast.com/sven/microsoft-teams-calling",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/microsoft-teams-calling/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "controlMeeting": "view",
+      "toggleMute": "no-view",
+      "toggleVideo": "no-view",
+      "leaveCall": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "microsoft-azure",
+    "storeId": "86117cdb-d7e0-45ac-b9b3-3b1f03447169",
+    "storeUrl": "https://www.raycast.com/crisboarna/microsoft-azure",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/microsoft-azure/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "console": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "terminaldotshop",
+    "storeId": "22fbf996-21a7-49e5-8ad8-2dc3cd4cb268",
+    "storeUrl": "https://www.raycast.com/terminaldotshop/terminaldotshop",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/terminaldotshop/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "terminaldotshop": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "slack-status",
+    "storeId": "6916ad50-03ad-4b88-b83a-d25c3393a417",
+    "storeUrl": "https://www.raycast.com/petr/slack-status",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/slack-status/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "setStatus": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pocket",
+    "storeId": "8cc0fb25-9294-47c6-a030-31e2122eb75a",
+    "storeUrl": "https://www.raycast.com/vimtor/pocket",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pocket/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "random": "no-view",
+      "latest": "no-view",
+      "create": "view",
+      "clipboard": "no-view",
+      "browser-tab": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "transmission",
+    "storeId": "3f49291e-adcc-4a1b-b4e2-e960725f2a39",
+    "storeUrl": "https://www.raycast.com/FezVrasta/transmission",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/transmission/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "listTorrents": "view",
+      "addNewTorrent": "view",
+      "openTransmissionWebInterface": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cursor",
+    "storeId": "3271f0e8-82cc-4bff-aa7e-c2994a1015c3",
+    "storeUrl": "https://www.raycast.com/degouville/cursor",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cursor/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jira-search",
+    "storeId": "6b363753-9617-41a3-9400-db6ef782c9e7",
+    "storeUrl": "https://www.raycast.com/sven/jira-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jira-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "issue": "view",
+      "board": "view",
+      "filter": "view",
+      "project": "view",
+      "image": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "twitter-video-downloader",
+    "storeId": "7d634f60-f260-4552-88ee-68382e2434ef",
+    "storeUrl": "https://www.raycast.com/kaanrkaraman/twitter-video-downloader",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/twitter-video-downloader/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "download-from-clipboard": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "twitter-trendscast",
+    "storeId": "40364dd7-c76c-48b0-a4e6-5b881021f618",
+    "storeUrl": "https://www.raycast.com/pradeepb28/twitter-trendscast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/twitter-trendscast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "twitter-trendscast": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "clear-clipboard",
+    "storeId": "f560fa51-17e3-43da-a2fc-05ab3d70222f",
+    "storeUrl": "https://www.raycast.com/d3caf/clear-clipboard",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/clear-clipboard/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dashlane",
+    "storeId": "6da68dbd-f537-45c8-9e80-ee28495e1040",
+    "storeUrl": "https://www.raycast.com/dpnick/dashlane",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dashlane/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open-dashlane": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "typographer",
+    "storeId": "d0006a64-3e1c-47cb-9728-3ea2c950f536",
+    "storeUrl": "https://www.raycast.com/mikeozornin/typographer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/typographer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,219 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.transmission",
+  "slug": "transmission",
+  "name": "Transmission",
+  "version": "0.1.0",
+  "description": "List, add, pause and remove torrents in Transmission.",
+  "author": "FezVrasta",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/transmission/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "listTorrents",
+      "title": "List Torrents",
+      "subtitle": "Transmission",
+      "description": "All torrents with their progress.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.transmission:listTorrents",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "addNewTorrent",
+      "title": "Add New Torrent",
+      "subtitle": "Transmission",
+      "description": "Add a magnet link or a torrent file.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.transmission:addNewTorrent",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "openTransmissionWebInterface",
+      "title": "Open Transmission Web Interface",
+      "subtitle": "Transmission",
+      "description": "Opens the web page of Transmission.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.transmission:openTransmissionWebInterface",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "host",
+      "type": "textfield",
+      "required": true,
+      "default": "localhost",
+      "title": "Host",
+      "description": "The hostname of the Transmission server"
+    },
+    {
+      "name": "port",
+      "type": "textfield",
+      "required": true,
+      "default": "9091",
+      "title": "Port",
+      "description": "The port of the Transmission server"
+    },
+    {
+      "name": "ssl",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "SSL",
+      "label": "Use SSL",
+      "description": "Use SSL to connect to the Transmission server"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Username",
+      "description": "The username to use for authentication"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "Password",
+      "description": "The password to use for authentication"
+    },
+    {
+      "name": "sortBy",
+      "type": "dropdown",
+      "required": true,
+      "default": "progress",
+      "title": "Sort By",
+      "description": "The field to sort the torrent list by",
+      "data": [
+        {
+          "title": "Progress",
+          "value": "progress"
+        },
+        {
+          "title": "Name",
+          "value": "name"
+        },
+        {
+          "title": "Status",
+          "value": "status"
+        },
+        {
+          "title": "Added Date",
+          "value": "addedDate"
+        }
+      ]
+    },
+    {
+      "name": "sortDirection",
+      "type": "dropdown",
+      "required": true,
+      "default": "progress",
+      "title": "Sort Direction",
+      "description": "The direction to sort the torrent list",
+      "data": [
+        {
+          "title": "Ascending",
+          "value": "asc"
+        },
+        {
+          "title": "Descending",
+          "value": "desc"
+        }
+      ]
+    },
+    {
+      "name": "quickPaths",
+      "type": "textfield",
+      "required": true,
+      "default": "~/Downloads",
+      "title": "Quick Paths",
+      "description": "Comma-separated list of paths where you often download your torrents (must be full-paths or tidle-prefixed ones)"
+    },
+    {
+      "name": "defaultDownloadDir",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Default Download Directory",
+      "description": "The default download directory"
+    },
+    {
+      "name": "rememberStatusFilter",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Status Filter",
+      "label": "Remember",
+      "description": "Remember the status filter when opening the list"
+    },
+    {
+      "name": "showFilesAboveTorrentInfo",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show files before torrent info",
+      "label": "Show files first",
+      "description": "Show torrent files before torrent information in the torrent details panel"
+    },
+    {
+      "name": "maxFilesShown",
+      "type": "textfield",
+      "required": true,
+      "default": "20",
+      "title": "Max Files Shown",
+      "description": "The maximum number of files to show in the torrent details panel",
+      "placeholder": "Number"
+    }
+  ],
+  "replaces": [
+    "raycast.transmission",
+    "3f49291e-adcc-4a1b-b4e2-e960725f2a39"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

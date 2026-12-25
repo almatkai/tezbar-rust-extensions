@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cursor",
+  "slug": "cursor",
+  "name": "Grok Build Documentation",
+  "version": "0.1.0",
+  "description": "Search the Grok Build documentation and open the page.",
+  "author": "degouville",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cursor/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Grok Build Documentation",
+      "description": "Search the pages of the Grok Build documentation.",
+      "mode": "view",
+      "keywords": [
+        "cursor",
+        "cursor.sh",
+        "grok build",
+        "grok"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.cursor:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cursor",
+    "3271f0e8-82cc-4bff-aa7e-c2994a1015c3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

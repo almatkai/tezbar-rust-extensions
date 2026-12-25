@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.twitter-video-downloader",
+  "slug": "twitter-video-downloader",
+  "name": "X/Twitter Video Downloader",
+  "version": "0.1.0",
+  "description": "Save the images and videos of a post on X (Twitter).",
+  "author": "kaanrkaraman",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/twitter-video-downloader/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Download Media",
+      "subtitle": "X/Twitter",
+      "description": "Enter the link of a post and save its images and videos.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "type": "text",
+          "placeholder": "Tweet URL",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.twitter-video-downloader:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "download-from-clipboard",
+      "title": "Download Media from Clipboard",
+      "subtitle": "X/Twitter",
+      "description": "Saves the images and videos of the post whose link is on the clipboard.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.twitter-video-downloader:download-from-clipboard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "downloadFolder",
+      "type": "directory",
+      "required": false,
+      "default": "",
+      "title": "Download Folder",
+      "description": "Folder where media is saved. Defaults to ~/Downloads when empty."
+    },
+    {
+      "name": "filenameTemplate",
+      "type": "textfield",
+      "required": false,
+      "default": "{username}_{tweetId}",
+      "title": "Filename Template",
+      "description": "Placeholders: {username}, {tweetId}, {index}, {date}. The appropriate file extension is appended automatically.",
+      "placeholder": "{username}_{tweetId}"
+    },
+    {
+      "name": "mediaTypes",
+      "type": "dropdown",
+      "required": false,
+      "default": "all",
+      "title": "Media Types",
+      "description": "Which kinds of media to download from a post.",
+      "data": [
+        {
+          "title": "Images and Videos",
+          "value": "all"
+        },
+        {
+          "title": "Images Only",
+          "value": "images"
+        },
+        {
+          "title": "Videos Only",
+          "value": "videos"
+        }
+      ]
+    },
+    {
+      "name": "downloadAllMedia",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Multi-Media Posts",
+      "label": "Download every item when a post has several",
+      "description": "When a post contains more than one matching image, video, or GIF, save all of them instead of only the first."
+    }
+  ],
+  "replaces": [
+    "raycast.twitter-video-downloader",
+    "7d634f60-f260-4552-88ee-68382e2434ef"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.writeFiles",
+    "shell.open",
+    "shell.reveal",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

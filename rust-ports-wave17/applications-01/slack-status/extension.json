@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.slack-status",
+  "slug": "slack-status",
+  "name": "Slack Status",
+  "version": "0.1.0",
+  "description": "Set your Slack status in one or more workspaces, with presets and paused notifications.",
+  "author": "petr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/slack-status/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "setStatus",
+      "title": "Set Status",
+      "subtitle": "Slack",
+      "description": "Set or clear your Slack status.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.slack-status:setStatus",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": false,
+      "title": "Access Token",
+      "description": "Your Slack access token for manual installation of the extension",
+      "placeholder": "See README.md for manual setup"
+    }
+  ],
+  "replaces": [
+    "raycast.slack-status",
+    "6916ad50-03ad-4b88-b83a-d25c3393a417"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,196 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.typographer",
+  "slug": "typographer",
+  "name": "Typographer: Make Text Pretty",
+  "version": "0.1.0",
+  "description": "Correct quotes, dashes and spaces in the selected text.",
+  "author": "mikeozornin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/typographer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Typograph Selected Text",
+      "description": "Corrects the selected text and pastes it back.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "LANGUAGE",
+          "type": "dropdown",
+          "required": true,
+          "title": "Preferred language",
+          "description": "Will be used for typography rules",
+          "data": [
+            {
+              "value": "be",
+              "title": "Belarusian"
+            },
+            {
+              "value": "bg",
+              "title": "Bulgarian"
+            },
+            {
+              "value": "ca",
+              "title": "Catalan"
+            },
+            {
+              "value": "cs",
+              "title": "Czech"
+            },
+            {
+              "value": "da",
+              "title": "Danish"
+            },
+            {
+              "value": "de",
+              "title": "German"
+            },
+            {
+              "value": "el",
+              "title": "Greek"
+            },
+            {
+              "value": "en-GB",
+              "title": "English, UK"
+            },
+            {
+              "value": "en-US",
+              "title": "English, US; English, Canada"
+            },
+            {
+              "value": "eo",
+              "title": "Esperanto"
+            },
+            {
+              "value": "es",
+              "title": "Spanish"
+            },
+            {
+              "value": "et",
+              "title": "Estonian"
+            },
+            {
+              "value": "fi",
+              "title": "Finnish"
+            },
+            {
+              "value": "fr",
+              "title": "French"
+            },
+            {
+              "value": "ga",
+              "title": "Irish"
+            },
+            {
+              "value": "hu",
+              "title": "Hungarian"
+            },
+            {
+              "value": "it",
+              "title": "Italian"
+            },
+            {
+              "value": "lv",
+              "title": "Latvian"
+            },
+            {
+              "value": "nl",
+              "title": "Dutch"
+            },
+            {
+              "value": "no",
+              "title": "Norwegian"
+            },
+            {
+              "value": "pl",
+              "title": "Polish"
+            },
+            {
+              "value": "ro",
+              "title": "Romanian"
+            },
+            {
+              "value": "ru",
+              "title": "Russian"
+            },
+            {
+              "value": "sk",
+              "title": "Slovak"
+            },
+            {
+              "value": "sl",
+              "title": "Slovenian"
+            },
+            {
+              "value": "sr",
+              "title": "Serbian"
+            },
+            {
+              "value": "sv",
+              "title": "Swedish"
+            },
+            {
+              "value": "tr",
+              "title": "Turkish"
+            },
+            {
+              "value": "uk",
+              "title": "Ukrainian"
+            }
+          ]
+        },
+        {
+          "name": "HTML_ENTITIES",
+          "type": "dropdown",
+          "required": true,
+          "title": "Output symbols",
+          "description": "How to output HTML entity symbols",
+          "data": [
+            {
+              "value": "default",
+              "title": "As characters: «Apple»"
+            },
+            {
+              "value": "digit",
+              "title": "Digit codes: &#171;Apple&#187;"
+            },
+            {
+              "value": "name",
+              "title": "HTML entities: &laquo;Apple&raquo;"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.typographer:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.typographer",
+    "d0006a64-3e1c-47cb-9728-3ea2c950f536"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

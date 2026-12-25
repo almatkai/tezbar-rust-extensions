@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jira-search",
+  "slug": "jira-search",
+  "name": "Jira Search",
+  "version": "0.1.0",
+  "description": "Find Jira issues, boards, filters and projects.",
+  "author": "sven",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/jira-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "issue",
+      "title": "Search Issues",
+      "subtitle": "Jira Search",
+      "description": "Search issues by text, project, type and assignee.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-search:issue",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "board",
+      "title": "Search Boards",
+      "subtitle": "Jira Search",
+      "description": "Search boards by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-search:board",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "filter",
+      "title": "Search Filters",
+      "subtitle": "Jira Search",
+      "description": "Search saved filters by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-search:filter",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "project",
+      "title": "Search Projects",
+      "subtitle": "Jira Search",
+      "description": "Search projects by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-search:project",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "image",
+      "title": "Clear Image Cache",
+      "subtitle": "Jira Search",
+      "description": "Deletes the saved Jira icons. They are loaded again with the next search.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.jira-search:image",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "domain",
+      "type": "textfield",
+      "required": true,
+      "title": "Jira Domain",
+      "description": "Your Jira domain (e.g. 'my.atlassian.net')",
+      "placeholder": "my.atlassian.net"
+    },
+    {
+      "name": "user",
+      "type": "textfield",
+      "required": true,
+      "title": "User Name",
+      "description": "Your Jira user name",
+      "placeholder": "me@company.com"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Your API token as described at https://developer.atlassian.com/cloud/jira/platform/basic-auth-for-rest-apis/#get-an-api-token"
+    }
+  ],
+  "replaces": [
+    "raycast.jira-search",
+    "6b363753-9617-41a3-9400-db6ef782c9e7"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

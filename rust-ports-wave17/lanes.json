@@ -9,6 +9,21 @@
     "markdown-to-rich-text",
     "unitex"
   ],
+  "applications-01": [
+    "microsoft-teams",
+    "microsoft-teams-calling",
+    "microsoft-azure",
+    "terminaldotshop",
+    "slack-status",
+    "transmission",
+    "cursor",
+    "jira-search",
+    "twitter-video-downloader",
+    "twitter-trendscast",
+    "clear-clipboard",
+    "dashlane",
+    "typographer"
+  ],
   "developer-tools-02": [
     "cyberchef",
     "text-shortcuts",

@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.microsoft-teams",
+  "slug": "microsoft-teams",
+  "name": "Microsoft Teams",
+  "version": "0.1.0",
+  "description": "Find chats and people in Microsoft Teams, start calls and set your presence and status.",
+  "author": "sven",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/microsoft-teams/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "findChat",
+      "title": "Find Chat",
+      "subtitle": "Microsoft Teams",
+      "description": "Find a chat by its name or members.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-teams:findChat",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "findUser",
+      "title": "Find User",
+      "subtitle": "Microsoft Teams",
+      "description": "Find a person, open a chat or start a call.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-teams:findUser",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "setPresence",
+      "title": "Set Presence",
+      "subtitle": "Microsoft Teams",
+      "description": "Show others whether you are available.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-teams:setPresence",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "setStatus",
+      "title": "Set Status",
+      "subtitle": "Microsoft Teams",
+      "description": "Write a status message, with an end time if you like.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-teams:setStatus",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": true,
+      "title": "Application ID",
+      "description": "The \"Application (client) ID\" (see extension's documentation)"
+    },
+    {
+      "name": "tenantId",
+      "type": "textfield",
+      "required": true,
+      "title": "Directory ID",
+      "description": "The \"Directory (tenant) ID\" (see extension's documentation)"
+    },
+    {
+      "name": "urlTarget",
+      "type": "dropdown",
+      "required": true,
+      "default": "desktop",
+      "title": "Open in",
+      "description": "Where to open objects: In the Teams web app or the desktop app?",
+      "data": [
+        {
+          "title": "Web App",
+          "value": "web"
+        },
+        {
+          "title": "Desktop App",
+          "value": "desktop"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.microsoft-teams",
+    "1dad559e-6c6a-4ca0-b0b2-92a1abe71f2e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
