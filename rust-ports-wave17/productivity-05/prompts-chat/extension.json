@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.prompts-chat",
+  "slug": "prompts-chat",
+  "name": "Prompts.chat",
+  "version": "0.1.0",
+  "description": "Search and browse the community prompts of prompts.chat, also offline, and run them in your AI service.",
+  "author": "fka",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/prompts-chat/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-prompts",
+      "title": "Search Prompts",
+      "subtitle": "prompts.chat",
+      "description": "Find a prompt by its title, text, author or tag",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prompts-chat:search-prompts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-prompts",
+      "title": "Browse Prompts",
+      "subtitle": "prompts.chat",
+      "description": "Look through all prompts, sorted and filtered by type",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prompts-chat:browse-prompts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "random-prompt",
+      "title": "Random Prompt",
+      "subtitle": "prompts.chat",
+      "description": "Show one prompt picked by chance",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prompts-chat:random-prompt",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "download-prompts",
+      "title": "Download All Prompts",
+      "subtitle": "prompts.chat",
+      "description": "Load all prompts for use without a network",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prompts-chat:download-prompts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-categories",
+      "title": "Browse Categories",
+      "subtitle": "prompts.chat",
+      "description": "Look through the prompts of one category",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.prompts-chat:browse-categories",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "baseUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://prompts.chat",
+      "title": "Base URL",
+      "description": "Address of the prompts.chat site, for example your own copy of it"
+    }
+  ],
+  "replaces": [
+    "raycast.prompts-chat",
+    "5a0d1d07-81c3-4ce4-8f69-1febfda3318c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

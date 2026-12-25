@@ -1,4 +1,4 @@
-# 1017 extensions
+# 1022 extensions
 
 | Extension | What it does | Source |
 | --- | --- | --- |
@@ -106,6 +106,7 @@
 | [CIDR Conversion](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/cidr-v0.1.0) | Show the first and last address, netmask and size of an IPv4 block, or find the blocks that cover an address range. | [rust-ports-wave16/code-snippets](rust-ports-wave16/code-snippets) |
 | [CircleCI Workflows](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/circle-ci-v0.1.0) | See the pipelines, workflows and jobs of your CircleCI projects. | [rust-ports-wave16/ops-b](rust-ports-wave16/ops-b) |
 | [Citation Generator](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/citation-generator-v0.1.0) | Get an MLA citation for a web page and copy it. The page details come from formatically.com. | [rust-ports-wave16/ai-b](rust-ports-wave16/ai-b) |
+| [CJK Text Format Improver](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/text-format-improver-v0.1.0) | Correct spaces and punctuation where Chinese, Japanese or Korean text meets Latin letters. | [rust-ports-wave17/productivity-05](rust-ports-wave17/productivity-05) |
 | [cl1p.net](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/cl1p-v0.1.0) | Publish text on cl1p.net under a name you choose and copy its address. | [rust-ports-wave15/small-links](rust-ports-wave15/small-links) |
 | [Clash](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/clash-v0.1.0) | Watch and control Clash or mihomo: speed, proxies, rules, connections, logs and mode. | [rust-ports-wave17/other-01](rust-ports-wave17/other-01) |
 | [Claude](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/claude-v0.1.0) | Ask Claude with your own API key, continue conversations, keep good answers and set up your own models. | [rust-ports-wave17/productivity-01](rust-ports-wave17/productivity-01) |
@@ -337,6 +338,7 @@
 | [Granola](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/granola-v0.1.0) | Import, search, and export Granola meetings with your API key or a local collection. | [rust-ports-legacy/mac-companion-tools](rust-ports-legacy/mac-companion-tools) |
 | [GraphCalc](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/graphcalc-v0.1.0) | Plot a formula, zoom and move the graph, and save it as an image. | [rust-ports-wave14/dates-math](rust-ports-wave14/dates-math) |
 | [Grist](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/grist-v0.1.0) | Browse Grist from organizations down to single records. | [rust-ports-wave14/self-hosted-ops](rust-ports-wave14/self-hosted-ops) |
+| [Grok AI](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/grok-ai-v0.1.0) | Ask Grok, xAI's assistant, with your own API key. Keeps your conversations and your own models. | [rust-ports-wave17/productivity-05](rust-ports-wave17/productivity-05) |
 | [Grok Build Agents](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/cursor-agents-v0.1.0) | Start background coding agents on your GitHub repositories, follow their work and open their pull requests. | [rust-ports-wave15/coding-agents](rust-ports-wave15/coding-agents) |
 | [Grok Build Documentation](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/cursor-v0.1.0) | Search the Grok Build documentation and open the page. | [rust-ports-wave17/applications-01](rust-ports-wave17/applications-01) |
 | [Grokipedia](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/grokipedia-v0.1.0) | Search Grokipedia, the encyclopedia by xAI, and read its articles and sources. No account needed. | [rust-ports-wave14/web-checks](rust-ports-wave14/web-checks) |
@@ -470,6 +472,7 @@
 | [LobeHub Icons](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/lobehub-icons-v0.1.0) | Search logos of AI products and models, and copy or download them as SVG, PNG or avatar. | [rust-ports-wave14/icons-design](rust-ports-wave14/icons-design) |
 | [Lobste.rs Homepage](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/lobsters-v0.1.0) | The front page of Lobste.rs, with links to the stories and their comments. | [rust-ports-wave16/news-b](rust-ports-wave16/news-b) |
 | [LocalSend](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/localsend-v0.1.0) | Send files, folders and text to nearby devices with LocalSend, and receive files from them. | [rust-ports-wave13/file-tools](rust-ports-wave13/file-tools) |
+| [Lodash](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/lodash-v0.1.0) | Look up the functions of the JavaScript library Lodash. | [rust-ports-wave17/productivity-05](rust-ports-wave17/productivity-05) |
 | [Logitech Litra](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/logitech-litra-v0.1.0) | Controls Logitech Litra lamps on USB: power, brightness, color temperature and your own presets. Needs the free litra program. | [rust-ports-wave17/productivity-03](rust-ports-wave17/productivity-03) |
 | [Logseq](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/logseq-v0.1.0) | Add quick notes and tasks to your Logseq journal and search your Logseq pages. | [rust-ports-legacy/local-app-tools](rust-ports-legacy/local-app-tools) |
 | [LoL Esports](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/lol-esports-v0.1.0) | League of Legends esports: matches and standings by league. Upcoming matches can go to your calendar app. | [rust-ports-wave14/games-info](rust-ports-wave14/games-info) |
@@ -667,6 +670,7 @@
 | [Prompt Builder](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/prompt-builder-v0.1.0) | Put an AI prompt together in a form, and keep the good ones as templates. | [rust-ports-wave13/ai-services](rust-ports-wave13/ai-services) |
 | [Prompt Stash](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/prompt-stash-v0.1.0) | Keep your AI prompts with tags and favorites, and move them as a JSON file. | [rust-ports-wave17/productivity-01](rust-ports-wave17/productivity-01) |
 | [PromptLab](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/promptlab-v0.1.0) | Create custom AI commands with contextual placeholders like selected text or today's events, chat with files, and share commands. | [rust-ports-legacy/prompt-tools](rust-ports-legacy/prompt-tools) |
+| [Prompts.chat](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/prompts-chat-v0.1.0) | Search and browse the community prompts of prompts.chat, also offline, and run them in your AI service. | [rust-ports-wave17/productivity-05](rust-ports-wave17/productivity-05) |
 | [Pronounce the Word](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/pronounce-the-word-v0.1.0) | See how an English word is pronounced, listen to recordings in several accents, and read what it means. | [rust-ports-wave15/learning](rust-ports-wave15/learning) |
 | [ProtonDB](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/protondb-v0.1.0) | See how well Steam games run on Linux and Steam Deck, with ratings from ProtonDB. | [rust-ports-wave14/games-info](rust-ports-wave14/games-info) |
 | [Proxmox](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/proxmox-v0.1.1) | Start, stop and watch virtual machines, containers and storage on one or more Proxmox VE servers. | [rust-ports-wave13/infrastructure](rust-ports-wave13/infrastructure) |
@@ -1018,4 +1022,5 @@
 | [Zoho Mail](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/zoho-mail-v0.1.0) | Read your Zoho Mail, mark messages as read or unread, and list the domains of your organization. | [rust-ports-wave15/commerce](rust-ports-wave15/commerce) |
 | [Zoom](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/zoom-v0.1.0) | Start, schedule, join, edit and delete Zoom meetings and list upcoming ones on Mac and Windows, and see this week's meetings in the Mac menu bar. | [rust-ports-legacy/workspace-services](rust-ports-legacy/workspace-services) |
 | [Zread.ai](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/zread-ai-v0.1.0) | Open the zread.ai guide of a GitHub repository, or the trending list. | [rust-ports-wave15/docs-b](rust-ports-wave15/docs-b) |
+| [Zsh Aliases](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/zsh-aliases-v0.1.0) | Find, add, change and remove the aliases in your zsh files. | [rust-ports-wave17/productivity-05](rust-ports-wave17/productivity-05) |
 | [Órbita](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/orbita-v0.1.0) | New posts from Órbita, the Brazilian link community of Manual do Usuário. | [rust-ports-wave15/news](rust-ports-wave15/news) |

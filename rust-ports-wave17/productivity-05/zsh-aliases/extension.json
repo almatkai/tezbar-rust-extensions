@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zsh-aliases",
+  "slug": "zsh-aliases",
+  "name": "Zsh Aliases",
+  "version": "0.1.0",
+  "description": "Find, add, change and remove the aliases in your zsh files.",
+  "author": "espenbye",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zsh-aliases/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-aliases",
+      "title": "Manage Aliases",
+      "description": "Show your zsh aliases and change them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zsh-aliases:manage-aliases",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.zsh-aliases",
+    "61634f7b-7a10-4b36-8e39-c71d0c28fe2d"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

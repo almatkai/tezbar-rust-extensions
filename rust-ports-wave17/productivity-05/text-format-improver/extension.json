@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.text-format-improver",
+  "slug": "text-format-improver",
+  "name": "CJK Text Format Improver",
+  "version": "0.1.0",
+  "description": "Correct spaces and punctuation where Chinese, Japanese or Korean text meets Latin letters.",
+  "author": "alice.ellis",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/text-format-improver/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "text-format",
+      "title": "Text Format",
+      "description": "Correct the spaces and punctuation of the selected text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.text-format-improver:text-format",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.text-format-improver",
+    "492df23f-7be6-43d3-8d70-eb94327d5ddf"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

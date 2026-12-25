@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.grok-ai",
+  "slug": "grok-ai",
+  "name": "Grok AI",
+  "version": "0.1.0",
+  "description": "Ask Grok, xAI's assistant, with your own API key. Keeps your conversations and your own models.",
+  "author": "andrei_ciobotar",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/grok-ai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ask",
+      "title": "Query Grok",
+      "description": "Ask Grok a question and go on with the conversation",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grok-ai:ask",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "History",
+      "subtitle": "Grok AI",
+      "description": "Find earlier answers, saved answers and conversations",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grok-ai:history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "model",
+      "title": "Models",
+      "subtitle": "Grok AI",
+      "description": "Create and change models with their own instructions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.grok-ai:model",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Grok API Key",
+      "label": "Input Grok API Key",
+      "description": "Create one at console.x.ai"
+    },
+    {
+      "name": "useStream",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Use Streaming",
+      "label": "Use Streaming",
+      "description": "Show an answer while it is being written"
+    },
+    {
+      "name": "isHistoryPaused",
+      "type": "checkbox",
+      "required": true,
+      "default": false,
+      "title": "Pause History",
+      "label": "Toggle history",
+      "description": "Stop adding new answers to the history"
+    },
+    {
+      "name": "isAutoSaveConversation",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Auto-save Conversation",
+      "label": "Enable auto-save conversation",
+      "description": "Keep every conversation, so that you can continue it later"
+    }
+  ],
+  "replaces": [
+    "raycast.grok-ai",
+    "e14ddf78-335c-4943-9a08-4f94511bb425"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

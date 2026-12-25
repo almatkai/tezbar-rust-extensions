@@ -97,5 +97,12 @@
     "raytaskwarrior",
     "multilinks",
     "dash-off"
+  ],
+  "productivity-05": [
+    "grok-ai",
+    "prompts-chat",
+    "zsh-aliases",
+    "text-format-improver",
+    "lodash"
   ]
 }

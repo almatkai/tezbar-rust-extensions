@@ -1,0 +1,101 @@
+[
+  {
+    "slug": "grok-ai",
+    "storeId": "e14ddf78-335c-4943-9a08-4f94511bb425",
+    "storeUrl": "https://www.raycast.com/andrei_ciobotar/grok-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/grok-ai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ask": "view",
+      "history": "view",
+      "model": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chatgo",
+    "storeId": "e073a26b-d547-4b8d-be76-cac3504f6c1f",
+    "storeUrl": "https://www.raycast.com/DDDDesign/chatgo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chatgo/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ask": "view",
+      "conversation": "view",
+      "history": "view",
+      "draw": "view",
+      "store": "view",
+      "mine": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "prompts-chat",
+    "storeId": "5a0d1d07-81c3-4ce4-8f69-1febfda3318c",
+    "storeUrl": "https://www.raycast.com/fka/prompts-chat",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/prompts-chat/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-prompts": "view",
+      "browse-prompts": "view",
+      "random-prompt": "view",
+      "download-prompts": "view",
+      "browse-categories": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zsh-aliases",
+    "storeId": "61634f7b-7a10-4b36-8e39-c71d0c28fe2d",
+    "storeUrl": "https://www.raycast.com/espenbye/zsh-aliases",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zsh-aliases/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "manage-aliases": "view"
+    },
+    "aiToolsNotPorted": [
+      "add-alias",
+      "remove-alias",
+      "update-alias"
+    ]
+  },
+  {
+    "slug": "text-format-improver",
+    "storeId": "492df23f-7be6-43d3-8d70-eb94327d5ddf",
+    "storeUrl": "https://www.raycast.com/alice.ellis/text-format-improver",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/text-format-improver/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "text-format": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lodash",
+    "storeId": "cd4caa0d-c2c8-4f11-8639-50c472635ad6",
+    "storeUrl": "https://www.raycast.com/vimtor/lodash",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lodash/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]
