@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rapidcap",
+  "slug": "rapidcap",
+  "name": "RapidCap",
+  "version": "0.1.0",
+  "description": "Keeps short questions and answers as cards in a JSON file of yours.",
+  "author": "brittany_carusone",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rapidcap/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-all-cards",
+      "title": "View All Cards",
+      "description": "Search, read, change and delete your cards",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.rapidcap:view-all-cards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-card",
+      "title": "Create Card",
+      "description": "Save a question with its answer",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.rapidcap:create-card",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "dataFile",
+      "type": "file",
+      "required": true,
+      "title": "Data File Path (JSON)",
+      "description": "The JSON file with your cards. An empty file is fine to begin with."
+    }
+  ],
+  "replaces": [
+    "raycast.rapidcap",
+    "b4347375-66c3-4be5-8af7-aa807ba069c9"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

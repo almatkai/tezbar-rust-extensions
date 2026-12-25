@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.laravel-tips",
+  "slug": "laravel-tips",
+  "name": "Laravel Tips",
+  "version": "0.1.0",
+  "description": "Shows the Laravel tips of the LaravelDaily collection, one at random or all that contain a word.",
+  "author": "Godruoyi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/laravel-tips/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "random",
+      "title": "Random Tip",
+      "description": "Read one tip, chosen by chance",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.laravel-tips:random",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Tips",
+      "description": "Find tips by their title or text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.laravel-tips:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sync",
+      "title": "Sync Tips",
+      "description": "Download the current tips from GitHub",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.laravel-tips:sync",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "binaryPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Binary Path",
+      "description": "Full path of your own laraveltips program. Leave it empty: Tezbar loads the tips itself.",
+      "placeholder": "/path/to/your/laraveltips-binary"
+    },
+    {
+      "name": "storagePath",
+      "type": "textfield",
+      "required": false,
+      "title": "Storage Path",
+      "description": "Folder for the downloaded tips. Empty means the private folder of this extension.",
+      "placeholder": "/path/to/save/tips"
+    },
+    {
+      "name": "githubToken",
+      "type": "password",
+      "required": false,
+      "title": "Github Token",
+      "description": "Only needed when GitHub reports that its limit of requests is reached",
+      "placeholder": "Github Token"
+    }
+  ],
+  "replaces": [
+    "raycast.laravel-tips",
+    "7caa759b-71fd-4622-a06c-7c9ebc222f1b"
+  ],
+  "capabilities": [
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.roam-research",
+  "slug": "roam-research",
+  "name": "Roam Research",
+  "version": "0.1.0",
+  "description": "Searches your Roam Research graphs, shows random notes, and adds notes with templates.",
+  "author": "roamresearch",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/roam-research/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Roam Research Index Command",
+      "description": "Manage your graphs and use every feature from one list",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.roam-research:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "random",
+      "title": "Random Note",
+      "description": "Read a block of your graph, chosen by chance",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.roam-research:random",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Note",
+      "description": "Find pages and blocks in all your graphs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.roam-research:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "new-graph",
+      "title": "Add Graph",
+      "description": "Connect a graph with its API token",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.roam-research:new-graph",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-capture",
+      "title": "Quick Capture",
+      "description": "Add a note to a graph with a template of your choice",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.roam-research:quick-capture",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "instant-capture-default-graph",
+      "title": "Instant Capture",
+      "description": "Add a note at once with your Instant Capture template",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "Note to capture",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.roam-research:instant-capture-default-graph",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-templates",
+      "title": "Manage Capture Templates",
+      "description": "Decide where captured notes go and how they look",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.roam-research:manage-templates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-graph-quicklink",
+      "title": "Create Graph Quicklink",
+      "description": "Make a quicklink to a graph or to one of its pages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.roam-research:create-graph-quicklink",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "outbox-view",
+      "title": "Capture Outbox",
+      "description": "See what was captured and send again what was not delivered",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.roam-research:outbox-view",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "outbox-retry",
+      "title": "Sync Outbox",
+      "description": "Send the notes that wait in the outbox",
+      "mode": "no-view",
+      "interval": "10m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.roam-research:outbox-retry",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openIn",
+      "type": "dropdown",
+      "required": false,
+      "default": "web",
+      "title": "Open in...",
+      "description": "What Enter opens a page or a block with. The other way stays available as an action.",
+      "data": [
+        {
+          "title": "Default Browser",
+          "value": "web"
+        },
+        {
+          "title": "Roam Desktop App",
+          "value": "desktop-app"
+        }
+      ]
+    },
+    {
+      "name": "hideCodeBlocksInSearch",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Search",
+      "label": "Hide code blocks in search?",
+      "description": "Leaves code blocks out of the search results"
+    },
+    {
+      "name": "quickCaptureTemplate",
+      "type": "textfield",
+      "required": false,
+      "default": "- from [[Raycast]] at {date} \n  - {content}",
+      "title": "(DEPRECATED) Default template for Quick Capture",
+      "label": "(DEPRECATED) Default template for Quick Capture",
+      "description": "A template from an older version. If you changed it, it becomes your first capture template. After that, use Manage Capture Templates."
+    },
+    {
+      "name": "quickCaptureTagTodayDnp",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Tag Quick Capture with Today's Daily Note",
+      "label": "When sending to a non daily notes page",
+      "description": "Adds a tag with today's page, such as #[[August 1st, 2023]], to notes for other pages"
+    }
+  ],
+  "replaces": [
+    "raycast.roam-research",
+    "7821bae3-44e0-4498-84c7-5c472b2eb80c"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "host.quicklinks.create"
+  ],
+  "artifacts": {},
+  "files": {}
+}

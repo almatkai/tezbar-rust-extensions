@@ -1,0 +1,353 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cron",
+  "slug": "cron",
+  "name": "Cron",
+  "version": "0.1.0",
+  "description": "Shows a month with week numbers, holidays and the weather, and the time in two time zones.",
+  "author": "astrit",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cron/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Calendar",
+      "description": "See a month and look up its days",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "refreshMs": 1000,
+      "launcher": {
+        "id": "extcmd:raycast.cron:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "time",
+      "title": "Time",
+      "subtitle": "Show time",
+      "description": "See the time here and in a second time zone",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "refreshMs": 1000,
+      "launcher": {
+        "id": "extcmd:raycast.cron:time",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "weekFormat",
+      "type": "dropdown",
+      "required": true,
+      "default": "monday",
+      "title": "First Day of Week",
+      "description": "The day a row of the month begins with",
+      "data": [
+        {
+          "title": "Monday",
+          "value": "monday"
+        },
+        {
+          "title": "Sunday",
+          "value": "sunday"
+        }
+      ]
+    },
+    {
+      "name": "weekEnable",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Settings",
+      "label": "Show week column",
+      "description": "Puts the ISO week number before each week"
+    },
+    {
+      "name": "weekDays",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "label": "Show weekday names",
+      "description": "Writes the weekday under each day"
+    },
+    {
+      "name": "monthName",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "label": "Show month name",
+      "description": "Writes the month and the year above the days"
+    },
+    {
+      "name": "monthDropdown",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "label": "Enable month dropdown",
+      "description": "Adds a menu with the months to the search field"
+    },
+    {
+      "name": "monthViewMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "compact",
+      "title": "Density",
+      "description": "Size of the numbers. Comfortable is the largest.",
+      "data": [
+        {
+          "title": "Normal",
+          "value": "normal"
+        },
+        {
+          "title": "Comfortable",
+          "value": "comfortable"
+        },
+        {
+          "title": "Compact",
+          "value": "compact"
+        }
+      ]
+    },
+    {
+      "name": "enableTime",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Time Settings",
+      "label": "Time",
+      "description": "Shows the time above the calendar"
+    },
+    {
+      "name": "enableTimeSeconds",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Seconds",
+      "description": "Shows the seconds"
+    },
+    {
+      "name": "enableTimeTitle",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Title",
+      "description": "Writes a title above the time"
+    },
+    {
+      "name": "enableTimeFormat",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "12-hour time",
+      "description": "Counts the hours to 12, with AM and PM"
+    },
+    {
+      "name": "enableTimeSecondary",
+      "type": "textfield",
+      "required": false,
+      "title": "Secondary Timezone",
+      "label": "Second timezone title",
+      "description": "Name of the second time zone. It appears when the offset is set too."
+    },
+    {
+      "name": "enableTimeSecondaryOffset",
+      "type": "textfield",
+      "required": false,
+      "title": "Offset",
+      "label": "Second timezone offset",
+      "description": "Hours between your time and the second time zone, such as -5 or 4.5"
+    },
+    {
+      "name": "searchPlaceholder",
+      "type": "textfield",
+      "required": false,
+      "title": "Search Placeholder",
+      "label": "Search custom placeholder",
+      "description": "Your own text for the empty search field"
+    },
+    {
+      "name": "navTitle",
+      "type": "textfield",
+      "required": false,
+      "title": "Navigation Title",
+      "label": "Custom window title text",
+      "description": "Your own title for the calendar. It replaces the date, the weather and the week.",
+      "placeholder": "Custom title"
+    },
+    {
+      "name": "navDate",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "label": "Show date",
+      "description": "Shows today's date in the title"
+    },
+    {
+      "name": "navWeather",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "label": "Show weather",
+      "description": "Shows the temperature at your place in the title (asks wttr.in)"
+    },
+    {
+      "name": "navWeek",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "label": "Show week number",
+      "description": "Shows the number of the week in the title"
+    },
+    {
+      "name": "customTheme",
+      "type": "dropdown",
+      "required": false,
+      "default": "default",
+      "title": "Theme",
+      "description": "Colour of today and of weekends",
+      "data": [
+        {
+          "title": "Default",
+          "value": "default"
+        },
+        {
+          "title": "Blue",
+          "value": "Blue"
+        },
+        {
+          "title": "Green",
+          "value": "Green"
+        },
+        {
+          "title": "Magenta",
+          "value": "Magenta"
+        },
+        {
+          "title": "Orange",
+          "value": "Orange"
+        },
+        {
+          "title": "Purple",
+          "value": "Purple"
+        },
+        {
+          "title": "Red",
+          "value": "Red"
+        },
+        {
+          "title": "Yellow",
+          "value": "Yellow"
+        }
+      ]
+    },
+    {
+      "name": "iconsType",
+      "type": "dropdown",
+      "required": false,
+      "default": "glyph",
+      "title": "Icon Type",
+      "description": "Numbers on a disc, in a frame, or plain",
+      "data": [
+        {
+          "title": "Avatar",
+          "value": "avatar"
+        },
+        {
+          "title": "Raycast icons",
+          "value": "raycast"
+        },
+        {
+          "title": "Font",
+          "value": "glyph"
+        }
+      ]
+    },
+    {
+      "name": "fontWeight",
+      "type": "dropdown",
+      "required": false,
+      "default": "normal",
+      "title": "Font Weight",
+      "description": "Thickness of the numbers",
+      "data": [
+        {
+          "title": "Normal",
+          "value": "normal"
+        },
+        {
+          "title": "Bold",
+          "value": "bold"
+        }
+      ]
+    },
+    {
+      "name": "fontFamily",
+      "type": "dropdown",
+      "required": false,
+      "default": "sans-serif",
+      "title": "Font Family",
+      "description": "Style of the numbers",
+      "data": [
+        {
+          "title": "Sans Serif",
+          "value": "sans-serif"
+        },
+        {
+          "title": "Serif",
+          "value": "serif"
+        },
+        {
+          "title": "Monospace",
+          "value": "monospace"
+        }
+      ]
+    },
+    {
+      "name": "fontColorAccent",
+      "type": "textfield",
+      "required": false,
+      "title": "Current Day Color",
+      "description": "A colour such as #5d18dc for today, instead of the theme",
+      "placeholder": "#5d18dc"
+    },
+    {
+      "name": "fontColorAccentWeekend",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom Color for Weekends",
+      "description": "A colour such as #ff8282 for weekends, instead of the theme",
+      "placeholder": "#ff8282"
+    }
+  ],
+  "replaces": [
+    "raycast.cron",
+    "6f73d386-2a30-4e7c-8b49-a9b767c465c2"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

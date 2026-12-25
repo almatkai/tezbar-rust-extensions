@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.focus-anchor",
+  "slug": "focus-anchor",
+  "name": "Focus Anchor",
+  "version": "0.1.0",
+  "description": "Shows the task you want to stay with in the Focus Anchor app for macOS.",
+  "author": "ashleyhindle",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/focus-anchor/",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Anchor Your Focus",
+      "subtitle": "Focus Anchor",
+      "description": "Send a task to Focus Anchor",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "commitment",
+          "placeholder": "What needs your focus?",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.focus-anchor:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.focus-anchor",
+    "786e79fc-ff24-4b1d-86b8-fb64e2fb9e49"
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

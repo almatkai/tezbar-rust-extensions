@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ollama-mind-map-generator",
+  "slug": "ollama-mind-map-generator",
+  "name": "Ollama Mind Map Generator",
+  "version": "0.1.0",
+  "description": "Turns the copied text into an interactive mind map with a model that runs in Ollama.",
+  "author": "vojay",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ollama-mind-map-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-mind-map",
+      "title": "Generate Mind Map",
+      "description": "Make a mind map from the copied text: a page for the browser, and its outline on the clipboard",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.ollama-mind-map-generator:generate-mind-map",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "outputDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "~/Desktop",
+      "title": "Output Directory",
+      "description": "Folder where the mind maps are saved"
+    },
+    {
+      "name": "ollamaApi",
+      "type": "textfield",
+      "required": false,
+      "default": "http://localhost:11434",
+      "title": "Ollama API URL",
+      "description": "Address where Ollama answers"
+    }
+  ],
+  "replaces": [
+    "raycast.ollama-mind-map-generator",
+    "3c89ba3d-5840-454e-b74b-8fea4fbec526"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

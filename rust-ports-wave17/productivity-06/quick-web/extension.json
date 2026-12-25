@@ -1,0 +1,141 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quick-web",
+  "slug": "quick-web",
+  "name": "Quick Web",
+  "version": "0.1.0",
+  "description": "Opens web addresses that you save with gaps, and fills the gaps from your own lists.",
+  "author": "ShawYoungTang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/quick-web/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "List URLs",
+      "description": "Choose a saved URL, fill its gaps and open it",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "customizedInput",
+          "placeholder": "customized input",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-web:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add_url",
+      "title": "Add URL Config",
+      "description": "Save a URL with named gaps",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-web:add_url",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "edit_url_list",
+      "title": "Edit URL Config",
+      "description": "Change or delete saved URLs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-web:edit_url_list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "edit_arg_list",
+      "title": "Edit Arg Config",
+      "description": "Manage the gaps and the values they can take",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-web:edit_arg_list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export_configs",
+      "title": "Export Configs",
+      "description": "Copy all URLs and values as JSON",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-web:export_configs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import_configs",
+      "title": "Import Config",
+      "description": "Replace all URLs and values with exported JSON",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-web:import_configs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.quick-web",
+    "91cd9f15-cce4-4b66-b82c-f458f3d6a288"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

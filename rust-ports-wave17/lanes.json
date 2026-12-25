@@ -272,6 +272,17 @@
     "horoscope",
     "deutscherwetterdienst"
   ],
+  "productivity-06": [
+    "roam-research",
+    "notion_researcher",
+    "cron",
+    "quick-web",
+    "rapidcap",
+    "laravel-tips",
+    "inkdrop",
+    "ollama-mind-map-generator",
+    "focus-anchor"
+  ],
   "developer-tools-06": [
     "kubernetes",
     "osint-web-check",

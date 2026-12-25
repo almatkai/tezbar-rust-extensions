@@ -1,0 +1,166 @@
+[
+  {
+    "slug": "roam-research",
+    "storeId": "7821bae3-44e0-4498-84c7-5c472b2eb80c",
+    "storeUrl": "https://www.raycast.com/roamresearch/roam-research",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/roam-research/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "random": "view",
+      "search": "view",
+      "new-graph": "view",
+      "quick-capture": "view",
+      "instant-capture-default-graph": "no-view",
+      "manage-templates": "view",
+      "create-graph-quicklink": "view",
+      "outbox-view": "view",
+      "outbox-retry": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "notion_researcher",
+    "storeId": "1b19e207-1e07-4d44-8e64-b7fdf17e13cf",
+    "storeUrl": "https://www.raycast.com/raz_gaon/notion_researcher",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/notion_researcher/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "addPaper": "view",
+      "createDatabase": "view",
+      "addConcept": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cron",
+    "storeId": "6f73d386-2a30-4e7c-8b49-a9b767c465c2",
+    "storeUrl": "https://www.raycast.com/astrit/cron",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cron/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "time": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "quick-web",
+    "storeId": "91cd9f15-cce4-4b66-b82c-f458f3d6a288",
+    "storeUrl": "https://www.raycast.com/ShawYoungTang/quick-web",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/quick-web/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "add_url": "view",
+      "edit_url_list": "view",
+      "edit_arg_list": "view",
+      "export_configs": "view",
+      "import_configs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rapidcap",
+    "storeId": "b4347375-66c3-4be5-8af7-aa807ba069c9",
+    "storeUrl": "https://www.raycast.com/brittany_carusone/rapidcap",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rapidcap/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view-all-cards": "view",
+      "create-card": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "laravel-tips",
+    "storeId": "7caa759b-71fd-4622-a06c-7c9ebc222f1b",
+    "storeUrl": "https://www.raycast.com/Godruoyi/laravel-tips",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/laravel-tips/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "random": "view",
+      "search": "view",
+      "sync": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "vaib",
+    "storeId": "b7e37304-3b52-48b2-b3a7-dcd79880f522",
+    "storeUrl": "https://www.raycast.com/Vaib215/vaib",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vaib/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ask": "view",
+      "clipboard": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "inkdrop",
+    "storeId": "81f4bf3b-47ee-4405-af8e-a4aabf89f2fd",
+    "storeUrl": "https://www.raycast.com/yaeda/inkdrop",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/inkdrop/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-notes": "view",
+      "create-note": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ollama-mind-map-generator",
+    "storeId": "3c89ba3d-5840-454e-b74b-8fea4fbec526",
+    "storeUrl": "https://www.raycast.com/vojay/ollama-mind-map-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ollama-mind-map-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-mind-map": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "focus-anchor",
+    "storeId": "786e79fc-ff24-4b1d-86b8-fb64e2fb9e49",
+    "storeUrl": "https://www.raycast.com/ashleyhindle/focus-anchor",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/focus-anchor/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.notion_researcher",
+  "slug": "notion_researcher",
+  "name": "Notion Researcher",
+  "version": "0.1.0",
+  "description": "Collects arXiv papers in a Notion database, with their references and explained terms, and saves notes on concepts.",
+  "author": "raz_gaon",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/notion_researcher/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "addPaper",
+      "title": "Add Research Papers",
+      "description": "Add papers to Notion from their arXiv links",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "databaseKey",
+          "type": "textfield",
+          "required": true,
+          "title": "Notion Database Key",
+          "description": "Id of the database for papers. Create Research Database shows it.",
+          "placeholder": "Your Database Key..."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.notion_researcher:addPaper",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createDatabase",
+      "title": "Create Research Database",
+      "description": "Create the database for papers in one of your Notion pages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.notion_researcher:createDatabase",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "addConcept",
+      "title": "Add Concept to Database",
+      "description": "Save the copied text as a page about a concept",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "conceptDatabaseKey",
+          "type": "textfield",
+          "required": true,
+          "title": "Notion Concepts Database Key",
+          "description": "Id of your Notion database for concepts",
+          "placeholder": "Your Database Key..."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.notion_researcher:addConcept",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "notionApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Notion Token",
+      "description": "Token of your own internal connection. Share your pages with that connection.",
+      "placeholder": "Your Notion api token..."
+    },
+    {
+      "name": "openaiApiKey",
+      "type": "textfield",
+      "required": false,
+      "title": "OpenAI Key",
+      "description": "Optional. With it, difficult terms of the abstract are explained.",
+      "placeholder": "Your OpenAI API Key..."
+    },
+    {
+      "name": "readerApiKey",
+      "type": "textfield",
+      "required": false,
+      "title": "Readwise Reader Key",
+      "description": "Optional. With it, papers are also saved in Readwise Reader.",
+      "placeholder": "Your Readwise Reader Key..."
+    }
+  ],
+  "replaces": [
+    "raycast.notion_researcher",
+    "1b19e207-1e07-4d44-8e64-b7fdf17e13cf"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

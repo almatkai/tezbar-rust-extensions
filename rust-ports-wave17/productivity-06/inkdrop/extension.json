@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.inkdrop",
+  "slug": "inkdrop",
+  "name": "Inkdrop",
+  "version": "0.1.0",
+  "description": "Finds, opens and creates notes in the Inkdrop app through its local server.",
+  "author": "yaeda",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/inkdrop/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-notes",
+      "title": "Search Notes",
+      "subtitle": "Inkdrop",
+      "description": "Find a note, read it, open it or copy it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.inkdrop:search-notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-note",
+      "title": "Create Note",
+      "subtitle": "Inkdrop",
+      "description": "Write a note into one of your notebooks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.inkdrop:create-note",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "address",
+      "type": "textfield",
+      "required": true,
+      "title": "Bind Address",
+      "description": "Address of the local server, as shown in Inkdrop under Preferences, API",
+      "placeholder": "127.0.0.1"
+    },
+    {
+      "name": "port",
+      "type": "textfield",
+      "required": true,
+      "title": "Port",
+      "description": "Port of the local server",
+      "placeholder": "19840"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "User name you set for the local server",
+      "placeholder": "username"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "Password you set for the local server"
+    }
+  ],
+  "replaces": [
+    "raycast.inkdrop",
+    "81f4bf3b-47ee-4405-af8e-a4aabf89f2fd"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
