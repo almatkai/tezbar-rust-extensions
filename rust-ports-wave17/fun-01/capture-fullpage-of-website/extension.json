@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.capture-fullpage-of-website",
+  "slug": "capture-fullpage-of-website",
+  "name": "Capture Fullpage of Website",
+  "version": "0.1.0",
+  "description": "Save a picture of a whole web page, from top to bottom, as a PNG file.",
+  "author": "Coun1er",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/capture-fullpage-of-website/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "screenshot-full-page",
+      "title": "Capture Fullpage Screenshot of Website",
+      "description": "Take a picture of a page with an installed Chromium browser that stays hidden",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "outputDirectory",
+          "type": "directory",
+          "required": false,
+          "title": "Output Directory",
+          "description": "The folder for the pictures. If it is empty, they go to the desktop.",
+          "placeholder": "~/Desktop"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.capture-fullpage-of-website:screenshot-full-page",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.capture-fullpage-of-website",
+    "3dfdf2bd-0933-40be-97ab-3d90ea5f69c7"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

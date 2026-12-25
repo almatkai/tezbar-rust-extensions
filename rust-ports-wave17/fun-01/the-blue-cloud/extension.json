@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.the-blue-cloud",
+  "slug": "the-blue-cloud",
+  "name": "The Blue Cloud",
+  "version": "0.1.0",
+  "description": "Browse, search and download the files in your Dropbox.",
+  "author": "chyroc",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/the-blue-cloud/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-dropbox-files",
+      "title": "Dropbox Files Search",
+      "description": "Find a file or folder in Dropbox",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.the-blue-cloud:search-dropbox-files",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "dropbox_access_token",
+      "type": "password",
+      "required": false,
+      "title": "Dropbox Access Token",
+      "description": "An access token from the Dropbox App Console. Leave it empty to sign in with an app key.",
+      "placeholder": "xx.xxx...xxx"
+    },
+    {
+      "name": "dropbox_app_key",
+      "type": "textfield",
+      "required": false,
+      "title": "Dropbox App Key",
+      "description": "The app key of your own Dropbox app. With it you sign in once with a code from Dropbox.",
+      "placeholder": "The key of your own Dropbox app"
+    },
+    {
+      "name": "download_directory",
+      "type": "directory",
+      "required": false,
+      "title": "Download Directory",
+      "description": "The folder for downloaded files."
+    }
+  ],
+  "replaces": [
+    "raycast.the-blue-cloud",
+    "af6bb345-d895-48db-8cb7-2d9001d37900"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

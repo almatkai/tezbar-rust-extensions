@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raytyping",
+  "slug": "raytyping",
+  "name": "Raytyping",
+  "version": "0.1.0",
+  "description": "See how fast and how exactly you type short everyday words.",
+  "author": "louishuyng",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raytyping/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "raytype",
+      "title": "Start Raytyping",
+      "description": "Type random words and measure your speed",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.raytyping:raytype",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.raytyping",
+    "fe4563af-88e6-4635-9c79-6702f8093cfc"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

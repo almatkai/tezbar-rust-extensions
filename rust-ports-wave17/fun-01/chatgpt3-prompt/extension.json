@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.chatgpt3-prompt",
+  "slug": "chatgpt3-prompt",
+  "name": "ChatGPT3 Prompt",
+  "version": "0.1.0",
+  "description": "Search the public Awesome ChatGPT Prompts collection and copy or paste a prompt.",
+  "author": "denizyoldas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/chatgpt3-prompt/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "GPT3 Prompts Search",
+      "description": "Find a ready-made prompt",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "primaryAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "copy",
+          "title": "Primary Action",
+          "description": "What Enter does with the chosen prompt.",
+          "data": [
+            {
+              "title": "Paste to Active App",
+              "value": "paste"
+            },
+            {
+              "title": "Copy to Clipboard",
+              "value": "copy"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chatgpt3-prompt:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.chatgpt3-prompt",
+    "fdcf4f62-a330-41c0-ab5a-4c18a3c10044"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

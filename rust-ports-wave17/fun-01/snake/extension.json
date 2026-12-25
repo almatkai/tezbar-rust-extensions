@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.snake",
+  "slug": "snake",
+  "name": "Snake",
+  "version": "0.1.0",
+  "description": "Play the classic Snake game, steering with W, A, S and D.",
+  "author": "tonka3000",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/snake/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "snake",
+      "title": "Snake",
+      "description": "Play the classic snake game 🐍",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.snake:snake",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.snake",
+    "6b215e5d-3f8c-44f7-b228-826659ee35ca"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

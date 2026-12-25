@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rss-reader",
+  "slug": "rss-reader",
+  "name": "RSS Reader",
+  "version": "0.1.0",
+  "description": "Subscribe to RSS and Atom feeds and read the newest stories.",
+  "author": "fuksman",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rss-reader/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "feeds",
+      "title": "View Subscriptions",
+      "subtitle": "RSS",
+      "description": "Manage your feeds and read their stories",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.rss-reader:feeds",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "subscription-form",
+      "title": "Add Subscription",
+      "subtitle": "RSS",
+      "description": "Add a feed by its address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.rss-reader:subscription-form",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stories",
+      "title": "Read All Stories",
+      "subtitle": "RSS",
+      "description": "Read the newest stories of all feeds",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.rss-reader:stories",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "showSubtitle",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show Subtitle",
+      "description": "Show the name of the feed next to each story."
+    }
+  ],
+  "replaces": [
+    "raycast.rss-reader",
+    "a4d0b96b-99a8-46f8-8908-bce224527ef8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

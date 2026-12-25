@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "raycast-arcade",
+    "storeId": "8ea9832f-0537-42a2-bdff-da3a2a8800e9",
+    "storeUrl": "https://www.raycast.com/EvanZhouDev/raycast-arcade",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-arcade/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "tetris": "view",
+      "dino": "view",
+      "wordle": "view",
+      "snake": "view",
+      "game2048": "view",
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nba-game-viewer",
+    "storeId": "de12f437-249e-4419-8387-b29c1f106af8",
+    "storeUrl": "https://www.raycast.com/AbhinavPalacharla/nba-game-viewer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nba-game-viewer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "upcoming-games": "view",
+      "standings": "view",
+      "headlines": "view",
+      "scores": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "snake",
+    "storeId": "6b215e5d-3f8c-44f7-b228-826659ee35ca",
+    "storeUrl": "https://www.raycast.com/tonka3000/snake",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/snake/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "snake": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "browsers-profiles",
+    "storeId": "185f7d88-e9f6-47cf-a743-6f9e5990b372",
+    "storeUrl": "https://www.raycast.com/skydiver/browsers-profiles",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/browsers-profiles/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chatgpt3-prompt",
+    "storeId": "fdcf4f62-a330-41c0-ab5a-4c18a3c10044",
+    "storeUrl": "https://www.raycast.com/denizyoldas/chatgpt3-prompt",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chatgpt3-prompt/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "polished",
+    "storeId": "48c2c913-9c10-4e9b-aa17-5d3dbd2bb591",
+    "storeUrl": "https://www.raycast.com/lekoarts/polished",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/polished/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "convert-hex": "view",
+      "convert-rgb": "view",
+      "contrast-ratio": "view",
+      "color-utilities": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "the-blue-cloud",
+    "storeId": "af6bb345-d895-48db-8cb7-2d9001d37900",
+    "storeUrl": "https://www.raycast.com/chyroc/the-blue-cloud",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/the-blue-cloud/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-dropbox-files": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rss-reader",
+    "storeId": "a4d0b96b-99a8-46f8-8908-bce224527ef8",
+    "storeUrl": "https://www.raycast.com/fuksman/rss-reader",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rss-reader/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "feeds": "view",
+      "subscription-form": "view",
+      "stories": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-feeds",
+      "get-stories",
+      "add-feed",
+      "remove-feed",
+      "rename-feed",
+      "duplicate-feed",
+      "mark-as-read"
+    ]
+  },
+  {
+    "slug": "raytyping",
+    "storeId": "fe4563af-88e6-4635-9c79-6702f8093cfc",
+    "storeUrl": "https://www.raycast.com/louishuyng/raytyping",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raytyping/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "raytype": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "capture-fullpage-of-website",
+    "storeId": "3dfdf2bd-0933-40be-97ab-3d90ea5f69c7",
+    "storeUrl": "https://www.raycast.com/Coun1er/capture-fullpage-of-website",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/capture-fullpage-of-website/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "screenshot-full-page": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

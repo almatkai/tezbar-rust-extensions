@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.polished",
+  "slug": "polished",
+  "name": "Polished",
+  "version": "0.1.0",
+  "description": "Convert colors between HEX, RGB and HSL, change them and check their contrast.",
+  "author": "lekoarts",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/polished/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert-hex",
+      "title": "Convert HEX",
+      "description": "Turn a HEX color into RGB and HSL",
+      "mode": "view",
+      "keywords": [
+        "hex"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.polished:convert-hex",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-rgb",
+      "title": "Convert RGB",
+      "description": "Turn an RGB color into HEX and HSL",
+      "mode": "view",
+      "keywords": [
+        "rgb"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.polished:convert-rgb",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "contrast-ratio",
+      "title": "Contrast Ratio",
+      "description": "Check whether text is readable on its background by the WCAG rules",
+      "mode": "view",
+      "keywords": [
+        "contrast",
+        "ratio",
+        "color guidelines"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.polished:contrast-ratio",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "color-utilities",
+      "title": "Color Utilities",
+      "description": "Lighten, darken, fade, invert or gray a color and find its complement",
+      "mode": "view",
+      "keywords": [
+        "lighten",
+        "darken",
+        "complement",
+        "grayscale",
+        "invert",
+        "readable"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.polished:color-utilities",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.polished",
+    "48c2c913-9c10-4e9b-aa17-5d3dbd2bb591"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

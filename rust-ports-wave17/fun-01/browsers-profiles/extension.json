@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.browsers-profiles",
+  "slug": "browsers-profiles",
+  "name": "Open Browsers Profiles",
+  "version": "0.1.0",
+  "description": "Find a profile of any installed browser by its name and open it.",
+  "author": "skydiver",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/browsers-profiles/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open Browser Profile",
+      "description": "Open a browser with the profile you choose",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "browsers.filter",
+          "type": "textfield",
+          "required": false,
+          "default": "Chrome,Firefox,Brave,Edge,Chromium,Vivaldi,Orion",
+          "title": "Browsers Filter",
+          "description": "Only show these browsers, separated by commas. A part of the name is enough; an empty field shows all."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.browsers-profiles:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.browsers-profiles",
+    "185f7d88-e9f6-47cf-a743-6f9e5990b372"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

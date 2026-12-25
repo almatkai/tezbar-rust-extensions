@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-arcade",
+  "slug": "raycast-arcade",
+  "name": "Raycast Arcade",
+  "version": "0.1.0",
+  "description": "Play Tetris, Snake, 2048, Wordle and Chrome Dino.",
+  "author": "EvanZhouDev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raycast-arcade/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "tetris",
+      "title": "Tetris",
+      "description": "Play classic Tetris!",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-arcade:tetris",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "dino",
+      "title": "Chrome Dino",
+      "description": "Play the Chrome Dino game!",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-arcade:dino",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wordle",
+      "title": "Wordle",
+      "description": "Play Wordle!",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-arcade:wordle",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "snake",
+      "title": "Snake",
+      "description": "Play classic Snake!",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-arcade:snake",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "game2048",
+      "title": "2048",
+      "description": "Play classic 2048!",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-arcade:game2048",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Games",
+      "description": "Search for the Raycast Arcade games, all in one place.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-arcade:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.raycast-arcade",
+    "8ea9832f-0537-42a2-bdff-da3a2a8800e9"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

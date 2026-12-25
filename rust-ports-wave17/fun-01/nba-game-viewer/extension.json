@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nba-game-viewer",
+  "slug": "nba-game-viewer",
+  "name": "NBA & WNBA Viewer",
+  "version": "0.1.0",
+  "description": "See NBA and WNBA games, scores, tables, line-ups, plays and news from ESPN.",
+  "author": "AbhinavPalacharla",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nba-game-viewer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "upcoming-games",
+      "title": "View Upcoming Games",
+      "subtitle": "NBA & WNBA",
+      "description": "See the games of the coming days",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nba-game-viewer:upcoming-games",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "standings",
+      "title": "View Standings",
+      "subtitle": "NBA & WNBA",
+      "description": "See the table of a conference and the line-up of each team",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nba-game-viewer:standings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "headlines",
+      "title": "View Headlines",
+      "subtitle": "NBA & WNBA",
+      "description": "Read what ESPN reports about the league",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nba-game-viewer:headlines",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "scores",
+      "title": "View Scores",
+      "subtitle": "NBA & WNBA",
+      "description": "See the results of the last days and every play",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.nba-game-viewer:scores",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "conference",
+      "type": "dropdown",
+      "required": false,
+      "default": "eastern",
+      "title": "Default Conference",
+      "description": "The conference that the standings show first.",
+      "data": [
+        {
+          "title": "Eastern Conference",
+          "value": "eastern"
+        },
+        {
+          "title": "Western Conference",
+          "value": "western"
+        },
+        {
+          "title": "League",
+          "value": "league"
+        }
+      ]
+    },
+    {
+      "name": "league",
+      "type": "dropdown",
+      "required": false,
+      "default": "nba",
+      "title": "Default League",
+      "description": "The league that every command shows first.",
+      "data": [
+        {
+          "title": "NBA",
+          "value": "nba"
+        },
+        {
+          "title": "WNBA",
+          "value": "wnba"
+        }
+      ]
+    },
+    {
+      "name": "useLastValue",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "View Options",
+      "label": "Use last selected value for commands",
+      "description": "Start with what you chose last time instead of the defaults above."
+    },
+    {
+      "name": "numDaysScores",
+      "type": "textfield",
+      "required": false,
+      "default": "7",
+      "title": "Number of days of scores",
+      "label": "Number of days of scores",
+      "description": "How many past days the scores cover, up to 30."
+    },
+    {
+      "name": "showDetails",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show Details",
+      "label": "Show details of the games in the Raycast window",
+      "description": "Show venue, records and points per quarter next to the games."
+    }
+  ],
+  "replaces": [
+    "raycast.nba-game-viewer",
+    "de12f437-249e-4419-8387-b29c1f106af8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}
