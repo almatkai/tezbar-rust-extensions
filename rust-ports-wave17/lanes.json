@@ -374,6 +374,14 @@
     "cloudinary",
     "rain-radars"
   ],
+  "productivity-08": [
+    "delivery-tracker",
+    "ship24-client",
+    "time-logs",
+    "comodoro",
+    "youtube-subscriber-count",
+    "hipster-ipsum"
+  ],
   "data-02": [
     "better-uptime",
     "monitor-mate",
@@ -400,6 +408,13 @@
     "ars-technica",
     "thesvg",
     "react-devtools"
+  ],
+  "productivity-10": [
+    "tuya-smart",
+    "ticktick-plus",
+    "roblox",
+    "control-d",
+    "ntfy"
   ],
   "developer-tools-08": [
     "atlassian-data-center",

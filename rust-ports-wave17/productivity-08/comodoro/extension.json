@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.comodoro",
+  "slug": "comodoro",
+  "name": "Comodoro",
+  "version": "0.1.0",
+  "description": "Start and stop your Comodoro timer and see it in the menu bar. Needs the comodoro program and its running server.",
+  "author": "jns",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/comodoro/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get",
+      "title": "Get Status",
+      "subtitle": "Comodoro",
+      "description": "Keep the state of the timer in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "interval": "30s",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.comodoro:get",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start",
+      "title": "Start",
+      "subtitle": "Comodoro",
+      "description": "Start the timer.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.comodoro:start",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop",
+      "title": "Stop",
+      "subtitle": "Comodoro",
+      "description": "Stop the timer.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.comodoro:stop",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "binaryPath",
+      "type": "textfield",
+      "required": true,
+      "default": "comodoro",
+      "title": "Binary Path",
+      "description": "The name of the program, or its full path if it is not found by name.",
+      "placeholder": "comodoro"
+    },
+    {
+      "name": "preset",
+      "type": "textfield",
+      "required": true,
+      "title": "Preset",
+      "description": "The timer from your Comodoro configuration. Since version 1 it is called an account there.",
+      "placeholder": "pomodoro"
+    },
+    {
+      "name": "protocol",
+      "type": "textfield",
+      "required": true,
+      "title": "Protocol",
+      "description": "How the server is reached, as in your Comodoro configuration, for example tcp.",
+      "placeholder": "tcp"
+    }
+  ],
+  "replaces": [
+    "raycast.comodoro",
+    "d7f90d3f-ec34-4b09-8ca2-5af7648a2c43"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "settings.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

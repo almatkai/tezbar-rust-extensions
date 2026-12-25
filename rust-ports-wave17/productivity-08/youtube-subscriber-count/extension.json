@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.youtube-subscriber-count",
+  "slug": "youtube-subscriber-count",
+  "name": "YouTube Subscriber Count",
+  "version": "0.1.0",
+  "description": "Keep the subscriber count of a YouTube channel in the menu bar, with a notice when it has grown.",
+  "author": "iman_neo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/youtube-subscriber-count/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Start YouTube Subscriber Count",
+      "description": "Show the count in the menu bar or notification area and refresh it every minute.",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.youtube-subscriber-count:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "youtubeApiKey",
+      "type": "password",
+      "required": true,
+      "title": "YouTube API Key",
+      "description": "A key from the Google Cloud console with the YouTube Data API v3 turned on.",
+      "placeholder": "API key"
+    },
+    {
+      "name": "youtubeChannelId",
+      "type": "textfield",
+      "required": true,
+      "title": "YouTube Channel ID",
+      "description": "The ID from the advanced settings of your YouTube account. It starts with UC and is not the @name.",
+      "placeholder": "Channel ID"
+    },
+    {
+      "name": "celebrationThreshold",
+      "type": "textfield",
+      "required": true,
+      "default": "0",
+      "title": "Celebration subscribers threshold",
+      "description": "Show a notice after more than this many new subscribers. 0 turns the notices off.",
+      "placeholder": "Number of subscribers"
+    },
+    {
+      "name": "localeFormat",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Formatting Options",
+      "label": "Yes, Format Subscriber Count",
+      "description": "Separate thousands with a comma."
+    }
+  ],
+  "replaces": [
+    "raycast.youtube-subscriber-count",
+    "a86d9416-6c35-4a03-bf2a-a82649fd7935"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "notifications.show",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

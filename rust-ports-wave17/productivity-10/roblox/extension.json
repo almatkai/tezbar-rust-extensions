@@ -1,0 +1,264 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.roblox",
+  "slug": "roblox",
+  "name": "Roblox",
+  "version": "0.1.0",
+  "description": "Look up Roblox users, games and images, keep favourite games, and see how many people play in the menu bar.",
+  "author": "iamEvan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/roblox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-user",
+      "title": "Show User",
+      "description": "Profile of a user, by name or ID",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "username",
+          "placeholder": "Username",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "id",
+          "placeholder": "User ID",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.roblox:show-user",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-users",
+      "title": "Search for Users",
+      "description": "Find users by name",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "startingQuery",
+          "placeholder": "Query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.roblox:search-users",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-my-account",
+      "title": "Get My Info",
+      "description": "Your own profile",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "myUserId",
+          "type": "textfield",
+          "required": true,
+          "title": "Your User ID",
+          "description": "The number in the address of your profile page",
+          "placeholder": "User ID"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.roblox:get-my-account",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-game",
+      "title": "Show Game",
+      "description": "Details of a game, by place or universe ID",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "placeId",
+          "placeholder": "Place ID",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "universeId",
+          "placeholder": "Universe ID",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.roblox:show-game",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-games",
+      "title": "Search for Games",
+      "description": "Find games by name",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "startingQuery",
+          "placeholder": "Query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.roblox:search-games",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favourite-games",
+      "title": "Favourite Games",
+      "description": "The games you marked as favourites here",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.roblox:favourite-games",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "playing-game",
+      "title": "Get Playing Game",
+      "description": "The game that runs on this computer right now",
+      "mode": "view",
+      "refreshMs": 1000,
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.roblox:playing-game",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favourite-game-players",
+      "title": "Favourite Game Players",
+      "description": "Player count of a game in the menu bar or the notification area",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "preferences": [
+        {
+          "name": "gameId",
+          "type": "textfield",
+          "required": true,
+          "title": "Game ID",
+          "description": "Universe ID of the game; Show Game can copy it",
+          "placeholder": "Game ID"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.roblox:favourite-game-players",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-image",
+      "title": "Show Image",
+      "description": "The picture behind an image ID",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "id",
+          "placeholder": "Image ID",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.roblox:show-image",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.roblox",
+    "9bbbc2b8-9a46-4d2a-87c5-9c97b812b691"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,193 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.time-logs",
+  "slug": "time-logs",
+  "name": "Time Logs",
+  "version": "0.1.0",
+  "description": "Time your tasks and projects, see the running timer in the menu bar and copy reports as Markdown.",
+  "author": "madebydamien",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/time-logs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "startTimer",
+      "title": "Start Timer",
+      "subtitle": "Time Logs",
+      "description": "Time a task. The project is a name, its number in the list, or ? to see the list.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "project",
+          "placeholder": "Project",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "description",
+          "placeholder": "Task",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.time-logs:startTimer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stopTimer",
+      "title": "Stop Timer",
+      "subtitle": "Time Logs",
+      "description": "End the running timer and save its time.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.time-logs:stopTimer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewLogs",
+      "title": "View Time Logs",
+      "subtitle": "Time Logs",
+      "description": "See, edit and delete your time logs by month.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 10000,
+      "launcher": {
+        "id": "extcmd:raycast.time-logs:viewLogs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewProjects",
+      "title": "View Projects",
+      "subtitle": "Time Logs",
+      "description": "Add, rename, recolor and delete projects.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.time-logs:viewProjects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "exportLogs",
+      "title": "Export Time Logs",
+      "subtitle": "Time Logs",
+      "description": "Copy a report of a project and a period as Markdown.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.time-logs:exportLogs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menuBarTimer",
+      "title": "Menu Bar Timer",
+      "subtitle": "Time Logs",
+      "description": "Keep the running timer in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.time-logs:menuBarTimer",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "roundingInterval",
+      "type": "dropdown",
+      "required": false,
+      "default": "15",
+      "title": "Time Rounding Interval",
+      "label": "Time Rounding Interval",
+      "description": "The length of a time log is rounded up to a multiple of this.",
+      "data": [
+        {
+          "title": "5 minutes",
+          "value": "5"
+        },
+        {
+          "title": "10 minutes",
+          "value": "10"
+        },
+        {
+          "title": "15 minutes",
+          "value": "15"
+        },
+        {
+          "title": "30 minutes",
+          "value": "30"
+        },
+        {
+          "title": "60 minutes",
+          "value": "60"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.time-logs",
+    "4e5a225b-a012-439f-9eb4-019f57885d77"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "notifications.show",
+    "settings.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

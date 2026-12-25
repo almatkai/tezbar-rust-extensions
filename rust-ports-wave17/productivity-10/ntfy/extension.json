@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ntfy",
+  "slug": "ntfy",
+  "name": "Ntfy",
+  "version": "0.1.0",
+  "description": "Send a message or a link to your phone and other devices through ntfy.sh or your own ntfy server.",
+  "author": "wesleycoder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ntfy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ntfy",
+      "title": "Ntfy",
+      "subtitle": "Send a message/link via ntfy.sh",
+      "description": "Publish a message, a link or the selected text to an ntfy topic",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "message",
+          "type": "text",
+          "placeholder": "Message",
+          "required": false
+        },
+        {
+          "name": "url",
+          "type": "text",
+          "placeholder": "URL",
+          "required": false
+        },
+        {
+          "name": "topic",
+          "type": "text",
+          "placeholder": "Topic",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.ntfy:ntfy",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultTopic",
+      "type": "textfield",
+      "required": true,
+      "title": "Default Topic",
+      "description": "Used when no topic is given. On ntfy.sh anyone who knows the name can read along, so choose one that is hard to guess.",
+      "placeholder": "raycast-ntfy"
+    },
+    {
+      "name": "defaultServer",
+      "type": "textfield",
+      "required": true,
+      "default": "https://ntfy.sh",
+      "title": "Default Server",
+      "description": "Address of the ntfy server",
+      "placeholder": "https://ntfy.sh"
+    },
+    {
+      "name": "cache",
+      "type": "checkbox",
+      "required": true,
+      "default": false,
+      "title": "Cache (send old notifications when connected)",
+      "label": "Cache",
+      "description": "The server keeps the message for devices that are offline now"
+    },
+    {
+      "name": "access_token",
+      "type": "password",
+      "required": false,
+      "title": "Access Token",
+      "description": "Only for topics that are protected"
+    }
+  ],
+  "replaces": [
+    "raycast.ntfy",
+    "a771022e-03cd-4d9b-a2f7-c8173c821615"
+  ],
+  "capabilities": [
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

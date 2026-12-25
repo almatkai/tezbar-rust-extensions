@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.control-d",
+  "slug": "control-d",
+  "name": "Control D",
+  "version": "0.1.0",
+  "description": "See, rename and delete Control D profiles, switch their DNS filters, add your IP address to a device, and check the connection.",
+  "author": "http.james",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/control-d/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-profiles",
+      "title": "List Profiles",
+      "subtitle": "Control D",
+      "description": "Your profiles with their filters, rules and services",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.control-d:list-profiles",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "modify-profile",
+      "title": "Modify Profile",
+      "subtitle": "Control D",
+      "description": "Give a profile another name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.control-d:modify-profile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "change-filters",
+      "title": "Change Filters",
+      "subtitle": "Control D",
+      "description": "Turn the filters of a profile on and off",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.control-d:change-filters",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "learn-my-ip",
+      "title": "Learn My IP",
+      "subtitle": "Control D",
+      "description": "Add your current IP address to a device",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.control-d:learn-my-ip",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "status",
+      "title": "Check DNS Status",
+      "subtitle": "Control D",
+      "description": "Whether this computer uses Control D right now",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.control-d:status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api-key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create it in the Control D dashboard under Preferences › API. To change profiles it needs write access."
+    }
+  ],
+  "replaces": [
+    "raycast.control-d",
+    "a58a68fa-45ac-4891-911a-8a0b00a02501"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

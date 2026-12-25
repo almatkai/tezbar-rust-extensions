@@ -1,0 +1,114 @@
+[
+  {
+    "slug": "delivery-tracker",
+    "storeId": "91917b39-39aa-432b-ac38-f5235eb657f8",
+    "storeUrl": "https://www.raycast.com/halprin/delivery-tracker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/delivery-tracker/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "track-deliveries": "view",
+      "track-new-delivery": "view",
+      "menu-bar": "menu-bar",
+      "view-archived": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ship24-client",
+    "storeId": "75cdb4df-ca59-4fe7-af9f-e23a0b6bdf09",
+    "storeUrl": "https://www.raycast.com/Pr0tey/ship24-client",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ship24-client/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "my-packages": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "time-logs",
+    "storeId": "4e5a225b-a012-439f-9eb4-019f57885d77",
+    "storeUrl": "https://www.raycast.com/madebydamien/time-logs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/time-logs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "startTimer": "view",
+      "stopTimer": "view",
+      "viewLogs": "view",
+      "viewProjects": "view",
+      "exportLogs": "view",
+      "menuBarTimer": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "comodoro",
+    "storeId": "d7f90d3f-ec34-4b09-8ca2-5af7648a2c43",
+    "storeUrl": "https://www.raycast.com/jns/comodoro",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/comodoro/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get": "menu-bar",
+      "start": "no-view",
+      "stop": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "notis",
+    "storeId": "b6e1a532-aee0-4e95-8d31-f9c99ce1e23b",
+    "storeUrl": "https://www.raycast.com/mindtheflo/notis",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/notis/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "send-message": "view",
+      "history": "view",
+      "menu-bar-command": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "youtube-subscriber-count",
+    "storeId": "a86d9416-6c35-4a03-bf2a-a82649fd7935",
+    "storeUrl": "https://www.raycast.com/iman_neo/youtube-subscriber-count",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/youtube-subscriber-count/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hipster-ipsum",
+    "storeId": "98a4fcc5-aa37-4a1a-8e08-d80ca5655bb2",
+    "storeUrl": "https://www.raycast.com/plev/hipster-ipsum",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hipster-ipsum/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "paragraphs": "no-view",
+      "sentences": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

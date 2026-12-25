@@ -1,0 +1,409 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ticktick-plus",
+  "slug": "ticktick-plus",
+  "name": "TickTick+",
+  "version": "0.1.0",
+  "description": "Your TickTick tasks, projects, tags and habits, a focus timer, and the task counts in the menu bar.",
+  "author": "ysrazsingh",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ticktick-plus/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "today",
+      "title": "Today",
+      "subtitle": "TickTick",
+      "description": "Tasks that are due today",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:today",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "inbox",
+      "title": "Inbox",
+      "subtitle": "TickTick",
+      "description": "Tasks that are not in a project yet",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:inbox",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "next7days",
+      "title": "Next 7 Days",
+      "subtitle": "TickTick",
+      "description": "Tasks of today and the six days after it, day by day",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:next7days",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "projects",
+      "title": "Projects",
+      "subtitle": "TickTick",
+      "description": "Your projects and folders with their tasks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "eisenhower",
+      "title": "Eisenhower Matrix",
+      "subtitle": "TickTick",
+      "description": "Tasks sorted into urgent and important",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:eisenhower",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "habits",
+      "title": "Habits",
+      "subtitle": "TickTick",
+      "description": "The last week of your habits, with check-in for today",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:habits",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pomodoro",
+      "title": "Pomodoro",
+      "subtitle": "TickTick",
+      "description": "Focus timer that saves finished sessions in TickTick",
+      "mode": "view",
+      "refreshMs": 1000,
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:pomodoro",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Tasks",
+      "subtitle": "TickTick",
+      "description": "Find open tasks by title, notes or tag",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-add",
+      "title": "Create Task",
+      "subtitle": "TickTick",
+      "description": "Add a task to the inbox or a project",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "title",
+          "type": "text",
+          "placeholder": "Task title",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:quick-add",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "overdue",
+      "title": "Overdue",
+      "subtitle": "TickTick",
+      "description": "Tasks past their due date, most important first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:overdue",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tags",
+      "title": "Tags",
+      "subtitle": "TickTick",
+      "description": "Tasks grouped by tag",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:tags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "completed",
+      "title": "Completed",
+      "subtitle": "TickTick",
+      "description": "Tasks completed in the last 30 days",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:completed",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "filters",
+      "title": "Smart Lists",
+      "subtitle": "TickTick",
+      "description": "Tasks of your own TickTick filters, if TickTick gives them out",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:filters",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-projects",
+      "title": "Manage Projects",
+      "subtitle": "TickTick",
+      "description": "Add, rename, archive and delete projects",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:manage-projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "profile",
+      "title": "Profile",
+      "subtitle": "TickTick",
+      "description": "How many tasks, projects and tags your account has",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:profile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Menu Bar",
+      "subtitle": "TickTick",
+      "description": "Focus timer, alerts and overdue tasks in the menu bar or the notification area",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "background-check",
+      "title": "Background Alerts",
+      "subtitle": "TickTick",
+      "description": "Counts overdue and urgent tasks now; the menu bar item repeats this every 15 minutes",
+      "mode": "no-view",
+      "interval": "5m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:background-check",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "logout",
+      "title": "Disconnect TickTick Account",
+      "subtitle": "TickTick",
+      "description": "Remove timer, alerts and menu bar item, then open the settings to delete the API token",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ticktick-plus:logout",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create it in the TickTick web app: click your picture, then Settings › Account › API Token."
+    },
+    {
+      "name": "enableAlerts",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Enable Alerts",
+      "label": "Enable",
+      "description": "Look for overdue and urgent tasks and tell you about them"
+    },
+    {
+      "name": "alertOverdue",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Alert Overdue Tasks",
+      "label": "Enable",
+      "description": "Include tasks past their due date"
+    },
+    {
+      "name": "alertUrgent",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Alert Urgent Tasks",
+      "label": "Enable",
+      "description": "Include tasks of the highest priority"
+    }
+  ],
+  "replaces": [
+    "raycast.ticktick-plus",
+    "03bd31b6-dee8-494d-a10f-0cd4b9914182"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hipster-ipsum",
+  "slug": "hipster-ipsum",
+  "name": "Hipster Ipsum",
+  "version": "0.1.0",
+  "description": "Copy or paste filler text in hipster style from hipsum.co.",
+  "author": "plev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hipster-ipsum/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "paragraphs",
+      "title": "Generate Paragraphs",
+      "subtitle": "Hipster Ipsum",
+      "description": "Copy or paste random paragraphs.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "numberOfParagraphs",
+          "type": "dropdown",
+          "data": [
+            {
+              "value": "1",
+              "title": "1 Paragraph"
+            },
+            {
+              "value": "2",
+              "title": "2 Paragraphs"
+            },
+            {
+              "value": "3",
+              "title": "3 Paragraphs"
+            },
+            {
+              "value": "4",
+              "title": "4 Paragraphs"
+            },
+            {
+              "value": "5",
+              "title": "5 Paragraphs"
+            }
+          ],
+          "required": false,
+          "placeholder": "No. of Paragraphs"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hipster-ipsum:paragraphs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sentences",
+      "title": "Generate Sentences",
+      "subtitle": "Hipster Ipsum",
+      "description": "Copy or paste random sentences.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "numberOfSentences",
+          "type": "dropdown",
+          "data": [
+            {
+              "value": "1",
+              "title": "1 Sentence"
+            },
+            {
+              "value": "2",
+              "title": "2 Sentences"
+            },
+            {
+              "value": "3",
+              "title": "3 Sentences"
+            },
+            {
+              "value": "4",
+              "title": "4 Sentences"
+            },
+            {
+              "value": "5",
+              "title": "5 Sentences"
+            }
+          ],
+          "required": false,
+          "placeholder": "No. of Sentences"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hipster-ipsum:sentences",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "type",
+      "type": "dropdown",
+      "required": true,
+      "default": "hipster-centric",
+      "title": "Type",
+      "description": "Only hipster words, or mixed with the Latin of Lorem ipsum.",
+      "data": [
+        {
+          "value": "hipster-centric",
+          "title": "Hipster Centric"
+        },
+        {
+          "value": "hipster-latin",
+          "title": "Hipster Latin"
+        }
+      ]
+    },
+    {
+      "name": "action",
+      "type": "dropdown",
+      "required": false,
+      "default": "clipboard",
+      "title": "Default Action",
+      "description": "What to do with the text.",
+      "data": [
+        {
+          "value": "clipboard",
+          "title": "Copy to Clipboard"
+        },
+        {
+          "value": "paste",
+          "title": "Paste to Active App"
+        },
+        {
+          "value": "pasteAndCopy",
+          "title": "Paste and Copy to Clipboard"
+        }
+      ]
+    },
+    {
+      "name": "paras",
+      "type": "dropdown",
+      "required": false,
+      "default": "3",
+      "title": "Default Paragraphs",
+      "description": "Used when you do not choose a number in the launcher.",
+      "data": [
+        {
+          "value": "1",
+          "title": "1 Paragraph"
+        },
+        {
+          "value": "2",
+          "title": "2 Paragraphs"
+        },
+        {
+          "value": "3",
+          "title": "3 Paragraphs"
+        },
+        {
+          "value": "4",
+          "title": "4 Paragraphs"
+        },
+        {
+          "value": "5",
+          "title": "5 Paragraphs"
+        }
+      ]
+    },
+    {
+      "name": "sentences",
+      "type": "dropdown",
+      "required": false,
+      "default": "3",
+      "title": "Default Sentences",
+      "description": "Used when you do not choose a number in the launcher.",
+      "data": [
+        {
+          "value": "1",
+          "title": "1 Sentence"
+        },
+        {
+          "value": "2",
+          "title": "2 Sentences"
+        },
+        {
+          "value": "3",
+          "title": "3 Sentences"
+        },
+        {
+          "value": "4",
+          "title": "4 Sentences"
+        },
+        {
+          "value": "5",
+          "title": "5 Sentences"
+        }
+      ]
+    },
+    {
+      "name": "startWithLorem",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Other Options",
+      "label": "Start with Lorem",
+      "description": "Begin the text with the usual words “I’m baby”."
+    }
+  ],
+  "replaces": [
+    "raycast.hipster-ipsum",
+    "98a4fcc5-aa37-4a1a-8e08-d80ca5655bb2"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

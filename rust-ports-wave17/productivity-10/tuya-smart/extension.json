@@ -1,0 +1,182 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tuya-smart",
+  "slug": "tuya-smart",
+  "name": "Tuya Smart",
+  "version": "0.1.0",
+  "description": "See and control the devices of your Tuya Smart or Smart Life account, also from the menu bar.",
+  "author": "andresmorelos",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tuya-smart/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Tuya Smart",
+      "description": "All your devices: what they report and what they can do",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tuya-smart:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menubar",
+      "title": "Tuya Smart Menu Bar",
+      "description": "Keep your pinned devices in the menu bar or the notification area",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tuya-smart:menubar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "control-device",
+      "title": "Control Device",
+      "description": "Switch a device with a few words, such as “turn on kitchen lamp”",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "type": "text",
+          "placeholder": "turn on kitchen lamp",
+          "required": true
+        },
+        {
+          "name": "action",
+          "type": "text",
+          "placeholder": "on, off, stop or toggle",
+          "required": false
+        },
+        {
+          "name": "switchName",
+          "type": "text",
+          "placeholder": "which switch, for a multi-gang device",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tuya-smart:control-device",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessId",
+      "type": "password",
+      "required": true,
+      "title": "Tuya Smart Access ID",
+      "description": "Create a cloud project at platform.tuya.com, link your app account under Devices, and copy the ID from its overview.",
+      "placeholder": "Access ID/ Client ID"
+    },
+    {
+      "name": "accessSecret",
+      "type": "password",
+      "required": true,
+      "title": "Tuya Smart Access Secret",
+      "description": "It is next to the Access ID in the overview of the cloud project.",
+      "placeholder": "Access Secret/Client Secret"
+    },
+    {
+      "name": "region",
+      "type": "dropdown",
+      "required": true,
+      "title": "Region",
+      "description": "The data center of your cloud project",
+      "placeholder": "Region",
+      "data": [
+        {
+          "title": "Western America Data Center",
+          "value": "https://openapi.tuyaus.com"
+        },
+        {
+          "title": "Central Europe Data Center",
+          "value": "https://openapi.tuyaeu.com"
+        },
+        {
+          "title": "India Data Center",
+          "value": "https://openapi.tuyain.com"
+        },
+        {
+          "title": "Western Europe Data Center",
+          "value": "https://openapi-weaz.tuyaeu.com"
+        },
+        {
+          "title": "China Data Center",
+          "value": "https://openapi.tuyacn.com"
+        },
+        {
+          "title": "Eastern America Data Center",
+          "value": "https://openapi-ueaz.tuyaus.com"
+        }
+      ]
+    },
+    {
+      "name": "temperatureUnit",
+      "type": "dropdown",
+      "required": false,
+      "default": "device",
+      "title": "Temperature Unit",
+      "description": "Choose a unit if a device does not say which one it uses",
+      "data": [
+        {
+          "title": "Follow the device",
+          "value": "device"
+        },
+        {
+          "title": "Celsius",
+          "value": "c"
+        },
+        {
+          "title": "Fahrenheit",
+          "value": "f"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.tuya-smart",
+    "5ac512e3-0481-476a-97d3-9a38105aee63"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

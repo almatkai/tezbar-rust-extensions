@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ship24-client",
+  "slug": "ship24-client",
+  "name": "Ship24 Package Tracker",
+  "version": "0.1.0",
+  "description": "Follow packages of many carriers through your Ship24 account, with their status and history.",
+  "author": "Pr0tey",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ship24-client/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "my-packages",
+      "title": "My Packages",
+      "subtitle": "Ship24 Package Tracker",
+      "description": "See where your packages are, add new ones, rename or remove them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ship24-client:my-packages",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Ship24 API Key",
+      "description": "The key from the dashboard of your ship24.com account. A free account is enough to start.",
+      "placeholder": "API key"
+    }
+  ],
+  "replaces": [
+    "raycast.ship24-client",
+    "75cdb4df-ca59-4fe7-af9f-e23a0b6bdf09"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

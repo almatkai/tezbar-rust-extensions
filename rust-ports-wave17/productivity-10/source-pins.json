@@ -1,0 +1,137 @@
+[
+  {
+    "slug": "tuya-smart",
+    "storeId": "5ac512e3-0481-476a-97d3-9a38105aee63",
+    "storeUrl": "https://www.raycast.com/andresmorelos/tuya-smart",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tuya-smart/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "menubar": "menu-bar",
+      "control-device": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "list-devices",
+      "toggle-switch",
+      "set-brightness"
+    ]
+  },
+  {
+    "slug": "ticktick-plus",
+    "storeId": "03bd31b6-dee8-494d-a10f-0cd4b9914182",
+    "storeUrl": "https://www.raycast.com/ysrazsingh/ticktick-plus",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ticktick-plus/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "today": "view",
+      "inbox": "view",
+      "next7days": "view",
+      "projects": "view",
+      "eisenhower": "view",
+      "habits": "view",
+      "pomodoro": "view",
+      "search": "view",
+      "quick-add": "view",
+      "overdue": "view",
+      "tags": "view",
+      "completed": "view",
+      "filters": "view",
+      "manage-projects": "view",
+      "profile": "view",
+      "menu-bar": "menu-bar",
+      "background-check": "no-view",
+      "logout": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "create-task",
+      "update-task",
+      "complete-tasks",
+      "uncomplete-tasks",
+      "delete-tasks",
+      "move-tasks",
+      "search-tasks",
+      "get-task",
+      "list-habits",
+      "checkin-habits",
+      "uncheckin-habits",
+      "start-pomodoro",
+      "pause-pomodoro",
+      "resume-pomodoro",
+      "reset-pomodoro",
+      "get-pomodoro-status",
+      "list-projects",
+      "create-project",
+      "update-project",
+      "delete-project",
+      "list-tags",
+      "list-filters",
+      "get-filter-tasks",
+      "list-comments",
+      "add-comment",
+      "delete-comment",
+      "get-profile"
+    ]
+  },
+  {
+    "slug": "roblox",
+    "storeId": "9bbbc2b8-9a46-4d2a-87c5-9c97b812b691",
+    "storeUrl": "https://www.raycast.com/iamEvan/roblox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/roblox/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "show-user": "view",
+      "search-users": "view",
+      "get-my-account": "view",
+      "show-game": "view",
+      "search-games": "view",
+      "favourite-games": "view",
+      "playing-game": "view",
+      "favourite-game-players": "menu-bar",
+      "show-image": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "control-d",
+    "storeId": "a58a68fa-45ac-4891-911a-8a0b00a02501",
+    "storeUrl": "https://www.raycast.com/http.james/control-d",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/control-d/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-profiles": "view",
+      "modify-profile": "view",
+      "change-filters": "view",
+      "learn-my-ip": "view",
+      "status": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ntfy",
+    "storeId": "a771022e-03cd-4d9b-a2f7-c8173c821615",
+    "storeUrl": "https://www.raycast.com/wesleycoder/ntfy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ntfy/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ntfy": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

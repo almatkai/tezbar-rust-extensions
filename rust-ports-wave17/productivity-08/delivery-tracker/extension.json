@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.delivery-tracker",
+  "slug": "delivery-tracker",
+  "name": "Delivery Tracker",
+  "version": "0.1.0",
+  "description": "Follow UPS, FedEx and USPS deliveries in a grouped list, an archive and the menu bar.",
+  "author": "halprin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/delivery-tracker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "track-deliveries",
+      "title": "Track Deliveries",
+      "subtitle": "Delivery Tracker",
+      "description": "See your deliveries by when they arrive.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.delivery-tracker:track-deliveries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "track-new-delivery",
+      "title": "Track New Delivery",
+      "subtitle": "Delivery Tracker",
+      "description": "Add a delivery by its tracking number.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.delivery-tracker:track-new-delivery",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Delivery Tracker Menu Bar",
+      "subtitle": "Delivery Tracker",
+      "description": "Keep the number of coming deliveries in the menu bar or notification area.",
+      "mode": "menu-bar",
+      "interval": "30m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.delivery-tracker:menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-archived",
+      "title": "View Archived Deliveries",
+      "subtitle": "Delivery Tracker",
+      "description": "See archived deliveries and bring them back.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.delivery-tracker:view-archived",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "refreshInterval",
+      "type": "dropdown",
+      "required": false,
+      "default": "30",
+      "title": "Refresh Interval",
+      "description": "How old an answer of a carrier may be before it is asked again.",
+      "data": [
+        {
+          "title": "5 minutes",
+          "value": "5"
+        },
+        {
+          "title": "10 minutes",
+          "value": "10"
+        },
+        {
+          "title": "15 minutes",
+          "value": "15"
+        },
+        {
+          "title": "30 minutes",
+          "value": "30"
+        },
+        {
+          "title": "60 minutes",
+          "value": "60"
+        }
+      ]
+    },
+    {
+      "name": "upsClientId",
+      "type": "password",
+      "required": false,
+      "title": "UPS Client ID",
+      "description": "From your own app in the UPS developer portal. Without it you set delivery dates by hand."
+    },
+    {
+      "name": "upsClientSecret",
+      "type": "password",
+      "required": false,
+      "title": "UPS Client Secret",
+      "description": "The secret that belongs to the UPS client ID."
+    },
+    {
+      "name": "fedexApiKey",
+      "type": "password",
+      "required": false,
+      "title": "FedEx API Key",
+      "description": "From your own project in the FedEx developer portal. Without it you set delivery dates by hand."
+    },
+    {
+      "name": "fedexSecretKey",
+      "type": "password",
+      "required": false,
+      "title": "FedEx Secret Key",
+      "description": "The secret that belongs to the FedEx API key."
+    }
+  ],
+  "replaces": [
+    "raycast.delivery-tracker",
+    "91917b39-39aa-432b-ac38-f5235eb657f8"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}
