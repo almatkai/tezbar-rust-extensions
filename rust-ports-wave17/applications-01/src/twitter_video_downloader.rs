@@ -244,7 +244,7 @@ struct Downloader;
 
 impl App for Downloader {
     fn home(&self, payload: &Value) -> Value {
-        json!({"kind": "form", "values": {"url": ui::clean_line(text(&payload["arguments"], "url"), 2000)}, "preferences": payload["preferences"]})
+        json!({"kind": "form", "values": {"url": ui::clean_line(text(&payload["argumentValues"], "url"), 2000)}, "preferences": payload["preferences"]})
     }
 
     async fn load(&self, ctx: &ExtensionContext, screen: &mut Value) -> Result<(), Fault> {

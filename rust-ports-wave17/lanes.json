@@ -290,5 +290,18 @@
     "google-cloud-run",
     "xcode-cloud",
     "fibonacci-sequence"
+  ],
+  "developer-tools-07": [
+    "markdown-converter",
+    "tana-paste",
+    "qmd",
+    "microsoft-office",
+    "justcolorpicker-raycast",
+    "saved-items",
+    "google-maven-repository",
+    "git-buddy",
+    "copee",
+    "ruby-evaluate",
+    "zalgo-text"
   ]
 }

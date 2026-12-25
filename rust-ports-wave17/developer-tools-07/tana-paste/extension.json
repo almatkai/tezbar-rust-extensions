@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tana-paste",
+  "slug": "tana-paste",
+  "name": "Tana Paste",
+  "version": "0.1.0",
+  "description": "Paste copied Markdown into Tana as an outline.",
+  "author": "3mdistal",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tana-paste/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert-markdown-to-tana-paste",
+      "title": "Convert Markdown to Tana Paste",
+      "subtitle": "Tana",
+      "description": "Turn copied Markdown into a Tana outline and paste it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.tana-paste:convert-markdown-to-tana-paste",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.tana-paste",
+    "df557f06-cd01-49f0-a29d-bfc071ee749e"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

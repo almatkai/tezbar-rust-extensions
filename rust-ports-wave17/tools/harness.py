@@ -6,6 +6,7 @@ from contextlib import contextmanager
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 import os
+import re
 from pathlib import Path
 from queue import Empty, Queue
 import subprocess
@@ -85,7 +86,7 @@ class Port:
         self.data.mkdir(parents=True, exist_ok=True)
         self.package = Path(lane) / slug
         self.manifest = json.loads((self.package / "extension.json").read_text(encoding="utf-8"))
-        self.calls, self.events, self.frames = [], [], Queue()
+        self.calls, self.events, self.frames, self.offered, self.shown = [], [], Queue(), {}, {}
         self.executable = Path(bins) / (slug + (".exe" if os.name == "nt" else ""))
         self.env = dict(os.environ, **(env or {}))
         self.env.pop("TEZBAR_PORT_FIXTURE_ORIGIN", None)
@@ -154,6 +155,12 @@ class Port:
                 self._serve(frame)
             elif frame["type"] == "response":
                 assert frame["id"] == key, frame
+                newest = frame.get("result")
+                if isinstance(newest, dict) and newest.get("mode") == "view" and "root" in newest:
+                    # Every action it offers, also of dropdowns and "back"; and the view without the ids, which are new every time.
+                    ids = r'"(a-\d+)"'
+                    self.offered[params.get("sessionId")] = set(re.findall(ids, json.dumps(newest)))
+                    self.shown[params.get("sessionId")] = re.sub(ids, '""', json.dumps(newest["root"]))
                 if error is not None:
                     # A command that cannot open answers with an error. In an open view the lane
                     # turns the error into a visible failure notice; see common/src/reply.rs.
@@ -161,7 +168,7 @@ class Port:
                         e.get("title") or "" for e in (frame["result"] or {}).get("effects") or []
                         if e.get("style") == "failure")
                     assert error and error in said, frame  # an empty text would match anything
-                    return None
+                    return newest  # the redrawn view, for example a form with its field errors
                 assert "error" not in frame, frame
                 for effect in (frame["result"] or {}).get("effects") or [] if isinstance(frame["result"], dict) else []:
                     if effect.get("style") == "failure":
@@ -208,8 +215,14 @@ class Port:
         return session, reply
 
     def act(self, session, action_id, *, error=None, **values):
-        return self.request("session.call", sessionId=session, operation="extension:invoke-action",
-                            payload={"actionId": action_id, "formValues": values}, error=error)
+        old, before = action_id not in self.offered.get(session, {action_id}), (len(self.calls), self.shown.get(session))
+        reply = self.request("session.call", sessionId=session, operation="extension:invoke-action",
+                             payload={"actionId": action_id, "formValues": values}, error=error)
+        if old and error is None and (len(self.calls), self.shown.get(session)) == before and not (isinstance(reply, dict) and reply.get("effects")):
+            # The port may have ignored it without a word, and then the test checked nothing.
+            at = next((f for f in traceback.extract_stack() if f.name.startswith("test_")), None)
+            print("UNEXPECTED NOTICE", self.slug, at and at.name, f"line {at and at.lineno}: pressed an action of an earlier view and nothing visible happened", flush=True)
+        return reply
 
     def search(self, session, text):
         return self.request("session.call", sessionId=session,

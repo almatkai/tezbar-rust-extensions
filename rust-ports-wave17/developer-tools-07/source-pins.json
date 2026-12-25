@@ -1,0 +1,203 @@
+[
+  {
+    "slug": "markdown-converter",
+    "storeId": "321eb214-6275-4e3f-a6d9-f6e622b9d277",
+    "storeUrl": "https://www.raycast.com/ewilderj/markdown-converter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/markdown-converter/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "convert-clipboard": "no-view",
+      "convert-clipboard-org": "no-view",
+      "convert-to-html": "no-view",
+      "convert-to-google-docs": "no-view",
+      "convert-to-word": "no-view",
+      "convert-to-slack": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tana-paste",
+    "storeId": "df557f06-cd01-49f0-a29d-bfc071ee749e",
+    "storeUrl": "https://www.raycast.com/3mdistal/tana-paste",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tana-paste/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "convert-markdown-to-tana-paste": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "qmd",
+    "storeId": "bf23fe42-79b1-4c92-a096-5219a3878852",
+    "storeUrl": "https://www.raycast.com/karelvuong/qmd",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/qmd/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "keyword-search": "view",
+      "vsearch": "view",
+      "query": "view",
+      "add-collection": "view",
+      "manage-collections": "view",
+      "update-collections": "no-view",
+      "add-context": "view",
+      "manage-contexts": "view",
+      "get-document": "view",
+      "status": "view",
+      "generate-embeddings": "no-view",
+      "cleanup": "no-view",
+      "reset": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "microsoft-office",
+    "storeId": "b8a7c907-5e23-4aec-be1b-224e573f549e",
+    "storeUrl": "https://www.raycast.com/tonka3000/microsoft-office",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/microsoft-office/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "recent-powerpoint-slides": "view",
+      "recent-word": "view",
+      "recent-excel": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "justcolorpicker-raycast",
+    "storeId": "23e174c0-4915-4abe-af63-cde8404a7d08",
+    "storeUrl": "https://www.raycast.com/ZooHero/justcolorpicker-raycast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/justcolorpicker-raycast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "color-picker": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "saved-items",
+    "storeId": "33dff7c1-8c73-4ba6-af96-5619567761cf",
+    "storeUrl": "https://www.raycast.com/guoxudong/saved-items",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/saved-items/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "google-maven-repository",
+    "storeId": "f29a4e7c-f073-4575-881e-39339f0902c1",
+    "storeUrl": "https://www.raycast.com/koinzhang/google-maven-repository",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/google-maven-repository/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "show-google-maven-repository": "view",
+      "search-google-maven-repository": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-google-palm",
+    "storeId": "bb150dac-7eeb-4b61-be0a-589c1b70abbd",
+    "storeUrl": "https://www.raycast.com/EvanZhouDev/raycast-google-palm",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-google-palm/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ask-ai": "view",
+      "summarize": "view",
+      "explain": "view",
+      "comment": "view",
+      "friendly": "view",
+      "professional": "view",
+      "synonym": "view",
+      "grammar": "view",
+      "longer": "view",
+      "shorter": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "git-buddy",
+    "storeId": "0c829692-11e3-4803-8d55-094f5c84057a",
+    "storeUrl": "https://www.raycast.com/gianfranco/git-buddy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/git-buddy/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "write-commit-message": "view",
+      "write-pr-description": "view",
+      "list-branches": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "copee",
+    "storeId": "de532859-7db9-4bef-8163-819df6c738c4",
+    "storeUrl": "https://www.raycast.com/gianpiero_spinelli/copee",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/copee/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "copy-text-as-file": "no-view",
+      "generate-file-from-clipboard": "no-view",
+      "paste-file-from-clipboard": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ruby-evaluate",
+    "storeId": "86f693de-14a6-4438-a8b3-0e211f4eef1d",
+    "storeUrl": "https://www.raycast.com/obahareth/ruby-evaluate",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ruby-evaluate/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zalgo-text",
+    "storeId": "730503b8-8710-40bc-914a-19d3051da71c",
+    "storeUrl": "https://www.raycast.com/petermiles/zalgo-text",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zalgo-text/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

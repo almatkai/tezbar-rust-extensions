@@ -301,6 +301,9 @@ def test_twitter_video_downloader_form(data):
         view = press(port, session, view, "Download Media", url="https://x.com/jack/status/23")
         assert titles(view)[0] == "jack_23_2.mp4" and "File 1: X answered with HTTP 404" in titles(view)
         assert not [file for file in folder.iterdir() if file.name.startswith(".")]
+        # A link typed in the launcher wins over the copied one.
+        _, view = port.open("index", preferences=prefs, arguments={"url": "https://x.com/jack/status/22"})
+        assert fields(view)["url"]["defaultValue"] == "https://x.com/jack/status/22"
 
 
 def test_twitter_video_downloader_from_clipboard(data):

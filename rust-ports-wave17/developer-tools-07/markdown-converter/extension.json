@@ -1,0 +1,133 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.markdown-converter",
+  "slug": "markdown-converter",
+  "name": "Markdown Converter",
+  "version": "0.1.0",
+  "description": "Turn rich text on the clipboard into Markdown or Org, and Markdown or Org into rich text.",
+  "author": "ewilderj",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/markdown-converter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert-clipboard",
+      "title": "Convert Clipboard to Markdown",
+      "description": "Make Markdown of copied rich text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-converter:convert-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-clipboard-org",
+      "title": "Convert Clipboard to Org",
+      "description": "Make Org of copied rich text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-converter:convert-clipboard-org",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-to-html",
+      "title": "Convert Clipboard to HTML",
+      "description": "Make rich text of copied Markdown or Org",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-converter:convert-to-html",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-to-google-docs",
+      "title": "Convert Clipboard to Google Docs",
+      "description": "Make rich text in the style of Google Docs",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-converter:convert-to-google-docs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-to-word",
+      "title": "Convert Clipboard to Word 365",
+      "description": "Make rich text in the style of Word",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-converter:convert-to-word",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-to-slack",
+      "title": "Convert Clipboard to Slack",
+      "description": "Make text with the marks that Slack understands",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-converter:convert-to-slack",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.markdown-converter",
+    "321eb214-6275-4e3f-a6d9-f6e622b9d277"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

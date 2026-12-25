@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.git-buddy",
+  "slug": "git-buddy",
+  "name": "Git Buddy",
+  "version": "0.1.0",
+  "description": "Let AI write commit messages and pull request descriptions, and look after the branches of a repository.",
+  "author": "gianfranco",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/git-buddy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "write-commit-message",
+      "title": "Write Commit Message",
+      "description": "Describe the staged changes with AI and commit them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.git-buddy:write-commit-message",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "write-pr-description",
+      "title": "Write PR Description",
+      "description": "Describe with AI what the current branch changes",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "default-base-branch",
+          "type": "textfield",
+          "required": true,
+          "default": "main",
+          "title": "Default Base Branch",
+          "description": "The branch to compare with. List Branches can pick another one."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.git-buddy:write-pr-description",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-branches",
+      "title": "List Branches",
+      "description": "Switch, copy, delete and clean up branches",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.git-buddy:list-branches",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "repo-path",
+      "type": "directory",
+      "required": true,
+      "title": "Repository path",
+      "description": "The folder of the repository, such as ~/code/my-app"
+    }
+  ],
+  "replaces": [
+    "raycast.git-buddy",
+    "0c829692-11e3-4803-8d55-094f5c84057a"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "clipboard.pasteText",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

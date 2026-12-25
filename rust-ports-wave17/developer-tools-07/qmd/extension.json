@@ -1,0 +1,319 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.qmd",
+  "slug": "qmd",
+  "name": "QMD",
+  "version": "0.1.0",
+  "description": "Search your Markdown notes by words or by meaning with the qmd program, all on this computer.",
+  "author": "karelvuong",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/qmd/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "keyword-search",
+      "title": "Keyword Search",
+      "subtitle": "QMD",
+      "description": "Find notes that contain the words you type",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:keyword-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "vsearch",
+      "title": "Semantic Search",
+      "subtitle": "QMD",
+      "description": "Find notes with a similar meaning",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:vsearch",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "query",
+      "title": "Hybrid Search",
+      "subtitle": "QMD",
+      "description": "Search by words and meaning at once: the best results, but slower",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:query",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-collection",
+      "title": "Add Collection",
+      "subtitle": "QMD",
+      "description": "Make a folder of notes searchable",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:add-collection",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-collections",
+      "title": "Manage Collections",
+      "subtitle": "QMD",
+      "description": "See, update, rename or remove your collections",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:manage-collections",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "update-collections",
+      "title": "Update Collections",
+      "subtitle": "QMD",
+      "description": "Bring the index up to date with the files",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:update-collections",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-context",
+      "title": "Add Context",
+      "subtitle": "QMD",
+      "description": "Describe a collection or folder so that searches understand it better",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:add-context",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-contexts",
+      "title": "Manage Contexts",
+      "subtitle": "QMD",
+      "description": "See, change or remove your descriptions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:manage-contexts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-document",
+      "title": "Get Document",
+      "subtitle": "QMD",
+      "description": "Read a note by its path or number",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:get-document",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "status",
+      "title": "Status",
+      "subtitle": "QMD",
+      "description": "What is in the index and what is still missing",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-embeddings",
+      "title": "Generate Embeddings",
+      "subtitle": "QMD",
+      "description": "Prepare new notes for searches by meaning",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:generate-embeddings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cleanup",
+      "title": "Cleanup",
+      "subtitle": "QMD",
+      "description": "Drop leftovers from the index",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:cleanup",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "reset",
+      "title": "Reset QMD",
+      "subtitle": "QMD",
+      "description": "Move the whole index to the trash, after asking twice",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.qmd:reset",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultResultCount",
+      "type": "dropdown",
+      "required": false,
+      "default": "10",
+      "title": "Default Result Count",
+      "description": "How many results a search shows",
+      "data": [
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "10",
+          "value": "10"
+        },
+        {
+          "title": "20",
+          "value": "20"
+        },
+        {
+          "title": "50",
+          "value": "50"
+        }
+      ]
+    },
+    {
+      "name": "defaultMinScore",
+      "type": "textfield",
+      "required": false,
+      "default": "0",
+      "title": "Default Minimum Score",
+      "description": "Hide results that match less well than this, from 0 to 1"
+    },
+    {
+      "name": "bunExecutablePath",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom Bun Executable Path",
+      "description": "Only needed if Bun is in an unusual place",
+      "placeholder": "/opt/homebrew/bin/bun"
+    },
+    {
+      "name": "qmdExecutablePath",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom QMD Executable Path",
+      "description": "Only needed if qmd is in an unusual place",
+      "placeholder": "/opt/homebrew/bin/qmd"
+    }
+  ],
+  "replaces": [
+    "raycast.qmd",
+    "bf23fe42-79b1-4c92-a096-5219a3878852"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.copee",
+  "slug": "copee",
+  "name": "Copee",
+  "version": "0.1.0",
+  "description": "Make a text file out of the selected text or the clipboard, ready to paste anywhere.",
+  "author": "gianpiero_spinelli",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/copee/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "copy-text-as-file",
+      "title": "Copy Text as File",
+      "description": "Save the selected text as a file and copy that file",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.copee:copy-text-as-file",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-file-from-clipboard",
+      "title": "Generate File from Clipboard",
+      "description": "Save the text on the clipboard as a file and copy that file",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.copee:generate-file-from-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "paste-file-from-clipboard",
+      "title": "Paste File from Clipboard",
+      "description": "Save the text on the clipboard as a file and paste that file",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.copee:paste-file-from-clipboard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "fileName",
+      "type": "textfield",
+      "required": true,
+      "default": "copied-text.txt",
+      "title": "File Name",
+      "description": "What the new file is called",
+      "placeholder": "clipboard.txt"
+    },
+    {
+      "name": "openInFinder",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show the File",
+      "label": "Show in Finder or Explorer",
+      "description": "Open the folder of the new file"
+    },
+    {
+      "name": "fileDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "",
+      "title": "File Directory",
+      "label": "File Directory",
+      "description": "Where files are saved. Without a folder they go to the temporary files."
+    }
+  ],
+  "replaces": [
+    "raycast.copee",
+    "de532859-7db9-4bef-8163-819df6c738c4"
+  ],
+  "capabilities": [
+    "clipboard.paste",
+    "clipboard.read",
+    "clipboard.writeFiles",
+    "dialog.confirm",
+    "selection.read",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

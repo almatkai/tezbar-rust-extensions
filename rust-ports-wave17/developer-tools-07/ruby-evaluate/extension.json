@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ruby-evaluate",
+  "slug": "ruby-evaluate",
+  "name": "Ruby Evaluate",
+  "version": "0.1.0",
+  "description": "Run a line of Ruby and see its value.",
+  "author": "obahareth",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ruby-evaluate/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Evaluate Ruby Code",
+      "description": "See the value of Ruby code",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ruby-evaluate:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "fastEvaluation",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Evaluation Mode",
+      "label": "Use Fast Evaluation (⚠️)",
+      "description": "Run the code while you type, not only when you ask. Unfinished code runs too, so take care with code that changes files."
+    }
+  ],
+  "replaces": [
+    "raycast.ruby-evaluate",
+    "86f693de-14a6-4438-a8b3-0e211f4eef1d"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

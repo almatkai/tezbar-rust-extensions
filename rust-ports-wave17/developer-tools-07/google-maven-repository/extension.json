@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-maven-repository",
+  "slug": "google-maven-repository",
+  "name": "Google Maven Repository",
+  "version": "0.1.0",
+  "description": "Find Android and Jetpack libraries and their versions in Google's Maven repository.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/google-maven-repository/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-google-maven-repository",
+      "title": "Show Google Maven Repository",
+      "description": "Browse all groups and their artifacts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.google-maven-repository:show-google-maven-repository",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-google-maven-repository",
+      "title": "Search Google Maven Repository",
+      "description": "Find an artifact by its name or group",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "repository",
+          "placeholder": "Repository",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.google-maven-repository:search-google-maven-repository",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.google-maven-repository",
+    "f29a4e7c-f073-4575-881e-39339f0902c1"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.microsoft-office",
+  "slug": "microsoft-office",
+  "name": "Microsoft Office",
+  "version": "0.1.0",
+  "description": "Open recent Word, Excel and PowerPoint files.",
+  "author": "tonka3000",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/microsoft-office/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "recent-powerpoint-slides",
+      "title": "Search Recent PowerPoint Slides",
+      "subtitle": "Microsoft Office",
+      "description": "Presentations that PowerPoint opened lately",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-office:recent-powerpoint-slides",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-word",
+      "title": "Search Recent Word Documents",
+      "subtitle": "Microsoft Office",
+      "description": "Documents that Word opened lately",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-office:recent-word",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-excel",
+      "title": "Search Recent Excel Documents",
+      "subtitle": "Microsoft Office",
+      "description": "Workbooks that Excel opened lately",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-office:recent-excel",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.microsoft-office",
+    "b8a7c907-5e23-4aec-be1b-224e573f549e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "navigation.popToRoot",
+    "shell.openWithApp",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

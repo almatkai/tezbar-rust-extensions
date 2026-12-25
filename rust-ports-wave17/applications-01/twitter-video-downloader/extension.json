@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.twitter-video-downloader",
   "slug": "twitter-video-downloader",
   "name": "X/Twitter Video Downloader",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Save the images and videos of a post on X (Twitter).",
   "author": "kaanrkaraman",
   "icon": "resources/icon.png",
