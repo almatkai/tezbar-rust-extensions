@@ -360,6 +360,16 @@
     "buildkite",
     "namecheap"
   ],
+  "media-04": [
+    "real-debrid-manager",
+    "torr-manager",
+    "replicate",
+    "raycast-sink",
+    "redirect-trace",
+    "cloud-cli-login-statuses",
+    "cloudinary",
+    "rain-radars"
+  ],
   "other-03": [
     "mlb-scores",
     "mood",

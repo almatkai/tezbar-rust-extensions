@@ -1,0 +1,534 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.torr-manager",
+  "slug": "torr-manager",
+  "name": "Torr Manager",
+  "version": "0.1.0",
+  "description": "Play films from your own TorrServer in a media player, and find and add torrents to it.",
+  "author": "danniuz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/torr-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list",
+      "title": "My Torrents",
+      "description": "The torrents on your TorrServer",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.torr-manager:list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upload",
+      "title": "Upload Torrent",
+      "description": "Add a torrent file to your TorrServer",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.torr-manager:upload",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "jackett-parser",
+      "title": "Search Torrents",
+      "description": "Search with Jackett and add what you find to your TorrServer",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "jackettParserUrl",
+          "type": "textfield",
+          "required": true,
+          "title": "Jackett parser URL",
+          "description": "Address of the Jackett server that searches for torrents",
+          "placeholder": "http://ip:port"
+        },
+        {
+          "name": "jackettApiKey",
+          "type": "password",
+          "required": false,
+          "title": "Jackett API key",
+          "description": "Shown at the top of the Jackett page"
+        },
+        {
+          "name": "Console",
+          "type": "checkbox",
+          "required": false,
+          "title": "Select search categories",
+          "label": "Console (1000)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "ConsoleNDS",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Console/NDS (1010)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "ConsolePSP",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Console/PSP (1020)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "ConsoleWii",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Console/Wii (1030)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "ConsoleXbox",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Console/XBox (1040)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "ConsoleXbox360",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Console/XBox 360 (1050)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "ConsolePS3",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Console/PS3 (1080)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "ConsoleOther",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Console/Other (1090)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "ConsolePSVita",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Console/PS Vita (1120)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "ConsolePS4",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Console/PS4 (1180)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "Movies",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Movies (2000)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "MoviesForeign",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Movies/Foreign (2010)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "MoviesOther",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Movies/Other (2020)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "MoviesHD",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Movies/HD (2040)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "MoviesUHD",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Movies/UHD (2045)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "Movies3D",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Movies/3D (2060)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "MoviesDVD",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Movies/DVD (2070)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "Audio",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Audio (3000)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "AudioMP3",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Audio/MP3 (3010)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "AudioVideo",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Audio/Video (3020)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "AudioAudiobook",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Audio/Audiobook (3030)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "AudioLossless",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Audio/Lossless (3040)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "PC",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "PC (4000)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "PC0Day",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "PC/0day (4010)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "PCISO",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "PC/ISO (4020)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "PCMac",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "PC/Mac (4030)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "PCMobileOther",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "PC/Mobile-Other (4040)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "PCGames",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "PC/Games (4050)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "PCMobileiOS",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "PC/Mobile-iOS (4060)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "PCMobileAndroid",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "PC/Mobile-Android (4070)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "TV",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "TV (5000)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "TVForeign",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "TV/Foreign (5020)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "TVSD",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "TV/SD (5030)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "TVHD",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "TV/HD (5040)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "TVUHD",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "TV/UHD (5045)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "TVOther",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "TV/Other (5050)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "TVSport",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "TV/Sport (5060)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "TVAnime",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "TV/Anime (5070)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "TVDocumentary",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "TV/Documentary (5080)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "XXX",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "XXX (6000)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "Books",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Books (7000)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "BooksMags",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Books/Mags (7010)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "BooksEBook",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Books/EBook (7020)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "BooksComics",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Books/Comics (7030)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "BooksTechnical",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Books/Technical (7040)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "BooksOther",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Books/Other (7050)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "Other",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Other (8000)",
+          "description": "Search in this category. Without any, the search covers all."
+        },
+        {
+          "name": "OtherMisc",
+          "type": "checkbox",
+          "required": false,
+          "title": "",
+          "label": "Other/Misc (8010)",
+          "description": "Search in this category. Without any, the search covers all."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.torr-manager:jackett-parser",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "test-connection",
+      "title": "Test Connection",
+      "description": "Check the address, the sign-in and the speed of your TorrServer",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.torr-manager:test-connection",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "torrserverUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Torrserver URL",
+      "description": "Address of your TorrServer with its port",
+      "placeholder": "http://ip:port"
+    },
+    {
+      "name": "login",
+      "type": "textfield",
+      "required": true,
+      "title": "Login",
+      "description": "User name for the TorrServer"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "Password for the TorrServer"
+    },
+    {
+      "name": "mediaPlayerApp",
+      "type": "appPicker",
+      "required": true,
+      "title": "Media Player",
+      "description": "The app that plays the films. IINA and VLC play the most formats."
+    }
+  ],
+  "replaces": [
+    "raycast.torr-manager",
+    "1401c095-5c5c-481d-a153-a85b0d1cc962"
+  ],
+  "capabilities": [
+    "apps.list",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "shell.openWithApp"
+  ],
+  "artifacts": {},
+  "files": {}
+}

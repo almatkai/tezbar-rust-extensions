@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.replicate",
+  "slug": "replicate",
+  "name": "Replicate",
+  "version": "0.1.0",
+  "description": "Find AI models on Replicate, run them with their own inputs and keep what they make.",
+  "author": "KevinBatdorf",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/replicate/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "replicate",
+      "title": "Replicate",
+      "description": "Run models on Replicate and look at your predictions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 2500,
+      "launcher": {
+        "id": "extcmd:raycast.replicate:replicate",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create one at replicate.com/account/api-tokens",
+      "placeholder": "Token"
+    },
+    {
+      "name": "saveImages",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Image History",
+      "label": "Save generated images on this computer",
+      "description": "Keeps a copy of the files of a run when you open its page. Replicate itself deletes them after about an hour."
+    }
+  ],
+  "replaces": [
+    "raycast.replicate",
+    "ce7bb261-5a3a-44d7-8091-51146c7d4470"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

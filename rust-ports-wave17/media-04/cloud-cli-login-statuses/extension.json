@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cloud-cli-login-statuses",
+  "slug": "cloud-cli-login-statuses",
+  "name": "Cloud CLI Login Statuses",
+  "version": "0.1.0",
+  "description": "See whether the command-line programs of AWS, Google Cloud and Azure are signed in.",
+  "author": "adam_vyborny",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cloud-cli-login-statuses/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "check-cloud-cli-login-statuses",
+      "title": "Check Cloud CLI Login Statuses",
+      "subtitle": "Cloud CLI Login Statuses",
+      "description": "Sign-in status of aws, gcloud and az",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cloud-cli-login-statuses:check-cloud-cli-login-statuses",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cloud-cli-login-statuses",
+    "49819b46-46e8-481a-b7c4-ea52cdd7db69"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

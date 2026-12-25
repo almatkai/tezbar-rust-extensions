@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cloudinary",
+  "slug": "cloudinary",
+  "name": "Cloudinary",
+  "version": "0.1.0",
+  "description": "Find files in your Cloudinary library, copy their addresses in several sizes, and upload new pictures.",
+  "author": "colbyfayock",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cloudinary/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Assets",
+      "subtitle": "Cloudinary",
+      "description": "Search your Cloudinary library by words and tag",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search",
+          "type": "text",
+          "required": false
+        },
+        {
+          "name": "tag",
+          "placeholder": "Tag",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudinary:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upload-clipboard",
+      "title": "Upload Clipboard",
+      "subtitle": "Cloudinary",
+      "description": "Upload the copied picture to Cloudinary",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudinary:upload-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upload-url",
+      "title": "Upload URL",
+      "subtitle": "Cloudinary",
+      "description": "Let Cloudinary fetch a file from a web address",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "URL",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudinary:upload-url",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "cloudinaryCloudName",
+      "type": "textfield",
+      "required": true,
+      "title": "Cloudinary Cloud Name",
+      "description": "Shown in the settings of your Cloudinary console, under API Keys",
+      "placeholder": "xxxxxxxxx"
+    },
+    {
+      "name": "cloudinaryApiKey",
+      "type": "textfield",
+      "required": true,
+      "title": "Cloudinary API Key",
+      "description": "Shown in the settings of your Cloudinary console, under API Keys",
+      "placeholder": "xxx...xxx"
+    },
+    {
+      "name": "cloudinaryApiSecret",
+      "type": "password",
+      "required": true,
+      "title": "Cloudinary API Secret",
+      "description": "The secret that belongs to the API key",
+      "placeholder": "xxx...xxx"
+    },
+    {
+      "name": "cloudinaryUploadFolder",
+      "type": "textfield",
+      "required": true,
+      "default": "raycast-uploads",
+      "title": "Cloudinary Upload Folder",
+      "description": "Uploads go into this folder of your library"
+    }
+  ],
+  "replaces": [
+    "raycast.cloudinary",
+    "3f99c348-3463-42b1-9862-3837c95609c4"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

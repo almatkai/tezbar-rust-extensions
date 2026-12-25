@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.redirect-trace",
+  "slug": "redirect-trace",
+  "name": "Redirect Trace",
+  "version": "0.1.0",
+  "description": "See where a link leads: every redirect on the way, the headers of each answer and the final address without tracking.",
+  "author": "nurkamol",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/redirect-trace/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "trace-redirects",
+      "title": "Trace URL Redirects",
+      "subtitle": "Analyze redirect chains and inspect HTTP responses",
+      "description": "Follow a link step by step. Very long links can come from the clipboard.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.redirect-trace:trace-redirects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "maxRedirects",
+      "type": "textfield",
+      "required": false,
+      "default": "10",
+      "title": "Max Redirects",
+      "description": "The trace stops after this many redirects, 1 to 50"
+    },
+    {
+      "name": "timeout",
+      "type": "textfield",
+      "required": false,
+      "default": "5000",
+      "title": "Timeout (ms)",
+      "description": "How long to wait for each answer, 100 to 60000"
+    }
+  ],
+  "replaces": [
+    "raycast.redirect-trace",
+    "15aaa7ed-13ca-4821-bc8a-8ec7582ae66c"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

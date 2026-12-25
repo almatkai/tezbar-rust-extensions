@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-sink",
+  "slug": "raycast-sink",
+  "name": "Sink Short Links Manager",
+  "version": "0.1.0",
+  "description": "Manage the short links of your own Sink server: create, find, change and delete them.",
+  "author": "luolei",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raycast-sink/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "listLink",
+      "title": "Link List",
+      "description": "Your short links, with search and statistics",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-sink:listLink",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createLink",
+      "title": "Create Link",
+      "description": "Make a short link for a web address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-sink:createLink",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": false,
+      "default": "en",
+      "title": "Language",
+      "description": "Language of the lists and forms",
+      "data": [
+        {
+          "title": "English",
+          "value": "en"
+        },
+        {
+          "title": "中文",
+          "value": "zh"
+        }
+      ]
+    },
+    {
+      "name": "showWebsitePreview",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show Website Preview Icon",
+      "label": "Show Website Preview Icon",
+      "description": "Shows the icon of the linked website in front of each link"
+    },
+    {
+      "name": "host",
+      "type": "textfield",
+      "required": true,
+      "title": "API Host",
+      "description": "Address of your Sink server",
+      "placeholder": "https://your-sink-instance.com"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "The site token of your Sink server (NUXT_SITE_TOKEN)",
+      "placeholder": "Site token"
+    }
+  ],
+  "replaces": [
+    "raycast.raycast-sink",
+    "d40712d0-5d50-4410-94c7-c096cd16195c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

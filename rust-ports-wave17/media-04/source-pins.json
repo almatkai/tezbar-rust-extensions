@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "real-debrid-manager",
+    "storeId": "7e5434d2-0a29-4a6e-8a8f-dfb7052d0917",
+    "storeUrl": "https://www.raycast.com/Yamen/real-debrid-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/real-debrid-manager/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "new-download": "view",
+      "new-download-from-clipboard": "no-view",
+      "downloads": "view",
+      "torrents": "view",
+      "account-info": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "torr-manager",
+    "storeId": "1401c095-5c5c-481d-a153-a85b0d1cc962",
+    "storeUrl": "https://www.raycast.com/danniuz/torr-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/torr-manager/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list": "view",
+      "upload": "view",
+      "jackett-parser": "view",
+      "test-connection": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "replicate",
+    "storeId": "ce7bb261-5a3a-44d7-8091-51146c7d4470",
+    "storeUrl": "https://www.raycast.com/KevinBatdorf/replicate",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/replicate/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "replicate": "view"
+    },
+    "aiToolsNotPorted": [
+      "list-models",
+      "search-models",
+      "describe-model",
+      "start-generation",
+      "check-generation"
+    ]
+  },
+  {
+    "slug": "raycast-sink",
+    "storeId": "d40712d0-5d50-4410-94c7-c096cd16195c",
+    "storeUrl": "https://www.raycast.com/luolei/raycast-sink",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-sink/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "listLink": "view",
+      "createLink": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "redirect-trace",
+    "storeId": "15aaa7ed-13ca-4821-bc8a-8ec7582ae66c",
+    "storeUrl": "https://www.raycast.com/nurkamol/redirect-trace",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/redirect-trace/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "trace-redirects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cloud-cli-login-statuses",
+    "storeId": "49819b46-46e8-481a-b7c4-ea52cdd7db69",
+    "storeUrl": "https://www.raycast.com/adam_vyborny/cloud-cli-login-statuses",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cloud-cli-login-statuses/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "check-cloud-cli-login-statuses": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zlib-search",
+    "storeId": "a1a86d63-1e2d-4489-9fb9-e53880384c93",
+    "storeUrl": "https://www.raycast.com/materialcritic/zlib-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zlib-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-books": "view",
+      "download-queue": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cloudinary",
+    "storeId": "3f99c348-3463-42b1-9862-3837c95609c4",
+    "storeUrl": "https://www.raycast.com/colbyfayock/cloudinary",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cloudinary/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "upload-clipboard": "view",
+      "upload-url": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rain-radars",
+    "storeId": "469cc51e-312f-4c9d-99f4-608fe4224f3d",
+    "storeUrl": "https://www.raycast.com/danieldbird/rain-radars",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rain-radars/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-rain-radars": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-link-lock",
+    "storeId": "c363996f-21c5-4d2e-a743-8d3d7c3787c1",
+    "storeUrl": "https://www.raycast.com/EvanZhouDev/raycast-link-lock",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-link-lock/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]
