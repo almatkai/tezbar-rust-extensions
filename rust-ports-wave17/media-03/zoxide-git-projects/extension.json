@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zoxide-git-projects",
+  "slug": "zoxide-git-projects",
+  "name": "Zoxide Git Projects",
+  "version": "0.1.0",
+  "description": "Fuzzy find the Git repositories you use most via zoxide and open them in your editor or any app.",
+  "author": "theherk",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zoxide-git-projects/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "find",
+      "title": "Zoxide Git Projects",
+      "description": "Find and open Git projects using zoxide",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.zoxide-git-projects:find",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "application",
+      "type": "appPicker",
+      "required": true,
+      "title": "Application",
+      "description": "Application to open projects with (Enter)"
+    },
+    {
+      "name": "alternativeApplication",
+      "type": "appPicker",
+      "required": false,
+      "title": "Alternative Application",
+      "description": "Another application to open projects with"
+    }
+  ],
+  "replaces": [
+    "raycast.zoxide-git-projects",
+    "c1a74a59-02a6-4af7-8856-0a30c7cfbcdf"
+  ],
+  "capabilities": ["apps.list", "clipboard.write", "settings.open", "shell.open", "shell.openWithApp"],
+  "artifacts": {},
+  "files": {}
+}

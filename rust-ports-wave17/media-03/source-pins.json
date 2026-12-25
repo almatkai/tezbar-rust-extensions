@@ -1,0 +1,157 @@
+[
+  {
+    "slug": "threads",
+    "storeId": "b6a74b1e-1784-4b15-aa71-2107f4abef70",
+    "storeUrl": "https://www.raycast.com/chrismessina/threads",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/threads/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "feed": "no-view",
+      "activity": "no-view",
+      "quick-thread": "no-view",
+      "search": "no-view",
+      "new-thread": "view",
+      "quick-follow": "no-view",
+      "view-profile": "no-view",
+      "view-insights": "no-view",
+      "download-thread-media": "no-view",
+      "analytics": "view",
+      "analytics-menu-bar": "menu-bar",
+      "giveaway": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "freesound",
+    "storeId": "33de1698-a19e-4298-95d5-9f0f2ef728e7",
+    "storeUrl": "https://www.raycast.com/j3lte/freesound",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/freesound/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-sound": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "radarr",
+    "storeId": "247caffd-8c2e-4d01-9263-f219eb0f8ce7",
+    "storeUrl": "https://www.raycast.com/xjo_nd/radarr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/radarr/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-movies": "view",
+      "upcoming-releases": "view",
+      "download-queue": "view",
+      "movie-library": "view",
+      "missing-movies": "view",
+      "unmonitored-movies": "view",
+      "instance-status": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-movies",
+      "lookup-movies",
+      "add-movie",
+      "get-download-queue",
+      "get-upcoming-releases",
+      "get-missing-movies",
+      "get-instance-status"
+    ]
+  },
+  {
+    "slug": "prowlarr",
+    "storeId": "20319a5c-4060-4807-955b-03fc1eb82201",
+    "storeUrl": "https://www.raycast.com/elcaten/prowlarr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/prowlarr/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "meta-music",
+    "storeId": "c0a9961d-4922-4a0a-bb78-93149ece5296",
+    "storeUrl": "https://www.raycast.com/teziovsky/meta-music",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/meta-music/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "manage-id3-tags": "view"
+    },
+    "aiToolsNotPorted": [
+      "edit-id3-tags"
+    ]
+  },
+  {
+    "slug": "zoxide-git-projects",
+    "storeId": "c1a74a59-02a6-4af7-8856-0a30c7cfbcdf",
+    "storeUrl": "https://www.raycast.com/theherk/zoxide-git-projects",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zoxide-git-projects/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "find": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "canva",
+    "storeId": "76fb6822-8ba8-4943-a644-99487906539a",
+    "storeUrl": "https://www.raycast.com/xmok/canva",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/canva/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "designs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "gh-pic",
+    "storeId": "527939a1-f0d2-46fc-b65e-8c1cbd6ddb7d",
+    "storeUrl": "https://www.raycast.com/xiangsanliu/gh-pic",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gh-pic/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "re-mind",
+    "storeId": "4055f1c6-15b3-4347-896a-8736abf61c13",
+    "storeUrl": "https://www.raycast.com/daniloc/re-mind",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/re-mind/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view-re-mind": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

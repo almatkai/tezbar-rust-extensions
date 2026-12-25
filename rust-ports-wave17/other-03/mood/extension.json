@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mood",
+  "slug": "mood",
+  "name": "Mood Tracker",
+  "version": "0.1.0",
+  "description": "Keep a diary of your moods with notes and tags, search it, and see charts of how you felt.",
+  "author": "vyacheslav",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mood/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "record-mood",
+      "title": "Record Mood",
+      "description": "Record your current mood",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.mood:record-mood",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-moods",
+      "title": "Search Moods",
+      "description": "Search your moods",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.mood:search-moods",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-charts",
+      "title": "View Mood Charts",
+      "description": "View your mood charts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.mood:view-charts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.mood",
+    "66b8b812-32ad-4da1-9f1d-dbcd2a6c9a6d"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

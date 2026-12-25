@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.canva",
+  "slug": "canva",
+  "name": "Canva",
+  "version": "0.1.0",
+  "description": "Browse your Canva designs and open them in the browser.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/canva/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "designs",
+      "title": "View Designs",
+      "subtitle": "Canva",
+      "description": "View Designs and Open in Browser",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.canva:designs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "oauthClientId",
+      "type": "textfield",
+      "required": true,
+      "title": "OAuth Client ID",
+      "description": "Client ID of your own Canva integration (canva.com/developers/integrations)",
+      "placeholder": "Client ID"
+    },
+    {
+      "name": "oauthClientSecret",
+      "type": "password",
+      "required": true,
+      "title": "OAuth Client Secret",
+      "description": "Client secret of the same integration",
+      "placeholder": "Client secret"
+    }
+  ],
+  "replaces": [
+    "raycast.canva",
+    "76fb6822-8ba8-4943-a644-99487906539a"
+  ],
+  "capabilities": ["settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

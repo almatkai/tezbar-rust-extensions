@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mlb-scores",
+  "slug": "mlb-scores",
+  "name": "MLB Scores",
+  "version": "0.1.0",
+  "description": "See today's MLB baseball scores with box scores and latest plays, search MLB players and view standings by league and division.",
+  "author": "jso8910",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mlb-scores/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "View MLB Scores",
+      "description": "Get scores of today's MLB games.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": 15000,
+      "launcher": {
+        "id": "extcmd:raycast.mlb-scores:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchPlayers",
+      "title": "Search MLB Players",
+      "description": "Search for MLB players by name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mlb-scores:searchPlayers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "standings",
+      "title": "View MLB Standings",
+      "description": "View MLB standings by league and division",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "firstLeague",
+          "type": "dropdown",
+          "placeholder": "Choose league",
+          "required": false,
+          "data": [
+            {
+              "title": "American League (AL)",
+              "value": "AL"
+            },
+            {
+              "title": "National League (NL)",
+              "value": "NL"
+            }
+          ]
+        }
+      ],
+      "preferences": [
+        {
+          "name": "firstLeague",
+          "type": "dropdown",
+          "required": false,
+          "default": "AL",
+          "title": "Show League First",
+          "description": "Which league to show first",
+          "data": [
+            {
+              "title": "American League (AL)",
+              "value": "AL"
+            },
+            {
+              "title": "National League (NL)",
+              "value": "NL"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mlb-scores:standings",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.mlb-scores",
+    "68128b11-ba49-4763-9a88-b705a6d86dd9"
+  ],
+  "capabilities": ["clipboard.write", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

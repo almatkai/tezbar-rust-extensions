@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.re-mind",
+  "slug": "re-mind",
+  "name": "Re-mind",
+  "version": "0.1.0",
+  "description": "Search and filter Re-mind, a curated collection of design links compiled by Danilo Campos.",
+  "author": "daniloc",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/re-mind/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-re-mind",
+      "title": "View Links",
+      "description": "View, search or filter Re-mind bookmarks.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.re-mind:view-re-mind",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.re-mind",
+    "4055f1c6-15b3-4347-896a-8736abf61c13"
+  ],
+  "capabilities": ["clipboard.write", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

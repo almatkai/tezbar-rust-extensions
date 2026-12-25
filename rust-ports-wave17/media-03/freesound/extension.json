@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.freesound",
+  "slug": "freesound",
+  "name": "Freesound",
+  "version": "0.1.0",
+  "description": "Search sounds on Freesound, preview them and view details like duration, channels, bitrate and rating.",
+  "author": "j3lte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/freesound/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-sound",
+      "title": "Search Sound",
+      "subtitle": "Freesound",
+      "description": "Search a sound on Freesound",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.freesound:search-sound",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Get your API key from https://freesound.org/apiv2/apply/",
+      "placeholder": "Use value from \"Client secret/Api key\""
+    }
+  ],
+  "replaces": [
+    "raycast.freesound",
+    "33de1698-a19e-4298-95d5-9f0f2ef728e7"
+  ],
+  "capabilities": ["host.audio.play", "host.audio.stop", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

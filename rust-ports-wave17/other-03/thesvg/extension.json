@@ -1,0 +1,220 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.thesvg",
+  "slug": "thesvg",
+  "name": "TheSVG",
+  "version": "0.1.0",
+  "description": "Search, preview and copy brand logos, country flags and UI icons from thesvg.org as SVG, JSX, HTML or URLs.",
+  "author": "thegdsks",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/thesvg/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-icons",
+      "title": "Search Brand Icons",
+      "subtitle": "theSVG",
+      "description": "Search brand SVG icons. Copy SVG, download, or open in browser.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "layout",
+          "type": "dropdown",
+          "required": false,
+          "default": "list",
+          "title": "Layout",
+          "description": "Choose how to display results",
+          "data": [
+            {
+              "title": "List",
+              "value": "list"
+            },
+            {
+              "title": "Grid",
+              "value": "grid"
+            }
+          ]
+        },
+        {
+          "name": "primaryAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "copySvg",
+          "title": "Primary Action",
+          "description": "The action to perform when selecting an item",
+          "data": [
+            {
+              "title": "Copy SVG",
+              "value": "copySvg"
+            },
+            {
+              "title": "Show Details",
+              "value": "showDetails"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.thesvg:search-icons",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-flags",
+      "title": "Search Flags",
+      "subtitle": "theSVG",
+      "description": "Search 260+ country flag SVGs by name, ISO code or emoji. Copy SVG, JSX, img tag, data URI or URL.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "primaryAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "copySvg",
+          "title": "Primary Action",
+          "description": "The action Enter runs on an icon",
+          "data": [
+            {
+              "title": "Copy SVG",
+              "value": "copySvg"
+            },
+            {
+              "title": "Show Details",
+              "value": "showDetails"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.thesvg:search-flags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-ui-icons",
+      "title": "Search UI Icons",
+      "subtitle": "theSVG",
+      "description": "Search 1,100+ UI icons in 7 looks. Copy SVG, JSX, img tag, data URI or URL.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "primaryAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "copySvg",
+          "title": "Primary Action",
+          "description": "The action Enter runs on an icon",
+          "data": [
+            {
+              "title": "Copy SVG",
+              "value": "copySvg"
+            },
+            {
+              "title": "Show Details",
+              "value": "showDetails"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.thesvg:search-ui-icons",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-icon",
+      "title": "Copy Brand Icon",
+      "subtitle": "theSVG",
+      "description": "Quick copy a brand SVG by name",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "github, vercel, openai…",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.thesvg:copy-icon",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultVariant",
+      "type": "dropdown",
+      "required": false,
+      "default": "default",
+      "title": "Default Variant",
+      "description": "Which icon variant to copy by default",
+      "data": [
+        {
+          "title": "Default (Brand Color)",
+          "value": "default"
+        },
+        {
+          "title": "Mono",
+          "value": "mono"
+        },
+        {
+          "title": "Light",
+          "value": "light"
+        },
+        {
+          "title": "Dark",
+          "value": "dark"
+        }
+      ]
+    },
+    {
+      "name": "saveFolder",
+      "type": "directory",
+      "required": false,
+      "title": "Save Folder",
+      "description": "Folder used by Save SVG to Chosen Folder. Leave empty to use Downloads."
+    }
+  ],
+  "replaces": [
+    "raycast.thesvg",
+    "0eb63d04-19a0-45cd-b849-84744b0bd97d"
+  ],
+  "capabilities": ["clipboard.pasteText", "clipboard.write", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.context7",
+  "slug": "context7",
+  "name": "Context7",
+  "version": "0.1.0",
+  "description": "Current documentation and code examples of libraries and frameworks from Context7. Keep your libraries on this computer to search them quickly.",
+  "author": "loris",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/context7/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-libraries",
+      "title": "Search Libraries",
+      "description": "Find a library on Context7, open its documentation or keep it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.context7:search-libraries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-libraries",
+      "title": "My Libraries",
+      "description": "Open the libraries you keep and bring their documentation up to date",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.context7:my-libraries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-documentation",
+      "title": "Search Documentation",
+      "description": "Look something up in one library or in all that you keep",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "libraryId",
+          "type": "text",
+          "required": false,
+          "placeholder": "Context7 library ID"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.context7:search-documentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-snippets",
+      "title": "My Snippets",
+      "description": "Find a snippet you saved, from any library",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.context7:my-snippets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "Context7 API Key",
+      "description": "Not required. Context7 answers a few requests each month without a key; one from context7.com/dashboard allows more."
+    }
+  ],
+  "replaces": [
+    "raycast.context7",
+    "b1d6e285-2471-45fb-b3e6-8636c90e1bf7"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "settings.open",
+    "ai.ask",
+    "host.quicklinks.create"
+  ],
+  "artifacts": {},
+  "files": {}
+}

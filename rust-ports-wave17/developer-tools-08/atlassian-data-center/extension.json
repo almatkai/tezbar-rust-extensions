@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.atlassian-data-center",
+  "slug": "atlassian-data-center",
+  "name": "Atlassian (Self-Hosted)",
+  "version": "0.1.0",
+  "description": "Confluence and Jira on your company's own servers: find pages, people, spaces and issues, look at boards, log work and read notifications.",
+  "author": "tofrankie",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/atlassian-data-center/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "confluence-search-content",
+      "title": "Search Contents",
+      "subtitle": "Confluence",
+      "description": "Find pages, blog posts, comments and files in Confluence",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.atlassian-data-center:confluence-search-content",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "confluence-search-user",
+      "title": "Search Users",
+      "subtitle": "Confluence",
+      "description": "Find people in Confluence by name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.atlassian-data-center:confluence-search-user",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "confluence-search-space",
+      "title": "Search Spaces",
+      "subtitle": "Confluence",
+      "description": "Find Confluence spaces by name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.atlassian-data-center:confluence-search-space",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "jira-search-issue",
+      "title": "Search Issues",
+      "subtitle": "Jira",
+      "description": "Find Jira issues, change their status and log work on them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.atlassian-data-center:jira-search-issue",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "jira-board-view",
+      "title": "Board View",
+      "subtitle": "Jira",
+      "description": "See the active sprint or the issues of a Jira board",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.atlassian-data-center:jira-board-view",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "jira-worklog-view",
+      "title": "Worklog View",
+      "subtitle": "Jira",
+      "description": "See and edit the work you logged today, this week or this month",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.atlassian-data-center:jira-worklog-view",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "jira-notification-view",
+      "title": "Notification View",
+      "subtitle": "Jira",
+      "description": "Read your notifications from Jira and mark them as read",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.atlassian-data-center:jira-notification-view",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "jira-manage-field",
+      "title": "Manage Fields",
+      "subtitle": "Jira",
+      "description": "Choose which custom fields the details of an issue show",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.atlassian-data-center:jira-manage-field",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "confluenceBaseUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "Confluence Base URL",
+      "description": "The address of your Confluence server. Needed for the Confluence commands.",
+      "placeholder": "e.g. https://confluence.example.com"
+    },
+    {
+      "name": "confluencePAT",
+      "type": "password",
+      "required": false,
+      "title": "Confluence PAT",
+      "description": "A personal access token. Confluence makes one in your profile, under Personal Access Tokens. It is sent to your Confluence server only.",
+      "placeholder": "Your Confluence Personal Access Token"
+    },
+    {
+      "name": "jiraBaseUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "Jira Base URL",
+      "description": "The address of your Jira server. Needed for the Jira commands.",
+      "placeholder": "e.g. https://jira.example.com"
+    },
+    {
+      "name": "jiraPAT",
+      "type": "password",
+      "required": false,
+      "title": "Jira PAT",
+      "description": "A personal access token. Jira makes one in your profile, under Personal Access Tokens. It is sent to your Jira server only.",
+      "placeholder": "Your Jira Personal Access Token"
+    },
+    {
+      "name": "replaceCurrentUser",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Replace currentUser",
+      "label": "Put your username into copied queries",
+      "description": "A copied query then has your username in the place of currentUser(), so it also works for others."
+    },
+    {
+      "name": "paginationSize",
+      "type": "textfield",
+      "required": true,
+      "default": "20",
+      "title": "Results per Page",
+      "description": "How many results are fetched at once, up to 200. More follow when you scroll.",
+      "placeholder": "20"
+    },
+    {
+      "name": "jiraWorkingHoursPerDay",
+      "type": "textfield",
+      "required": true,
+      "default": "8",
+      "title": "Working Hours per Day",
+      "description": "The worklog view compares each day with this number. It may have one decimal, such as 7.5.",
+      "placeholder": "8"
+    }
+  ],
+  "replaces": [
+    "raycast.atlassian-data-center",
+    "39b67f38-6684-4179-ba6c-45c8d57e7d76"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

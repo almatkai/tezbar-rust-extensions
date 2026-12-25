@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.prowlarr",
+  "slug": "prowlarr",
+  "name": "Prowlarr",
+  "version": "0.1.0",
+  "description": "Search torrent indexers with Prowlarr, copy download or magnet links, and send results to your download client.",
+  "author": "elcaten",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/prowlarr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Torrent",
+      "subtitle": "Prowlarr",
+      "description": "Search with torrent indexers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.prowlarr:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "host",
+      "type": "textfield",
+      "required": true,
+      "default": "localhost",
+      "title": "Host",
+      "description": "Hostname of the Prowlarr server",
+      "placeholder": "localhost"
+    },
+    {
+      "name": "port",
+      "type": "textfield",
+      "required": true,
+      "default": "9696",
+      "title": "Port",
+      "description": "The port of the Prowlarr server",
+      "placeholder": "9696"
+    },
+    {
+      "name": "urlBase",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "URL Base (Optional)",
+      "description": "The URL Base of the Prowlarr server"
+    },
+    {
+      "name": "protocol",
+      "type": "dropdown",
+      "required": true,
+      "default": "http",
+      "title": "Connection Type",
+      "description": "Change the connection type for the Prowlarr server",
+      "data": [
+        {
+          "value": "http",
+          "title": "HTTP"
+        },
+        {
+          "value": "https",
+          "title": "HTTPS"
+        }
+      ]
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "API Key",
+      "description": "The API key of the Prowlarr server",
+      "placeholder": "API key"
+    },
+    {
+      "name": "maxSearchResultsCount",
+      "type": "textfield",
+      "required": false,
+      "default": "100",
+      "title": "Max Search Results",
+      "description": "Maximum search results list length",
+      "placeholder": "100"
+    },
+    {
+      "name": "keepIndexerSelection",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Keep indexer selection",
+      "description": "Keep the last used indexers for the next search"
+    },
+    {
+      "name": "keepCategorySelection",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Keep category selection",
+      "description": "Keep the last used categories for the next search"
+    }
+  ],
+  "replaces": [
+    "raycast.prowlarr",
+    "20319a5c-4060-4807-955b-03fc1eb82201"
+  ],
+  "capabilities": ["clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

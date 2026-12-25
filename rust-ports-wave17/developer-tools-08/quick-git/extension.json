@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quick-git",
+  "slug": "quick-git",
+  "name": "Quick Git",
+  "version": "0.1.0",
+  "description": "Everyday Git without a terminal: see what changed, stage, commit, push and pull, and work with branches and worktrees.",
+  "author": "joshdales",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/quick-git/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "quick-git",
+      "title": "Quick Git",
+      "subtitle": "Check status and commit",
+      "description": "See the changes in your repository, stage and commit them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-git:quick-git",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "set-repo",
+      "title": "Set Quick Git Repo",
+      "subtitle": "Set the repo that you want to focus on",
+      "description": "Choose the repository that Quick Git works on",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-git:set-repo",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "repo-locations",
+      "type": "directory",
+      "required": true,
+      "default": "~/",
+      "title": "Location of git projects",
+      "description": "Your repositories are looked for in this folder and the folders below it."
+    }
+  ],
+  "replaces": [
+    "raycast.quick-git",
+    "9f311d44-5823-4efa-8e1d-9876215dda72"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "shell.openWithApp",
+    "apps.list",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

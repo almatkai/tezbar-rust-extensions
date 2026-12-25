@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rescuetime-focus-session-trigger",
+  "slug": "rescuetime-focus-session-trigger",
+  "name": "RescueTime",
+  "version": "0.1.0",
+  "description": "Start and end RescueTime Focus Sessions, see today's productivity, read daily highlights and alerts, and log highlights or offline time.",
+  "author": "TuorTheBlessed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rescuetime-focus-session-trigger/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "rescueTimeToday",
+      "title": "RescueTime Today",
+      "subtitle": "RescueTime",
+      "description": "Gets today's RescueTime status",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rescuetime-focus-session-trigger:rescueTimeToday",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "startFocusTime",
+      "title": "Start Focus Session",
+      "subtitle": "RescueTime",
+      "description": "Starts a RescueTime Focus Session of the length set in the extension settings",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rescuetime-focus-session-trigger:startFocusTime",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "endFocusTime",
+      "title": "End Focus Session",
+      "subtitle": "RescueTime",
+      "description": "Ends a Focus Session for RescueTime",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rescuetime-focus-session-trigger:endFocusTime",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "focusTimeFeed",
+      "title": "FocusTime Feed",
+      "subtitle": "Get recently triggered Focus Sessions from RescueTime",
+      "description": "Lists the Focus Sessions that RescueTime started lately",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rescuetime-focus-session-trigger:focusTimeFeed",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "alertsFeed",
+      "title": "Alerts Feed",
+      "subtitle": "Get recently triggered user-defined alerts from RescueTime",
+      "description": "Lists your own RescueTime alerts that went off lately",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rescuetime-focus-session-trigger:alertsFeed",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "dailyHighlights",
+      "title": "Daily Highlights",
+      "subtitle": "Get daily highlights from RescueTime",
+      "description": "Lists your daily highlights in RescueTime",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rescuetime-focus-session-trigger:dailyHighlights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "logDailyHighlight",
+      "title": "Log Daily Highlight",
+      "subtitle": "Log daily highlight to RescueTime",
+      "description": "Notes what you got done as a highlight in RescueTime",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rescuetime-focus-session-trigger:logDailyHighlight",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "logOfflineTime",
+      "title": "Log Offline Time",
+      "subtitle": "Log offline time to RescueTime",
+      "description": "Adds time spent away from the computer to RescueTime",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rescuetime-focus-session-trigger:logOfflineTime",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "APIkey",
+      "type": "password",
+      "required": true,
+      "title": "RescueTime API key",
+      "description": "Generated API key from RescueTime website",
+      "placeholder": "https://www.rescuetime.com/anapi/manage"
+    },
+    {
+      "name": "defaultOfflineDuration",
+      "type": "textfield",
+      "required": false,
+      "default": "60",
+      "title": "Default Offline Time Duration",
+      "description": "Default duration of offline time in minutes"
+    },
+    {
+      "name": "defaultFocusDuration",
+      "type": "textfield",
+      "required": false,
+      "default": "25",
+      "title": "Default FocusTime Duration",
+      "description": "Length of a Focus Session in minutes, or -1 for the rest of the day"
+    }
+  ],
+  "replaces": [
+    "raycast.rescuetime-focus-session-trigger",
+    "df7345ab-af68-4ecd-8b83-e478695df67f"
+  ],
+  "capabilities": ["clipboard.write", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

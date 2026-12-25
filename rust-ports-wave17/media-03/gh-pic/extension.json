@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gh-pic",
+  "slug": "gh-pic",
+  "name": "GHPic",
+  "version": "0.1.0",
+  "description": "Upload an image from your clipboard to a GitHub repository and copy its URL, for use as an image host.",
+  "author": "xiangsanliu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gh-pic/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Upload Image to Github",
+      "description": "Upload images to GitHub from clipboard",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.gh-pic:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "githubToken",
+      "type": "password",
+      "required": true,
+      "title": "Github Token",
+      "description": "Your Github Token."
+    },
+    {
+      "name": "repo",
+      "type": "textfield",
+      "required": true,
+      "title": "Repo Name",
+      "description": "Github Repository name."
+    },
+    {
+      "name": "owner",
+      "type": "textfield",
+      "required": true,
+      "title": "Repo Owner",
+      "description": "Owner of Github Repository."
+    },
+    {
+      "name": "committer",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Committer",
+      "description": "Username to display in commit message.",
+      "placeholder": "The repository owner"
+    },
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": true,
+      "title": "Email",
+      "description": "Email of committer."
+    },
+    {
+      "name": "path",
+      "type": "textfield",
+      "required": true,
+      "default": "gh-pic",
+      "title": "Path of Repo",
+      "description": "Path to store pictures in repo."
+    }
+  ],
+  "replaces": [
+    "raycast.gh-pic",
+    "527939a1-f0d2-46fc-b65e-8c1cbd6ddb7d"
+  ],
+  "capabilities": ["clipboard.read", "clipboard.write", "dialog.confirm", "selection.read", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

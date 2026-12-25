@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.drug-search",
+  "slug": "drug-search",
+  "name": "Drug Search",
+  "version": "0.1.0",
+  "description": "Look up approved drugs in the openFDA database and read what the FDA records about them.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/drug-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-drugs",
+      "title": "Search Drugs",
+      "description": "Find an FDA approved drug and see its record",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.drug-search:search-drugs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.drug-search",
+    "0d7607bd-668a-4952-8662-f2ec57f179b3"
+  ],
+  "capabilities": ["clipboard.write", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

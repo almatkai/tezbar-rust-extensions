@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lego-bricks",
+  "slug": "lego-bricks",
+  "name": "LEGO Bricks",
+  "version": "0.1.0",
+  "description": "Look up LEGO sets, parts, minifigures and colors, and see the latest set releases, using the Rebrickable API.",
+  "author": "mSarheed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lego-bricks/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "colors",
+      "title": "Show Colors",
+      "description": "Show a list of all LEGO colors",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lego-bricks:colors",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "minifigs",
+      "title": "Show Mini Figures",
+      "description": "Show a list of all LEGO mini figures",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lego-bricks:minifigs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sets",
+      "title": "Show Sets",
+      "description": "Show a list of all LEGO sets",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lego-bricks:sets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "parts",
+      "title": "Show Parts",
+      "description": "Show a list of all LEGO parts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lego-bricks:parts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "latest-sets",
+      "title": "Show Latest LEGO Sets Releases",
+      "description": "Show a list of most recent releases of LEGO sets",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lego-bricks:latest-sets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Rebrickable API Key",
+      "description": "Get your API key from https://rebrickable.com/api/v3/docs/",
+      "placeholder": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.lego-bricks",
+    "fac8f30d-3941-4801-b43c-ede503164cf7"
+  ],
+  "capabilities": ["clipboard.write", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

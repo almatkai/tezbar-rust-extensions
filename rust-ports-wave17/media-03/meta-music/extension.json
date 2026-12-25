@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.meta-music",
+  "slug": "meta-music",
+  "name": "Meta Music",
+  "version": "0.1.0",
+  "description": "View and edit the tags of audio files (MP3, FLAC, M4A, Ogg, Opus, WAV), such as title, artist, album, genre, year, composer and track number.",
+  "author": "teziovsky",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/meta-music/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-id3-tags",
+      "title": "Manage ID3 Tags",
+      "description": "View and edit the tags of your audio files",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.meta-music:manage-id3-tags",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "musicDir",
+      "type": "directory",
+      "required": false,
+      "default": "~/Music",
+      "title": "Default Music Dir",
+      "description": "The path to the music folder",
+      "placeholder": "~/Music"
+    },
+    {
+      "name": "useFinderSelection",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Selected File or Folder",
+      "label": "Start with the selected file or folder",
+      "description": "Opens the file or folder that is selected in Finder or File Explorer."
+    }
+  ],
+  "replaces": [
+    "raycast.meta-music",
+    "c0a9961d-4922-4a0a-bb78-93149ece5296"
+  ],
+  "capabilities": ["selection.read", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

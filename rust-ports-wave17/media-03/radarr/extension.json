@@ -1,0 +1,238 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.radarr",
+  "slug": "radarr",
+  "name": "Radarr",
+  "version": "0.1.0",
+  "description": "Search and add movies to Radarr, browse your library, see upcoming releases, missing and unmonitored movies, and manage the download queue.",
+  "author": "xjo_nd",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/radarr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-movies",
+      "title": "Search Movies",
+      "description": "Search and add movies to Radarr",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Movie name",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.radarr:search-movies",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upcoming-releases",
+      "title": "Upcoming Releases",
+      "description": "View upcoming movie releases",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.radarr:upcoming-releases",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "download-queue",
+      "title": "Download Queue",
+      "description": "Manage active downloads",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.radarr:download-queue",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "movie-library",
+      "title": "Movie Library",
+      "description": "Browse your movie collection",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.radarr:movie-library",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "missing-movies",
+      "title": "Missing Movies",
+      "description": "View missing or wanted movies",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.radarr:missing-movies",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unmonitored-movies",
+      "title": "Unmonitored Movies",
+      "description": "View movies that are not being monitored",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.radarr:unmonitored-movies",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "instance-status",
+      "title": "Instance Status",
+      "description": "Monitor Radarr instance connection status",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.radarr:instance-status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "primaryInstanceName",
+      "type": "textfield",
+      "required": true,
+      "default": "Main",
+      "title": "Instance Name",
+      "description": "A friendly name for your Radarr instance",
+      "placeholder": "Main Server"
+    },
+    {
+      "name": "primaryInstanceUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Radarr URL",
+      "description": "The full URL to your Radarr instance",
+      "placeholder": "http://localhost:7878"
+    },
+    {
+      "name": "primaryInstanceApiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your Radarr API key (found in Settings > General)",
+      "placeholder": "Enter your API key"
+    },
+    {
+      "name": "enableSecondaryInstance",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Enable Second Instance",
+      "label": "Enable second Radarr instance",
+      "description": "Add a second Radarr instance"
+    },
+    {
+      "name": "secondaryInstanceName",
+      "type": "textfield",
+      "required": false,
+      "title": "Second Instance Name",
+      "description": "Name for your second Radarr instance",
+      "placeholder": "Remote Server"
+    },
+    {
+      "name": "secondaryInstanceUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "Second Instance URL",
+      "description": "URL for your second Radarr instance",
+      "placeholder": "https://radarr.example.com"
+    },
+    {
+      "name": "secondaryInstanceApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Second Instance API Key",
+      "description": "API key for your second Radarr instance",
+      "placeholder": "Enter second API key"
+    },
+    {
+      "name": "activeInstance",
+      "type": "dropdown",
+      "required": false,
+      "default": "primary",
+      "title": "Active Instance",
+      "description": "Choose which Radarr instance to use by default",
+      "data": [
+        {
+          "title": "Primary Instance",
+          "value": "primary"
+        },
+        {
+          "title": "Secondary Instance",
+          "value": "secondary"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.radarr",
+    "247caffd-8c2e-4d01-9263-f219eb0f8ce7"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,197 @@
+[
+  {
+    "slug": "mlb-scores",
+    "storeId": "68128b11-ba49-4763-9a88-b705a6d86dd9",
+    "storeUrl": "https://www.raycast.com/jso8910/mlb-scores",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mlb-scores/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "searchPlayers": "view",
+      "standings": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mood",
+    "storeId": "66b8b812-32ad-4da1-9f1d-dbcd2a6c9a6d",
+    "storeUrl": "https://www.raycast.com/vyacheslav/mood",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mood/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "record-mood": "view",
+      "search-moods": "view",
+      "view-charts": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-moods"
+    ]
+  },
+  {
+    "slug": "homepage",
+    "storeId": "a9b18519-1c1a-42cf-bc82-448774415e2b",
+    "storeUrl": "https://www.raycast.com/bgiovand/homepage",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/homepage/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "services": "view",
+      "bookmarks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "drug-search",
+    "storeId": "0d7607bd-668a-4952-8662-f2ec57f179b3",
+    "storeUrl": "https://www.raycast.com/0xdhrv/drug-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/drug-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-drugs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "smartthings-connector",
+    "storeId": "01da0c6c-8526-47d6-89ff-1f930bc323f8",
+    "storeUrl": "https://www.raycast.com/IngoJ/smartthings-connector",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/smartthings-connector/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "show-lights": "view",
+      "show-location-mode": "view",
+      "show-rooms": "view",
+      "show-scenes": "view",
+      "show-all-devices": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rescuetime-focus-session-trigger",
+    "storeId": "df7345ab-af68-4ecd-8b83-e478695df67f",
+    "storeUrl": "https://www.raycast.com/TuorTheBlessed/rescuetime-focus-session-trigger",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rescuetime-focus-session-trigger/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "rescueTimeToday": "view",
+      "startFocusTime": "no-view",
+      "endFocusTime": "no-view",
+      "focusTimeFeed": "view",
+      "alertsFeed": "view",
+      "dailyHighlights": "view",
+      "logDailyHighlight": "view",
+      "logOfflineTime": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lego-bricks",
+    "storeId": "fac8f30d-3941-4801-b43c-ede503164cf7",
+    "storeUrl": "https://www.raycast.com/mSarheed/lego-bricks",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lego-bricks/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "colors": "view",
+      "minifigs": "view",
+      "sets": "view",
+      "parts": "view",
+      "latest-sets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "espn",
+    "storeId": "4104a688-e130-4173-a19a-44361e68d8d1",
+    "storeUrl": "https://www.raycast.com/khlebobul/espn",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/espn/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "macstories",
+    "storeId": "2c62eec6-c741-4cee-844e-2de254c189fd",
+    "storeUrl": "https://www.raycast.com/nicolas-marien/macstories",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/macstories/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "browse-articles": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ars-technica",
+    "storeId": "56141759-46c8-480a-9baa-98403166e389",
+    "storeUrl": "https://www.raycast.com/edwin-dd-ong/ars-technica",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ars-technica/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "thesvg",
+    "storeId": "0eb63d04-19a0-45cd-b849-84744b0bd97d",
+    "storeUrl": "https://www.raycast.com/thegdsks/thesvg",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/thesvg/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-icons": "view",
+      "search-flags": "view",
+      "search-ui-icons": "view",
+      "copy-icon": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "react-devtools",
+    "storeId": "8fc77611-1510-4f17-bb66-820941b1bfde",
+    "storeUrl": "https://www.raycast.com/gutenye/react-devtools",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/react-devtools/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "react-devtools": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

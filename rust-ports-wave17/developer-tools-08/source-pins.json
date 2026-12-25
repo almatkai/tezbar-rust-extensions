@@ -1,0 +1,90 @@
+[
+  {
+    "slug": "atlassian-data-center",
+    "storeId": "39b67f38-6684-4179-ba6c-45c8d57e7d76",
+    "storeUrl": "https://www.raycast.com/tofrankie/atlassian-data-center",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/atlassian-data-center/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "confluence-search-content": "view",
+      "confluence-search-user": "view",
+      "confluence-search-space": "view",
+      "jira-search-issue": "view",
+      "jira-board-view": "view",
+      "jira-worklog-view": "view",
+      "jira-notification-view": "view",
+      "jira-manage-field": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "context7",
+    "storeId": "b1d6e285-2471-45fb-b3e6-8636c90e1bf7",
+    "storeUrl": "https://www.raycast.com/loris/context7",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/context7/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-libraries": "view",
+      "my-libraries": "view",
+      "search-documentation": "view",
+      "my-snippets": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-libraries",
+      "get-documentation",
+      "search-my-libraries",
+      "add-library"
+    ]
+  },
+  {
+    "slug": "quick-git",
+    "storeId": "9f311d44-5823-4efa-8e1d-9876215dda72",
+    "storeUrl": "https://www.raycast.com/joshdales/quick-git",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/quick-git/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "quick-git": "view",
+      "set-repo": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "project-companion",
+    "storeId": "59cd275c-42d0-4c03-8e9f-2d0673e6c65a",
+    "storeUrl": "https://www.raycast.com/maximedaraize/project-companion",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/project-companion/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "quicksnip",
+    "storeId": "e0725e04-6959-40ec-88f2-e6192805abd1",
+    "storeUrl": "https://www.raycast.com/anders_morille/quicksnip",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/quicksnip/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "find-snippet": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

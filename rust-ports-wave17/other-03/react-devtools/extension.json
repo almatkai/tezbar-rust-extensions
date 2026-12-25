@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.react-devtools",
+  "slug": "react-devtools",
+  "name": "React DevTools",
+  "version": "0.1.0",
+  "description": "Open the standalone React DevTools without a terminal. Needs the npm package react-devtools.",
+  "author": "gutenye",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/react-devtools/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "react-devtools",
+      "title": "React Devtools",
+      "description": "Open React DevTools app",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.react-devtools:react-devtools",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.react-devtools",
+    "8fc77611-1510-4f17-bb66-820941b1bfde"
+  ],
+  "capabilities": ["shell.openWithApp"],
+  "artifacts": {},
+  "files": {}
+}

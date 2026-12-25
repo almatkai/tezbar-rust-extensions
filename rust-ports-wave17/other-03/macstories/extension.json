@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.macstories",
+  "slug": "macstories",
+  "name": "MacStories",
+  "version": "0.1.0",
+  "description": "Browse the latest MacStories articles from the MacStories JSON feed and open them in your browser.",
+  "author": "nicolas-marien",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/macstories/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "browse-articles",
+      "title": "Browse MacStories Articles",
+      "description": "List the latest articles from MacStories",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.macstories:browse-articles",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.macstories",
+    "2c62eec6-c741-4cee-844e-2de254c189fd"
+  ],
+  "capabilities": ["shell.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.homepage",
+  "slug": "homepage",
+  "name": "Homepage",
+  "version": "0.1.0",
+  "description": "View your Homepage (gethomepage.dev) self-hosted dashboard services and bookmarks and open them.",
+  "author": "bgiovand",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/homepage/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "services",
+      "title": "Show Services",
+      "subtitle": "Homepage",
+      "description": "Show your services",
+      "mode": "view",
+      "keywords": [
+        "homepage",
+        "services"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.homepage:services",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "bookmarks",
+      "title": "Show Bookmarks",
+      "subtitle": "Homepage",
+      "description": "Show your bookmarks",
+      "mode": "view",
+      "keywords": [
+        "homepage",
+        "bookmarks"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.homepage:bookmarks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "homepageUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Homepage URL",
+      "description": "The URL of your Homepage instance",
+      "placeholder": "https://example.com"
+    }
+  ],
+  "replaces": [
+    "raycast.homepage",
+    "a9b18519-1c1a-42cf-bc82-448774415e2b"
+  ],
+  "capabilities": ["settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -340,6 +340,17 @@
     "thock",
     "twitch-chat"
   ],
+  "media-03": [
+    "threads",
+    "freesound",
+    "radarr",
+    "prowlarr",
+    "meta-music",
+    "zoxide-git-projects",
+    "canva",
+    "gh-pic",
+    "re-mind"
+  ],
   "system-01": [
     "folder-cleaner",
     "gemini-cli",
@@ -348,5 +359,26 @@
     "putio",
     "buildkite",
     "namecheap"
+  ],
+  "other-03": [
+    "mlb-scores",
+    "mood",
+    "homepage",
+    "drug-search",
+    "smartthings-connector",
+    "rescuetime-focus-session-trigger",
+    "lego-bricks",
+    "espn",
+    "macstories",
+    "ars-technica",
+    "thesvg",
+    "react-devtools"
+  ],
+  "developer-tools-08": [
+    "atlassian-data-center",
+    "context7",
+    "quick-git",
+    "project-companion",
+    "quicksnip"
   ]
 }
