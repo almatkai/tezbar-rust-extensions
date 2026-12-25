@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.random-text-picker",
+  "slug": "random-text-picker",
+  "name": "Random Text Picker",
+  "version": "0.1.0",
+  "description": "Pick a random item from a list you type in, like Wheel of Names, and shuffle or sort the list.",
+  "author": "ezzylan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/random-text-picker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open Random Text Picker",
+      "description": "Keep a list and let chance pick from it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.random-text-picker:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.random-text-picker",
+    "4bca1615-b256-494f-8170-f488cb22b548"
+  ],
+  "capabilities": [
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

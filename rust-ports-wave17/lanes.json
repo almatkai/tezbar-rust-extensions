@@ -233,5 +233,20 @@
     "hide-mail",
     "shell-alias",
     "just-breathe"
+  ],
+  "web-01": [
+    "leetcode",
+    "at-profile",
+    "web3-profile",
+    "plausible-analytics",
+    "random-text-picker",
+    "random-color",
+    "ray-clicker",
+    "quip",
+    "masked-link-generator",
+    "no-as-a-service",
+    "random-us-phone-number",
+    "roll-d20",
+    "cuid-generator"
   ]
 }

@@ -1,0 +1,216 @@
+[
+  {
+    "slug": "leetcode",
+    "storeId": "a5f9ab9d-329e-488f-8292-7f3682b0428b",
+    "storeUrl": "https://www.raycast.com/justin0u0/leetcode",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/leetcode/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "daily-challenge": "view",
+      "problem-search": "view",
+      "random-problem": "view",
+      "user-profile": "view",
+      "potd-menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "at-profile",
+    "storeId": "ebc53f1b-0007-4fd3-8597-eea7ca0b2a3e",
+    "storeUrl": "https://www.raycast.com/chrismessina/at-profile",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/at-profile/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open-profile": "view",
+      "quick-open": "no-view",
+      "find-profile": "view",
+      "manage-apps": "view",
+      "history": "view",
+      "export-apps": "no-view",
+      "import-apps": "view"
+    },
+    "aiToolsNotPorted": [
+      "open",
+      "history",
+      "find-profiles"
+    ]
+  },
+  {
+    "slug": "web3-profile",
+    "storeId": "ec5a0916-b7c9-4cda-8929-42b9f292da0d",
+    "storeUrl": "https://www.raycast.com/peduarte/web3-profile",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/web3-profile/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-web3-profile": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "plausible-analytics",
+    "storeId": "0f097d27-85fa-4e88-aa2e-67923268db34",
+    "storeUrl": "https://www.raycast.com/thebrokenfinger/plausible-analytics",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/plausible-analytics/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "random-text-picker",
+    "storeId": "4bca1615-b256-494f-8170-f488cb22b548",
+    "storeUrl": "https://www.raycast.com/ezzylan/random-text-picker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/random-text-picker/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "random-color",
+    "storeId": "6e96fc35-fdb9-4285-aa87-dfc31e9e6c80",
+    "storeUrl": "https://www.raycast.com/srcrip/random-color",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/random-color/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "random-color": "no-view",
+      "select-color": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ray-clicker",
+    "storeId": "65f70da2-66cb-4fb4-a604-c22eb43c2339",
+    "storeUrl": "https://www.raycast.com/JonathanRReed/ray-clicker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ray-clicker/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "quip",
+    "storeId": "23b8ffa2-8eff-4ad4-8855-e667e8465065",
+    "storeUrl": "https://www.raycast.com/justin0u0/quip",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/quip/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "masked-link-generator",
+    "storeId": "be608b23-3aee-4181-a197-8c0eac282086",
+    "storeUrl": "https://www.raycast.com/Visual-Studio-Coder/masked-link-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/masked-link-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "no-as-a-service",
+    "storeId": "9c62867f-2615-465b-b04c-f1df642a3733",
+    "storeUrl": "https://www.raycast.com/nedini/no-as-a-service",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/no-as-a-service/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "random-no": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "random-us-phone-number",
+    "storeId": "68993663-09bd-41c4-ae4a-b1ea87b8f5d6",
+    "storeUrl": "https://www.raycast.com/yug2005/random-us-phone-number",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/random-us-phone-number/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "roll-d20",
+    "storeId": "ecfe5df2-73bc-47b9-9b9a-2f4b1fa2d566",
+    "storeUrl": "https://www.raycast.com/kayla/roll-d20",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/roll-d20/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cuid-generator",
+    "storeId": "cd3860c9-0390-4a59-81b8-1c95a5e37d2e",
+    "storeUrl": "https://www.raycast.com/dgrcode/cuid-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cuid-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "storytime",
+    "storeId": "ecc78613-beb0-4e80-9fc0-1f4c34ec4ebf",
+    "storeUrl": "https://www.raycast.com/andreaselia/storytime",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/storytime/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

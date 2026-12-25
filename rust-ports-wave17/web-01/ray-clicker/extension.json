@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ray-clicker",
+  "slug": "ray-clicker",
+  "name": "Ray Clicker",
+  "version": "0.1.0",
+  "description": "Play an idle clicker game with upgrades, prestige, achievements and random events.",
+  "author": "JonathanRReed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ray-clicker/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Ray Clicker",
+      "subtitle": "Idle Clicker Game",
+      "description": "Click for Rays, buy upgrades and let them work.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 1000,
+      "launcher": {
+        "id": "extcmd:raycast.ray-clicker:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ray-clicker",
+    "65f70da2-66cb-4fb4-a604-c22eb43c2339"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

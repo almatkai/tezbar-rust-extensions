@@ -1,0 +1,267 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.at-profile",
+  "slug": "at-profile",
+  "name": "@ Profile",
+  "version": "0.1.0",
+  "description": "Open social media profiles by username, find which sites a username exists on, and keep a history of profiles you visited.",
+  "author": "chrismessina",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/at-profile/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-profile",
+      "title": "Open Profile…",
+      "subtitle": "@ Profile",
+      "description": "Choose a name and an app, then open the page.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.at-profile:open-profile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-open",
+      "title": "Quick Open",
+      "subtitle": "@ Profile",
+      "description": "Open a profile straight from the command bar.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "profile",
+          "placeholder": "Profile",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "app",
+          "placeholder": "Platform",
+          "type": "dropdown",
+          "required": true,
+          "data": [
+            {
+              "title": "Bluesky",
+              "value": "bluesky"
+            },
+            {
+              "title": "Facebook",
+              "value": "facebook"
+            },
+            {
+              "title": "GitHub",
+              "value": "github"
+            },
+            {
+              "title": "Instagram",
+              "value": "instagram"
+            },
+            {
+              "title": "LinkedIn",
+              "value": "linkedin"
+            },
+            {
+              "title": "Raycast",
+              "value": "raycast"
+            },
+            {
+              "title": "Reddit",
+              "value": "reddit"
+            },
+            {
+              "title": "Threads",
+              "value": "threads"
+            },
+            {
+              "title": "TikTok",
+              "value": "tiktok"
+            },
+            {
+              "title": "X",
+              "value": "x"
+            },
+            {
+              "title": "YouTube Brand",
+              "value": "youtube-brand"
+            },
+            {
+              "title": "YouTube",
+              "value": "youtube"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.at-profile:quick-open",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "find-profile",
+      "title": "Find Profile",
+      "subtitle": "@ Profile",
+      "description": "See on which sites a name is in use.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "profile",
+          "placeholder": "Username",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.at-profile:find-profile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-apps",
+      "title": "Manage Apps",
+      "subtitle": "@ Profile",
+      "description": "Show or hide apps and add your own.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.at-profile:manage-apps",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "History",
+      "subtitle": "@ Profile",
+      "description": "Go back to profiles you opened or looked for.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.at-profile:history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export-apps",
+      "title": "Export Apps",
+      "subtitle": "@ Profile",
+      "description": "Save your apps and history as a YAML file.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.at-profile:export-apps",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import-apps",
+      "title": "Import Apps",
+      "subtitle": "@ Profile",
+      "description": "Add the apps and history of an exported file.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.at-profile:import-apps",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "exportDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Export Directory",
+      "description": "The folder for exported files."
+    },
+    {
+      "name": "includeNsfw",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "NSFW",
+      "label": "Include NSFW apps",
+      "description": "Lets searches and the catalog include adult sites."
+    },
+    {
+      "name": "verboseLogging",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Debug Logging",
+      "label": "Enable extra diagnostics in the console",
+      "description": "Writes each site check to the error output of the extension."
+    },
+    {
+      "name": "strictRedaction",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Strict Redaction",
+      "label": "Also hide URL query strings and fragments in logs",
+      "description": "Use it when you want to share the log with others."
+    }
+  ],
+  "replaces": [
+    "raycast.at-profile",
+    "ebc53f1b-0007-4fd3-8597-eea7ca0b2a3e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

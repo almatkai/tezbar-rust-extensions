@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.masked-link-generator",
+  "slug": "masked-link-generator",
+  "name": "Masked Link Generator",
+  "version": "0.1.0",
+  "description": "Turn a URL and title into a Markdown masked link, [title](<url>), and copy it to the clipboard.",
+  "author": "Visual-Studio-Coder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/masked-link-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Create Masked Link",
+      "description": "Copy a Markdown link made of a title and a URL.",
+      "mode": "no-view",
+      "keywords": [
+        "masked",
+        "link",
+        "generator",
+        "URL",
+        "Markdown",
+        "text",
+        "Discord",
+        "embed"
+      ],
+      "arguments": [
+        {
+          "name": "name",
+          "type": "text",
+          "placeholder": "Title",
+          "required": true
+        },
+        {
+          "name": "url",
+          "type": "text",
+          "placeholder": "URL",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.masked-link-generator:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.masked-link-generator",
+    "be608b23-3aee-4181-a197-8c0eac282086"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

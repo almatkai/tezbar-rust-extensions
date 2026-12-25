@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quip",
+  "slug": "quip",
+  "name": "Quip",
+  "version": "0.1.0",
+  "description": "Search Quip documents and view them using your Quip personal access token.",
+  "author": "justin0u0",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/quip/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Document Search",
+      "subtitle": "Quip",
+      "description": "Find and read your Quip documents.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "onlyMatchTitles",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Only Match Titles",
+          "description": "Search only the titles, which is faster than searching the text."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.quip:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "personalAccessToken",
+      "type": "password",
+      "required": true,
+      "title": "Personal Access Token",
+      "description": "Create one at https://quip.com/dev/token."
+    },
+    {
+      "name": "endpoint",
+      "type": "textfield",
+      "required": false,
+      "default": "https://platform.quip.com",
+      "title": "Quip endpoint",
+      "description": "The API address. Change it only if your company has its own."
+    }
+  ],
+  "replaces": [
+    "raycast.quip",
+    "23b8ffa2-8eff-4ad4-8855-e667e8465065"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

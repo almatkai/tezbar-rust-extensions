@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.roll-d20",
+  "slug": "roll-d20",
+  "name": "Roll D20",
+  "version": "0.1.0",
+  "description": "Roll a d20 die and show a random number between 1 and 20.",
+  "author": "kayla",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/roll-d20/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Roll D20",
+      "description": "Roll a twenty-sided die and see the number.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.roll-d20:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.roll-d20",
+    "ecfe5df2-73bc-47b9-9b9a-2f4b1fa2d566"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

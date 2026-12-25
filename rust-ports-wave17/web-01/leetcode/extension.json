@@ -1,0 +1,256 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.leetcode",
+  "slug": "leetcode",
+  "name": "LeetCode",
+  "version": "0.1.0",
+  "description": "View the LeetCode daily challenge, search problems, pick a random problem by difficulty or topic, and see user profile stats.",
+  "author": "justin0u0",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/leetcode/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "daily-challenge",
+      "title": "View LeetCode Daily Challenge",
+      "subtitle": "LeetCode",
+      "description": "Read the problem of the day.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.leetcode:daily-challenge",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "problem-search",
+      "title": "Search LeetCode Problems",
+      "subtitle": "LeetCode",
+      "description": "Find a problem and read it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.leetcode:problem-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "random-problem",
+      "title": "Pick a Random LeetCode Problem",
+      "subtitle": "LeetCode",
+      "description": "Get a problem by chance, of the difficulty, category and topic you want.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.leetcode:random-problem",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "user-profile",
+      "title": "View LeetCode User Profile",
+      "subtitle": "LeetCode",
+      "description": "See what a user has solved, the streak and the contest rating.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "username",
+          "placeholder": "username",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.leetcode:user-profile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "potd-menu-bar",
+      "title": "Daily Challenge Status",
+      "subtitle": "LeetCode",
+      "description": "Keep the daily challenge and its remaining time in the menu bar or tray.",
+      "mode": "menu-bar",
+      "interval": "15m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.leetcode:potd-menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": false,
+      "title": "LeetCode Username",
+      "description": "Whose solutions the menu bar item checks, and whose profile opens when you type no name."
+    },
+    {
+      "name": "defaultLanguage",
+      "type": "dropdown",
+      "required": false,
+      "default": "python3",
+      "title": "Default Programming Language",
+      "description": "The language of the code template that is offered first.",
+      "data": [
+        {
+          "title": "Python3",
+          "value": "python3"
+        },
+        {
+          "title": "Python 2",
+          "value": "python"
+        },
+        {
+          "title": "JavaScript",
+          "value": "javascript"
+        },
+        {
+          "title": "TypeScript",
+          "value": "typescript"
+        },
+        {
+          "title": "Java",
+          "value": "java"
+        },
+        {
+          "title": "C++",
+          "value": "cpp"
+        },
+        {
+          "title": "C",
+          "value": "c"
+        },
+        {
+          "title": "C#",
+          "value": "csharp"
+        },
+        {
+          "title": "Go",
+          "value": "golang"
+        },
+        {
+          "title": "Rust",
+          "value": "rust"
+        },
+        {
+          "title": "Kotlin",
+          "value": "kotlin"
+        },
+        {
+          "title": "Swift",
+          "value": "swift"
+        },
+        {
+          "title": "Ruby",
+          "value": "ruby"
+        },
+        {
+          "title": "PHP",
+          "value": "php"
+        },
+        {
+          "title": "Dart",
+          "value": "dart"
+        },
+        {
+          "title": "Scala",
+          "value": "scala"
+        },
+        {
+          "title": "Elixir",
+          "value": "elixir"
+        },
+        {
+          "title": "Erlang",
+          "value": "erlang"
+        },
+        {
+          "title": "Racket",
+          "value": "racket"
+        }
+      ]
+    },
+    {
+      "name": "showProblemStats",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Problem Stats",
+      "label": "Show difficulty, likes, dislikes, and acceptance rate",
+      "description": "Adds these numbers to a problem."
+    },
+    {
+      "name": "showProblemRatings",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Problem Ratings",
+      "label": "Show zerotrac difficulty ratings",
+      "description": "Adds the community's rating of contest problems, from the zerotrac project."
+    },
+    {
+      "name": "showTopicTags",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Topic Tags",
+      "label": "Show topic tags in the problem preview",
+      "description": "Tags like Hash Table can give the solution away, so they are off at first."
+    }
+  ],
+  "replaces": [
+    "raycast.leetcode",
+    "a5f9ab9d-329e-488f-8292-7f3682b0428b"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

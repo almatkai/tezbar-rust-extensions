@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.plausible-analytics",
+  "slug": "plausible-analytics",
+  "name": "Plausible Analytics",
+  "version": "0.1.0",
+  "description": "See a quick overview of your Plausible Analytics website stats for the last 30 days and open the full dashboard.",
+  "author": "thebrokenfinger",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/plausible-analytics/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open Plausible Analytics",
+      "description": "See the visitors of your websites.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.plausible-analytics:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The key that reads your stats.",
+      "placeholder": "Find at https://plausible.io/settings#api-keys"
+    },
+    {
+      "name": "hostedDomain",
+      "type": "textfield",
+      "required": false,
+      "title": "Self-hosted domain",
+      "description": "The address of your own Plausible server, if you run one.",
+      "placeholder": "https://my-plausible-instance.com"
+    }
+  ],
+  "replaces": [
+    "raycast.plausible-analytics",
+    "0f097d27-85fa-4e88-aa2e-67923268db34"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

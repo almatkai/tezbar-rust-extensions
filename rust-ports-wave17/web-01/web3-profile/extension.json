@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.web3-profile",
+  "slug": "web3-profile",
+  "name": "Web3 Profile",
+  "version": "0.1.0",
+  "description": "Search Ethereum ENS names and view their profile: avatar, description, address and social links.",
+  "author": "peduarte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/web3-profile/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-web3-profile",
+      "title": "Search Profiles",
+      "subtitle": "Web3",
+      "description": "Find an ENS name and see its profile.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.web3-profile:search-web3-profile",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.web3-profile",
+    "ec5a0916-b7c9-4cda-8929-42b9f292da0d"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

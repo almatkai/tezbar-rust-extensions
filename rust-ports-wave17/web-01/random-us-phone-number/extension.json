@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.random-us-phone-number",
+  "slug": "random-us-phone-number",
+  "name": "Random US Phone Number",
+  "version": "0.1.0",
+  "description": "Generate a random US phone number and copy or paste it into the frontmost app.",
+  "author": "yug2005",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/random-us-phone-number/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Random Number",
+      "description": "Make up a US phone number, then copy or paste it.",
+      "mode": "no-view",
+      "keywords": [
+        "create",
+        "mobile",
+        "phone"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.random-us-phone-number:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "copy",
+      "title": "Default Action",
+      "description": "What happens to the new number.",
+      "data": [
+        {
+          "value": "copy",
+          "title": "Copy"
+        },
+        {
+          "value": "paste",
+          "title": "Paste"
+        }
+      ]
+    },
+    {
+      "name": "includeAreaCode",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Area Code",
+      "label": "Include Area Code",
+      "description": "Puts the country code +1 before the number."
+    }
+  ],
+  "replaces": [
+    "raycast.random-us-phone-number",
+    "68993663-09bd-41c4-ae4a-b1ea87b8f5d6"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

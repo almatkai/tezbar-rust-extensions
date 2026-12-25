@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.random-color",
+  "slug": "random-color",
+  "name": "Random Color",
+  "version": "0.1.0",
+  "description": "Generate a random HEX color and copy or paste it, or pick one from a set of random colors.",
+  "author": "srcrip",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/random-color/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "random-color",
+      "title": "Copy Random Color",
+      "description": "Copy or paste a random HEX color.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.random-color:random-color",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "select-color",
+      "title": "Select Color",
+      "description": "See several random colors and take one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.random-color:select-color",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "copy",
+      "title": "Primary Action",
+      "description": "What Copy Random Color does with the color.",
+      "data": [
+        {
+          "title": "Paste to Active App",
+          "value": "paste"
+        },
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.random-color",
+    "6e96fc35-fdb9-4285-aa87-dfc31e9e6c80"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

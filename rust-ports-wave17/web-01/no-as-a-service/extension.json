@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.no-as-a-service",
+  "slug": "no-as-a-service",
+  "name": "No as a Service",
+  "version": "0.1.0",
+  "description": "Get a random creative excuse to say no to a request, then copy or paste it. Inspired by No as a Service.",
+  "author": "nedini",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/no-as-a-service/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "random-no",
+      "title": "Random No",
+      "subtitle": "No as a Service",
+      "description": "Get an excuse for saying no.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.no-as-a-service:random-no",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.no-as-a-service",
+    "9c62867f-2615-465b-b04c-f1df642a3733"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}
