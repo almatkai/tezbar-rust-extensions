@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.google-books",
+  "slug": "google-books",
+  "name": "Google Books",
+  "version": "0.1.0",
+  "description": "Search Google Books and see author, publisher, ISBN, pages, rating and price, as a list or as covers.",
+  "author": "aparandeh",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/google-books/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Books",
+      "subtitle": "Google Books",
+      "description": "Search books by title, author or subject",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.google-books:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "Google Books API Key",
+      "description": "Your own key for the Books API, free in the Google Cloud console. Without it, searches share a public quota that is often used up.",
+      "placeholder": "AIza..."
+    }
+  ],
+  "replaces": [
+    "raycast.google-books",
+    "0d433601-466d-4e67-934e-5a7593fd6928"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeImage",
+    "shell.reveal",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

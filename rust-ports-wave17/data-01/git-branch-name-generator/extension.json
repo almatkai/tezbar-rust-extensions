@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.git-branch-name-generator",
+  "slug": "git-branch-name-generator",
+  "name": "Git Branch Name Generator",
+  "version": "0.1.0",
+  "description": "Turn a sentence into a Git branch name, with a prefix such as feature, bug or chore.",
+  "author": "mbonner",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/git-branch-name-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Generate Git Branch Name",
+      "description": "Make a branch name from a sentence and copy it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.git-branch-name-generator:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.git-branch-name-generator",
+    "0f516a6f-fbb7-4d63-b415-493c9f98ad88"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

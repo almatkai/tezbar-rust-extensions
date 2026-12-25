@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.say-no-to-notch",
+  "slug": "say-no-to-notch",
+  "name": "Say No to Notch",
+  "version": "0.1.0",
+  "description": "Hide or show the notch of a MacBook with the app Say No to Notch.",
+  "author": "honghao",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/say-no-to-notch/",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "toggle",
+      "title": "Toggle Notch",
+      "subtitle": "Say No to Notch",
+      "description": "Hide or show the notch",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.say-no-to-notch:toggle",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "disable",
+      "title": "Remove Notch",
+      "subtitle": "Say No to Notch",
+      "description": "Hide the notch",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.say-no-to-notch:disable",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "enable",
+      "title": "Restore Notch",
+      "subtitle": "Say No to Notch",
+      "description": "Show the notch",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.say-no-to-notch:enable",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.say-no-to-notch",
+    "814cd562-c5da-410e-a2d4-ff39629b3c2b"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "apps.list"
+  ],
+  "artifacts": {},
+  "files": {}
+}

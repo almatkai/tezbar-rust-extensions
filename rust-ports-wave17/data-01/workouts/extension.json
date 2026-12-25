@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.workouts",
+  "slug": "workouts",
+  "name": "Workouts",
+  "version": "0.1.0",
+  "description": "See your Strava workouts and routes, add activities, keep totals in the menu bar, and calculate pace.",
+  "author": "samuelkraft",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/workouts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "workouts",
+      "title": "Search Workouts",
+      "description": "See your workouts and their splits",
+      "mode": "view",
+      "keywords": [
+        "strava",
+        "activities",
+        "exercise"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.workouts:workouts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createActivity",
+      "title": "Create Activity",
+      "description": "Add an activity to Strava by hand",
+      "mode": "view",
+      "keywords": [
+        "strava",
+        "activities",
+        "exercise"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.workouts:createActivity",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "leaderboard",
+      "title": "Weekly Leaderboard",
+      "description": "Open the weekly leaderboards of your clubs",
+      "mode": "view",
+      "keywords": [
+        "strava",
+        "activities",
+        "exercise"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.workouts:leaderboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "routes",
+      "title": "Search Routes",
+      "description": "See your routes and download them as GPX or TCX",
+      "mode": "view",
+      "keywords": [
+        "strava",
+        "routes",
+        "exercise"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.workouts:routes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menubar-totals",
+      "title": "Workouts Totals",
+      "description": "Show your distance totals in the menu bar",
+      "mode": "menu-bar",
+      "keywords": [
+        "strava",
+        "activities",
+        "exercise"
+      ],
+      "interval": "12h",
+      "preferences": [
+        {
+          "name": "primary_sport",
+          "type": "dropdown",
+          "required": true,
+          "default": "Run",
+          "title": "Primary Sport",
+          "description": "The sport whose total is shown in the menu bar",
+          "data": [
+            {
+              "value": "Run",
+              "title": "Run"
+            },
+            {
+              "value": "Ride",
+              "title": "Ride"
+            },
+            {
+              "value": "Swim",
+              "title": "Swim"
+            }
+          ]
+        },
+        {
+          "name": "primary_stat",
+          "type": "dropdown",
+          "required": true,
+          "default": "recent",
+          "title": "Primary Stat",
+          "description": "The period whose total is shown in the menu bar",
+          "data": [
+            {
+              "value": "week",
+              "title": "This week"
+            },
+            {
+              "value": "recent",
+              "title": "Last 4 weeks"
+            },
+            {
+              "value": "year",
+              "title": "This Year"
+            },
+            {
+              "value": "all",
+              "title": "All time"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workouts:menubar-totals",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "calculator",
+      "title": "Calculate Time or Pace",
+      "description": "Calculate the pace for a time, or the time for a pace",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.workouts:calculator",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "distance_unit",
+      "type": "dropdown",
+      "required": true,
+      "default": "km",
+      "title": "Distance Unit",
+      "description": "Unit for distances",
+      "data": [
+        {
+          "value": "km",
+          "title": "Kilometers"
+        },
+        {
+          "value": "mi",
+          "title": "Miles"
+        }
+      ]
+    },
+    {
+      "name": "strava_client_id",
+      "type": "textfield",
+      "required": true,
+      "title": "Strava Client ID",
+      "description": "The ID of your own Strava application, from strava.com/settings/api. Strava asks for a paid subscription to create one. Set its Authorization Callback Domain to localhost."
+    },
+    {
+      "name": "strava_client_secret",
+      "type": "password",
+      "required": true,
+      "title": "Strava Client Secret",
+      "description": "The secret of the same Strava application"
+    }
+  ],
+  "replaces": [
+    "raycast.workouts",
+    "e7c677b5-5a43-4094-96a5-4fffffdfdc72"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "shell.reveal",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

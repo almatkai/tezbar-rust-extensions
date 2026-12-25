@@ -1,0 +1,195 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ethereum-utils",
+  "slug": "ethereum-utils",
+  "name": "Ethereum Utils — EVM Development",
+  "version": "0.1.0",
+  "description": "Tools for Ethereum developers: convert units, check addresses, encode and decode ABI data, look up signatures, chains and ENS names.",
+  "author": "destiner",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ethereum-utils/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert-decimals",
+      "title": "Convert Decimal Units",
+      "subtitle": "Ethereum (EVM) Utils",
+      "description": "Convert an amount between wei, gwei, ether and more",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ethereum-utils:convert-decimals",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "checksum-address",
+      "title": "Checksum Address",
+      "subtitle": "Ethereum (EVM) Utils",
+      "description": "Check an address and correct its upper and lower case",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ethereum-utils:checksum-address",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-chains",
+      "title": "Search Chains",
+      "subtitle": "Ethereum (EVM) Utils",
+      "description": "Find a chain by name, coin or number",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.ethereum-utils:search-chains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "decode-function-signature",
+      "title": "Decode Function Signature",
+      "subtitle": "Ethereum (EVM) Utils",
+      "description": "Find the function behind a four-byte hash",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.ethereum-utils:decode-function-signature",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "decode-event-topic",
+      "title": "Decode Event Topic",
+      "subtitle": "Ethereum (EVM) Utils",
+      "description": "Find the event behind a topic",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.ethereum-utils:decode-event-topic",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "decode-abi",
+      "title": "Decode ABI",
+      "subtitle": "Ethereum (EVM) Utils",
+      "description": "Read call data, event data or constructor data with an ABI",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ethereum-utils:decode-abi",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "encode-abi",
+      "title": "Encode ABI",
+      "subtitle": "Ethereum (EVM) Utils",
+      "description": "Make call data, event data or constructor data with an ABI",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ethereum-utils:encode-abi",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "resolve-name",
+      "title": "Resolve Name",
+      "subtitle": "Ethereum (EVM) Utils",
+      "description": "Look up the address and records of an ENS name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ethereum-utils:resolve-name",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "etherscan",
+      "title": "Search on Etherscan",
+      "subtitle": "Ethereum (EVM) Utils",
+      "description": "Search an address, transaction or token on a block explorer",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ethereum-utils:etherscan",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ethereum-utils",
+    "e7f939f5-9c41-4bf3-b3e8-057b0672a91f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read"
+  ],
+  "artifacts": {},
+  "files": {}
+}

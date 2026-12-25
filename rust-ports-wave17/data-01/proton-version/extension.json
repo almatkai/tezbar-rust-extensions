@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.proton-version",
+  "slug": "proton-version",
+  "name": "Proton Version",
+  "version": "0.1.0",
+  "description": "See the current versions of the Proton web apps and of Proton Mail Bridge.",
+  "author": "flavien.bonvin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/proton-version/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "proton-version",
+      "title": "Proton Version",
+      "description": "See the versions of the Proton web apps",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.proton-version:proton-version",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "proton-version-beta",
+      "title": "Proton Version Beta",
+      "description": "See the beta versions of the Proton web apps",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.proton-version:proton-version-beta",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "proton-version-bridge",
+      "title": "Proton Bridge Version",
+      "description": "See the newest releases of Proton Mail Bridge",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.proton-version:proton-version-bridge",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.proton-version",
+    "25401c5e-64a7-4c00-810a-972c682ea668"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

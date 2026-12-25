@@ -1,0 +1,207 @@
+[
+  {
+    "slug": "pokedex",
+    "storeId": "a2cd0c72-8b73-4610-b0d9-f838a519fccf",
+    "storeUrl": "https://www.raycast.com/anhthang/pokedex",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pokedex/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "pokemon": "view",
+      "regional_pokedex": "view",
+      "type_chart": "view",
+      "weakness": "view",
+      "ability": "view",
+      "nature": "view",
+      "move": "view",
+      "item": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "google-books",
+    "storeId": "0d433601-466d-4e67-934e-5a7593fd6928",
+    "storeUrl": "https://www.raycast.com/aparandeh/google-books",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/google-books/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "workouts",
+    "storeId": "e7c677b5-5a43-4094-96a5-4fffffdfdc72",
+    "storeUrl": "https://www.raycast.com/samuelkraft/workouts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/workouts/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "workouts": "view",
+      "createActivity": "view",
+      "leaderboard": "view",
+      "routes": "view",
+      "menubar-totals": "menu-bar",
+      "calculator": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-activities",
+      "get-latest-activity",
+      "get-clubs",
+      "get-club-leaderboard",
+      "get-routes",
+      "get-totals"
+    ]
+  },
+  {
+    "slug": "ethereum-utils",
+    "storeId": "e7f939f5-9c41-4bf3-b3e8-057b0672a91f",
+    "storeUrl": "https://www.raycast.com/destiner/ethereum-utils",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ethereum-utils/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "convert-decimals": "view",
+      "checksum-address": "view",
+      "search-chains": "view",
+      "decode-function-signature": "view",
+      "decode-event-topic": "view",
+      "decode-abi": "view",
+      "encode-abi": "view",
+      "resolve-name": "view",
+      "etherscan": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "proton-version",
+    "storeId": "25401c5e-64a7-4c00-810a-972c682ea668",
+    "storeUrl": "https://www.raycast.com/flavien.bonvin/proton-version",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/proton-version/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "proton-version": "view",
+      "proton-version-beta": "view",
+      "proton-version-bridge": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "obs-control",
+    "storeId": "d3936471-5a5b-4ed5-b86c-4001fd3a0fdf",
+    "storeUrl": "https://www.raycast.com/Yukai/obs-control",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/obs-control/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "set-scene": "view",
+      "toggle-stream": "no-view",
+      "start-stream": "no-view",
+      "stop-stream": "no-view",
+      "toggle-virtual-cam": "no-view",
+      "start-virtual-cam": "no-view",
+      "stop-virtual-cam": "no-view",
+      "toggle-recording": "no-view",
+      "start-recording": "no-view",
+      "stop-recording": "no-view",
+      "toggle-pause-recording": "no-view",
+      "pause-recording": "no-view",
+      "resume-recording": "no-view",
+      "toggle-studio-mode": "no-view",
+      "toggle-scene-items": "view",
+      "toggle-replay-buffer": "no-view",
+      "start-replay-buffer": "no-view",
+      "stop-replay-buffer": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "monkeytype",
+    "storeId": "b7ac1739-4b70-4709-8272-8f9ca3f8966f",
+    "storeUrl": "https://www.raycast.com/radouane-tamouss/monkeytype",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/monkeytype/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "git-branch-name-generator",
+    "storeId": "0f516a6f-fbb7-4d63-b415-493c9f98ad88",
+    "storeUrl": "https://www.raycast.com/mbonner/git-branch-name-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/git-branch-name-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "stoicquotes",
+    "storeId": "61eb0489-f769-4f63-910b-408d474ef564",
+    "storeUrl": "https://www.raycast.com/rrajath/stoicquotes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/stoicquotes/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "say-no-to-notch",
+    "storeId": "814cd562-c5da-410e-a2d4-ff39629b3c2b",
+    "storeUrl": "https://www.raycast.com/honghao/say-no-to-notch",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/say-no-to-notch/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "toggle": "no-view",
+      "disable": "no-view",
+      "enable": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "duckduckgo-email",
+    "storeId": "417de97d-43f5-4354-94c9-c1291b24b5ef",
+    "storeUrl": "https://www.raycast.com/Hugo-Persson/duckduckgo-email",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/duckduckgo-email/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

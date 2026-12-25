@@ -1,0 +1,355 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pokedex",
+  "slug": "pokedex",
+  "name": "Pokédex",
+  "version": "0.1.0",
+  "description": "Look up Pokémon, their stats, moves, evolutions and places, plus types, weaknesses, abilities, natures and items.",
+  "author": "anhthang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pokedex/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "pokemon",
+      "title": "Pokédex",
+      "subtitle": "Pokémon",
+      "description": "Browse all Pokémon and open a profile",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Pokémon name or number",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pokedex:pokemon",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "regional_pokedex",
+      "title": "Regional Pokédex",
+      "subtitle": "Pokémon",
+      "description": "Browse the Pokémon of one region",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Pokémon name or number",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pokedex:regional_pokedex",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "type_chart",
+      "title": "Type Chart",
+      "subtitle": "Mechanics",
+      "description": "See what each type is strong and weak against",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Type name",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pokedex:type_chart",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "weakness",
+      "title": "Weaknesses",
+      "subtitle": "Mechanics",
+      "description": "See which types hurt a Pokémon most",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Pokémon name",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pokedex:weakness",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ability",
+      "title": "Abilities",
+      "subtitle": "Mechanics",
+      "description": "Look up what an ability does",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Ability name",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pokedex:ability",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "nature",
+      "title": "Nature",
+      "subtitle": "Mechanics",
+      "description": "See which stat a nature raises and which it lowers",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Nature name",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pokedex:nature",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "move",
+      "title": "Moves",
+      "subtitle": "Mechanics",
+      "description": "Look up moves and who learns them",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Move name",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pokedex:move",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "item",
+      "title": "Items",
+      "subtitle": "Mechanics",
+      "description": "Look up items, their effects and prices",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Item name",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pokedex:item",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": false,
+      "default": "9",
+      "title": "Preferred Language",
+      "description": "Language of names and texts. English fills in where a translation is missing.",
+      "data": [
+        {
+          "title": "Simplified Chinese",
+          "value": "12"
+        },
+        {
+          "title": "Traditional Chinese",
+          "value": "4"
+        },
+        {
+          "title": "English",
+          "value": "9"
+        },
+        {
+          "title": "French",
+          "value": "5"
+        },
+        {
+          "title": "German",
+          "value": "6"
+        },
+        {
+          "title": "Italian",
+          "value": "8"
+        },
+        {
+          "title": "Japanese",
+          "value": "1"
+        },
+        {
+          "title": "Korean",
+          "value": "3"
+        },
+        {
+          "title": "Spanish",
+          "value": "7"
+        }
+      ]
+    },
+    {
+      "name": "duration",
+      "type": "dropdown",
+      "required": false,
+      "default": "7",
+      "title": "Data Cache Duration",
+      "description": "How long downloaded data is kept on this computer.",
+      "data": [
+        {
+          "title": "No Caching",
+          "value": "0"
+        },
+        {
+          "title": "1 Day",
+          "value": "1"
+        },
+        {
+          "title": "3 Days",
+          "value": "3"
+        },
+        {
+          "title": "1 Week",
+          "value": "7"
+        },
+        {
+          "title": "2 Weeks",
+          "value": "14"
+        },
+        {
+          "title": "1 Month",
+          "value": "30"
+        }
+      ]
+    },
+    {
+      "name": "artwork",
+      "type": "dropdown",
+      "required": false,
+      "default": "official",
+      "title": "Artwork Style",
+      "description": "Where the pictures come from.",
+      "data": [
+        {
+          "title": "Official Artwork",
+          "value": "official"
+        },
+        {
+          "title": "Black & White Sprites",
+          "value": "bw"
+        },
+        {
+          "title": "Scarlet & Violet Sprites",
+          "value": "sv"
+        },
+        {
+          "title": "Pokémon GO",
+          "value": "go"
+        }
+      ]
+    },
+    {
+      "name": "shiny",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Appearance",
+      "label": "Show Shiny Sprites",
+      "description": "Show shiny colors where such pictures exist."
+    }
+  ],
+  "replaces": [
+    "raycast.pokedex",
+    "a2cd0c72-8b73-4610-b0d9-f838a519fccf"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

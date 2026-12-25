@@ -1,0 +1,382 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.obs-control",
+  "slug": "obs-control",
+  "name": "OBS Control",
+  "version": "0.1.0",
+  "description": "Control OBS Studio: switch scenes, stream, record, and use the virtual camera and the replay buffer.",
+  "author": "Yukai",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/obs-control/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "set-scene",
+      "title": "Set Scene",
+      "subtitle": "OBS Control",
+      "description": "Switch to another scene",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "sceneName",
+          "placeholder": "Scene Name",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:set-scene",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-stream",
+      "title": "Toggle Stream",
+      "subtitle": "OBS Control",
+      "description": "Go live, or stop the stream",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:toggle-stream",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-stream",
+      "title": "Start Stream",
+      "subtitle": "OBS Control",
+      "description": "Go live",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:start-stream",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-stream",
+      "title": "Stop Stream",
+      "subtitle": "OBS Control",
+      "description": "Stop the stream",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:stop-stream",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-virtual-cam",
+      "title": "Toggle Virtual Camera",
+      "subtitle": "OBS Control",
+      "description": "Turn the virtual camera on or off",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:toggle-virtual-cam",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-virtual-cam",
+      "title": "Start Virtual Camera",
+      "subtitle": "OBS Control",
+      "description": "Turn the virtual camera on",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:start-virtual-cam",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-virtual-cam",
+      "title": "Stop Virtual Camera",
+      "subtitle": "OBS Control",
+      "description": "Turn the virtual camera off",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:stop-virtual-cam",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-recording",
+      "title": "Toggle Recording",
+      "subtitle": "OBS Control",
+      "description": "Start or stop recording",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:toggle-recording",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-recording",
+      "title": "Start Recording",
+      "subtitle": "OBS Control",
+      "description": "Start recording",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:start-recording",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-recording",
+      "title": "Stop Recording",
+      "subtitle": "OBS Control",
+      "description": "Stop recording and save the file",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:stop-recording",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-pause-recording",
+      "title": "Toggle Pause Recording",
+      "subtitle": "OBS Control",
+      "description": "Pause or resume the recording",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:toggle-pause-recording",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pause-recording",
+      "title": "Pause Recording",
+      "subtitle": "OBS Control",
+      "description": "Pause the recording",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:pause-recording",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "resume-recording",
+      "title": "Resume Recording",
+      "subtitle": "OBS Control",
+      "description": "Resume the recording",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:resume-recording",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-studio-mode",
+      "title": "Toggle Studio Mode",
+      "subtitle": "OBS Control",
+      "description": "Turn studio mode on or off",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:toggle-studio-mode",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-scene-items",
+      "title": "Toggle Scene Items",
+      "subtitle": "OBS Control",
+      "description": "Show, hide or lock items of the current scene",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:toggle-scene-items",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-replay-buffer",
+      "title": "Toggle Replay Buffer",
+      "subtitle": "OBS Control",
+      "description": "Turn the replay buffer on or off",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:toggle-replay-buffer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-replay-buffer",
+      "title": "Start Replay Buffer",
+      "subtitle": "OBS Control",
+      "description": "Turn the replay buffer on",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:start-replay-buffer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-replay-buffer",
+      "title": "Stop Replay Buffer",
+      "subtitle": "OBS Control",
+      "description": "Turn the replay buffer off",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-control:stop-replay-buffer",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "obs-url",
+      "type": "textfield",
+      "required": false,
+      "default": "ws://localhost:4455",
+      "title": "OBS Websocket URL",
+      "description": "Address of the WebSocket server in OBS"
+    },
+    {
+      "name": "obs-password",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "OBS Websocket Password",
+      "description": "Password of the WebSocket server. In OBS: Tools, WebSocket Server Settings."
+    }
+  ],
+  "replaces": [
+    "raycast.obs-control",
+    "d3936471-5a5b-4ed5-b86c-4001fd3a0fdf"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "apps.list",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

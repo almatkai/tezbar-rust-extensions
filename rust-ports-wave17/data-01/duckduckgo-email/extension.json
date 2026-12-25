@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.duckduckgo-email",
+  "slug": "duckduckgo-email",
+  "name": "DuckDuckGo Email",
+  "version": "0.1.0",
+  "description": "Make a new private address with DuckDuckGo Email Protection and copy it.",
+  "author": "Hugo-Persson",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/duckduckgo-email/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Generate Email Alias",
+      "description": "Make a private address and copy it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.duckduckgo-email:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "textfield",
+      "required": true,
+      "title": "DuckDuckGo Token",
+      "description": "The token of your DuckDuckGo Email Protection account"
+    }
+  ],
+  "replaces": [
+    "raycast.duckduckgo-email",
+    "417de97d-43f5-4354-94c9-c1291b24b5ef"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

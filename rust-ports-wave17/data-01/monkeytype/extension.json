@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.monkeytype",
+  "slug": "monkeytype",
+  "name": "Monkeytype",
+  "version": "0.1.0",
+  "description": "Open the typing test, account, leaderboards or settings of Monkeytype.",
+  "author": "radouane-tamouss",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/monkeytype/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open Monkeytype",
+      "subtitle": "Typing Test",
+      "description": "Open a page of Monkeytype",
+      "mode": "view",
+      "keywords": [
+        "monkeytype",
+        "typing",
+        "wpm",
+        "speed",
+        "test",
+        "stats",
+        "leaderboard",
+        "settings",
+        "practice",
+        "keyboard",
+        "accuracy",
+        "typing test"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.monkeytype:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.monkeytype",
+    "b7ac1739-4b70-4709-8272-8f9ca3f8966f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}
