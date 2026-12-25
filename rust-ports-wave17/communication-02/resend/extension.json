@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.resend",
+  "slug": "resend",
+  "name": "Resend",
+  "version": "0.1.0",
+  "description": "Send mail with Resend, read what arrived, answer inbox threads, and look after domains, API keys, contacts and segments.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/resend/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "api_keys",
+      "title": "API Keys",
+      "subtitle": "Resend",
+      "description": "List your API keys, add one or delete one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.resend:api_keys",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "domains",
+      "title": "Domains",
+      "subtitle": "Resend",
+      "description": "See your sending domains and their DNS records, add, verify or remove them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.resend:domains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "emails",
+      "title": "Emails",
+      "subtitle": "Resend",
+      "description": "Look at the mails you sent and how delivery went, and write a new one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.resend:emails",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "received-emails",
+      "title": "Received Emails",
+      "subtitle": "Resend",
+      "description": "Read mail that reached your domains and get its attachments.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.resend:received-emails",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "inboxes",
+      "title": "Inboxes",
+      "subtitle": "Resend",
+      "description": "Go through the threads of your inboxes: search, read, sort and answer.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.resend:inboxes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "contacts",
+      "title": "Contacts",
+      "subtitle": "Resend",
+      "description": "Keep your contacts up to date and sort them into segments.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.resend:contacts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "careers",
+      "title": "Careers",
+      "subtitle": "Resend",
+      "description": "See which jobs Resend offers and send an application.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.resend:careers",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": false,
+      "title": "API Key",
+      "description": "Create one at https://resend.com/api-keys. Full access is needed for everything but sending.",
+      "placeholder": "re_123456789"
+    },
+    {
+      "name": "sender_name",
+      "type": "textfield",
+      "required": false,
+      "title": "Sender Name",
+      "description": "The name that new mails are filled in with.",
+      "placeholder": "John Doe"
+    },
+    {
+      "name": "sender_email",
+      "type": "textfield",
+      "required": false,
+      "title": "Sender Email",
+      "description": "The address that new mails are filled in with.",
+      "placeholder": "john@example.com"
+    }
+  ],
+  "replaces": [
+    "raycast.resend",
+    "6b249c7e-f71c-4036-b710-a7112e807e5e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

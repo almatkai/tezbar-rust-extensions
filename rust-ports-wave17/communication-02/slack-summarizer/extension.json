@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.slack-summarizer",
+  "slug": "slack-summarizer",
+  "name": "Slack Summarizer",
+  "version": "0.1.0",
+  "description": "Catch up on a Slack channel or thread: an OpenAI model turns the messages into a few points.",
+  "author": "hassan_ahmed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/slack-summarizer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "summarize-channel",
+      "title": "Summarize Slack Channel",
+      "subtitle": "Slack",
+      "description": "Sum up what a channel talked about in the last days.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "openaiPrompt",
+          "type": "textfield",
+          "required": false,
+          "title": "OpenAI prompt",
+          "description": "Your own instructions for summaries of channels.",
+          "placeholder": "Leave blank to use the built-in instructions"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.slack-summarizer:summarize-channel",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "summarize-thread",
+      "title": "Summarize Slack Thread",
+      "subtitle": "Slack",
+      "description": "Sum up one thread from its link.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "thread",
+          "type": "text",
+          "placeholder": "Thread URL",
+          "required": false
+        }
+      ],
+      "preferences": [
+        {
+          "name": "openaiPrompt",
+          "type": "textfield",
+          "required": false,
+          "title": "OpenAI prompt",
+          "description": "Your own instructions for summaries of threads.",
+          "placeholder": "Leave blank to use the built-in instructions"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.slack-summarizer:summarize-thread",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "slackToken",
+      "type": "password",
+      "required": false,
+      "title": "Slack User Token",
+      "description": "The User OAuth Token of your own Slack app. Open a command to see how to create one.",
+      "placeholder": "xoxp-..."
+    },
+    {
+      "name": "openaiApiKey",
+      "type": "password",
+      "required": true,
+      "title": "OpenAI API Key",
+      "description": "Create one at https://platform.openai.com/api-keys. OpenAI charges it for each summary.",
+      "placeholder": "sk-proj-HGZ..."
+    },
+    {
+      "name": "defaultOpenaiModel",
+      "type": "textfield",
+      "required": true,
+      "default": "gpt-6-luna",
+      "title": "OpenAI Model",
+      "description": "The OpenAI model that writes the summary.",
+      "placeholder": "gpt-6-luna"
+    }
+  ],
+  "replaces": [
+    "raycast.slack-summarizer",
+    "1c736252-1b01-439e-9b55-3b08ff4a2ea8"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

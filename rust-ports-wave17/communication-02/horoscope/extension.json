@@ -1,0 +1,315 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.horoscope",
+  "slug": "horoscope",
+  "name": "Horoscope",
+  "version": "0.1.0",
+  "description": "Read what the stars say about today, this week or this month for a sign of the zodiac.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/horoscope/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "daily-horoscope",
+      "title": "Daily Horoscope",
+      "description": "Read the horoscope for today.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "sign",
+          "type": "dropdown",
+          "placeholder": "Use default sign",
+          "required": false,
+          "data": [
+            {
+              "title": "Aries",
+              "value": "aries"
+            },
+            {
+              "title": "Taurus",
+              "value": "taurus"
+            },
+            {
+              "title": "Gemini",
+              "value": "gemini"
+            },
+            {
+              "title": "Cancer",
+              "value": "cancer"
+            },
+            {
+              "title": "Leo",
+              "value": "leo"
+            },
+            {
+              "title": "Virgo",
+              "value": "virgo"
+            },
+            {
+              "title": "Libra",
+              "value": "libra"
+            },
+            {
+              "title": "Scorpio",
+              "value": "scorpio"
+            },
+            {
+              "title": "Sagittarius",
+              "value": "sagittarius"
+            },
+            {
+              "title": "Capricorn",
+              "value": "capricorn"
+            },
+            {
+              "title": "Aquarius",
+              "value": "aquarius"
+            },
+            {
+              "title": "Pisces",
+              "value": "pisces"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.horoscope:daily-horoscope",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "weekly-horoscope",
+      "title": "Weekly Horoscope",
+      "description": "Read the horoscope for this week.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "sign",
+          "type": "dropdown",
+          "placeholder": "Use default sign",
+          "required": false,
+          "data": [
+            {
+              "title": "Aries",
+              "value": "aries"
+            },
+            {
+              "title": "Taurus",
+              "value": "taurus"
+            },
+            {
+              "title": "Gemini",
+              "value": "gemini"
+            },
+            {
+              "title": "Cancer",
+              "value": "cancer"
+            },
+            {
+              "title": "Leo",
+              "value": "leo"
+            },
+            {
+              "title": "Virgo",
+              "value": "virgo"
+            },
+            {
+              "title": "Libra",
+              "value": "libra"
+            },
+            {
+              "title": "Scorpio",
+              "value": "scorpio"
+            },
+            {
+              "title": "Sagittarius",
+              "value": "sagittarius"
+            },
+            {
+              "title": "Capricorn",
+              "value": "capricorn"
+            },
+            {
+              "title": "Aquarius",
+              "value": "aquarius"
+            },
+            {
+              "title": "Pisces",
+              "value": "pisces"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.horoscope:weekly-horoscope",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "monthly-horoscope",
+      "title": "Monthly Horoscope",
+      "description": "Read the horoscope for this month.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "sign",
+          "type": "dropdown",
+          "placeholder": "Use default sign",
+          "required": false,
+          "data": [
+            {
+              "title": "Aries",
+              "value": "aries"
+            },
+            {
+              "title": "Taurus",
+              "value": "taurus"
+            },
+            {
+              "title": "Gemini",
+              "value": "gemini"
+            },
+            {
+              "title": "Cancer",
+              "value": "cancer"
+            },
+            {
+              "title": "Leo",
+              "value": "leo"
+            },
+            {
+              "title": "Virgo",
+              "value": "virgo"
+            },
+            {
+              "title": "Libra",
+              "value": "libra"
+            },
+            {
+              "title": "Scorpio",
+              "value": "scorpio"
+            },
+            {
+              "title": "Sagittarius",
+              "value": "sagittarius"
+            },
+            {
+              "title": "Capricorn",
+              "value": "capricorn"
+            },
+            {
+              "title": "Aquarius",
+              "value": "aquarius"
+            },
+            {
+              "title": "Pisces",
+              "value": "pisces"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.horoscope:monthly-horoscope",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "default_sign",
+      "type": "dropdown",
+      "required": true,
+      "title": "Default Sign",
+      "description": "Used when you start a command without a sign.",
+      "placeholder": "DEFAULT_SIGN",
+      "data": [
+        {
+          "title": "Aries",
+          "value": "aries"
+        },
+        {
+          "title": "Taurus",
+          "value": "taurus"
+        },
+        {
+          "title": "Gemini",
+          "value": "gemini"
+        },
+        {
+          "title": "Cancer",
+          "value": "cancer"
+        },
+        {
+          "title": "Leo",
+          "value": "leo"
+        },
+        {
+          "title": "Virgo",
+          "value": "virgo"
+        },
+        {
+          "title": "Libra",
+          "value": "libra"
+        },
+        {
+          "title": "Scorpio",
+          "value": "scorpio"
+        },
+        {
+          "title": "Sagittarius",
+          "value": "sagittarius"
+        },
+        {
+          "title": "Capricorn",
+          "value": "capricorn"
+        },
+        {
+          "title": "Aquarius",
+          "value": "aquarius"
+        },
+        {
+          "title": "Pisces",
+          "value": "pisces"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.horoscope",
+    "f756dc79-0ec3-43f0-8bc6-729b5d918c2a"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

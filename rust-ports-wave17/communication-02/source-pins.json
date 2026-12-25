@@ -1,0 +1,184 @@
+[
+  {
+    "slug": "resend",
+    "storeId": "6b249c7e-f71c-4036-b710-a7112e807e5e",
+    "storeUrl": "https://www.raycast.com/resend/resend",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/resend/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "api_keys": "view",
+      "domains": "view",
+      "emails": "view",
+      "received-emails": "view",
+      "inboxes": "view",
+      "contacts": "view",
+      "careers": "view"
+    },
+    "aiToolsNotPorted": [
+      "send-email",
+      "retrieve-email",
+      "cancel-email",
+      "list-audiences",
+      "create-contact",
+      "list-contacts",
+      "update-contact",
+      "remove-contact",
+      "add-contact-to-segment",
+      "remove-contact-from-segment",
+      "list-api-keys",
+      "list-emails",
+      "reschedule-email",
+      "share-email",
+      "get-email-metrics",
+      "list-received-emails",
+      "retrieve-received-email",
+      "list-received-email-attachments",
+      "retrieve-received-email-attachment",
+      "list-inboxes",
+      "list-inbox-threads",
+      "search-inbox-threads",
+      "retrieve-inbox-thread",
+      "reply-to-inbox-email",
+      "list-domains",
+      "retrieve-domain",
+      "verify-domain",
+      "list-templates",
+      "retrieve-template",
+      "list-broadcasts",
+      "retrieve-broadcast",
+      "list-segments",
+      "retrieve-segment",
+      "list-topics",
+      "list-webhooks",
+      "list-suppressions",
+      "add-suppression",
+      "remove-suppression",
+      "list-automations",
+      "list-automation-runs",
+      "cancel-automation-run",
+      "get-usage",
+      "list-logs",
+      "retrieve-log",
+      "create-api-key",
+      "remove-api-key",
+      "list-positions",
+      "retrieve-position",
+      "apply-to-position"
+    ]
+  },
+  {
+    "slug": "himalaya",
+    "storeId": "863c482f-475a-47e7-9db4-80f5b213af72",
+    "storeUrl": "https://www.raycast.com/jns/himalaya",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/himalaya/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "sync": "no-view",
+      "envelopes": "view",
+      "reset": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "v0-by-vercel",
+    "storeId": "1fba6a3e-a912-4ca9-98fd-b95794261493",
+    "storeUrl": "https://www.raycast.com/vercel/v0-by-vercel",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/v0-by-vercel/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view-chats": "view",
+      "new-chat": "view",
+      "create-project": "view",
+      "view-projects": "view",
+      "view-billing": "view",
+      "manage-profiles": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "slack-templated-message",
+    "storeId": "1b023d95-fd55-42f3-b094-05334f20685c",
+    "storeUrl": "https://www.raycast.com/koh-sh/slack-templated-message",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/slack-templated-message/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-template": "view",
+      "send-message": "view",
+      "export-templates": "view",
+      "import-templates": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "slack-summarizer",
+    "storeId": "1c736252-1b01-439e-9b55-3b08ff4a2ea8",
+    "storeUrl": "https://www.raycast.com/hassan_ahmed/slack-summarizer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/slack-summarizer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "summarize-channel": "view",
+      "summarize-thread": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bbc-news-headlines",
+    "storeId": "b3187174-9ca3-4a18-af52-f8e152df86a3",
+    "storeUrl": "https://www.raycast.com/gerardkeane/bbc-news-headlines",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bbc-news-headlines/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "bbc-news": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "horoscope",
+    "storeId": "f756dc79-0ec3-43f0-8bc6-729b5d918c2a",
+    "storeUrl": "https://www.raycast.com/xmok/horoscope",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/horoscope/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "daily-horoscope": "view",
+      "weekly-horoscope": "view",
+      "monthly-horoscope": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "deutscherwetterdienst",
+    "storeId": "931973ae-7d92-4bd5-9eca-eccc6c2ff501",
+    "storeUrl": "https://www.raycast.com/nicolai/deutscherwetterdienst",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/deutscherwetterdienst/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "rainradar": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

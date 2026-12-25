@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.himalaya",
+  "slug": "himalaya",
+  "name": "Himalaya",
+  "version": "0.1.0",
+  "description": "Go through your mail with the Himalaya command line client: read, move and delete messages from all folders.",
+  "author": "jns",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/himalaya/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "sync",
+      "title": "Sync",
+      "description": "Fetch the list of messages from every folder.",
+      "mode": "no-view",
+      "interval": "5m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.himalaya:sync",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "envelopes",
+      "title": "Envelopes",
+      "description": "Find, read, move and delete messages.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.himalaya:envelopes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "reset",
+      "title": "Reset",
+      "description": "Forget the messages and folders saved on this computer.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.himalaya:reset",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "binaryPath",
+      "type": "textfield",
+      "required": false,
+      "default": "himalaya",
+      "title": "Binary Path",
+      "description": "The name of the himalaya program, or its full path if it is in an unusual place.",
+      "placeholder": "himalaya"
+    },
+    {
+      "name": "defaultFolder",
+      "type": "textfield",
+      "required": false,
+      "default": "INBOX",
+      "title": "Default Folder",
+      "description": "The folder that is shown first.",
+      "placeholder": "INBOX"
+    },
+    {
+      "name": "defaultAccount",
+      "type": "textfield",
+      "required": true,
+      "title": "Default Account",
+      "description": "The name of the account in your Himalaya configuration.",
+      "placeholder": "iCloud"
+    }
+  ],
+  "replaces": [
+    "raycast.himalaya",
+    "863c482f-475a-47e7-9db4-80f5b213af72"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -262,6 +262,16 @@
     "snap-jot",
     "openstreetmap-search"
   ],
+  "communication-02": [
+    "resend",
+    "himalaya",
+    "v0-by-vercel",
+    "slack-templated-message",
+    "slack-summarizer",
+    "bbc-news-headlines",
+    "horoscope",
+    "deutscherwetterdienst"
+  ],
   "developer-tools-06": [
     "kubernetes",
     "osint-web-check",

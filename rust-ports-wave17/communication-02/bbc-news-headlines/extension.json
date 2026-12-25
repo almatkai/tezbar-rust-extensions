@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bbc-news-headlines",
+  "slug": "bbc-news-headlines",
+  "name": "BBC News Headlines",
+  "version": "0.1.0",
+  "description": "See what BBC News reports right now and open a story in your browser.",
+  "author": "gerardkeane",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bbc-news-headlines/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "bbc-news",
+      "title": "Show Latest Headlines",
+      "subtitle": "BBC News",
+      "description": "List the current stories of the BBC News feed.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 40000,
+      "launcher": {
+        "id": "extcmd:raycast.bbc-news-headlines:bbc-news",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.bbc-news-headlines",
+    "b3187174-9ca3-4a18-af52-f8e152df86a3"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

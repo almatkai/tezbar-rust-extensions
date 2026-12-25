@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.v0-by-vercel",
+  "slug": "v0-by-vercel",
+  "name": "v0 by Vercel",
+  "version": "0.1.0",
+  "description": "Start v0 chats, follow their answers and files, organize them in projects, check your balance and keep keys for several teams.",
+  "author": "garrett",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/v0-by-vercel/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-chats",
+      "title": "View Chats",
+      "subtitle": "v0",
+      "description": "Open, answer and organize your chats.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 2000,
+      "launcher": {
+        "id": "extcmd:raycast.v0-by-vercel:view-chats",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "new-chat",
+      "title": "New Chat",
+      "subtitle": "v0",
+      "description": "Tell v0 what to build.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 2000,
+      "launcher": {
+        "id": "extcmd:raycast.v0-by-vercel:new-chat",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-project",
+      "title": "Create Project",
+      "subtitle": "v0",
+      "description": "Set up a project with its own instructions and variables.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "refreshMs": 2000,
+      "launcher": {
+        "id": "extcmd:raycast.v0-by-vercel:create-project",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-projects",
+      "title": "View Projects",
+      "subtitle": "v0",
+      "description": "See your projects and the chats in them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 2000,
+      "launcher": {
+        "id": "extcmd:raycast.v0-by-vercel:view-projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-billing",
+      "title": "View Billing",
+      "subtitle": "v0",
+      "description": "Check your plan, balance and limits.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.v0-by-vercel:view-billing",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-profiles",
+      "title": "Manage Profiles",
+      "subtitle": "v0",
+      "description": "Keep one API key per team and choose which one is used.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.v0-by-vercel:manage-profiles",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Default API Key",
+      "description": "Create one at https://v0.dev/settings/keys. It is used until you choose a profile."
+    }
+  ],
+  "replaces": [
+    "raycast.v0-by-vercel",
+    "1fba6a3e-a912-4ca9-98fd-b95794261493"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

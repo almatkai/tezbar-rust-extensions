@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.slack-templated-message",
+  "slug": "slack-templated-message",
+  "name": "Slack Templated Message",
+  "version": "0.1.0",
+  "description": "Write a Slack message once, keep it as a template and send it to its channel or thread whenever you need it.",
+  "author": "koh-sh",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/slack-templated-message/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-template",
+      "title": "Create Slack Template",
+      "description": "Save a message together with its channel.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.slack-templated-message:create-template",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send-message",
+      "title": "Send Slack Message",
+      "description": "Choose a template and send it; edit or delete templates.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.slack-templated-message:send-message",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export-templates",
+      "title": "Export Templates",
+      "description": "Write your templates to a file in the Downloads folder.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.slack-templated-message:export-templates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import-templates",
+      "title": "Import Templates",
+      "description": "Take over templates from an exported file.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.slack-templated-message:import-templates",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "slackToken",
+      "type": "password",
+      "required": false,
+      "title": "Slack User Token",
+      "description": "The User OAuth Token of your own Slack app. Open a command to see how to create one.",
+      "placeholder": "xoxp-..."
+    }
+  ],
+  "replaces": [
+    "raycast.slack-templated-message",
+    "1b023d95-fd55-42f3-b094-05334f20685c"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
