@@ -1,0 +1,226 @@
+[
+  {
+    "slug": "wordle",
+    "storeId": "2f7d8066-b452-40a3-aa52-66a0079cb4ba",
+    "storeUrl": "https://www.raycast.com/chrisalxlng/wordle",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wordle/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "play_en-US": "view",
+      "play_de-DE": "view",
+      "show_history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ipa-translator",
+    "storeId": "28f83d47-685f-42c4-80cb-1d3f9149e4d1",
+    "storeUrl": "https://www.raycast.com/BossElijah/ipa-translator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ipa-translator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "english-to-ipa": "view",
+      "danish-to-ipa": "view",
+      "swedish-to-ipa": "view",
+      "czech-to-ipa": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "simon",
+    "storeId": "cd4b0681-9779-4dfc-981a-35dfdf492114",
+    "storeUrl": "https://www.raycast.com/andreaselia/simon",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/simon/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "virtual-pet",
+    "storeId": "a5b35667-26a0-4ab7-8c2d-6a5d24cbe5e3",
+    "storeUrl": "https://www.raycast.com/timoransky/virtual-pet",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/virtual-pet/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hidden-icons",
+    "storeId": "4af31034-34cc-4d4b-a5d0-30f365f4d351",
+    "storeUrl": "https://www.raycast.com/koinzhang/hidden-icons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hidden-icons/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "find-hidden-icon": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "findnearby",
+    "storeId": "ff287cfc-c184-411d-887e-6b778227bca6",
+    "storeUrl": "https://www.raycast.com/lichinlin/findnearby",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/findnearby/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bttv-emote",
+    "storeId": "8ed460a9-b44d-4ae8-8ea4-2cd284e416ed",
+    "storeUrl": "https://www.raycast.com/Aayush9029/bttv-emote",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bttv-emote/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nhl",
+    "storeId": "8e996506-9cdf-4b54-9b0e-8b6ca6fe345e",
+    "storeUrl": "https://www.raycast.com/Rob/nhl",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nhl/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "nhlScores": "view",
+      "nhlStandings": "view",
+      "searchPlayers": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "evil-insult",
+    "storeId": "baf49f6f-2b44-46a4-aaf0-0dfb702ecaa5",
+    "storeUrl": "https://www.raycast.com/j3lte/evil-insult",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/evil-insult/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-evil-insult": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jokes",
+    "storeId": "1af598e0-c4c0-40d9-baee-70558acc57ae",
+    "storeUrl": "https://www.raycast.com/xmok/jokes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jokes/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-jokes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "perchance-generator",
+    "storeId": "2322d6c3-ff37-4fc0-ae2c-eea5d83f9086",
+    "storeUrl": "https://www.raycast.com/Visual-Studio-Coder/perchance-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/perchance-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "snapzy",
+    "storeId": "dc548fa3-9891-4a38-b8c2-d32ca6995d32",
+    "storeUrl": "https://www.raycast.com/chkzz/snapzy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/snapzy/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "capture-fullscreen": "no-view",
+      "capture-area": "no-view",
+      "capture-application": "no-view",
+      "capture-active-window": "no-view",
+      "capture-area-annotate": "no-view",
+      "capture-scrolling": "no-view",
+      "capture-ocr": "no-view",
+      "capture-object-cutout": "no-view",
+      "record-screen": "no-view",
+      "record-application": "no-view",
+      "open-annotate": "no-view",
+      "open-video-editor": "no-view",
+      "open-cloud-uploads": "no-view",
+      "open-capture-history": "no-view",
+      "show-shortcuts": "no-view",
+      "open-settings": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "thock",
+    "storeId": "657d5560-97e0-4604-8309-f358c12275c6",
+    "storeUrl": "https://www.raycast.com/shail_antani/thock",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/thock/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "toggleThock": "no-view",
+      "switchKey": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "twitch-chat",
+    "storeId": "4bb04613-717a-4b07-b67c-818223df47d3",
+    "storeUrl": "https://www.raycast.com/Aayush9029/twitch-chat",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/twitch-chat/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

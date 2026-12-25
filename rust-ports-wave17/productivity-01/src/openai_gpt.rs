@@ -16,17 +16,13 @@ const TITLE: &str = "Query OpenAI GPT";
 const MOST_TOKENS: u64 = 128_000;
 
 /// Every model of the original extension was switched off in 2026. These are what OpenAI offers in
-/// December 2026; the last four end on 14 January 2027, but are the last ones with a temperature.
+/// December 2026 and keeps after 14 January 2027. Any other can be typed.
 /// Source: https://developers.openai.com/api/docs/deprecations
-const MODELS: [(&str, &str); 8] = [
+const MODELS: [(&str, &str); 4] = [
     ("gpt-6-luna", "GPT-6 Luna"),
     ("gpt-6.1-terra", "GPT-6.1 Terra"),
     ("gpt-6.2-sol", "GPT-6.2 Sol"),
     ("gpt-6.3-astra", "GPT-6.3 Astra"),
-    ("gpt-4.1", "GPT-4.1 (until January 2027)"),
-    ("gpt-4.1-mini", "GPT-4.1 mini (until January 2027)"),
-    ("gpt-4o", "GPT-4o (until January 2027)"),
-    ("gpt-4o-mini", "GPT-4o mini (until January 2027)"),
 ];
 
 /// Title, prompt, temperature and most tokens.

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.findnearby",
+  "slug": "findnearby",
+  "name": "Google Maps Explorer",
+  "version": "0.1.0",
+  "description": "Find nearby places such as cafes and restaurants on Google Maps.",
+  "author": "lichinlin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/findnearby/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Find Nearby",
+      "subtitle": "Google Maps",
+      "description": "Find places nearby on Google Maps.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.findnearby:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.findnearby",
+    "ff287cfc-c184-411d-887e-6b778227bca6"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

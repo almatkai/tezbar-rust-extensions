@@ -528,6 +528,8 @@ def test_read_ai_writes_a_script_and_reads_it(data):
         assert labels(view["root"]) == {} and speaker.heard()[-1] == "stop"
         view = do(port, session, view, "Read Again")
         assert "Now Reading" in labels(view["root"])
+        # The sound is asked for in the background; a window closed sooner would never ask.
+        until(port, session, lambda v: len(seen) == 3)
         # Closing the window ends the reading.
         port.dispose(session)
         assert speaker.heard()[-1] == "stop"

@@ -276,7 +276,7 @@ def test_openai_answers_and_goes_on(data):
         form = port.act(session, action(view, "Continue in the Prompt"))
         assert fields(form)["prompt"]["defaultValue"].startswith("Скажи привет\n\nПривет")
         assert fields(form)["temperature"]["defaultValue"] == "0.2"
-        submit(port, session, form, "Send Prompt", model="gpt-4.1")
+        submit(port, session, form, "Send Prompt", other="gpt-4.1")
         assert markdown(until(port, session)) == "Again"
         private(port, view, form)
     first, second = seen

@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wordle",
+  "slug": "wordle",
+  "name": "Wordle",
+  "version": "0.1.0",
+  "description": "One word to guess every day, in English and in German, with the history of your games.",
+  "author": "chrisalxlng",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wordle/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "play_en-US",
+      "title": "Play English (US)",
+      "subtitle": "Wordle",
+      "description": "Play Wordle with an English word set",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.wordle:play_en-US",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "play_de-DE",
+      "title": "Play German (DE)",
+      "subtitle": "Wordle",
+      "description": "Play Wordle with a German word set",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.wordle:play_de-DE",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show_history",
+      "title": "Show History",
+      "subtitle": "Wordle",
+      "description": "Show your Wordle history",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.wordle:show_history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.wordle",
+    "2f7d8066-b452-40a3-aa52-66a0079cb4ba"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

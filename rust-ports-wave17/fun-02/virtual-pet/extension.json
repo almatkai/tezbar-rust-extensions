@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.virtual-pet",
+  "slug": "virtual-pet",
+  "name": "Virtual Pet",
+  "version": "0.1.0",
+  "description": "Adopt a small pet and look after it, also from the menu bar or the tray.",
+  "author": "timoransky",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/virtual-pet/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "My Pet",
+      "description": "Check on your pet",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-pet:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Pet Status Update",
+      "description": "Updates your pet's status in the background",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.virtual-pet:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.virtual-pet",
+    "a5b35667-26a0-4ab7-8c2d-6a5d24cbe5e3"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "window.launchCommand",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.openai-gpt",
   "slug": "openai-gpt",
   "name": "OpenAI GPT",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Send a prompt to an OpenAI model with your own API key and choose the model and its settings.",
   "author": "simicvm",
   "icon": "resources/icon.png",

@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.groq",
   "slug": "groq",
   "name": "Groq",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Rewrites, translates or explains the selected text with fast models on Groq, and keeps conversations with them.",
   "author": "ilian",
   "icon": "resources/icon.png",
@@ -457,7 +457,7 @@
           "name": "model_coding",
           "type": "dropdown",
           "required": false,
-          "default": "codellama-70b-instruct",
+          "default": "global",
           "title": "Model",
           "description": "Uses this model for this command only.",
           "data": [

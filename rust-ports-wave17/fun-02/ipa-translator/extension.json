@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ipa-translator",
+  "slug": "ipa-translator",
+  "name": "IPA Translator",
+  "version": "0.1.0",
+  "description": "Write English, Danish, Swedish or Czech words in the International Phonetic Alphabet (IPA).",
+  "author": "BossElijah",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ipa-translator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "english-to-ipa",
+      "title": "Translate English to IPA",
+      "description": "Convert english to international phonetic alphabet.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ipa-translator:english-to-ipa",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "danish-to-ipa",
+      "title": "Translate Danish to IPA",
+      "description": "Convert danish to international phonetic alphabet.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ipa-translator:danish-to-ipa",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "swedish-to-ipa",
+      "title": "Translate Swedish to IPA",
+      "description": "Convert swedish to international phonetic alphabet.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ipa-translator:swedish-to-ipa",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "czech-to-ipa",
+      "title": "Translate Czech to IPA",
+      "description": "Convert czech to international phonetic alphabet.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.ipa-translator:czech-to-ipa",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ipa-translator",
+    "28f83d47-685f-42c4-80cb-1d3f9149e4d1"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

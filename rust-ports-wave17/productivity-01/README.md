@@ -25,13 +25,12 @@ finds the browser tab and `src/html.rs` (wave 14) turns HTML into Markdown.
 ## Different from the originals
 
 - openai-gpt: OpenAI switched off every model of the original in 2026. The form offers `gpt-6-luna`,
-  `gpt-6.1-terra`, `gpt-6.2-sol` and `gpt-6.3-astra`, four older ones that end on 14 January 2027, and a field for any other
-  model ID. Models from GPT-5 on ignore temperature, top P and the penalties, which the form says.
+  `gpt-6.1-terra`, `gpt-6.2-sol` and `gpt-6.3-astra`, and a field for any other model ID. Models from GPT-5 on ignore temperature, top P and the penalties, which the form says.
   Source: https://developers.openai.com/api/docs/deprecations
 - claude: the list of models comes from the account. Claude 4.7 and later refuse a temperature, so it is sent only to
   older models. The default model may write 16,000 tokens, because its thinking counts.
-- browser-ai: OpenRouter no longer has the default model `meta-llama/llama-3-8b-instruct:free`. With an OpenRouter
-  key, `google/gemma-4-31b-it:free` takes its place, and the result shows its name.
+- browser-ai: OpenRouter no longer has the default model of the original. The default is `google/gemma-4-31b-it:free`,
+  and the result shows the name of the model.
 - browser-ai: `youtube` gets the captions the way YouTube's Android app does, because the captions of the web page
   come back empty outside a browser.
 - whisper-dictation: "Raycast AI" uses the AI of Tezbar with the model from its settings.
@@ -54,5 +53,5 @@ finds the browser tab and `src/html.rs` (wave 14) turns HTML into Markdown.
   themselves only in a browser. The original reads the page inside the browser.
 - YouTube can change the way to its captions at any time, because it is not documented.
 - whisper-dictation cannot create standalone commands for prompts: these are Raycast script commands. The settings
-  `scriptCommandsPath` and `aiModel` have no effect, and their descriptions say so.
+  `scriptCommandsPath` and `aiModel` are left out, because they would have no effect.
 - texts: the compose addresses of the web mail services come from the original. They were not tried with an account.

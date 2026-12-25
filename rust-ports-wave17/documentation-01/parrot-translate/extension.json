@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.parrot-translate",
   "slug": "parrot-translate",
   "name": "Parrot Translate",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Translate text between many languages with Youdao Translate, listen with text-to-speech, and copy results in camelCase or UPPER_CASE.",
   "author": "Haojen",
   "icon": "resources/icon.png",
@@ -266,17 +266,15 @@
       "name": "appId",
       "type": "textfield",
       "required": false,
-      "default": "0d68776be7e9be0b",
       "title": "App ID",
-      "description": "Your App ID"
+      "description": "The App ID of your own translation application at ai.youdao.com"
     },
     {
       "name": "appKey",
-      "type": "textfield",
+      "type": "password",
       "required": false,
-      "default": "MIbu7DGsOPdbatL9KmgycGx0qDOzQWCM",
       "title": "App Key",
-      "description": "Your App Key"
+      "description": "The App Key of the same application"
     },
     {
       "name": "openThirdPartyDict",

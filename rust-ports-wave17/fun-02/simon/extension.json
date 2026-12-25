@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.simon",
+  "slug": "simon",
+  "name": "Simon",
+  "version": "0.1.0",
+  "description": "Watch a growing sequence of colors and repeat it from memory.",
+  "author": "andreaselia",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/simon/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Play Simon",
+      "description": "Play a game of Simon.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.simon:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "enableSounds",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Sounds",
+      "label": "Play sounds during gameplay",
+      "description": "Every color has its own sound.",
+      "placeholder": "Enable Sounds"
+    }
+  ],
+  "replaces": [
+    "raycast.simon",
+    "cd4b0681-9779-4dfc-981a-35dfdf492114"
+  ],
+  "capabilities": [
+    "audio.play"
+  ],
+  "artifacts": {},
+  "files": {}
+}

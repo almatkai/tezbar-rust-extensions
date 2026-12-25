@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.thock",
+  "slug": "thock",
+  "name": "Thock",
+  "version": "0.1.0",
+  "description": "Switch the keyboard sounds of the Thock app on your Mac on or off, and choose their sound.",
+  "author": "shail_antani",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/thock/",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "toggleThock",
+      "title": "Toggle Thock",
+      "description": "Enable/Disable Thock",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.thock:toggleThock",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "switchKey",
+      "title": "Set Switch Set",
+      "subtitle": "Thock",
+      "description": "Sets Switch Set",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.thock:switchKey",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.thock",
+    "657d5560-97e0-4604-8309-f358c12275c6"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

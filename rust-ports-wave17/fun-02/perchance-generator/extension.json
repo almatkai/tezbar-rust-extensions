@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.perchance-generator",
+  "slug": "perchance-generator",
+  "name": "Perchance Generator",
+  "version": "0.1.0",
+  "description": "Random text from the lists of a generator on perchance.org.",
+  "author": "Visual-Studio-Coder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/perchance-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Generate Using Perchance",
+      "description": "Generates a text with the named generator, or with your default one.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "project",
+          "type": "text",
+          "placeholder": "Generator Name",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.perchance-generator:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "project",
+      "type": "textfield",
+      "required": true,
+      "title": "Default Generator Name",
+      "description": "Used when no name is given. It is the last part of the generator's address on perchance.org.",
+      "placeholder": "animal-sentence"
+    }
+  ],
+  "replaces": [
+    "raycast.perchance-generator",
+    "2322d6c3-ff37-4fc0-ae2c-eea5d83f9086"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
