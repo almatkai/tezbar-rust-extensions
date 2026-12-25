@@ -1,0 +1,51 @@
+[
+  {
+    "slug": "height",
+    "storeId": "1eb36f4f-fee7-4de5-a682-f7f9f4e923f8",
+    "storeUrl": "https://www.raycast.com/teziovsky/height",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/height/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search_lists": "view",
+      "create_list": "view",
+      "search_tasks": "view",
+      "create_task": "view",
+      "assigned_tasks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "spiceblow-database",
+    "storeId": "422e9651-46b0-4a23-a4e3-531db71bea09",
+    "storeUrl": "https://www.raycast.com/xmorse/spiceblow-database",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/spiceblow-database/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-database": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "gitpod",
+    "storeId": "126c0c4e-9303-4376-bae7-1e698fcc70a8",
+    "storeUrl": "https://www.raycast.com/Henit-Palani/gitpod",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gitpod/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open_in_gitpod": "view",
+      "feedback_form": "view",
+      "gitpod_dashboard": "view",
+      "menubar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  }
+]

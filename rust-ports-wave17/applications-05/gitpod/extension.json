@@ -1,0 +1,201 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gitpod",
+  "slug": "gitpod",
+  "name": "Gitpod",
+  "version": "0.1.0",
+  "description": "Find something on GitHub, open it in a Gitpod (now Ona) workspace, and start or stop your workspaces.",
+  "author": "Henit-Palani",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gitpod/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open_in_gitpod",
+      "title": "Open Contexts From Github",
+      "subtitle": "Open any Context in Gitpod",
+      "description": "Find a repository, branch, pull request or issue and open it in a workspace",
+      "mode": "view",
+      "keywords": [
+        "gitpod",
+        "gp",
+        "Open in Gitpod"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 10000,
+      "launcher": {
+        "id": "extcmd:raycast.gitpod:open_in_gitpod",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "feedback_form",
+      "title": "Feedback",
+      "subtitle": "Feedback form for Gitpod Extension",
+      "description": "Write to the authors of the original extension",
+      "mode": "view",
+      "keywords": [
+        "gitpod",
+        "gp",
+        "feedback"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.gitpod:feedback_form",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "gitpod_dashboard",
+      "title": "Manage Workspaces",
+      "subtitle": "Manage and Create New Workspaces",
+      "description": "See your workspaces and open, start or stop them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 10000,
+      "launcher": {
+        "id": "extcmd:raycast.gitpod:gitpod_dashboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menubar",
+      "title": "Menu Bar Workspaces",
+      "subtitle": "Manage Workspaces from Menubar",
+      "description": "Keep your workspaces and the Gitpod pages at hand in the menu bar or tray",
+      "mode": "menu-bar",
+      "keywords": [
+        "gitpod",
+        "gp",
+        "recent repositories",
+        "menubar",
+        "workspaces"
+      ],
+      "interval": "100000d",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.gitpod:menubar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "preferredEditor",
+      "type": "dropdown",
+      "required": true,
+      "title": "Default Workspace Editor",
+      "description": "What opens a running workspace. SSH needs the command “ona environment ssh-config” to have run once.",
+      "data": [
+        {
+          "title": "VS Code Desktop",
+          "value": "code-desktop"
+        },
+        {
+          "title": "VS Code Browser",
+          "value": "code"
+        },
+        {
+          "title": "SSH",
+          "value": "ssh"
+        }
+      ]
+    },
+    {
+      "name": "useLatest",
+      "type": "checkbox",
+      "required": true,
+      "label": "Latest Release (Unstable)",
+      "description": "Open workspaces in the Insiders version of VS Code, if Gitpod offers it"
+    },
+    {
+      "name": "preferredEditorClass",
+      "type": "dropdown",
+      "required": true,
+      "title": "Default Workspace Class",
+      "description": "The size of new workspaces. The class of your organization with the closest name is used.",
+      "data": [
+        {
+          "title": "Standard",
+          "value": "g1-standard"
+        },
+        {
+          "title": "Large",
+          "value": "g1-large"
+        }
+      ]
+    },
+    {
+      "name": "gitpodUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://gitpod.io",
+      "title": "Gitpod's URL Endpoint",
+      "description": "Change it only if your organization has its own Gitpod address. The default leads to app.ona.com.",
+      "placeholder": "https://custom-gitpod-host"
+    },
+    {
+      "name": "access_token",
+      "type": "password",
+      "required": false,
+      "title": "Gitpod Access Token",
+      "description": "A personal access token from app.ona.com. It lists, starts and stops workspaces. Without it, new workspaces open in the browser.",
+      "placeholder": "Gitpod Access Token"
+    },
+    {
+      "name": "githubToken",
+      "type": "password",
+      "required": false,
+      "title": "GitHub Token",
+      "description": "A personal access token from GitHub with the scopes repo and read:org. It is needed to find repositories, branches, pull requests and issues.",
+      "placeholder": "GitHub Token"
+    }
+  ],
+  "replaces": [
+    "raycast.gitpod",
+    "126c0c4e-9303-4376-bae7-1e698fcc70a8"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "settings.open",
+    "apps.list",
+    "notifications.show",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

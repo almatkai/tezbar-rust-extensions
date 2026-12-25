@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.spiceblow-database",
+  "slug": "spiceblow-database",
+  "name": "Spiceblow - Sql Database Management",
+  "version": "0.1.0",
+  "description": "Look through PostgreSQL and MySQL tables, change rows after a last look, and ask questions in plain words.",
+  "author": "xmorse",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/spiceblow-database/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-database",
+      "title": "Manage Database",
+      "description": "Find, add, change and delete rows of a PostgreSQL or MySQL database",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spiceblow-database:search-database",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.spiceblow-database",
+    "422e9651-46b0-4a23-a4e3-531db71bea09"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "clipboard.writeImage",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

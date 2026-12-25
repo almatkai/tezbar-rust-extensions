@@ -1,4 +1,4 @@
-# 1253 extensions
+# 1255 extensions
 
 | Extension | What it does | Source |
 | --- | --- | --- |
@@ -375,6 +375,7 @@
 | [GitLab](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/gitlab-v0.1.0) | Search and create GitLab issues and merge requests, see todos, reviews, pipelines, epics and projects, and show issues and MRs in the menu bar. | [rust-ports-legacy/work-tracking](rust-ports-legacy/work-tracking) |
 | [GitLab Docs](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/gitlab-docs-v0.1.0) | Search GitLab Docs, the GitLab Handbook, Pajamas Design System components and GitLab SVG icons. | [rust-ports-wave17/other-02](rust-ports-wave17/other-02) |
 | [Gitmoji Search](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/gitmoji-v0.1.0) | Search Gitmoji, the emoji guide for commit messages, and copy or paste the emoji or code with its description. | [rust-ports-legacy/gitmoji-and-thesaurus](rust-ports-legacy/gitmoji-and-thesaurus) |
+| [Gitpod](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/gitpod-v0.1.0) | Find something on GitHub, open it in a Gitpod (now Ona) workspace, and start or stop your workspaces. | [rust-ports-wave17/applications-05](rust-ports-wave17/applications-05) |
 | [Go Package Search](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/go-package-search-v0.1.0) | Find Go packages and open their documentation on pkg.go.dev. | [rust-ports-wave16/packages-b](rust-ports-wave16/packages-b) |
 | [Golden Ratio](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/golden-ratio-v0.1.0) | Divide or extend a length by the golden or the silver ratio. | [rust-ports-wave16/design-tools](rust-ports-wave16/design-tools) |
 | [Gomander](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/gomander-v0.1.0) | Start and stop the commands you keep in the Gomander app. | [rust-ports-wave15/coding-agents](rust-ports-wave15/coding-agents) |
@@ -1004,6 +1005,7 @@
 | [Speech to Text](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/speech-to-text-v0.1.0) | Turns speech into text with Whisper at Groq: records your microphone or takes a sound file, copies the text and keeps a history. | [rust-ports-wave17/security-01](rust-ports-wave17/security-01) |
 | [Speed Dial](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/speed-dial-v0.1.0) | Save links to your Zoom, Microsoft Teams, Google Meet and other meeting rooms and join them from one list. | [rust-ports-wave16/search-sites](rust-ports-wave16/search-sites) |
 | [Spell](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/spell-v0.1.0) | Find the right spelling of a word from a rough guess, with the OneLook word search. | [rust-ports-wave13/text-tools](rust-ports-wave13/text-tools) |
+| [Spiceblow - Sql Database Management](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/spiceblow-database-v0.1.0) | Look through PostgreSQL and MySQL tables, change rows after a last look, and ask questions in plain words. | [rust-ports-wave17/applications-05](rust-ports-wave17/applications-05) |
 | [SpinupWP](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/spinupwp-v0.1.0) | SpinupWP servers, WordPress sites and events, for one or several accounts. | [rust-ports-wave15/hosting-b](rust-ports-wave15/hosting-b) |
 | [Spirii Go](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/spirii-go-v0.1.0) | Finds Spirii charging stations around you and shows the prices of a chargepoint. | [rust-ports-wave15/home-transport](rust-ports-wave15/home-transport) |
 | [Splitwise](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/splitwise-v0.1.0) | Add shared expenses to Splitwise, and view, change or delete the ones you have. | [rust-ports-wave16/markets](rust-ports-wave16/markets) |

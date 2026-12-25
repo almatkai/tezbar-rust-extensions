@@ -360,6 +360,10 @@
     "buildkite",
     "namecheap"
   ],
+  "applications-05": [
+    "spiceblow-database",
+    "gitpod"
+  ],
   "media-04": [
     "real-debrid-manager",
     "torr-manager",
