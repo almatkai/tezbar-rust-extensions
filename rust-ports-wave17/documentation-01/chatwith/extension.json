@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.chatwith",
+  "slug": "chatwith",
+  "name": "Chatwith",
+  "version": "0.1.0",
+  "description": "Ask questions to your Chatwith AI chatbot, trained on your website or docs and connected to automations, and get answers.",
+  "author": "rafal_zawadzki",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/chatwith/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ask",
+      "title": "Ask",
+      "subtitle": "Chatwith chatbot",
+      "description": "Submit a question to Chatwith and get an answer.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "question",
+          "placeholder": "Question",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 130000,
+      "launcher": {
+        "id": "extcmd:raycast.chatwith:ask",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "textfield",
+      "required": true,
+      "title": "API key",
+      "description": "Chatwith API key"
+    },
+    {
+      "name": "chatbotId",
+      "type": "textfield",
+      "required": true,
+      "title": "Chatbot ID",
+      "description": "ID of the chatbot to ask"
+    }
+  ],
+  "replaces": [
+    "raycast.chatwith",
+    "29770c91-712b-439d-bc06-94a1123c0f53"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

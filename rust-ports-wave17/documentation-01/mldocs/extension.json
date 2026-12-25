@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mldocs",
+  "slug": "mldocs",
+  "name": "MLDocs",
+  "version": "0.1.0",
+  "description": "Search API docs for PyTorch, TensorFlow, scikit-learn, pandas, NumPy, Matplotlib, Plotly, Seaborn and statsmodels.",
+  "author": "reckoning-dev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mldocs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "tf",
+      "title": "Search Tensorflow APIs",
+      "subtitle": "MLDocs",
+      "description": "Search Tensorflow APIs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mldocs:tf",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "torch",
+      "title": "Search Pytorch APIs",
+      "subtitle": "MLDocs",
+      "description": "Search Pytorch APIs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mldocs:torch",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pandas",
+      "title": "Search Pandas APIs",
+      "subtitle": "MLDocs",
+      "description": "Search Pandas Library APIs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mldocs:pandas",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sklearn",
+      "title": "Search Scikit-Learn APIs",
+      "subtitle": "MLDocs",
+      "description": "Search Scikit-Learn Library APIs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mldocs:sklearn",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "numpy",
+      "title": "Search Numpy APIs",
+      "subtitle": "MLDocs",
+      "description": "Search Numpy Library APIs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mldocs:numpy",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "matplotlib",
+      "title": "Search Matplotlib and Plotly APIs",
+      "subtitle": "MLDocs",
+      "description": "Search Matplotlib and Plotly Library APIs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mldocs:matplotlib",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "seaborn",
+      "title": "Search Seaborn APIs",
+      "subtitle": "MLDocs",
+      "description": "Search Seaborn Library APIs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mldocs:seaborn",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "statsmodels",
+      "title": "Search Statsmodels APIs",
+      "subtitle": "MLDocs",
+      "description": "Search Statsmodels Library APIs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mldocs:statsmodels",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.mldocs",
+    "c5a76f43-6ae1-4675-838b-83f543d058b7"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

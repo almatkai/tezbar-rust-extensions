@@ -1,0 +1,1153 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.docsearch",
+  "slug": "docsearch",
+  "name": "DocSearch",
+  "version": "0.1.0",
+  "description": "Search the documentation of 45 developer tools, among them React, Vue, Next.js, Tailwind CSS, TypeScript, Vite, Supabase, Laravel and Deno.",
+  "author": "Fatpandac",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/docsearch/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "antd",
+      "title": "Antd",
+      "subtitle": "DocSearch",
+      "description": "Search Antd documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:antd",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "antdv",
+      "title": "Antdv",
+      "subtitle": "DocSearch",
+      "description": "Search Antdv documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:antdv",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "apollo",
+      "title": "Apollo",
+      "subtitle": "DocSearch",
+      "description": "Search Apollo documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:apollo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "arthas",
+      "title": "Arthas",
+      "subtitle": "DocSearch",
+      "description": "Search Arthas documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:arthas",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "astro",
+      "title": "Astro",
+      "subtitle": "DocSearch",
+      "description": "Search Astro documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:astro",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "bootstrap",
+      "title": "Bootstrap",
+      "subtitle": "DocSearch",
+      "description": "Search Bootstrap documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:bootstrap",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clerk",
+      "title": "Clerk",
+      "subtitle": "DocSearch",
+      "description": "Search Clerk documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:clerk",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "dubbo",
+      "title": "Dubbo",
+      "subtitle": "DocSearch",
+      "description": "Search Dubbo documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:dubbo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "echarts",
+      "title": "Echarts",
+      "subtitle": "DocSearch",
+      "description": "Search Echarts documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:echarts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "flet",
+      "title": "Flet",
+      "subtitle": "DocSearch",
+      "description": "Search Flet documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:flet",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "gitbook",
+      "title": "GitBook",
+      "subtitle": "DocSearch",
+      "description": "Search GitBook documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:gitbook",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "homebrew",
+      "title": "Homebrew",
+      "subtitle": "DocSearch",
+      "description": "Search Homebrew documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:homebrew",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ipfs",
+      "title": "IPFS",
+      "subtitle": "DocSearch",
+      "description": "Search IPFS documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:ipfs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "laravel",
+      "title": "Laravel",
+      "subtitle": "DocSearch",
+      "description": "Search Laravel documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:laravel",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "nuxt",
+      "title": "Nuxt",
+      "subtitle": "DocSearch",
+      "description": "Search Nuxt documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:nuxt",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "nvchad",
+      "title": "NvChad",
+      "subtitle": "DocSearch",
+      "description": "Search NvChad documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:nvchad",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pnpm",
+      "title": "Pnpm",
+      "subtitle": "DocSearch",
+      "description": "Search Pnpm documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:pnpm",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "prettier",
+      "title": "Prettier",
+      "subtitle": "DocSearch",
+      "description": "Search Prettier documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:prettier",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "rsshub",
+      "title": "RSSHub",
+      "subtitle": "DocSearch",
+      "description": "Search RSSHub documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:rsshub",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "raycast",
+      "title": "Raycast",
+      "subtitle": "DocSearch",
+      "description": "Search Raycast documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:raycast",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "react",
+      "title": "React",
+      "subtitle": "DocSearch",
+      "description": "Search React documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:react",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "react_bootstrap",
+      "title": "React Bootstrap",
+      "subtitle": "DocSearch",
+      "description": "Search React Bootstrap documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:react_bootstrap",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "react_native",
+      "title": "React Native",
+      "subtitle": "DocSearch",
+      "description": "Search React Native documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:react_native",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "remix",
+      "title": "Remix",
+      "subtitle": "DocSearch",
+      "description": "Search Remix documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:remix",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "slidev",
+      "title": "Slidev",
+      "subtitle": "DocSearch",
+      "description": "Search Slidev documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:slidev",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "taro",
+      "title": "Taro",
+      "subtitle": "DocSearch",
+      "description": "Search Taro documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:taro",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "supabase",
+      "title": "Supabase",
+      "subtitle": "DocSearch",
+      "description": "Search Supabase documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:supabase",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tailwindcss",
+      "title": "TailwindCSS",
+      "subtitle": "DocSearch",
+      "description": "Search TailwindCSS documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:tailwindcss",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tauri",
+      "title": "Tauri",
+      "subtitle": "DocSearch",
+      "description": "Search Tauri documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:tauri",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unidata",
+      "title": "Unidata",
+      "subtitle": "DocSearch",
+      "description": "Search Unidata documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:unidata",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "vite",
+      "title": "Vite",
+      "subtitle": "DocSearch",
+      "description": "Search Vite documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:vite",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "vitest",
+      "title": "Vitest",
+      "subtitle": "DocSearch",
+      "description": "Search Vitest documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:vitest",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "vue_router",
+      "title": "Vue Router",
+      "subtitle": "DocSearch",
+      "description": "Search Vue Router documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:vue_router",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "vue",
+      "title": "Vue",
+      "subtitle": "DocSearch",
+      "description": "Search Vue documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:vue",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "vueuse",
+      "title": "VueUse",
+      "subtitle": "DocSearch",
+      "description": "Search VueUse documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:vueuse",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "vuepress",
+      "title": "Vuepress",
+      "subtitle": "DocSearch",
+      "description": "Search Vuepress documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:vuepress",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "elementplus",
+      "title": "ElementPlus",
+      "subtitle": "DocSearch",
+      "description": "Search ElementPlus documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:elementplus",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "neovim",
+      "title": "Neovim",
+      "subtitle": "DocSearch",
+      "description": "Search Neovim documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:neovim",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "less",
+      "title": "Less",
+      "subtitle": "DocSearch",
+      "description": "Search Less documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:less",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sass",
+      "title": "Sass",
+      "subtitle": "DocSearch",
+      "description": "Search Sass documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:sass",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "deno",
+      "title": "Deno",
+      "subtitle": "DocSearch",
+      "description": "Search Deno documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:deno",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "typescript",
+      "title": "TypeScript",
+      "subtitle": "DocSearch",
+      "description": "Search TypeScript documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:typescript",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "nextjs",
+      "title": "NextJS",
+      "subtitle": "DocSearch",
+      "description": "Search NextJS documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:nextjs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "masstransit",
+      "title": "MassTransit",
+      "subtitle": "DocSearch",
+      "description": "Search MassTransit documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:masstransit",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pinia",
+      "title": "Pinia",
+      "subtitle": "DocSearch",
+      "description": "Search Pinia documentation",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "search",
+          "placeholder": "Search...",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.docsearch:pinia",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.docsearch",
+    "f2a26071-29e2-4be1-a34f-567290872f94"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.node-version-manager",
+  "slug": "node-version-manager",
+  "name": "Node Version Manager",
+  "version": "0.1.0",
+  "description": "See, install and remove Node.js versions, and choose the default one, with nvm, fnm or Homebrew.",
+  "author": "andresmorelos",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/node-version-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list",
+      "title": "Search Installed Versions",
+      "subtitle": "Node Version Manager",
+      "description": "See the installed Node.js versions, remove one or make it the default.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.node-version-manager:list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-remote",
+      "title": "Search Remote Versions",
+      "subtitle": "Node Version Manager",
+      "description": "Find a released Node.js version and install it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.node-version-manager:list-remote",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "install",
+      "title": "Install New Version",
+      "subtitle": "Node Version Manager",
+      "description": "Type a Node.js version and install it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.node-version-manager:install",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "default",
+      "title": "Make Default New NodeJS Version",
+      "subtitle": "Node Version Manager",
+      "description": "Make an installed Node.js version the default.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "version",
+          "type": "text",
+          "placeholder": "NodeJS Version",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.node-version-manager:default",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "versionManager",
+      "type": "dropdown",
+      "required": true,
+      "title": "Node Version Manager",
+      "description": "The version manager you use. On Windows, NVM means nvm for Windows.",
+      "placeholder": "Node Version Manager",
+      "data": [
+        {
+          "title": "NVM",
+          "value": "nvm"
+        },
+        {
+          "title": "FNM",
+          "value": "fnm"
+        },
+        {
+          "title": "Brew",
+          "value": "brew"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.node-version-manager",
+    "cbaa0f73-94ec-48c1-9aab-611d30974e23"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "notifications.show",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

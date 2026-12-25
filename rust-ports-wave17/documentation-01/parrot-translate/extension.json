@@ -1,0 +1,330 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.parrot-translate",
+  "slug": "parrot-translate",
+  "name": "Parrot Translate",
+  "version": "0.1.0",
+  "description": "Translate text between many languages with Youdao Translate, listen with text-to-speech, and copy results in camelCase or UPPER_CASE.",
+  "author": "Haojen",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/parrot-translate/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "parrot",
+      "title": "Translate",
+      "subtitle": "Parrot",
+      "description": "Translate between two chosen languages, hear the result, and copy it as it is, in camelCase or in UPPER_CASE.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.parrot-translate:parrot",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "lang1",
+      "type": "dropdown",
+      "required": true,
+      "title": "First Language",
+      "description": "Select you first language",
+      "data": [
+        {
+          "title": "English",
+          "value": "en"
+        },
+        {
+          "title": "Chinese-Simplified",
+          "value": "zh-CHS"
+        },
+        {
+          "title": "Japan",
+          "value": "ja"
+        },
+        {
+          "title": "Korea",
+          "value": "ko"
+        },
+        {
+          "title": "French",
+          "value": "fr"
+        },
+        {
+          "title": "Spanish",
+          "value": "es"
+        },
+        {
+          "title": "Portuguese",
+          "value": "pt"
+        },
+        {
+          "title": "Italian",
+          "value": "it"
+        },
+        {
+          "title": "Russian",
+          "value": "ru"
+        },
+        {
+          "title": "German",
+          "value": "de"
+        },
+        {
+          "title": "Arabic",
+          "value": "ar"
+        },
+        {
+          "title": "Swedish",
+          "value": "sv"
+        },
+        {
+          "title": "Hebrew",
+          "value": "he"
+        },
+        {
+          "title": "Indonesia",
+          "value": "id"
+        },
+        {
+          "title": "Dutch",
+          "value": "nl"
+        },
+        {
+          "title": "Romanian",
+          "value": "ro"
+        },
+        {
+          "title": "Thai",
+          "value": "th"
+        },
+        {
+          "title": "Slovak",
+          "value": "sk"
+        },
+        {
+          "title": "Hindi",
+          "value": "hi"
+        },
+        {
+          "title": "Hungarian",
+          "value": "hu"
+        },
+        {
+          "title": "Greek",
+          "value": "el"
+        },
+        {
+          "title": "Danish",
+          "value": "da"
+        },
+        {
+          "title": "Finnish",
+          "value": "fi"
+        },
+        {
+          "title": "Turkish",
+          "value": "tr"
+        },
+        {
+          "title": "Polish",
+          "value": "pl"
+        },
+        {
+          "title": "Czech",
+          "value": "cs"
+        }
+      ]
+    },
+    {
+      "name": "lang2",
+      "type": "dropdown",
+      "required": true,
+      "title": "Second Language",
+      "description": "Select you second language",
+      "data": [
+        {
+          "title": "Chinese-Simplified",
+          "value": "zh-CHS"
+        },
+        {
+          "title": "English",
+          "value": "en"
+        },
+        {
+          "title": "Japan",
+          "value": "ja"
+        },
+        {
+          "title": "Korea",
+          "value": "ko"
+        },
+        {
+          "title": "French",
+          "value": "fr"
+        },
+        {
+          "title": "Spanish",
+          "value": "es"
+        },
+        {
+          "title": "Portuguese",
+          "value": "pt"
+        },
+        {
+          "title": "Italian",
+          "value": "it"
+        },
+        {
+          "title": "Russian",
+          "value": "ru"
+        },
+        {
+          "title": "German",
+          "value": "de"
+        },
+        {
+          "title": "Arabic",
+          "value": "ar"
+        },
+        {
+          "title": "Swedish",
+          "value": "sv"
+        },
+        {
+          "title": "Hebrew",
+          "value": "he"
+        },
+        {
+          "title": "Indonesia",
+          "value": "id"
+        },
+        {
+          "title": "Dutch",
+          "value": "nl"
+        },
+        {
+          "title": "Romanian",
+          "value": "ro"
+        },
+        {
+          "title": "Thai",
+          "value": "th"
+        },
+        {
+          "title": "Slovak",
+          "value": "sk"
+        },
+        {
+          "title": "Hindi",
+          "value": "hi"
+        },
+        {
+          "title": "Hungarian",
+          "value": "hu"
+        },
+        {
+          "title": "Greek",
+          "value": "el"
+        },
+        {
+          "title": "Danish",
+          "value": "da"
+        },
+        {
+          "title": "Finnish",
+          "value": "fi"
+        },
+        {
+          "title": "Turkish",
+          "value": "tr"
+        },
+        {
+          "title": "Polish",
+          "value": "pl"
+        },
+        {
+          "title": "Czech",
+          "value": "cs"
+        }
+      ]
+    },
+    {
+      "name": "appId",
+      "type": "textfield",
+      "required": false,
+      "default": "0d68776be7e9be0b",
+      "title": "App ID",
+      "description": "Your App ID"
+    },
+    {
+      "name": "appKey",
+      "type": "textfield",
+      "required": false,
+      "default": "MIbu7DGsOPdbatL9KmgycGx0qDOzQWCM",
+      "title": "App Key",
+      "description": "Your App Key"
+    },
+    {
+      "name": "openThirdPartyDict",
+      "type": "appPicker",
+      "required": false,
+      "title": "Open third-party dict apps",
+      "description": "Open third-party we support dict apps"
+    },
+    {
+      "name": "isAutomaticPaste",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Others",
+      "label": "Automatic Paste",
+      "description": "When you copy automatic paste to focus"
+    },
+    {
+      "name": "isQuickSwitchLanguage",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Quick Switch Language",
+      "description": "Show quick switch Language in ActionPanel"
+    },
+    {
+      "name": "isPlayTTS",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Play TTS",
+      "description": "Show Play Text to Speech button in ActionPanel"
+    },
+    {
+      "name": "delayFetchTranslateAPITime",
+      "type": "textfield",
+      "required": false,
+      "default": "400",
+      "title": "Delay Fetch Translate API Time",
+      "description": "Delay fetch translate API",
+      "placeholder": "Range 50-600ms, default 400ms"
+    }
+  ],
+  "replaces": [
+    "raycast.parrot-translate",
+    "c2974a4b-b2f8-41e4-a3ac-eecd27e691c1"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "clipboard.pasteText", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

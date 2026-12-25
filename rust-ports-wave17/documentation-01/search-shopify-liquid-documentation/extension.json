@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.search-shopify-liquid-documentation",
+  "slug": "search-shopify-liquid-documentation",
+  "name": "Shopify Liquid Documentation",
+  "version": "0.1.0",
+  "description": "Search and preview Shopify Liquid documentation for objects, tags and filters.",
+  "author": "maximedaraize",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/search-shopify-liquid-documentation/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Shopify Documentation",
+      "subtitle": "Shopify Liquid",
+      "description": "Find Liquid objects, tags and filters and read about them beside the list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.search-shopify-liquid-documentation:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.search-shopify-liquid-documentation",
+    "e4514156-cc59-4360-af1a-1f53bbaf0f8d"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

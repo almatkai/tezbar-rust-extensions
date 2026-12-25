@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.laravel-valet",
+  "slug": "laravel-valet",
+  "name": "Laravel Valet",
+  "version": "0.1.0",
+  "description": "Open the sites that Laravel Valet serves on this Mac, switch HTTPS on or off, restart Valet and read its logs.",
+  "author": "denniseilander",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/laravel-valet/",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Sites",
+      "description": "Find a Valet site and open it in the browser or an editor.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 2000,
+      "launcher": {
+        "id": "extcmd:raycast.laravel-valet:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.laravel-valet",
+    "8804d1d6-368e-4512-b922-955788a58d3a"
+  ],
+  "capabilities": [
+    "apps.list",
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "notifications.show",
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

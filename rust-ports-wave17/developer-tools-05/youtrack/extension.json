@@ -1,0 +1,237 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.youtrack",
+  "slug": "youtrack",
+  "name": "YouTrack",
+  "version": "0.1.0",
+  "description": "Find and create YouTrack issues, run commands on them, add spent time and copy their links.",
+  "author": "tiulpin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/youtrack/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "browse",
+      "title": "Browse Issues",
+      "subtitle": "YouTrack",
+      "description": "Search issues with a YouTrack query, read them and work on them.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "query",
+          "type": "textfield",
+          "required": true,
+          "default": "for: me State: Unresolved",
+          "title": "Query",
+          "description": "The issues shown before you type a search.",
+          "placeholder": "for: me State: Unresolved"
+        },
+        {
+          "name": "maxIssues",
+          "type": "dropdown",
+          "required": false,
+          "default": "50",
+          "title": "Issues limit",
+          "description": "The most issues to ask YouTrack for.",
+          "data": [
+            {
+              "title": "50",
+              "value": "50"
+            },
+            {
+              "title": "100",
+              "value": "100"
+            },
+            {
+              "title": "500",
+              "value": "500"
+            },
+            {
+              "title": "1000",
+              "value": "1000"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.youtrack:browse",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create",
+      "title": "Create Issue",
+      "subtitle": "YouTrack",
+      "description": "Write a new issue with its project and tags.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "mode",
+          "type": "dropdown",
+          "required": true,
+          "default": "all",
+          "title": "Projects dropdown mode",
+          "description": "Offer every project you can see, or only the favorite ones below.",
+          "data": [
+            {
+              "title": "All projects",
+              "value": "all"
+            },
+            {
+              "title": "Favorite projects",
+              "value": "favorite"
+            }
+          ]
+        },
+        {
+          "name": "favorite",
+          "type": "textfield",
+          "required": false,
+          "title": "Favorite projects",
+          "description": "IDs of your favorite projects, with commas between them.",
+          "placeholder": "DEMO, TEST, ..."
+        },
+        {
+          "name": "maxProjects",
+          "type": "dropdown",
+          "required": false,
+          "default": "10",
+          "title": "Projects limit",
+          "description": "The most projects to offer when all are shown.",
+          "data": [
+            {
+              "title": "10",
+              "value": "10"
+            },
+            {
+              "title": "25",
+              "value": "25"
+            },
+            {
+              "title": "50",
+              "value": "50"
+            },
+            {
+              "title": "100",
+              "value": "100"
+            },
+            {
+              "title": "250",
+              "value": "250"
+            },
+            {
+              "title": "300",
+              "value": "300"
+            },
+            {
+              "title": "500",
+              "value": "500"
+            }
+          ]
+        },
+        {
+          "name": "maxTags",
+          "type": "dropdown",
+          "required": false,
+          "default": "25",
+          "title": "Tags limit",
+          "description": "The most tags to offer.",
+          "data": [
+            {
+              "title": "10",
+              "value": "10"
+            },
+            {
+              "title": "25",
+              "value": "25"
+            },
+            {
+              "title": "50",
+              "value": "50"
+            },
+            {
+              "title": "100",
+              "value": "100"
+            },
+            {
+              "title": "250",
+              "value": "250"
+            }
+          ]
+        },
+        {
+          "name": "linkAs",
+          "type": "dropdown",
+          "required": false,
+          "default": "markdown",
+          "title": "Copy link as",
+          "description": "How Copy Link writes the link of a new issue.",
+          "data": [
+            {
+              "title": "Markdown",
+              "value": "markdown"
+            },
+            {
+              "title": "Plain text",
+              "value": "text"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.youtrack:create",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "instance",
+      "type": "textfield",
+      "required": true,
+      "title": "YouTrack instance",
+      "description": "The address you open YouTrack at in the browser.",
+      "placeholder": "https://example.youtrack.cloud"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Token",
+      "description": "A permanent token. Make one in YouTrack under Profile, Account Security, New token, with the scope YouTrack.",
+      "placeholder": "perm:XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX"
+    }
+  ],
+  "replaces": [
+    "raycast.youtrack",
+    "1a1d5973-4f75-45bf-9eb3-f8df3613952d"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.recent-excel",
+  "slug": "recent-excel",
+  "name": "Recent Excel - Show Recent Excel Files",
+  "version": "0.1.0",
+  "description": "See the Excel files changed last in folders you choose, and open them.",
+  "author": "aradbm",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/recent-excel/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-recent-excel-sheets",
+      "title": "Search Recent Excel Sheets",
+      "description": "Find an Excel file by name, the newest first.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "folderPath",
+          "placeholder": "Folder path",
+          "description": "Search this folder instead of the ones in the settings",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.recent-excel:search-recent-excel-sheets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "directories",
+      "type": "textfield",
+      "required": true,
+      "default": "",
+      "title": "Directories",
+      "description": "Folders to search, with commas between them, such as ~/Documents, ~/Desktop. Their subfolders are searched too."
+    }
+  ],
+  "replaces": [
+    "raycast.recent-excel",
+    "df86e1fe-a341-4b65-b7f8-4b76bfb734f9"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

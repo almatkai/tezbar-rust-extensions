@@ -185,5 +185,25 @@
     "smart-calendars-ai-create-events-using-ai",
     "switchhosts",
     "instapaper"
+  ],
+  "developer-tools-05": [
+    "tmux-cheatsheet",
+    "winget",
+    "youtrack",
+    "node-version-manager",
+    "laravel-valet",
+    "create-link",
+    "recent-excel"
+  ],
+  "documentation-01": [
+    "docsearch",
+    "deepwiki",
+    "statamic-docs",
+    "parrot-translate",
+    "search-shopify-liquid-documentation",
+    "http-mime",
+    "raycast-manual",
+    "mldocs",
+    "chatwith"
   ]
 }

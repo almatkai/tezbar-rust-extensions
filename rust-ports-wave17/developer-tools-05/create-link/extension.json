@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.create-link",
+  "slug": "create-link",
+  "name": "Create Link",
+  "version": "0.1.0",
+  "description": "Copy a link to the page in your browser as Markdown, HTML, plain text or your own format, or give a copied address its title for Slack.",
+  "author": "sinsky",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/create-link/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "copy-clipboard-for-slack",
+      "title": "Copy Clipboard URL for Slack",
+      "subtitle": "Create Link",
+      "description": "Look up the title of the web address in the clipboard and copy both as a link that Slack understands.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.create-link:copy-clipboard-for-slack",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-plain-text",
+      "title": "Copy Link as Plain Text",
+      "subtitle": "Create Link",
+      "description": "Copy the address of the page in front.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.create-link:copy-plain-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-html",
+      "title": "Copy Link as HTML",
+      "subtitle": "Create Link",
+      "description": "Copy the page in front as an HTML link with its title.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.create-link:copy-html",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-markdown",
+      "title": "Copy Link as Markdown",
+      "subtitle": "Create Link",
+      "description": "Copy the page in front as a Markdown link with its title.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.create-link:copy-markdown",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-custom",
+      "title": "Copy Link as Custom",
+      "subtitle": "Create Link",
+      "description": "Copy the page in front in a format of your own.",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "customFormat",
+          "type": "textfield",
+          "required": true,
+          "default": "{url}",
+          "title": "Custom Link Format",
+          "description": "Any text with these placeholders: {url}, {title}, {id} for the tab's ID, {favicon} for the site's icon, {title_html_escaped} and {title_markdown_escaped}."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.create-link:copy-custom",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-tabs",
+      "title": "Show Tabs",
+      "subtitle": "Create Link",
+      "description": "Search the open browser tabs and copy a link to one of them.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "defaultCopyFormat",
+          "type": "dropdown",
+          "required": true,
+          "title": "Default Copy Format",
+          "description": "The format that Return copies.",
+          "data": [
+            {
+              "title": "HTML",
+              "value": "html"
+            },
+            {
+              "title": "Markdown",
+              "value": "markdown"
+            },
+            {
+              "title": "Plain Text",
+              "value": "plainText"
+            },
+            {
+              "title": "Custom",
+              "value": "custom"
+            }
+          ]
+        },
+        {
+          "name": "customFormat",
+          "type": "textfield",
+          "required": false,
+          "default": "{url}",
+          "title": "Custom Link Format",
+          "description": "Any text with these placeholders: {url}, {title}, {id} for the tab's ID, {favicon} for the site's icon, {title_html_escaped} and {title_markdown_escaped}."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.create-link:show-tabs",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.create-link",
+    "9daa4340-9d8d-47e6-964a-2c7896c4de5d"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,153 @@
+[
+  {
+    "slug": "tmux-cheatsheet",
+    "storeId": "13fd3c15-767b-4216-bddc-9b03e40a1a5a",
+    "storeUrl": "https://www.raycast.com/alikhatibak/tmux-cheatsheet",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tmux-cheatsheet/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "tmux-cheatsheet": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "winget",
+    "storeId": "d8478aa0-0f68-4bbe-8f24-bd82a37b5ba6",
+    "storeUrl": "https://www.raycast.com/eray_ercan/winget",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/winget/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "installed": "view",
+      "upgradable": "view",
+      "upgrade-all": "no-view",
+      "export": "view",
+      "import": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "youtrack",
+    "storeId": "1a1d5973-4f75-45bf-9eb3-f8df3613952d",
+    "storeUrl": "https://www.raycast.com/tiulpin/youtrack",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/youtrack/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "browse": "view",
+      "create": "view"
+    },
+    "aiToolsNotPorted": [
+      "create-issue",
+      "get-projects",
+      "get-users",
+      "get-self",
+      "apply-command",
+      "get-issues",
+      "get-comments"
+    ]
+  },
+  {
+    "slug": "node-version-manager",
+    "storeId": "cbaa0f73-94ec-48c1-9aab-611d30974e23",
+    "storeUrl": "https://www.raycast.com/andresmorelos/node-version-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/node-version-manager/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list": "view",
+      "list-remote": "view",
+      "install": "view",
+      "default": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-port",
+    "storeId": "14f8ef98-3862-4697-b1bd-019de4a3febb",
+    "storeUrl": "https://www.raycast.com/litomore/raycast-port",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-port/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ai-ask": "no-view",
+      "browser-extension": "no-view",
+      "window-management": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "laravel-valet",
+    "storeId": "8804d1d6-368e-4512-b922-955788a58d3a",
+    "storeUrl": "https://www.raycast.com/denniseilander/laravel-valet",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/laravel-valet/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "create-link",
+    "storeId": "9daa4340-9d8d-47e6-964a-2c7896c4de5d",
+    "storeUrl": "https://www.raycast.com/sinsky/create-link",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/create-link/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "copy-clipboard-for-slack": "no-view",
+      "copy-plain-text": "no-view",
+      "copy-html": "no-view",
+      "copy-markdown": "no-view",
+      "copy-custom": "no-view",
+      "show-tabs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "recent-excel",
+    "storeId": "df86e1fe-a341-4b65-b7f8-4b76bfb734f9",
+    "storeUrl": "https://www.raycast.com/aradbm/recent-excel",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/recent-excel/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-recent-excel-sheets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "owledge-raycast",
+    "storeId": "74b7b6d1-12d8-44b5-971b-46558246a297",
+    "storeUrl": "https://www.raycast.com/Romain/owledge-raycast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/owledge-raycast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

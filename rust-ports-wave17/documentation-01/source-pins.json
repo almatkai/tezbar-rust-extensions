@@ -1,0 +1,196 @@
+[
+  {
+    "slug": "docsearch",
+    "storeId": "f2a26071-29e2-4be1-a34f-567290872f94",
+    "storeUrl": "https://www.raycast.com/Fatpandac/docsearch",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/docsearch/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "antd": "view",
+      "antdv": "view",
+      "apollo": "view",
+      "arthas": "view",
+      "astro": "view",
+      "bootstrap": "view",
+      "clerk": "view",
+      "dubbo": "view",
+      "echarts": "view",
+      "flet": "view",
+      "gitbook": "view",
+      "homebrew": "view",
+      "ipfs": "view",
+      "laravel": "view",
+      "nuxt": "view",
+      "nvchad": "view",
+      "pnpm": "view",
+      "prettier": "view",
+      "rsshub": "view",
+      "raycast": "view",
+      "react": "view",
+      "react_bootstrap": "view",
+      "react_native": "view",
+      "remix": "view",
+      "slidev": "view",
+      "taro": "view",
+      "supabase": "view",
+      "tailwindcss": "view",
+      "tauri": "view",
+      "unidata": "view",
+      "vite": "view",
+      "vitest": "view",
+      "vue_router": "view",
+      "vue": "view",
+      "vueuse": "view",
+      "vuepress": "view",
+      "elementplus": "view",
+      "neovim": "view",
+      "less": "view",
+      "sass": "view",
+      "deno": "view",
+      "typescript": "view",
+      "nextjs": "view",
+      "masstransit": "view",
+      "pinia": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "deepwiki",
+    "storeId": "e2efe005-cb7e-4cf1-87c2-0b43aa248a7c",
+    "storeUrl": "https://www.raycast.com/vivek/deepwiki",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/deepwiki/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open-deepwiki": "no-view",
+      "search-deepwiki": "view",
+      "crawl-deepwiki-docs": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "statamic-docs",
+    "storeId": "0b6ecb2c-25fe-4c37-9519-39526c76c77e",
+    "storeUrl": "https://www.raycast.com/andrebreia/statamic-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/statamic-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "statamic": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ghost-docs",
+    "storeId": "e1ffc6c3-92af-4108-b5f8-1fa504566b1a",
+    "storeUrl": "https://www.raycast.com/ryan_feigenbaum/ghost-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ghost-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "parrot-translate",
+    "storeId": "c2974a4b-b2f8-41e4-a3ac-eecd27e691c1",
+    "storeUrl": "https://www.raycast.com/Haojen/parrot-translate",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/parrot-translate/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "parrot": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "search-shopify-liquid-documentation",
+    "storeId": "e4514156-cc59-4360-af1a-1f53bbaf0f8d",
+    "storeUrl": "https://www.raycast.com/maximedaraize/search-shopify-liquid-documentation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/search-shopify-liquid-documentation/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "http-mime",
+    "storeId": "a5565488-8214-401a-bf2d-4088eab499b4",
+    "storeUrl": "https://www.raycast.com/Envl/http-mime",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/http-mime/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-manual",
+    "storeId": "5dd794cf-7292-47fe-b5e3-68329818a5ab",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/raycast-manual",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-manual/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-raycast-manual": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mldocs",
+    "storeId": "c5a76f43-6ae1-4675-838b-83f543d058b7",
+    "storeUrl": "https://www.raycast.com/reckoning-dev/mldocs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mldocs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "tf": "view",
+      "torch": "view",
+      "pandas": "view",
+      "sklearn": "view",
+      "numpy": "view",
+      "matplotlib": "view",
+      "seaborn": "view",
+      "statsmodels": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chatwith",
+    "storeId": "29770c91-712b-439d-bc06-94a1123c0f53",
+    "storeUrl": "https://www.raycast.com/rafal_zawadzki/chatwith",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chatwith/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ask": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

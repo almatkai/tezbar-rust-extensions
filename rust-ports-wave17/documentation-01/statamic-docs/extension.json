@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.statamic-docs",
+  "slug": "statamic-docs",
+  "name": "Statamic Documentation Search",
+  "version": "0.1.0",
+  "description": "Search the Statamic documentation by version and open the matching docs page.",
+  "author": "andrebreia",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/statamic-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "statamic",
+      "title": "Search Documentation",
+      "subtitle": "Statamic",
+      "description": "Search the Statamic documentation of the chosen version.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.statamic-docs:statamic",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.statamic-docs",
+    "0b6ecb2c-25fe-4c37-9519-39526c76c77e"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}
