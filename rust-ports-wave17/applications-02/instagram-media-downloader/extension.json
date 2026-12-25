@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.instagram-media-downloader",
+  "slug": "instagram-media-downloader",
+  "name": "Instagram Media Downloader",
+  "version": "0.1.0",
+  "description": "Save photos and videos of Instagram posts, reels, stories and highlights from their links.",
+  "author": "ridemountainpig",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/instagram-media-downloader/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "download-instagram-media",
+      "title": "Download Instagram Media",
+      "description": "Save the media of a post, reel or story",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "instagramUrl",
+          "description": "Link of a post, reel or story",
+          "type": "text",
+          "placeholder": "Post, reel or story URL",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.instagram-media-downloader:download-instagram-media",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "download-instagram-story",
+      "title": "Download Instagram Story",
+      "description": "Save a story",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "instagramUrl",
+          "description": "Link of a story",
+          "type": "text",
+          "placeholder": "Story URL",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.instagram-media-downloader:download-instagram-story",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "download-instagram-highlight-story",
+      "title": "Download Instagram Highlight Story",
+      "description": "Choose and save the items of a highlight",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "instagramUrl",
+          "description": "Link of a highlight",
+          "type": "text",
+          "placeholder": "Highlight story URL",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.instagram-media-downloader:download-instagram-highlight-story",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "mediaDownloadPath",
+      "type": "directory",
+      "required": false,
+      "title": "Media Download Path",
+      "description": "Folder for saved files. Empty means Downloads."
+    },
+    {
+      "name": "downloadMethod",
+      "type": "dropdown",
+      "required": false,
+      "default": "browser",
+      "title": "Download Method",
+      "description": "Browser Tab first looks for the copied source of the page; Instagram Directly asks Instagram first.",
+      "data": [
+        {
+          "title": "Browser Tab",
+          "value": "browser"
+        },
+        {
+          "title": "Instagram Directly",
+          "value": "instagram"
+        }
+      ]
+    },
+    {
+      "name": "verboseLogging",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Debug Logging",
+      "label": "Enable extra diagnostics in the console",
+      "description": "Write what was tried to the log, without file addresses."
+    }
+  ],
+  "replaces": [
+    "raycast.instagram-media-downloader",
+    "d2a29e92-c0b1-446b-acd7-6a8c3bce8091"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

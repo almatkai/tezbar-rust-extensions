@@ -1,0 +1,81 @@
+[
+  {
+    "slug": "instagram-media-downloader",
+    "storeId": "d2a29e92-c0b1-446b-acd7-6a8c3bce8091",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/instagram-media-downloader",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/instagram-media-downloader/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "download-instagram-media": "no-view",
+      "download-instagram-story": "no-view",
+      "download-instagram-highlight-story": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ffmpeg",
+    "storeId": "bedf718c-b6ca-4393-8985-9a65bcc458d7",
+    "storeUrl": "https://www.raycast.com/RenderCoder/ffmpeg",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ffmpeg/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-file-metadata",
+      "get-help",
+      "list"
+    ]
+  },
+  {
+    "slug": "react-icons",
+    "storeId": "701c2320-3ee2-47aa-bbdd-66c8f59e30e7",
+    "storeUrl": "https://www.raycast.com/yug2005/react-icons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/react-icons/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "microsoft-onedrive",
+    "storeId": "530597d2-4120-4af0-8442-bd279d829d2e",
+    "storeUrl": "https://www.raycast.com/xilopaint/microsoft-onedrive",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/microsoft-onedrive/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-files": "view",
+      "my-recent-files": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "laravel-livewire",
+    "storeId": "c0839a4f-b09d-4c98-a066-df80199ec132",
+    "storeUrl": "https://www.raycast.com/tafhyseni/laravel-livewire",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/laravel-livewire/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

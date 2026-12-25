@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.laravel-livewire",
+  "slug": "laravel-livewire",
+  "name": "Laravel Livewire",
+  "version": "0.1.0",
+  "description": "Search the documentation of Laravel Livewire and open its pages in your browser.",
+  "author": "tafhyseni",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/laravel-livewire/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Documentation",
+      "subtitle": "Laravel Livewire",
+      "description": "Search the Livewire documentation",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "livewireVersion",
+          "type": "dropdown",
+          "required": true,
+          "default": "2.x",
+          "title": "Livewire Version",
+          "description": "The version whose documentation is searched.",
+          "data": [
+            {
+              "title": "3.x",
+              "value": "3.x"
+            },
+            {
+              "title": "2.x",
+              "value": "2.x"
+            },
+            {
+              "title": "1.x",
+              "value": "1.x"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.laravel-livewire:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.laravel-livewire",
+    "c0839a4f-b09d-4c98-a066-df80199ec132"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

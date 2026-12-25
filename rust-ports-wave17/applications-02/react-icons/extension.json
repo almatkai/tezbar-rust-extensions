@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.react-icons",
+  "slug": "react-icons",
+  "name": "React Icons",
+  "version": "0.1.0",
+  "description": "Browse the icon sets of React Icons, copy or paste names and imports, save SVG files, and pin favorites.",
+  "author": "yug2005",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/react-icons/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Icons",
+      "description": "Find an icon by name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.react-icons:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "size",
+      "type": "dropdown",
+      "required": false,
+      "default": "8",
+      "title": "Grid Size",
+      "description": "How large the icons are shown.",
+      "data": [
+        {
+          "title": "Small",
+          "value": "8"
+        },
+        {
+          "title": "Medium",
+          "value": "6"
+        },
+        {
+          "title": "Large",
+          "value": "5"
+        }
+      ]
+    },
+    {
+      "name": "action",
+      "type": "dropdown",
+      "required": false,
+      "default": "Copy",
+      "title": "Default Action",
+      "description": "What the first action of an icon does.",
+      "data": [
+        {
+          "title": "Copy",
+          "value": "Copy"
+        },
+        {
+          "title": "Paste",
+          "value": "Paste"
+        }
+      ]
+    },
+    {
+      "name": "downloadDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Download Directory",
+      "description": "Folder for saved SVG files."
+    }
+  ],
+  "replaces": [
+    "raycast.react-icons",
+    "701c2320-3ee2-47aa-bbdd-66c8f59e30e7"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

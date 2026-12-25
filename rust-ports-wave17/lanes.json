@@ -49,6 +49,13 @@
     "svgr",
     "quick-latex"
   ],
+  "applications-02": [
+    "instagram-media-downloader",
+    "ffmpeg",
+    "react-icons",
+    "microsoft-onedrive",
+    "laravel-livewire"
+  ],
   "applications-03": [
     "anytype",
     "bluesky",

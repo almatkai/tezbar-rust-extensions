@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.microsoft-onedrive",
+  "slug": "microsoft-onedrive",
+  "name": "Microsoft OneDrive",
+  "version": "0.1.0",
+  "description": "Search, browse, share, upload and download files of OneDrive and SharePoint, and see recent files.",
+  "author": "xilopaint",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/microsoft-onedrive/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-files",
+      "title": "Search Files",
+      "description": "Find and manage files in OneDrive and SharePoint",
+      "mode": "view",
+      "keywords": [
+        "sharepoint"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-onedrive:search-files",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    },
+    {
+      "name": "my-recent-files",
+      "title": "My Recent Files",
+      "description": "Files you used lately in OneDrive and SharePoint",
+      "mode": "view",
+      "keywords": [
+        "sharepoint"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.microsoft-onedrive:my-recent-files",
+        "recommendation": 0
+      },
+      "refreshMs": 5000
+    }
+  ],
+  "preferences": [
+    {
+      "name": "sharePermission",
+      "type": "dropdown",
+      "required": false,
+      "default": "edit",
+      "title": "Share Link Permission",
+      "description": "What people can do with files you share.",
+      "data": [
+        {
+          "title": "Can Edit",
+          "value": "edit"
+        },
+        {
+          "title": "Can View",
+          "value": "view"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.microsoft-onedrive",
+    "530597d2-4120-4af0-8442-bd279d829d2e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

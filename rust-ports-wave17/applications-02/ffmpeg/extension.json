@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ffmpeg",
+  "slug": "ffmpeg",
+  "name": "FFmpeg - View, Analyze and Manipulate",
+  "version": "0.1.0",
+  "description": "See facts about media files, measure and change loudness, trim silence, rotate videos and make silent loops with FFmpeg.",
+  "author": "RenderCoder",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ffmpeg/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "FFmpeg",
+      "description": "Inspect and edit the selected media files",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ffmpeg:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ffmpeg",
+    "bedf718c-b6ca-4393-8985-9a65bcc458d7"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.write",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}
