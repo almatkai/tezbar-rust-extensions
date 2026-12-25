@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.obsidian-link-opener",
+  "slug": "obsidian-link-opener",
+  "name": "Obsidian Link Opener",
+  "version": "0.1.0",
+  "description": "Turns the web addresses in the properties of your Obsidian notes into a bookmark list that you can search.",
+  "author": "osteele",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/obsidian-link-opener/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open Link",
+      "description": "Search and open the links of your notes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.obsidian-link-opener:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "select-vault",
+      "title": "Select Vault",
+      "description": "Choose the vault that the links come from.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.obsidian-link-opener:select-vault",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "refresh-index",
+      "title": "Refresh Index",
+      "description": "Read all notes of the vault again.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.obsidian-link-opener:refresh-index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "useFrecency",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Use Frecency Sorting",
+      "label": "Enable frecency-based sorting",
+      "description": "Puts notes that you use often and lately on top. Otherwise the list is alphabetical."
+    },
+    {
+      "name": "cacheTTL",
+      "type": "textfield",
+      "required": false,
+      "default": "5",
+      "title": "Cache TTL (minutes)",
+      "description": "Minutes until the vault is looked through again. A small number shows changes sooner, a large one opens faster."
+    }
+  ],
+  "replaces": [
+    "raycast.obsidian-link-opener",
+    "e1258fd6-9955-4da3-9b1e-a42080845e63"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

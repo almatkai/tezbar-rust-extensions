@@ -1,0 +1,223 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.synonyms",
+  "slug": "synonyms",
+  "name": "Synonyms",
+  "version": "0.1.0",
+  "description": "Finds synonyms and translations of a word or phrase in 20 languages with the AI service of your choice.",
+  "author": "xmorse",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/synonyms/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "find-synonyms",
+      "title": "Find Synonyms",
+      "description": "Find other words for a word or phrase.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.synonyms:find-synonyms",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "llmProvider",
+      "type": "dropdown",
+      "required": true,
+      "title": "LLM Provider",
+      "label": "Choose your LLM provider",
+      "description": "The service that looks for synonyms.",
+      "data": [
+        {
+          "value": "raycast",
+          "title": "Raycast AI"
+        },
+        {
+          "value": "openai",
+          "title": "OpenAI"
+        },
+        {
+          "value": "openai-compatible",
+          "title": "OpenAI Compatible"
+        },
+        {
+          "value": "anthropic",
+          "title": "Anthropic"
+        },
+        {
+          "value": "fireworks",
+          "title": "Fireworks.ai"
+        },
+        {
+          "value": "groq",
+          "title": "Groq"
+        },
+        {
+          "value": "together",
+          "title": "Together.ai"
+        },
+        {
+          "value": "lmstudio",
+          "title": "LMStudio"
+        }
+      ]
+    },
+    {
+      "name": "openaiApiKey",
+      "type": "password",
+      "required": false,
+      "title": "OpenAI API Key",
+      "label": "",
+      "description": "Your key from OpenAI. With it, words can also be read aloud."
+    },
+    {
+      "name": "openaiModel",
+      "type": "textfield",
+      "required": false,
+      "default": "gpt-4.1-mini",
+      "title": "OpenAI Model",
+      "label": "Model for OpenAI",
+      "description": "The name of the OpenAI model."
+    },
+    {
+      "name": "openaiCompatibleUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "OpenAI Compatible URL",
+      "label": "Base URL for OpenAI compatible provider",
+      "description": "The address of a server that works like OpenAI, usually ending in /v1."
+    },
+    {
+      "name": "openaiCompatibleKey",
+      "type": "password",
+      "required": false,
+      "title": "OpenAI Compatible Key",
+      "label": "API Key for OpenAI compatible provider",
+      "description": "The key of that server, if it needs one."
+    },
+    {
+      "name": "openaiCompatibleModel",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "OpenAI Compatible Model",
+      "label": "Model for OpenAI compatible provider",
+      "description": "The name of a model on that server."
+    },
+    {
+      "name": "anthropicApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Anthropic API Key",
+      "label": "",
+      "description": "Your key from Anthropic."
+    },
+    {
+      "name": "anthropicModel",
+      "type": "textfield",
+      "required": false,
+      "default": "claude-haiku-5-5",
+      "title": "Anthropic Model",
+      "label": "Model for Anthropic",
+      "description": "The name of the Claude model."
+    },
+    {
+      "name": "fireworksApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Fireworks.ai API Key",
+      "label": "",
+      "description": "Your key from Fireworks.ai."
+    },
+    {
+      "name": "fireworksModel",
+      "type": "textfield",
+      "required": false,
+      "default": "accounts/fireworks/models/deepseek-v4p1-flash",
+      "title": "Fireworks.ai Model",
+      "label": "Model for Fireworks.ai",
+      "description": "The name of the Fireworks.ai model."
+    },
+    {
+      "name": "groqApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Groq API Key",
+      "label": "",
+      "description": "Your key from Groq."
+    },
+    {
+      "name": "groqModel",
+      "type": "textfield",
+      "required": false,
+      "default": "openai/gpt-oss-120b",
+      "title": "Groq Model",
+      "label": "Model for Groq",
+      "description": "The name of the Groq model. Groq retires models often, so check that it still exists."
+    },
+    {
+      "name": "togetherApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Together.ai API Key",
+      "label": "",
+      "description": "Your key from Together.ai."
+    },
+    {
+      "name": "togetherModel",
+      "type": "textfield",
+      "required": false,
+      "default": "deepseek-ai/DeepSeek-V4.1-Flash",
+      "title": "Together.ai Model",
+      "label": "Model for Together.ai",
+      "description": "The name of the Together.ai model."
+    },
+    {
+      "name": "lmstudioModel",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "LMStudio Model",
+      "label": "Model for LMStudio",
+      "description": "The name of a model in LM Studio. Without one, LM Studio chooses."
+    },
+    {
+      "name": "lmstudioBaseUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "http://localhost:1234/v1",
+      "title": "LMStudio Base URL",
+      "label": "Base URL for LMStudio",
+      "description": "The address of the LM Studio server."
+    }
+  ],
+  "replaces": [
+    "raycast.synonyms",
+    "9008524c-699f-4954-b424-27ba81bbe031"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "clipboard.write",
+    "dialog.confirm",
+    "host.audio.play",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

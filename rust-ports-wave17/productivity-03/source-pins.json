@@ -1,0 +1,150 @@
+[
+  {
+    "slug": "obs-clippings",
+    "storeId": "a5ebfb11-0bb0-4ea5-a69a-79c88022921e",
+    "storeUrl": "https://www.raycast.com/trevware/obs-clippings",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/obs-clippings/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "memo",
+    "storeId": "0b6e5da0-3f22-4500-b9d0-b72e1429dad5",
+    "storeUrl": "https://www.raycast.com/mt40/memo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/memo/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "save_to_last": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "paperless-ngx",
+    "storeId": "1c29ba25-440a-490d-9379-55981471ff5a",
+    "storeUrl": "https://www.raycast.com/damdam/paperless-ngx",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/paperless-ngx/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "documentForm": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "window-walker",
+    "storeId": "760c0c9d-2514-4d0b-b896-371b4d89a1d3",
+    "storeUrl": "https://www.raycast.com/nazzy_wazzy_lu/window-walker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/window-walker/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-windows": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "link-bundles",
+    "storeId": "731c6c69-ca5d-485d-8e73-8cb9605599c4",
+    "storeUrl": "https://www.raycast.com/toni_birka/link-bundles",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/link-bundles/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-link-bundles": "view",
+      "create-link-bundle": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "logitech-litra",
+    "storeId": "f9b4e427-b16e-416d-95cb-aa532a349825",
+    "storeUrl": "https://www.raycast.com/timrogers/logitech-litra",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/logitech-litra/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "manage-devices": "view",
+      "manage-temperature-presets": "view",
+      "manage-brightness-presets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "synonyms",
+    "storeId": "9008524c-699f-4954-b424-27ba81bbe031",
+    "storeUrl": "https://www.raycast.com/xmorse/synonyms",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/synonyms/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "find-synonyms": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "obsidian-link-opener",
+    "storeId": "e1258fd6-9955-4da3-9b1e-a42080845e63",
+    "storeUrl": "https://www.raycast.com/osteele/obsidian-link-opener",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/obsidian-link-opener/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "select-vault": "view",
+      "refresh-index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "md-to-excel",
+    "storeId": "42e3db46-2509-44a3-a22d-b3a589b04b05",
+    "storeUrl": "https://www.raycast.com/wu.eth/md-to-excel",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/md-to-excel/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "md-to-excel": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "time",
+    "storeId": "b401dbbb-9a39-48d2-8278-f610ae54d863",
+    "storeUrl": "https://www.raycast.com/g0d/time",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/time/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

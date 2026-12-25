@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.paperless-ngx",
+  "slug": "paperless-ngx",
+  "name": "Paperless-ngx",
+  "version": "0.1.0",
+  "description": "Searches the documents on your own Paperless-ngx server and uploads new ones with tags, type and correspondent.",
+  "author": "damdam",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/paperless-ngx/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Documents",
+      "subtitle": "Paperless-ngx",
+      "description": "Find documents by their title or text.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.paperless-ngx:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "documentForm",
+      "title": "Upload Document",
+      "subtitle": "Paperless-ngx",
+      "description": "Send a file to your Paperless-ngx server.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.paperless-ngx:documentForm",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "paperlessURL",
+      "type": "textfield",
+      "required": true,
+      "title": "Paperless URL",
+      "description": "The address of your server, with http:// or https://.",
+      "placeholder": "https://paperless.example.com"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Paperless-ngx shows this token in your profile."
+    },
+    {
+      "name": "gridMode",
+      "type": "checkbox",
+      "required": true,
+      "default": false,
+      "title": "Grid Mode",
+      "label": "Enable Grid View",
+      "description": "Shows large previews instead of a list."
+    },
+    {
+      "name": "showCorrespondentInSubtitle",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Show Correspondent",
+      "label": "Show Correspondent in Search Results",
+      "description": "Shows the correspondent next to the title."
+    },
+    {
+      "name": "showDateInSubtitle",
+      "type": "checkbox",
+      "required": true,
+      "default": false,
+      "title": "Show Date",
+      "label": "Show Date in Search Results",
+      "description": "Shows the date of the document next to the title."
+    },
+    {
+      "name": "dateFormat",
+      "type": "dropdown",
+      "required": true,
+      "title": "Date format",
+      "label": "Date format",
+      "description": "How dates and times are written.",
+      "data": [
+        {
+          "title": "YYYY-MM-DD 12:mm",
+          "value": "YYYY-MM-DD HH:MM"
+        },
+        {
+          "title": "DD.MM.YYYY 24:mm",
+          "value": "DD.MM.YYYY HH:MM"
+        },
+        {
+          "title": "DD/MM/YYYY 24:mm",
+          "value": "DD/MM/YYYY HH:MM"
+        },
+        {
+          "title": "MM/DD/YYYY 12:mm",
+          "value": "MM/DD/YYYY  hh:MM"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.paperless-ngx",
+    "1c29ba25-440a-490d-9379-55981471ff5a"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

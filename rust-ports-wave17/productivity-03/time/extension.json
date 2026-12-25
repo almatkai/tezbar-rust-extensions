@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.time",
+  "slug": "time",
+  "name": "Time",
+  "version": "0.1.0",
+  "description": "A large clock with hours, minutes and seconds.",
+  "author": "g0d",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/time/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Time",
+      "description": "Shows the current time as a large clock.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.time:index",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.time",
+    "b401dbbb-9a39-48d2-8278-f610ae54d863"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

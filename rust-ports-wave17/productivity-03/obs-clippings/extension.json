@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.obs-clippings",
+  "slug": "obs-clippings",
+  "name": "Obsidian Clippings",
+  "version": "0.1.0",
+  "description": "Saves a web page as a note in your Obsidian vault, with title, folder, tags, a comment and an AI summary if you want one.",
+  "author": "trevware",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/obs-clippings/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Create Clipping",
+      "description": "Save a web page as a note.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.obs-clippings:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "vault",
+      "type": "directory",
+      "required": true,
+      "title": "Vault Clipping Location",
+      "description": "The folder in your vault that new clippings go to.",
+      "placeholder": "./Users/User/Documents/Vault/Clippings/"
+    },
+    {
+      "name": "aiPrompt",
+      "type": "textfield",
+      "required": true,
+      "title": "AI Prompt",
+      "description": "What Tezbar AI is told to do with the text of the page, for example how long the summary should be.",
+      "placeholder": "Summarize the article in 5 bullets:"
+    }
+  ],
+  "replaces": [
+    "raycast.obs-clippings",
+    "a5ebfb11-0bb0-4ea5-a69a-79c88022921e"
+  ],
+  "capabilities": [
+    "ai.ask",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

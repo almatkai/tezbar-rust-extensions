@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.logitech-litra",
+  "slug": "logitech-litra",
+  "name": "Logitech Litra",
+  "version": "0.1.0",
+  "description": "Controls Logitech Litra lamps on USB: power, brightness, color temperature and your own presets. Needs the free litra program.",
+  "author": "timrogers",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/logitech-litra/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-devices",
+      "title": "Manage Devices",
+      "subtitle": "Power, brightness and temperature",
+      "description": "Switch your lamps on or off and set their brightness and temperature.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.logitech-litra:manage-devices",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-temperature-presets",
+      "title": "Manage Temperature Presets",
+      "subtitle": "Your color temperatures",
+      "description": "Add and remove color temperatures that you use often.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.logitech-litra:manage-temperature-presets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-brightness-presets",
+      "title": "Manage Brightness Presets",
+      "subtitle": "Your brightness levels",
+      "description": "Add and remove brightness levels that you use often.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.logitech-litra:manage-brightness-presets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "litraBinaryPath",
+      "type": "textfield",
+      "required": true,
+      "title": "`litra` binary path",
+      "description": "Where the litra program is on this computer. Get it from https://github.com/timrogers/litra-rs. In a terminal, \"which litra\" on macOS or \"where litra\" on Windows shows its place."
+    }
+  ],
+  "replaces": [
+    "raycast.logitech-litra",
+    "f9b4e427-b16e-416d-95cb-aa532a349825"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

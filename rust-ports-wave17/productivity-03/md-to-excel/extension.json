@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.md-to-excel",
+  "slug": "md-to-excel",
+  "name": "Markdown Table to Excel",
+  "version": "0.1.0",
+  "description": "Turns a Markdown table into cells that you can paste into Excel or another spreadsheet.",
+  "author": "wu.eth",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/md-to-excel/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "md-to-excel",
+      "title": "Markdown Table to Excel",
+      "subtitle": "Markdown table to cells",
+      "description": "Paste a Markdown table and copy it as spreadsheet cells.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.md-to-excel:md-to-excel",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.md-to-excel",
+    "42e3db46-2509-44a3-a22d-b3a589b04b05"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

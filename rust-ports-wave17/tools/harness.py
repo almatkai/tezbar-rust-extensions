@@ -12,6 +12,7 @@ import subprocess
 import sys
 from tempfile import TemporaryDirectory
 from threading import Thread
+import traceback
 from uuid import uuid4
 
 NODES = set("""List List.Section List.Item List.Item.Detail List.EmptyView List.Dropdown
@@ -311,6 +312,8 @@ def run(tests):
                 print("ok  ", test.__name__, flush=True)
             except Exception as error:
                 failed += 1
-                print("FAIL", test.__name__, type(error).__name__, str(error)[:1500], flush=True)
+                at = [f for f in traceback.extract_tb(error.__traceback__) if "test_" in f.filename]
+                where = " < ".join(f"line {f.lineno}: {f.line}" for f in reversed(at[-3:]))
+                print("FAIL", test.__name__, type(error).__name__, str(error)[:1500], "at", where, flush=True)
     print(f"{len(chosen) - failed} passed, {failed} failed")
     sys.exit(1 if failed or not chosen else 0)

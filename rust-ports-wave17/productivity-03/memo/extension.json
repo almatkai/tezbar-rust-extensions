@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.memo",
+  "slug": "memo",
+  "name": "Memo",
+  "version": "0.1.0",
+  "description": "Saves copied text and links to a Notion page or database, and again to the last one with fewer steps.",
+  "author": "mt40",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/memo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Save to Notion",
+      "description": "Save the copied text to a page that you choose.",
+      "mode": "view",
+      "keywords": [
+        "save",
+        "note",
+        "notion",
+        "save to"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.memo:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "save_to_last",
+      "title": "Save to Last Notion Page",
+      "description": "Save the copied text to the page that you used last.",
+      "mode": "view",
+      "keywords": [
+        "save",
+        "note",
+        "notion",
+        "save to",
+        "save last",
+        "repeat"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.memo:save_to_last",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.memo",
+    "0b6e5da0-3f22-4500-b9d0-b72e1429dad5"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

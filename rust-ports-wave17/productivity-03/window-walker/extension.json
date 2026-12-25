@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.window-walker",
+  "slug": "window-walker",
+  "name": "Window Walker",
+  "version": "0.1.0",
+  "description": "A list of your open windows on Windows: switch, search, pin, minimize, close and move them to parts of the screen.",
+  "author": "nazzy_wazzy_lu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/window-walker/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-windows",
+      "title": "Switch Windows",
+      "description": "Find an open window and switch to it.",
+      "mode": "view",
+      "keywords": [
+        "windows",
+        "switch",
+        "alt tab",
+        "focus",
+        "activate"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.window-walker:list-windows",
+        "recommendation": 0
+      },
+      "refreshMs": 1000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.window-walker",
+    "760c0c9d-2514-4d0b-b896-371b4d89a1d3"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}
