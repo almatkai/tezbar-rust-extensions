@@ -1,0 +1,230 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.netlify",
+  "slug": "netlify",
+  "name": "Netlify",
+  "version": "0.1.0",
+  "description": "Work with your Netlify sites: deploys, variables, build hooks, domains and team, plus local projects and the docs.",
+  "author": "destiner",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/netlify/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "agent-runs",
+      "title": "Search Agent Runs",
+      "subtitle": "Netlify",
+      "description": "Follow what coding agents do on a site: state, preview, pull request and changes",
+      "mode": "view",
+      "keywords": [
+        "agent runners",
+        "ai"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.netlify:agent-runs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "build-status",
+      "title": "Build Status",
+      "subtitle": "Netlify",
+      "description": "Check how many builds run or wait and how many build minutes are used",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.netlify:build-status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "find-local-sites",
+      "title": "Find Local Sites",
+      "subtitle": "Netlify",
+      "description": "List the project folders on this computer that use Netlify",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "scanPath",
+          "type": "textfield",
+          "required": true,
+          "default": "",
+          "title": "Scan path",
+          "description": "The folder that holds your projects, for example ~/Projects. Put a colon between several folders."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.netlify:find-local-sites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "invite-team-members",
+      "title": "Invite Team Members",
+      "subtitle": "Netlify",
+      "description": "Send invitations to a team you own",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.netlify:invite-team-members",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-domains",
+      "title": "Search Domains and Manage DNS Records",
+      "subtitle": "Netlify",
+      "description": "Look through your domains, edit their DNS records and register new ones",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.netlify:search-domains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-audit-log",
+      "title": "Search Audit Log",
+      "subtitle": "Netlify",
+      "description": "See who changed what in your team",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.netlify:search-audit-log",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-docs",
+      "title": "Search Docs",
+      "subtitle": "Netlify",
+      "description": "Find and read pages of the Netlify documentation",
+      "mode": "view",
+      "keywords": [
+        "documentation"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.netlify:search-docs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-sites",
+      "title": "Search Sites",
+      "subtitle": "Netlify",
+      "description": "Find a site, then deploy it, roll it back or change its settings",
+      "mode": "view",
+      "keywords": [
+        "deploys"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.netlify:search-sites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-team-members",
+      "title": "Search Team Members",
+      "subtitle": "Netlify",
+      "description": "Find people in your team, with their role and Git accounts",
+      "mode": "view",
+      "keywords": [
+        "reviewers"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.netlify:search-team-members",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "A personal access token. Create it in Netlify under User settings, Applications.",
+      "placeholder": "nfp_…"
+    }
+  ],
+  "replaces": [
+    "raycast.netlify",
+    "d79c2414-81db-41b9-a067-e87a89f1f5a6"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal",
+    "apps.list",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

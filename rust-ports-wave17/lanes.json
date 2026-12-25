@@ -148,5 +148,10 @@
     "nuxt",
     "raycast-svg64",
     "let-me-google-that"
+  ],
+  "developer-tools-04": [
+    "netlify",
+    "app-store-connect",
+    "ado-search"
   ]
 }

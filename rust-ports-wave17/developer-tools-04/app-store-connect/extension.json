@@ -1,0 +1,147 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.app-store-connect",
+  "slug": "app-store-connect",
+  "name": "App Store Connect",
+  "version": "0.1.0",
+  "description": "See where your apps are in review and look after TestFlight builds, testers and your App Store Connect team.",
+  "author": "johanthorell",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/app-store-connect/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "appStatus",
+      "title": "View App Status",
+      "subtitle": "App Store Connect",
+      "description": "See the review state of your apps and release approved versions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.app-store-connect:appStatus",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "testFlightBuilds",
+      "title": "Manage Builds",
+      "subtitle": "App Store Connect",
+      "description": "Give TestFlight builds to groups and testers, submit or expire them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.app-store-connect:testFlightBuilds",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "testInformation",
+      "title": "Edit Test Information",
+      "subtitle": "App Store Connect",
+      "description": "Change what testers and beta reviewers read about an app",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.app-store-connect:testInformation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "showGroups",
+      "title": "Manage Beta Groups",
+      "subtitle": "App Store Connect",
+      "description": "Create TestFlight groups and choose who is in them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.app-store-connect:showGroups",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "teamMembers",
+      "title": "Manage Team Members",
+      "subtitle": "App Store Connect",
+      "description": "Invite people to your team, change their roles or remove them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.app-store-connect:teamMembers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manageTeams",
+      "title": "Manage API Keys",
+      "subtitle": "App Store Connect",
+      "description": "Add an API key, choose which one is used, or remove it",
+      "mode": "view",
+      "keywords": [
+        "teams",
+        "manage teams",
+        "credentials",
+        "sign in",
+        "sign out"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.app-store-connect:manageTeams",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.app-store-connect",
+    "32b486b3-1dbc-4fa7-9590-89ec09df5d9a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

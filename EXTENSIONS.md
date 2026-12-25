@@ -1,4 +1,4 @@
-# 1058 extensions
+# 1061 extensions
 
 | Extension | What it does | Source |
 | --- | --- | --- |
@@ -26,6 +26,7 @@
 | [Apify](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/apify-v0.1.0) | Look at your Apify Actors and their runs. | [rust-ports-wave14/team-work](rust-ports-wave14/team-work) |
 | [APIs Guru Search](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/apis-guru-search-v0.1.0) | Browse the APIs.guru directory of public APIs, read their details and copy links to OpenAPI specs. | [rust-ports-wave14/names-packages](rust-ports-wave14/names-packages) |
 | [App Icon Generator](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/app-icon-generator-v0.1.0) | Turn one image into app icons in every size for iOS, macOS, Android, Windows, watchOS, tvOS, Chrome and game stores. | [rust-ports-wave13/file-tools](rust-ports-wave13/file-tools) |
+| [App Store Connect](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/app-store-connect-v0.1.0) | See where your apps are in review and look after TestFlight builds, testers and your App Store Connect team. | [rust-ports-wave17/developer-tools-04](rust-ports-wave17/developer-tools-04) |
 | [Append Clipboard](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/append-clipboard-v0.1.0) | Collect text: add what you select to the end or the beginning of what is copied. | [rust-ports-wave16/text-b](rust-ports-wave16/text-b) |
 | [Apple Books](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/apple-books-v0.1.0) | Find books and audiobooks in Apple's store, with price, rating and description. | [rust-ports-wave16/media-c](rust-ports-wave16/media-c) |
 | [Apple Developer Docs](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/apple-developer-docs-v0.1.0) | Find pages, sample code and videos on developer.apple.com and open them in the browser. | [rust-ports-wave16/docs-c](rust-ports-wave16/docs-c) |
@@ -39,6 +40,7 @@
 | [Average Saham Indonesia](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/average-saham-indonesia-v0.1.0) | Work out the new average price of an Indonesian stock after you buy more lots. | [rust-ports-wave15/money-b](rust-ports-wave15/money-b) |
 | [Awesome Mac](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/awesome-mac-v0.1.0) | Browse the Awesome Mac list of macOS apps by category, then open an app's page or its source code. | [rust-ports-wave16/packages-b](rust-ports-wave16/packages-b) |
 | [AWX Deploy](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/awx-deploy-v0.1.0) | Find and launch AWX templates and workflows, watch and cancel running jobs, and see how workflows did. | [rust-ports-wave15/data-services](rust-ports-wave15/data-services) |
+| [Azure DevOps Repositories Search](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/ado-search-v0.1.0) | Find repositories, pipelines and pull requests in Azure DevOps and keep your work items up to date. | [rust-ports-wave17/developer-tools-04](rust-ports-wave17/developer-tools-04) |
 | [Backlog.md Manager](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/backlog-md-manager-v0.1.0) | Manage the Backlog.md tasks of your projects through the backlog program. | [rust-ports-wave15/coding-agents](rust-ports-wave15/coding-agents) |
 | [Badges - Shields.io](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/badges-v0.1.0) | Build Shields.io badges for a README and copy their address. | [rust-ports-wave14/docs-data](rust-ports-wave14/docs-data) |
 | [Baidu OCR](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/baidu-ocr-v0.1.0) | Reads the text in a picture on the clipboard with the text recognition of Baidu and copies it. | [rust-ports-wave17/security-01](rust-ports-wave17/security-01) |
@@ -571,6 +573,7 @@
 | [Near Rewards](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/near-rewards-v0.1.0) | See the balance, staking, rewards and lockup of a NEAR account, with values in US dollars. | [rust-ports-wave15/money-b](rust-ports-wave15/money-b) |
 | [NeoDB](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/neodb-v0.1.0) | Find books, movies, music, games and more on NeoDB, and see your own collections and reviews. | [rust-ports-wave14/media-info](rust-ports-wave14/media-info) |
 | [Nepali Calendar](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/nepali-calendar-v0.1.0) | A Bikram Sambat month calendar with today's Nepali date. | [rust-ports-wave14/dates-math](rust-ports-wave14/dates-math) |
+| [Netlify](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/netlify-v0.1.0) | Work with your Netlify sites: deploys, variables, build hooks, domains and team, plus local projects and the docs. | [rust-ports-wave17/developer-tools-04](rust-ports-wave17/developer-tools-04) |
 | [New Relic](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/new-relic-v0.1.0) | Find services, hosts, monitors and dashboards in New Relic and open them. | [rust-ports-wave16/ops-b](rust-ports-wave16/ops-b) |
 | [New York Times](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/new-york-times-v0.1.0) | Top stories, most read articles and search of The New York Times. Needs a free API key. | [rust-ports-wave16/news-b](rust-ports-wave16/news-b) |
 | [Next Lens](https://github.com/almatkai/tezbar-rust-extensions/releases/tag/next-lens-v0.1.0) | Browse the API routes and pages of a Next.js project that the next-lens server is running for. | [rust-ports-wave15/windows-tools](rust-ports-wave15/windows-tools) |

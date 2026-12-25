@@ -1,0 +1,340 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ado-search",
+  "slug": "ado-search",
+  "name": "Azure DevOps Repositories Search",
+  "version": "0.1.0",
+  "description": "Find repositories, pipelines and pull requests in Azure DevOps and keep your work items up to date.",
+  "author": "willem_van_lent",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ado-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-ado-repos",
+      "title": "Azure DevOps Repositories Search",
+      "description": "Find a repository and open it or copy its clone address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ado-search:search-ado-repos",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-work-items",
+      "title": "Azure DevOps My Work Items",
+      "subtitle": "Azure DevOps",
+      "description": "See the work assigned to you, change its state or start a branch for it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ado-search:my-work-items",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "sprint-work-items",
+      "title": "Azure DevOps Sprint Work Items",
+      "subtitle": "Azure DevOps",
+      "description": "Go through the items of a sprint, log hours, comment or move them to another sprint",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ado-search:sprint-work-items",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-work-items",
+      "title": "Azure DevOps Search Work Items",
+      "subtitle": "Azure DevOps",
+      "description": "Look up a work item by its number or by words in it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ado-search:search-work-items",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-work-item",
+      "title": "Azure DevOps Create Work Item",
+      "subtitle": "Azure DevOps",
+      "description": "Add a work item, with a sprint, parent and estimate if you like",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "defaultProject",
+          "type": "textfield",
+          "required": false,
+          "title": "Default Project",
+          "description": "The project that gets new work items. The form then has no project field.",
+          "placeholder": "Ask in the form"
+        },
+        {
+          "name": "defaultType",
+          "type": "textfield",
+          "required": false,
+          "title": "Default Type",
+          "description": "The type of new work items, such as Task. The form then has no type field, if the project knows the type.",
+          "placeholder": "Ask in the form"
+        },
+        {
+          "name": "defaultArea",
+          "type": "textfield",
+          "required": false,
+          "title": "Default Area",
+          "description": "The full area path, such as MyProject\\MyTeam. It is used only for items of that project; without it the project decides.",
+          "placeholder": "Not set (project default area)"
+        },
+        {
+          "name": "defaultSprint",
+          "type": "dropdown",
+          "required": false,
+          "default": "ask",
+          "title": "Default Sprint",
+          "description": "The sprint of new items in the project of the extension settings. The form asks only with the first choice.",
+          "data": [
+            {
+              "title": "Ask in the form",
+              "value": "ask"
+            },
+            {
+              "title": "Current sprint",
+              "value": "current"
+            },
+            {
+              "title": "No sprint (project default)",
+              "value": "none"
+            }
+          ]
+        },
+        {
+          "name": "defaultAssignee",
+          "type": "dropdown",
+          "required": false,
+          "default": "ask",
+          "title": "Default Assignee",
+          "description": "Who gets new work items. The form asks only with the first choice.",
+          "data": [
+            {
+              "title": "Ask in the form",
+              "value": "ask"
+            },
+            {
+              "title": "Me",
+              "value": "me"
+            },
+            {
+              "title": "Unassigned",
+              "value": "unassigned"
+            }
+          ]
+        },
+        {
+          "name": "defaultCreateBranch",
+          "type": "dropdown",
+          "required": false,
+          "default": "ask",
+          "title": "Create Branch",
+          "description": "Whether a new item also gets a branch. The form asks only with the first choice.",
+          "data": [
+            {
+              "title": "Ask in the form",
+              "value": "ask"
+            },
+            {
+              "title": "Always",
+              "value": "always"
+            },
+            {
+              "title": "Never",
+              "value": "never"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ado-search:create-work-item",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-ado-pipelines",
+      "title": "Azure DevOps Pipelines Search",
+      "subtitle": "Azure DevOps",
+      "description": "Find a pipeline of the project and open it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ado-search:search-ado-pipelines",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-my-pull-requests",
+      "title": "Azure DevOps My Open Pull Requests",
+      "subtitle": "Azure DevOps",
+      "description": "See the pull requests you opened that are not finished",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ado-search:search-my-pull-requests",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-my-pbis",
+      "title": "Azure DevOps My Open PBIs",
+      "subtitle": "Azure DevOps",
+      "description": "See the open Product Backlog Items assigned to you",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ado-search:search-my-pbis",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Azure DevOps Open Pull Requests",
+      "subtitle": "Open Pull Requests",
+      "description": "Keep the open pull requests of all projects in the menu bar or tray",
+      "mode": "menu-bar",
+      "interval": "15m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ado-search:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "organizationName",
+      "type": "textfield",
+      "required": true,
+      "title": "The organization name",
+      "description": "The first part of the address after dev.azure.com/",
+      "placeholder": "myorg"
+    },
+    {
+      "name": "projectName",
+      "type": "textfield",
+      "required": true,
+      "title": "The project name",
+      "description": "The project whose pipelines and work items are shown",
+      "placeholder": "myproject"
+    },
+    {
+      "name": "personalAccessToken",
+      "type": "password",
+      "required": true,
+      "title": "Azure DevOps PAT",
+      "description": "A personal access token that may read builds and project data and write code and work items. Paste it unchanged.",
+      "placeholder": "Your token"
+    },
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": true,
+      "title": "Azure DevOps Email",
+      "description": "The address you sign in to Azure DevOps with",
+      "placeholder": "name@example.com"
+    },
+    {
+      "name": "team",
+      "type": "textfield",
+      "required": false,
+      "title": "Team",
+      "description": "The team whose sprints are shown. Without it the default team of the project is used.",
+      "placeholder": "Default team"
+    },
+    {
+      "name": "customEstimateField",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom Estimate Field",
+      "description": "Only for teams that keep estimated hours in a field of their own: its reference name, such as Custom.EstimatedWork. Without it, or where a type lacks the field, Original Estimate is used.",
+      "placeholder": "Not set (uses Original Estimate)"
+    }
+  ],
+  "replaces": [
+    "raycast.ado-search",
+    "c4309f6a-e636-4c32-9b19-dd99bc2c0558"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

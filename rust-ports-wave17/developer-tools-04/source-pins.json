@@ -1,0 +1,77 @@
+[
+  {
+    "slug": "netlify",
+    "storeId": "d79c2414-81db-41b9-a067-e87a89f1f5a6",
+    "storeUrl": "https://www.raycast.com/netlify/netlify",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/netlify/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "agent-runs": "view",
+      "build-status": "view",
+      "find-local-sites": "view",
+      "invite-team-members": "view",
+      "search-domains": "view",
+      "search-audit-log": "view",
+      "search-docs": "view",
+      "search-sites": "view",
+      "search-team-members": "view"
+    },
+    "aiToolsNotPorted": [
+      "get-teams",
+      "get-domains",
+      "get-sites",
+      "search-docs",
+      "get-deployments",
+      "get-environment-variables",
+      "get-dns-records",
+      "trigger-deploy",
+      "get-usage",
+      "get-agent-runs"
+    ]
+  },
+  {
+    "slug": "app-store-connect",
+    "storeId": "32b486b3-1dbc-4fa7-9590-89ec09df5d9a",
+    "storeUrl": "https://www.raycast.com/johanthorell/app-store-connect",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/app-store-connect/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "appStatus": "view",
+      "testFlightBuilds": "view",
+      "testInformation": "view",
+      "showGroups": "view",
+      "teamMembers": "view",
+      "manageTeams": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ado-search",
+    "storeId": "c4309f6a-e636-4c32-9b19-dd99bc2c0558",
+    "storeUrl": "https://www.raycast.com/willem_van_lent/ado-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ado-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-ado-repos": "view",
+      "my-work-items": "view",
+      "sprint-work-items": "view",
+      "search-work-items": "view",
+      "create-work-item": "view",
+      "search-ado-pipelines": "view",
+      "search-my-pull-requests": "view",
+      "search-my-pbis": "view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  }
+]
