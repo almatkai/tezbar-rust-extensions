@@ -1,0 +1,259 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.spark",
+  "slug": "spark",
+  "name": "Spark",
+  "version": "0.1.0",
+  "description": "Sort your inbox, search mail, answer it, and look at your agenda and meeting notes in Spark. Needs Spark Desktop with its command line tool turned on.",
+  "author": "sparkmailapp",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/spark/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "show-inbox",
+      "title": "Show Inbox",
+      "subtitle": "Spark",
+      "description": "New mail by category, with reply, archive, snooze and more.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spark:show-inbox",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-mail",
+      "title": "Search Mail",
+      "subtitle": "Spark",
+      "description": "Find mail in all accounts and folders by words or by meaning.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Topic",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spark:search-mail",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "find-verification-code",
+      "title": "Find Verification Code",
+      "subtitle": "Spark",
+      "description": "Paste or copy the sign-in code from mail of the last 10 minutes. Shows a list if there is more than one.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spark:find-verification-code",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pick-verification-code",
+      "title": "Pick Verification Code",
+      "subtitle": "Spark",
+      "description": "All sign-in codes from mail of the last 10 minutes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spark:pick-verification-code",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-folders",
+      "title": "Show Folders",
+      "subtitle": "Spark",
+      "description": "Folders and labels of all accounts and shared inboxes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spark:show-folders",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-agenda",
+      "title": "Show Agenda",
+      "subtitle": "Spark",
+      "description": "Events of today, tomorrow or this week.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spark:show-agenda",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "find-free-time",
+      "title": "Find Free Time",
+      "subtitle": "Spark",
+      "description": "Free times in your calendar, or those you share with others.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "attendees",
+          "placeholder": "alice@co.com, bob@co.com",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spark:find-free-time",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-contacts",
+      "title": "Search Contacts",
+      "subtitle": "Spark",
+      "description": "Find people by name, address or company domain.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spark:search-contacts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "compose-email",
+      "title": "Compose Email",
+      "subtitle": "Spark",
+      "description": "Write a new message, empty or from a template. It can stay a draft or be sent.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spark:compose-email",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-meetings",
+      "title": "Show Meeting Notes",
+      "subtitle": "Spark",
+      "description": "Summaries, transcripts and notes of your meetings.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.spark:show-meetings",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "sparkPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Spark CLI Path",
+      "description": "Full path of the spark program. If it is empty, Tezbar looks in /usr/local/bin on a Mac and in the PATH on Windows.",
+      "placeholder": "Found automatically"
+    },
+    {
+      "name": "codeAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "paste",
+      "title": "Verification Code Action",
+      "description": "What happens to a code when it is found or picked.",
+      "data": [
+        {
+          "title": "Paste to Frontmost App",
+          "value": "paste"
+        },
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.spark",
+    "32f467d1-198e-4e11-b521-93fdab3f3f66"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "settings.open",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

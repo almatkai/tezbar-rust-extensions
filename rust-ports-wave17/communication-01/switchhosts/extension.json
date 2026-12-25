@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.switchhosts",
+  "slug": "switchhosts",
+  "name": "SwitchHosts",
+  "version": "0.1.0",
+  "description": "Turn the entries of the SwitchHosts app on and off and download remote ones again. Needs “HTTP API” turned on in SwitchHosts.",
+  "author": "tiancheng92",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/switchhosts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "switchhosts",
+      "title": "Switch Hosts",
+      "subtitle": "SwitchHosts",
+      "description": "See which hosts entries are active and switch them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.switchhosts:switchhosts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.switchhosts",
+    "3ea440c3-631c-4ec7-9270-fd797e52b506"
+  ],
+  "capabilities": ["shell.open"],
+  "artifacts": {},
+  "files": {}
+}

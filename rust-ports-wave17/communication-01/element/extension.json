@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.element",
+  "slug": "element",
+  "name": "Element",
+  "version": "0.1.0",
+  "description": "Browse the periodic table by name, symbol or atomic number, and work out the molar mass of a formula such as Ca(OH)2.",
+  "author": "Aayush9029",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/element/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Periodic Table",
+      "subtitle": "Element",
+      "description": "All elements with their mass, electron configuration, density and melting point.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.element:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "calculateMolarMass",
+      "title": "Calculate Molar Mass",
+      "subtitle": "Molar Mass",
+      "description": "Type a formula to see its molar mass and the share of each element.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.element:calculateMolarMass",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "decimalPlaces",
+      "type": "dropdown",
+      "required": true,
+      "default": "2",
+      "title": "Decimal Places",
+      "description": "How many digits after the decimal point masses have.",
+      "data": [
+        {
+          "value": "2",
+          "title": "2"
+        },
+        {
+          "value": "3",
+          "title": "3"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.element",
+    "b62fb2b5-2c99-47fd-abee-576ddd256415"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "ai.ask"],
+  "artifacts": {},
+  "files": {}
+}

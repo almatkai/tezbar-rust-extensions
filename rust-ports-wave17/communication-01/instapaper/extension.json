@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.instapaper",
+  "slug": "instapaper",
+  "name": "Instapaper",
+  "version": "0.1.0",
+  "description": "Copy a web address and keep the page in Instapaper for later.",
+  "author": "suv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/instapaper/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "save-clipboard",
+      "title": "Save Clipboard URL",
+      "description": "Save the web address on the clipboard to Instapaper.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.instapaper:save-clipboard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": true,
+      "title": "Email",
+      "description": "The email address or user name of your Instapaper account."
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "The password of your Instapaper account. It is sent only to www.instapaper.com."
+    }
+  ],
+  "replaces": [
+    "raycast.instapaper",
+    "4f3cef9f-4369-41ab-ae8f-f8762aebe604"
+  ],
+  "capabilities": ["clipboard.read"],
+  "artifacts": {},
+  "files": {}
+}

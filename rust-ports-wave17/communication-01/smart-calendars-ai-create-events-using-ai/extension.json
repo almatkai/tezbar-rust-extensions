@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.smart-calendars-ai-create-events-using-ai",
+  "slug": "smart-calendars-ai-create-events-using-ai",
+  "name": "Smart Calendars AI – Create Events / Reminders Using AI",
+  "version": "0.1.0",
+  "description": "Send copied text, a web address or a picture to the Smart Calendars app, which makes an event or reminder from it.",
+  "author": "johannes_lohmeier",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/smart-calendars-ai-create-events-using-ai/",
+  "platforms": ["macOS"],
+  "commands": [
+    {
+      "name": "create-calendar-event-from-url",
+      "title": "Create Calendar Event / Reminder from URL",
+      "subtitle": "Smart Calendars AI",
+      "description": "Send the web address on the clipboard, such as the page of a concert or webinar, to Smart Calendars.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": ["macOS"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.smart-calendars-ai-create-events-using-ai:create-calendar-event-from-url",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-calendar-event-from-text",
+      "title": "Create Calendar Event / Reminder from Text",
+      "subtitle": "Smart Calendars AI",
+      "description": "Send the text on the clipboard, such as an invitation with a date and place, to Smart Calendars.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": ["macOS"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.smart-calendars-ai-create-events-using-ai:create-calendar-event-from-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-calendar-event-from-image",
+      "title": "Create Calendar Event / Reminder from Image",
+      "subtitle": "Smart Calendars AI",
+      "description": "Send a poster or screenshot from the clipboard, from Finder or from a file you choose to Smart Calendars.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS"],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.smart-calendars-ai-create-events-using-ai:create-calendar-event-from-image",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.smart-calendars-ai-create-events-using-ai",
+    "2d877673-3c64-4f28-bdca-a22aef893309"
+  ],
+  "capabilities": ["clipboard.read", "selection.read", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

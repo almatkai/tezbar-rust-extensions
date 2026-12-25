@@ -1,0 +1,164 @@
+[
+  {
+    "slug": "superhuman",
+    "storeId": "8bfe3023-e105-4ddf-8f34-9856bb778211",
+    "storeUrl": "https://www.raycast.com/jlokos/superhuman",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/superhuman/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "placeholder": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "draft-email",
+      "search-inbox"
+    ]
+  },
+  {
+    "slug": "spark",
+    "storeId": "32f467d1-198e-4e11-b521-93fdab3f3f66",
+    "storeUrl": "https://www.raycast.com/sparkmailapp/spark",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/spark/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "show-inbox": "view",
+      "search-mail": "view",
+      "find-verification-code": "no-view",
+      "pick-verification-code": "view",
+      "show-folders": "view",
+      "show-agenda": "view",
+      "find-free-time": "view",
+      "search-contacts": "view",
+      "compose-email": "view",
+      "show-meetings": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "proton-mail",
+    "storeId": "9e6cc51e-0fa5-43c9-92ef-99d2e224093d",
+    "storeUrl": "https://www.raycast.com/NormC/proton-mail",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/proton-mail/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-emails": "view",
+      "compose-email": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "search-router",
+    "storeId": "e457bc4e-66fa-4be8-989e-233f1af9f178",
+    "storeUrl": "https://www.raycast.com/franzwilhelm/search-router",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/search-router/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "browse-search-engines": "view",
+      "add-custom-search-engine": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "omnivore",
+    "storeId": "04234fb7-d82e-4435-99a7-aedf5d776810",
+    "storeUrl": "https://www.raycast.com/karolusd/omnivore",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/omnivore/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "omnivore-search": "view",
+      "omnivore-capture": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "element",
+    "storeId": "b62fb2b5-2c99-47fd-abee-576ddd256415",
+    "storeUrl": "https://www.raycast.com/Aayush9029/element",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/element/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "calculateMolarMass": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "smart-calendars-ai-create-events-using-ai",
+    "storeId": "2d877673-3c64-4f28-bdca-a22aef893309",
+    "storeUrl": "https://www.raycast.com/johannes_lohmeier/smart-calendars-ai-create-events-using-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/smart-calendars-ai-create-events-using-ai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-calendar-event-from-url": "no-view",
+      "create-calendar-event-from-text": "no-view",
+      "create-calendar-event-from-image": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "capture",
+    "storeId": "e4ee7ca0-f0c0-4ece-bf18-aad738515420",
+    "storeUrl": "https://www.raycast.com/syhchen/capture",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/capture/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "switchhosts",
+    "storeId": "3ea440c3-631c-4ec7-9270-fd797e52b506",
+    "storeUrl": "https://www.raycast.com/tiancheng92/switchhosts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/switchhosts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "switchhosts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "instapaper",
+    "storeId": "4f3cef9f-4369-41ab-ae8f-f8762aebe604",
+    "storeUrl": "https://www.raycast.com/suv/instapaper",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/instapaper/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "save-clipboard": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.search-router",
+  "slug": "search-router",
+  "name": "Search Router",
+  "version": "0.1.0",
+  "description": "Type !yt or !w before a query to search that site directly. Knows the public Kagi bangs and your own search engines.",
+  "author": "franzwilhelm",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/search-router/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search the Web",
+      "subtitle": "!bangs with a customizable prefix",
+      "description": "Open the results of the search engine named by a trigger, or of your default engine.",
+      "mode": "view",
+      "keywords": [
+        "search",
+        "unduck",
+        "duckduckgo",
+        "bangs",
+        "kagi"
+      ],
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.search-router:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-search-engines",
+      "title": "Browse Search Engines",
+      "subtitle": "Browse and select your default search engine",
+      "description": "Find an engine and its trigger, choose the default one, and change or delete your own.",
+      "mode": "view",
+      "keywords": [
+        "unduck",
+        "duckduckgo",
+        "bangs",
+        "kagi",
+        "custom",
+        "manage"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.search-router:browse-search-engines",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-custom-search-engine",
+      "title": "Add Custom Search Engine",
+      "subtitle": "Create a new custom search engine",
+      "description": "Give any search page its own trigger. One trigger can open several pages.",
+      "mode": "view",
+      "keywords": [
+        "add",
+        "custom",
+        "search",
+        "engine",
+        "bang",
+        "create"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.search-router:add-custom-search-engine",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "engineTriggerPrefix",
+      "type": "textfield",
+      "required": false,
+      "default": "!",
+      "title": "Engine Trigger Prefix",
+      "description": "What stands before a trigger at the start of a query. If it is empty, the first word counts as a trigger, so ordinary words such as docs may pick an engine. It cannot be @ or contain spaces.",
+      "placeholder": "Empty: yt cats"
+    }
+  ],
+  "replaces": [
+    "raycast.search-router",
+    "e457bc4e-66fa-4be8-989e-233f1af9f178"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "dialog.confirm", "window.visibility"],
+  "artifacts": {},
+  "files": {}
+}

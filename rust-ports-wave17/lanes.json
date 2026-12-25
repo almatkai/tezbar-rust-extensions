@@ -176,5 +176,14 @@
     "netlify",
     "app-store-connect",
     "ado-search"
+  ],
+  "communication-01": [
+    "spark",
+    "proton-mail",
+    "search-router",
+    "element",
+    "smart-calendars-ai-create-events-using-ai",
+    "switchhosts",
+    "instapaper"
   ]
 }
