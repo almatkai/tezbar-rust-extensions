@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lastpass",
+  "slug": "lastpass",
+  "name": "LastPass Credentials Search",
+  "version": "0.1.0",
+  "description": "Search your LastPass vault and copy or paste user names and passwords. Needs the LastPass CLI.",
+  "author": "alex-popov-tech",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lastpass/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Vault",
+      "subtitle": "LastPass",
+      "description": "Find an entry in your vault",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "email",
+          "type": "textfield",
+          "required": true,
+          "title": "Email",
+          "description": "The email address of your LastPass account",
+          "placeholder": "name@example.com"
+        },
+        {
+          "name": "password",
+          "type": "password",
+          "required": true,
+          "title": "Password",
+          "description": "Your master password. It is given only to the LastPass CLI on this computer."
+        },
+        {
+          "name": "hidePassword",
+          "type": "checkbox",
+          "required": true,
+          "title": "Hide Password",
+          "label": "Hide password while searching",
+          "description": "Show passwords only as dots in the list"
+        },
+        {
+          "name": "syncRate",
+          "type": "dropdown",
+          "required": true,
+          "default": "0",
+          "title": "Refresh Rate",
+          "description": "How often the vault is loaded from LastPass again",
+          "data": [
+            {
+              "title": "Always",
+              "value": "0"
+            },
+            {
+              "title": "Every Day",
+              "value": "86400000"
+            },
+            {
+              "title": "Every Week",
+              "value": "604800000"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lastpass:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.lastpass",
+    "112dcf08-7863-44ad-b9b8-363630d57df0"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

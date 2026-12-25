@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.getsound",
+  "slug": "getsound",
+  "name": "GetSound",
+  "version": "0.1.0",
+  "description": "Play calm sounds from GetSound.ai in the background while you concentrate.",
+  "author": "asgudev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/getsound/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "play",
+      "title": "Start Music",
+      "subtitle": "Focus",
+      "description": "Start the sounds",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.getsound:play",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop",
+      "title": "Stop Music",
+      "subtitle": "Focus",
+      "description": "Stop the sounds",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.getsound:stop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "skip",
+      "title": "Skip Track",
+      "subtitle": "Focus",
+      "description": "Go on to another sound",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.getsound:skip",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.getsound",
+    "a3be7ca4-8aa3-427b-a086-869dc589741f"
+  ],
+  "capabilities": [
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rsync-commands",
+  "slug": "rsync-commands",
+  "name": "Rsync Commands",
+  "version": "0.1.0",
+  "description": "Save rsync commands with options, SSH and commands around them, and run them. Needs rsync.",
+  "author": "fahl",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rsync-commands/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "rsync-commands",
+      "title": "Rsync Commands",
+      "description": "Run and edit your rsync commands",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.rsync-commands:rsync-commands",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "noVerifyCommands",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Skip verification",
+      "description": "Run new and changed commands without asking first"
+    }
+  ],
+  "replaces": [
+    "raycast.rsync-commands",
+    "42cf5d31-e49f-481b-b4a7-a87cb8bfdc80"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

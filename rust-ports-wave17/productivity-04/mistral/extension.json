@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mistral",
+  "slug": "mistral",
+  "name": "Mistral",
+  "version": "0.1.0",
+  "description": "Ask Mistral AI with your own API key, continue earlier conversations and set a system prompt.",
+  "author": "colinlienard",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mistral/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ask",
+      "title": "Ask Question",
+      "subtitle": "Mistral",
+      "description": "Ask a question and keep talking",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.mistral:ask",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "conversations",
+      "title": "Conversations",
+      "subtitle": "Mistral",
+      "description": "Continue or delete a conversation",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.mistral:conversations",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "system-prompt",
+      "title": "System Prompt",
+      "subtitle": "Mistral",
+      "description": "Instructions that go with every question",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.mistral:system-prompt",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "label": "API Key",
+      "description": "Your key from console.mistral.ai",
+      "placeholder": "Your Mistral API key"
+    },
+    {
+      "name": "defaultModel",
+      "type": "dropdown",
+      "required": false,
+      "default": "mistral-small-latest",
+      "title": "Default Model",
+      "label": "Default Model",
+      "description": "The model until you choose another one in a conversation",
+      "data": [
+        {
+          "title": "Mistral Small",
+          "value": "mistral-small-latest"
+        },
+        {
+          "title": "Mistral Medium",
+          "value": "mistral-medium-latest"
+        },
+        {
+          "title": "Mistral Large",
+          "value": "mistral-large-latest"
+        },
+        {
+          "title": "Ministral 14B",
+          "value": "ministral-14b-latest"
+        },
+        {
+          "title": "Codestral (code)",
+          "value": "codestral-latest"
+        },
+        {
+          "title": "Pixtral 12B (now Ministral 14B)",
+          "value": "pixtral-12b-latest"
+        },
+        {
+          "title": "Pixtral Large (now Mistral Medium)",
+          "value": "pixtral-large-latest"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.mistral",
+    "09a195e9-2752-49c2-8224-a4e7253f5e21"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "clipboard.read",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,173 @@
+[
+  {
+    "slug": "lastpass",
+    "storeId": "112dcf08-7863-44ad-b9b8-363630d57df0",
+    "storeUrl": "https://www.raycast.com/alex-popov-tech/lastpass",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lastpass/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "morning-coffee",
+    "storeId": "33c3f8ed-e2a2-4304-a3a8-beb624262ba4",
+    "storeUrl": "https://www.raycast.com/oliverjanssen/morning-coffee",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/morning-coffee/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "setup": "view",
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-ia-writer",
+    "storeId": "488b9fbf-4ef9-4506-a4bb-7e59bb0a53b0",
+    "storeUrl": "https://www.raycast.com/xvvhang/raycast-ia-writer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-ia-writer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "daily-note": "no-view",
+      "quick-note": "view",
+      "quick-search": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mistral",
+    "storeId": "09a195e9-2752-49c2-8224-a4e7253f5e21",
+    "storeUrl": "https://www.raycast.com/colinlienard/mistral",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mistral/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ask": "view",
+      "conversations": "view",
+      "system-prompt": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "advanced-speech-to-text",
+    "storeId": "4c6a7a67-04bc-4df5-b9e6-d8c8cbeb796b",
+    "storeUrl": "https://www.raycast.com/inakitajes/advanced-speech-to-text",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/advanced-speech-to-text/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "dictate": "view",
+      "recording-history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "getsound",
+    "storeId": "a3be7ca4-8aa3-427b-a086-869dc589741f",
+    "storeUrl": "https://www.raycast.com/getsound-ai/getsound",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/getsound/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "play": "no-view",
+      "stop": "no-view",
+      "skip": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rsync-commands",
+    "storeId": "42cf5d31-e49f-481b-b4a7-a87cb8bfdc80",
+    "storeUrl": "https://www.raycast.com/fahl/rsync-commands",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rsync-commands/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "rsync-commands": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raytaskwarrior",
+    "storeId": "a3fa21c3-cf3c-408b-9e20-6e48ee0b42d5",
+    "storeUrl": "https://www.raycast.com/yosy2010/raytaskwarrior",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raytaskwarrior/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-active-tasks": "view",
+      "addTaskSimple": "no-view",
+      "addTaskAdvanced": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "scheduler",
+    "storeId": "076c4f92-7c19-4620-b38a-077dd8b4990a",
+    "storeUrl": "https://www.raycast.com/cps/scheduler",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/scheduler/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "create-new-scheduled": "view",
+      "view-logs": "view",
+      "execute-due-commands": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "multilinks",
+    "storeId": "213afc9a-f4e0-461c-aa61-929511b589ad",
+    "storeUrl": "https://www.raycast.com/abhisheksatre/multilinks",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/multilinks/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "multi-links": "view",
+      "create-link": "view",
+      "open-multilink": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dash-off",
+    "storeId": "510f42cf-7de9-49f6-b10f-fc6ba075402f",
+    "storeUrl": "https://www.raycast.com/peduarte/dash-off",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dash-off/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "email-selected-text": "no-view",
+      "email-form": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

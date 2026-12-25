@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-ia-writer",
+  "slug": "raycast-ia-writer",
+  "name": "iA Writer",
+  "version": "0.1.0",
+  "description": "Write quick and daily notes in iA Writer and search in it. Needs iA Writer for Mac.",
+  "author": "xvvhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raycast-ia-writer/",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "daily-note",
+      "title": "Daily Note",
+      "description": "Open the note of today, or create it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-ia-writer:daily-note",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-note",
+      "title": "Quick Note",
+      "subtitle": "iA Writer",
+      "description": "Write a note into your library",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-ia-writer:quick-note",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-search",
+      "title": "Quick Search",
+      "subtitle": "iA Writer",
+      "description": "Search in iA Writer",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Query",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-ia-writer:quick-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "authToken",
+      "type": "textfield",
+      "required": false,
+      "title": "Auth Token",
+      "description": "Needed for Quick Note. iA Writer shows it in its settings for URL commands.",
+      "placeholder": "iA Writer's Auth Token"
+    },
+    {
+      "name": "timeBased",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Time Based",
+      "label": "Use time-based filenames",
+      "description": "Name quick notes after the current time"
+    },
+    {
+      "name": "dateFormat",
+      "type": "textfield",
+      "required": false,
+      "default": "YYYYMMDDHHmmss",
+      "title": "Date Format",
+      "description": "The pattern for names made from the time, such as YYYYMMDDHHmmss",
+      "placeholder": "Date format of time-based filenames"
+    }
+  ],
+  "replaces": [
+    "raycast.raycast-ia-writer",
+    "488b9fbf-4ef9-4506-a4bb-7e59bb0a53b0"
+  ],
+  "capabilities": [
+    "shell.open",
+    "apps.list",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,104 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raytaskwarrior",
+  "slug": "raytaskwarrior",
+  "name": "Taskwarrior",
+  "version": "0.1.0",
+  "description": "List, change, finish and add your Taskwarrior tasks. Needs Taskwarrior.",
+  "author": "yosy2010",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raytaskwarrior/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-active-tasks",
+      "title": "List Active Tasks",
+      "subtitle": "Taskwarrior",
+      "description": "See and change your pending tasks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raytaskwarrior:list-active-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "addTaskSimple",
+      "title": "Add Task",
+      "subtitle": "Taskwarrior",
+      "description": "Add a task the way you type it in a terminal",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "taskInput",
+          "placeholder": "Enter task details",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raytaskwarrior:addTaskSimple",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "addTaskAdvanced",
+      "title": "Add Task Advanced",
+      "subtitle": "Taskwarrior",
+      "description": "Add a task with a form",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raytaskwarrior:addTaskAdvanced",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "taskPath",
+      "type": "textfield",
+      "required": true,
+      "title": "Taskwarrior Path",
+      "description": "The full path of the program task. In a terminal, the command \"which task\" shows it.",
+      "placeholder": "/bin/task"
+    }
+  ],
+  "replaces": [
+    "raycast.raytaskwarrior",
+    "a3fa21c3-cf3c-408b-9e20-6e48ee0b42d5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

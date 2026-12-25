@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.multilinks",
+  "slug": "multilinks",
+  "name": "Multilinks",
+  "version": "0.1.0",
+  "description": "Open several links at once in a browser of your choice, and save groups of links.",
+  "author": "abhisheksatre",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/multilinks/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "multi-links",
+      "title": "Multilinks",
+      "description": "Open, edit or delete your groups of links",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.multilinks:multi-links",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-link",
+      "title": "Create MultiLink",
+      "description": "Save a new group of links",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.multilinks:create-link",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-multilink",
+      "title": "Open MultiLink",
+      "description": "Open several links without saving them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.multilinks:open-multilink",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.multilinks",
+    "213afc9a-f4e0-461c-aa61-929511b589ad"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.openWithApp",
+    "apps.list",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

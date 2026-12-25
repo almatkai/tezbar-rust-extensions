@@ -1,0 +1,94 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dash-off",
+  "slug": "dash-off",
+  "name": "Dash Off",
+  "version": "0.1.0",
+  "description": "Send the selected text or a short note from your Gmail account, with your own Google client.",
+  "author": "peduarte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dash-off/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "email-selected-text",
+      "title": "Just Send",
+      "description": "Email the selected text to your default recipients",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.dash-off:email-selected-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "email-form",
+      "title": "Compose Email",
+      "description": "Write an email and choose who gets it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.dash-off:email-form",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultAddresses",
+      "type": "textfield",
+      "required": true,
+      "title": "Send To",
+      "description": "Who gets your emails. Separate several addresses with commas; the first is the recipient, the others get a blind copy.",
+      "placeholder": "anna@example.com, ben@example.com"
+    },
+    {
+      "name": "defaultSubject",
+      "type": "textfield",
+      "required": true,
+      "default": "Note To Self",
+      "title": "Default Subject",
+      "description": "The subject line when you do not enter another one"
+    },
+    {
+      "name": "googleClientId",
+      "type": "textfield",
+      "required": true,
+      "title": "Google Client ID",
+      "description": "The OAuth client of the type Desktop app from your own Google Cloud project. Compose Email explains the steps.",
+      "placeholder": "….apps.googleusercontent.com"
+    }
+  ],
+  "replaces": [
+    "raycast.dash-off",
+    "510f42cf-7de9-49f6-b10f-fc6ba075402f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "selection.read",
+    "dialog.confirm",
+    "window.suppressBlur"
+  ],
+  "artifacts": {},
+  "files": {}
+}
