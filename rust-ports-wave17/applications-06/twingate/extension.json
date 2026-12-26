@@ -1,0 +1,177 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.twingate",
+  "slug": "twingate",
+  "name": "Twingate",
+  "version": "0.1.0",
+  "description": "Search and open your Twingate resources by name, address or alias, mark favorites, and see recently used resources.",
+  "author": "guy_scher",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/twingate/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-resources",
+      "title": "Search Resources",
+      "subtitle": "Twingate",
+      "description": "Find a resource of your network and open it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.twingate:search-resources",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-resources",
+      "title": "Recent Resources",
+      "subtitle": "Twingate",
+      "description": "The resources you opened last",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.twingate:recent-resources",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "A key with read access, from the admin console of Twingate: Settings, API",
+      "placeholder": "API key"
+    },
+    {
+      "name": "networkUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Network URL",
+      "description": "The address of your Twingate network",
+      "placeholder": "https://example.twingate.com"
+    },
+    {
+      "name": "shortcutRefreshResources",
+      "type": "textfield",
+      "required": false,
+      "default": "cmd+r",
+      "title": "Refresh Resources",
+      "description": "Keyboard shortcut for refreshing resources",
+      "placeholder": "cmd+r"
+    },
+    {
+      "name": "shortcutClearData",
+      "type": "textfield",
+      "required": false,
+      "default": "cmd+shift+x",
+      "title": "Clear All Data",
+      "description": "Keyboard shortcut for clearing all data",
+      "placeholder": "cmd+shift+x"
+    },
+    {
+      "name": "shortcutDebugMode",
+      "type": "textfield",
+      "required": false,
+      "default": "cmd+shift+d",
+      "title": "Toggle Debug Mode",
+      "description": "Keyboard shortcut for toggling debug mode",
+      "placeholder": "cmd+shift+d"
+    },
+    {
+      "name": "shortcutExportLogs",
+      "type": "textfield",
+      "required": false,
+      "default": "cmd+shift+l",
+      "title": "Export Debug Logs",
+      "description": "Keyboard shortcut for exporting debug logs",
+      "placeholder": "cmd+shift+l"
+    },
+    {
+      "name": "shortcutToggleFavorite",
+      "type": "textfield",
+      "required": false,
+      "default": "cmd+f",
+      "title": "Toggle Favorite",
+      "description": "Keyboard shortcut for toggling favorites",
+      "placeholder": "cmd+f"
+    },
+    {
+      "name": "shortcutCopyUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "cmd+c",
+      "title": "Copy URL",
+      "description": "Keyboard shortcut for copying resource URL",
+      "placeholder": "cmd+c"
+    },
+    {
+      "name": "shortcutCopyAddress",
+      "type": "textfield",
+      "required": false,
+      "default": "cmd+shift+c",
+      "title": "Copy Address",
+      "description": "Keyboard shortcut for copying resource address",
+      "placeholder": "cmd+shift+c"
+    },
+    {
+      "name": "shortcutCopyAlias",
+      "type": "textfield",
+      "required": false,
+      "default": "cmd+opt+c",
+      "title": "Copy Alias",
+      "description": "Keyboard shortcut for copying resource alias",
+      "placeholder": "cmd+opt+c"
+    },
+    {
+      "name": "shortcutCopyName",
+      "type": "textfield",
+      "required": false,
+      "default": "cmd+shift+opt+c",
+      "title": "Copy Resource Name",
+      "description": "Keyboard shortcut for copying resource name",
+      "placeholder": "cmd+shift+opt+c"
+    },
+    {
+      "name": "shortcutOpenMainSearch",
+      "type": "textfield",
+      "required": false,
+      "default": "cmd+o",
+      "title": "Open Main Search",
+      "description": "Keyboard shortcut for opening main search from recent resources",
+      "placeholder": "cmd+o"
+    }
+  ],
+  "replaces": [
+    "raycast.twingate",
+    "1aeb856d-928c-44ba-b0de-ac2516dac5bd"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

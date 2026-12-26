@@ -571,6 +571,20 @@
     "webkit-developer-docs",
     "forgejo"
   ],
+  "applications-06": [
+    "bark",
+    "uptime-robot",
+    "synology-download-station",
+    "gradle-plugins",
+    "update-clash-subscription",
+    "twingate",
+    "text-enhance",
+    "groq-tools",
+    "safe-secret",
+    "shakespearify",
+    "universities",
+    "commit-message-formatter"
+  ],
   "productivity-14": [
     "universal-inbox",
     "super-productivity",

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.universities",
+  "slug": "universities",
+  "name": "Universities",
+  "version": "0.1.0",
+  "description": "Search universities worldwide by name and see their country, website and location on a map.",
+  "author": "alewandowski",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/universities/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search University",
+      "description": "Find a university by its name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.universities:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Geoapify API Key",
+      "description": "Used to find a university on the map. You get a free key at https://www.geoapify.com/get-started-with-maps-api"
+    }
+  ],
+  "replaces": [
+    "raycast.universities",
+    "f9670dbc-61d1-4365-95eb-9d5b77d18128"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

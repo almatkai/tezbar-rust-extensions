@@ -1,0 +1,95 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.groq-tools",
+  "slug": "groq-tools",
+  "name": "GROQ Tools",
+  "version": "0.1.0",
+  "description": "Format GROQ queries for Sanity, from typed input, the clipboard, or by replacing the selected text in place.",
+  "author": "juice49",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/groq-tools/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "format-groq",
+      "title": "Format",
+      "subtitle": "GROQ",
+      "description": "Format a GROQ query.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "input",
+          "required": false,
+          "type": "text",
+          "placeholder": "Input"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.groq-tools:format-groq",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "format-groq-from-clipboard",
+      "title": "Format from Clipboard",
+      "subtitle": "GROQ",
+      "description": "Format a GROQ query from your clipboard.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.groq-tools:format-groq-from-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "format-groq-in-place",
+      "title": "Format in Place",
+      "subtitle": "GROQ",
+      "description": "Format and replace the selected GROQ.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.groq-tools:format-groq-in-place",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.groq-tools",
+    "75f6183a-a0b0-48cb-9e64-1260048a3d0d"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

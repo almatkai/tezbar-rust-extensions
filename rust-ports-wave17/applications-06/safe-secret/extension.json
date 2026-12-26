@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.safe-secret",
+  "slug": "safe-secret",
+  "name": "Safe Secret",
+  "version": "0.1.0",
+  "description": "Share passwords and sensitive text securely over the web through a Safe Secret server link.",
+  "author": "melonamin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/safe-secret/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "share-a-secret",
+      "title": "Share Secret",
+      "subtitle": "SafeSecret",
+      "description": "Turn a text into a link with a PIN that works only for a while",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.safe-secret:share-a-secret",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "serverUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "https://safesecret.info",
+      "title": "Web Server URL",
+      "description": "The Safe Secret server that keeps the messages. Change it if you run your own."
+    }
+  ],
+  "replaces": [
+    "raycast.safe-secret",
+    "64b67c54-2bf3-4582-aaa8-477c3c40bc32"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

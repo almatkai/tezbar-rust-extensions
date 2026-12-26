@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.update-clash-subscription",
+  "slug": "update-clash-subscription",
+  "name": "Update Clash Subscription",
+  "version": "0.1.0",
+  "description": "Download your Clash proxy subscription config and insert your own custom rules into it.",
+  "author": "JakeYu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/update-clash-subscription/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Update Clash Subscription",
+      "description": "Download your subscription and replace the Clash configuration with it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.update-clash-subscription:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "subscriptionUrl",
+      "type": "password",
+      "required": true,
+      "title": "Subscription",
+      "description": "A name and the address of the subscription, with | between them. The name becomes the file name in .config/clash. The address is kept like a password, because it usually contains one.",
+      "placeholder": "name | https://example.com/subscription"
+    },
+    {
+      "name": "rules",
+      "type": "file",
+      "required": false,
+      "title": "Your Rules",
+      "description": "A JSON file with rules that come before those of the subscription, like {\"rules\": [\"- DOMAIN-SUFFIX,example.com,DIRECT\"]}"
+    }
+  ],
+  "replaces": [
+    "raycast.update-clash-subscription",
+    "5a0243a8-c7fb-4b92-a943-40b668e8079e"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

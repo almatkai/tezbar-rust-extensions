@@ -1,0 +1,364 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.text-enhance",
+  "slug": "text-enhance",
+  "name": "Text Enhance",
+  "version": "0.1.0",
+  "description": "Rewrite and improve drafts with Tezbar AI, OpenAI, Anthropic, Google Gemini or OpenRouter, adjust tone and purpose, and browse your history.",
+  "author": "max13021302",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/text-enhance/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Enhance Text",
+      "description": "Improve a draft with the AI provider of your choice",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.text-enhance:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "Enhancement History",
+      "description": "The texts you have enhanced before",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.text-enhance:history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "generationProvider",
+      "type": "dropdown",
+      "required": false,
+      "default": "openrouter",
+      "title": "Generation Provider",
+      "description": "The provider in the form until you choose another one there. The form remembers your last choices.",
+      "data": [
+        {
+          "title": "OpenRouter API Key",
+          "value": "openrouter"
+        },
+        {
+          "title": "OpenAI API Key",
+          "value": "openai"
+        },
+        {
+          "title": "Anthropic API Key",
+          "value": "anthropic"
+        },
+        {
+          "title": "Google Gemini API Key",
+          "value": "google"
+        },
+        {
+          "title": "Tezbar AI",
+          "value": "raycast"
+        }
+      ]
+    },
+    {
+      "name": "providerModel",
+      "type": "textfield",
+      "required": false,
+      "title": "Provider Model ID",
+      "description": "A model of this provider, for example openai/gpt-6-luna for OpenRouter. Leave it empty for the usual one.",
+      "placeholder": "Empty for the usual model"
+    },
+    {
+      "name": "openRouterApiKey",
+      "type": "password",
+      "required": false,
+      "title": "OpenRouter API Key",
+      "description": "Needed only for OpenRouter"
+    },
+    {
+      "name": "openAIApiKey",
+      "type": "password",
+      "required": false,
+      "title": "OpenAI API Key",
+      "description": "Needed only for OpenAI"
+    },
+    {
+      "name": "anthropicApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Anthropic API Key",
+      "description": "Needed only for Anthropic"
+    },
+    {
+      "name": "googleApiKey",
+      "type": "password",
+      "required": false,
+      "title": "Google Gemini API Key",
+      "description": "Needed only for Google Gemini"
+    },
+    {
+      "name": "defaultPurpose",
+      "type": "dropdown",
+      "required": false,
+      "default": "general",
+      "title": "Default Purpose",
+      "description": "The purpose in the form until you choose another one there",
+      "data": [
+        {
+          "title": "Plain Text",
+          "value": "general"
+        },
+        {
+          "title": "Email",
+          "value": "email"
+        },
+        {
+          "title": "Reply",
+          "value": "reply"
+        },
+        {
+          "title": "Follow-Up",
+          "value": "follow-up"
+        },
+        {
+          "title": "Telegram Message",
+          "value": "telegram"
+        },
+        {
+          "title": "Slack Message",
+          "value": "slack"
+        },
+        {
+          "title": "Professional Update",
+          "value": "professional-update"
+        },
+        {
+          "title": "Meeting Summary",
+          "value": "meeting-summary"
+        },
+        {
+          "title": "Announcement",
+          "value": "announcement"
+        },
+        {
+          "title": "Customer Support",
+          "value": "customer-support"
+        },
+        {
+          "title": "Social Post",
+          "value": "social-post"
+        },
+        {
+          "title": "Personal Message",
+          "value": "personal-message"
+        },
+        {
+          "title": "Sensitive Message",
+          "value": "sensitive-message"
+        },
+        {
+          "title": "Request",
+          "value": "request"
+        },
+        {
+          "title": "Proposal",
+          "value": "proposal"
+        }
+      ]
+    },
+    {
+      "name": "defaultEnhancement",
+      "type": "dropdown",
+      "required": false,
+      "default": "polish",
+      "title": "Default Enhancement",
+      "description": "The enhancement in the form until you choose another one there",
+      "data": [
+        {
+          "title": "Improve Clarity",
+          "value": "clarity"
+        },
+        {
+          "title": "Fix Grammar",
+          "value": "grammar"
+        },
+        {
+          "title": "Polish It",
+          "value": "polish"
+        },
+        {
+          "title": "Make Shorter",
+          "value": "shorten"
+        },
+        {
+          "title": "Make Fuller",
+          "value": "expand"
+        },
+        {
+          "title": "Make Funny",
+          "value": "funny"
+        },
+        {
+          "title": "Make Sarcastic",
+          "value": "sarcastic"
+        },
+        {
+          "title": "Make Persuasive",
+          "value": "persuasive"
+        },
+        {
+          "title": "Make Warmer",
+          "value": "warmer"
+        },
+        {
+          "title": "Make Stronger",
+          "value": "stronger"
+        }
+      ]
+    },
+    {
+      "name": "defaultTone",
+      "type": "dropdown",
+      "required": false,
+      "default": "natural",
+      "title": "Default Tone",
+      "description": "The tone in the form until you choose another one there",
+      "data": [
+        {
+          "title": "Natural",
+          "value": "natural"
+        },
+        {
+          "title": "Professional",
+          "value": "professional"
+        },
+        {
+          "title": "Friendly",
+          "value": "friendly"
+        },
+        {
+          "title": "Confident",
+          "value": "confident"
+        },
+        {
+          "title": "Direct",
+          "value": "direct"
+        },
+        {
+          "title": "Warm",
+          "value": "warm"
+        },
+        {
+          "title": "Playful",
+          "value": "playful"
+        },
+        {
+          "title": "Empathetic",
+          "value": "empathetic"
+        },
+        {
+          "title": "Formal",
+          "value": "formal"
+        },
+        {
+          "title": "Persuasive",
+          "value": "persuasive"
+        },
+        {
+          "title": "Humble",
+          "value": "humble"
+        },
+        {
+          "title": "Energetic",
+          "value": "energetic"
+        }
+      ]
+    },
+    {
+      "name": "defaultCreativity",
+      "type": "dropdown",
+      "required": false,
+      "default": "balanced",
+      "title": "Default Creativity",
+      "description": "How far the result may move away from the draft",
+      "data": [
+        {
+          "title": "Low",
+          "value": "low"
+        },
+        {
+          "title": "Balanced",
+          "value": "balanced"
+        },
+        {
+          "title": "High",
+          "value": "high"
+        }
+      ]
+    },
+    {
+      "name": "defaultExtraInstruction",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Default Extra Instruction",
+      "description": "Something the provider is always told, until you change it in the form",
+      "placeholder": "Keep it short and avoid buzzwords"
+    },
+    {
+      "name": "autoCopyResult",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Clipboard Behavior",
+      "label": "Copy generated text automatically",
+      "description": "Put every finished text on the clipboard"
+    },
+    {
+      "name": "saveGenerationHistory",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "History",
+      "label": "Save generated text to history",
+      "description": "Keep the last 50 drafts and results on this computer, encrypted"
+    }
+  ],
+  "replaces": [
+    "raycast.text-enhance",
+    "3e48eaa0-f749-4877-a6b4-c74a48734429"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "settings.open",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

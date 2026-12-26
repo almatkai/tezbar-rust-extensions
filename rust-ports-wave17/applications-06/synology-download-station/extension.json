@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.synology-download-station",
+  "slug": "synology-download-station",
+  "name": "Synology Download Station",
+  "version": "0.1.0",
+  "description": "View, pause, resume and delete Synology Download Station tasks on your NAS, and add downloads from URLs or magnet links.",
+  "author": "loris",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/synology-download-station/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-tasks",
+      "title": "List Tasks",
+      "description": "See, pause, resume and delete the downloads of your NAS",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 5000,
+      "launcher": {
+        "id": "extcmd:raycast.synology-download-station:list-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-task",
+      "title": "Add New Task",
+      "description": "Let your NAS download a web address or a magnet link",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 5000,
+      "launcher": {
+        "id": "extcmd:raycast.synology-download-station:add-task",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "nasUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "NAS URL",
+      "description": "Address of your NAS with the port. Plain http is only possible inside your own network.",
+      "placeholder": "https://nas.example.com:5001"
+    },
+    {
+      "name": "allowOwnCertificate",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Accept the NAS's own certificate",
+      "description": "Turn this on if your NAS uses a certificate it made itself. Tezbar then accepts any certificate at this address."
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "Name of an account that may use Download Station",
+      "placeholder": "Username"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "Password of this account",
+      "placeholder": "Password"
+    }
+  ],
+  "replaces": [
+    "raycast.synology-download-station",
+    "f0760f41-d6c0-4cfb-ae61-7c0a571ad204"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

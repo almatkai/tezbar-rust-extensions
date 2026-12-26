@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shakespearify",
+  "slug": "shakespearify",
+  "name": "Shakespearify",
+  "version": "0.1.0",
+  "description": "Rewrite plain English text in the style of Shakespeare with Google Gemini, and browse your history of converted texts.",
+  "author": "Binary-Bytes",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shakespearify/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Shakespearify",
+      "description": "Rewrite an English text the way Shakespeare might have written it",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "copyConvertedText",
+          "type": "dropdown",
+          "required": true,
+          "default": "yes",
+          "title": "Automatically Copy Converted Text",
+          "description": "Automatically copy the converted text to the clipboard",
+          "data": [
+            {
+              "title": "Copy",
+              "value": "yes"
+            },
+            {
+              "title": "Don't Copy",
+              "value": "no"
+            }
+          ]
+        },
+        {
+          "name": "pasteConvertedText",
+          "type": "dropdown",
+          "required": true,
+          "default": "yes",
+          "title": "Immediately Paste Converted Text",
+          "description": "Immediately paste the converted text into the frontmost application",
+          "data": [
+            {
+              "title": "Paste",
+              "value": "yes"
+            },
+            {
+              "title": "Don't Paste",
+              "value": "no"
+            }
+          ]
+        },
+        {
+          "name": "apiKey",
+          "type": "password",
+          "required": true,
+          "title": "Gemini API Key",
+          "description": "Your key for Google Gemini, from https://aistudio.google.com/apikey",
+          "placeholder": "API key"
+        },
+        {
+          "name": "model",
+          "type": "textfield",
+          "required": false,
+          "default": "gemini-3.8-flash",
+          "title": "Gemini Model",
+          "description": "The model that rewrites your text. Change it when Google retires this one.",
+          "placeholder": "gemini-3.8-flash"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.shakespearify:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "Wise History",
+      "description": "The texts you have converted before",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.shakespearify:history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.shakespearify",
+    "94c5d725-9ece-4df8-800a-5640c3abb8bb"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm",
+    "settings.open",
+    "navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bark",
+  "slug": "bark",
+  "name": "Bark",
+  "version": "0.1.0",
+  "description": "Send push notifications to your iPhone with the Bark app, as quick text or with details.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bark/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "send-message-to-bark",
+      "title": "Send Message with Details",
+      "subtitle": "Bark",
+      "description": "Send a notification with a title, a sound, an icon and a badge",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "autoGetMessage",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Auto Get Message",
+          "description": "Start with the selected text, or with the clipboard when nothing is selected."
+        },
+        {
+          "name": "autoCloseWindow",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Auto Close Window",
+          "description": "Close the Tezbar window when the message is sent."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bark:send-message-to-bark",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-send-message-to-bark",
+      "title": "Send Message",
+      "subtitle": "Bark",
+      "description": "Send a text to your iPhone at once",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "message",
+          "type": "text",
+          "required": false,
+          "placeholder": "Message"
+        },
+        {
+          "name": "title",
+          "type": "text",
+          "required": false,
+          "placeholder": "Title"
+        },
+        {
+          "name": "subTitle",
+          "type": "text",
+          "required": false,
+          "placeholder": "SubTitle"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "autoGetMessage",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Auto Get Message",
+          "description": "Start with the selected text, or with the clipboard when nothing is selected."
+        },
+        {
+          "name": "autoCloseWindow",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Auto Close Window",
+          "description": "Close the Tezbar window when the message is sent."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bark:quick-send-message-to-bark",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "deviceToken",
+      "type": "password",
+      "required": true,
+      "title": "Device Key",
+      "description": "The address that the Bark app shows for copying, or only the device key in it. The 64-character device token is something else and does not work here."
+    }
+  ],
+  "replaces": [
+    "raycast.bark",
+    "9aba14c4-7e78-4a58-a999-99f63c3e8ef1"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "window.visibility",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

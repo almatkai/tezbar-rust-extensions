@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.commit-message-formatter",
+  "slug": "commit-message-formatter",
+  "name": "Commit Message Formatter",
+  "version": "0.1.0",
+  "description": "Generate Git commit messages from selected text with an OpenAI-compatible LLM, and search Conventional Commit types to copy or paste.",
+  "author": "zrr1999",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/commit-message-formatter/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-commit-type",
+      "title": "Search Commit Type",
+      "description": "Find a commit type, or describe a change and get a commit message",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "commitMessage",
+          "placeholder": "Commit message",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "preferences": [
+        {
+          "name": "candidateCount",
+          "type": "textfield",
+          "required": true,
+          "default": "2",
+          "title": "Candidate Count",
+          "description": "How many commit messages are suggested, from 1 to 5. Each one is a request of its own."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.commit-message-formatter:search-commit-type",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-commit-message",
+      "title": "Generate Commit Message",
+      "description": "Write a commit message for the selected or copied text",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.commit-message-formatter:generate-commit-message",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "emojiFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": "emoji",
+      "title": "Emoji format",
+      "description": "Whether messages begin with the emoji itself or with its code",
+      "data": [
+        {
+          "title": "Emoji ✨",
+          "value": "emoji"
+        },
+        {
+          "title": "Code :sparkles:",
+          "value": "code"
+        }
+      ]
+    },
+    {
+      "name": "copyFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": "emoji-type",
+      "title": "Copy Format",
+      "description": "Whether the commit type stands after the emoji",
+      "data": [
+        {
+          "title": "Emoji `✨`",
+          "value": "emoji"
+        },
+        {
+          "title": "Emoji and Type `✨ feat`",
+          "value": "emoji-type"
+        }
+      ]
+    },
+    {
+      "name": "terminator",
+      "type": "textfield",
+      "required": false,
+      "default": ": ",
+      "title": "Terminator",
+      "description": "What stands between the emoji or the type and the message"
+    },
+    {
+      "name": "action",
+      "type": "dropdown",
+      "required": false,
+      "default": "copy-paste",
+      "title": "Primary Action",
+      "description": "What happens with a type or a message you choose",
+      "data": [
+        {
+          "title": "Copy",
+          "value": "copy"
+        },
+        {
+          "title": "Paste",
+          "value": "paste"
+        },
+        {
+          "title": "Copy and Paste",
+          "value": "copy-paste"
+        }
+      ]
+    },
+    {
+      "name": "openAiApiKey",
+      "type": "password",
+      "required": true,
+      "title": "OpenAI API Key",
+      "description": "Your key for OpenAI, or for the service at the base path"
+    },
+    {
+      "name": "model",
+      "type": "textfield",
+      "required": false,
+      "default": "gpt-6-luna",
+      "title": "Model",
+      "description": "The model that writes the messages. It has to support function calling."
+    },
+    {
+      "name": "openAiBasePath",
+      "type": "textfield",
+      "required": false,
+      "title": "OpenAI Base Path (Optional)",
+      "description": "The address of another service that works like OpenAI. Leave it empty for OpenAI itself.",
+      "placeholder": "https://api.openai.com/v1"
+    },
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": true,
+      "default": "Lower Case English",
+      "title": "Language",
+      "description": "The language of the commit messages",
+      "data": [
+        {
+          "title": "Lower Case English",
+          "value": "Lower Case English"
+        },
+        {
+          "title": "Simplified Chinese",
+          "value": "Simplified Chinese"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.commit-message-formatter",
+    "b1124c94-c622-4d4c-8708-e18ff841281c"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

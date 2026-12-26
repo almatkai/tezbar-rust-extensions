@@ -1,0 +1,209 @@
+[
+  {
+    "slug": "searchcaster",
+    "storeId": "e9aa6663-098c-4ed1-b81a-6d21fdd7ade5",
+    "storeUrl": "https://www.raycast.com/gregskril/searchcaster",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/searchcaster/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "casts": "view",
+      "profiles": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bark",
+    "storeId": "9aba14c4-7e78-4a58-a999-99f63c3e8ef1",
+    "storeUrl": "https://www.raycast.com/koinzhang/bark",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bark/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "send-message-to-bark": "view",
+      "quick-send-message-to-bark": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "go-to-rewind-timestamp",
+    "storeId": "f69b8167-d4f0-4e7e-8306-bf8fffb0692c",
+    "storeUrl": "https://www.raycast.com/haseab_/go-to-rewind-timestamp",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/go-to-rewind-timestamp/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "go-to-rewind-timestamp": "no-view",
+      "go-to-last-timestamp": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "uptime-robot",
+    "storeId": "928941f4-c9a9-46f5-b833-fa1e87d245f2",
+    "storeUrl": "https://www.raycast.com/xmok/uptime-robot",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/uptime-robot/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "account-details": "view",
+      "monitors": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "synology-download-station",
+    "storeId": "f0760f41-d6c0-4cfb-ae61-7c0a571ad204",
+    "storeUrl": "https://www.raycast.com/loris/synology-download-station",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/synology-download-station/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-tasks": "view",
+      "add-task": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "gradle-plugins",
+    "storeId": "80c044a2-ff2d-4ba2-8fc0-7344decaad6e",
+    "storeUrl": "https://www.raycast.com/alex-w0/gradle-plugins",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gradle-plugins/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "update-clash-subscription",
+    "storeId": "5a0243a8-c7fb-4b92-a943-40b668e8079e",
+    "storeUrl": "https://www.raycast.com/JakeYu/update-clash-subscription",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/update-clash-subscription/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "twingate",
+    "storeId": "1aeb856d-928c-44ba-b0de-ac2516dac5bd",
+    "storeUrl": "https://www.raycast.com/guy_scher/twingate",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/twingate/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-resources": "view",
+      "recent-resources": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "text-enhance",
+    "storeId": "3e48eaa0-f749-4877-a6b4-c74a48734429",
+    "storeUrl": "https://www.raycast.com/max13021302/text-enhance",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/text-enhance/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "groq-tools",
+    "storeId": "75f6183a-a0b0-48cb-9e64-1260048a3d0d",
+    "storeUrl": "https://www.raycast.com/juice49/groq-tools",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/groq-tools/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "format-groq": "view",
+      "format-groq-from-clipboard": "view",
+      "format-groq-in-place": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "safe-secret",
+    "storeId": "64b67c54-2bf3-4582-aaa8-477c3c40bc32",
+    "storeUrl": "https://www.raycast.com/melonamin/safe-secret",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/safe-secret/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "share-a-secret": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shakespearify",
+    "storeId": "94c5d725-9ece-4df8-800a-5640c3abb8bb",
+    "storeUrl": "https://www.raycast.com/Binary-Bytes/shakespearify",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shakespearify/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "universities",
+    "storeId": "f9670dbc-61d1-4365-95eb-9d5b77d18128",
+    "storeUrl": "https://www.raycast.com/alewandowski/universities",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/universities/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "commit-message-formatter",
+    "storeId": "b1124c94-c622-4d4c-8708-e18ff841281c",
+    "storeUrl": "https://www.raycast.com/zrr1999/commit-message-formatter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/commit-message-formatter/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-commit-type": "view",
+      "generate-commit-message": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.uptime-robot",
+  "slug": "uptime-robot",
+  "name": "UptimeRobot",
+  "version": "0.1.0",
+  "description": "View and create UptimeRobot monitors and check your UptimeRobot account details.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/uptime-robot/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "account-details",
+      "title": "Account Details",
+      "subtitle": "UptimeRobot",
+      "description": "See your plan, your limits and how many monitors are up",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.uptime-robot:account-details",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "monitors",
+      "title": "Monitors",
+      "subtitle": "UptimeRobot",
+      "description": "See, add and delete your monitors",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.uptime-robot:monitors",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "main_api_key",
+      "type": "password",
+      "required": true,
+      "title": "Main API Key",
+      "description": "The main API key of your account. You find it at UptimeRobot under Integrations & API.",
+      "placeholder": "Main API key"
+    }
+  ],
+  "replaces": [
+    "raycast.uptime-robot",
+    "928941f4-c9a9-46f5-b833-fa1e87d245f2"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
