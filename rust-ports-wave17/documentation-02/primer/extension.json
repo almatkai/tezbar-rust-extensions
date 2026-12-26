@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.primer",
+  "slug": "primer",
+  "name": "Primer",
+  "version": "0.1.0",
+  "description": "Search GitHub's Primer design system docs, components and React component props.",
+  "author": "cole",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/primer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Primer",
+      "description": "Find pages, components and properties of Primer",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.primer:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.primer",
+    "6e488fe6-e193-470c-bc03-76f53e71cd39"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.backstage",
+  "slug": "backstage",
+  "name": "Backstage",
+  "version": "0.1.0",
+  "description": "Search components in your Backstage software catalog and open them or their links in Backstage.",
+  "author": "yukukotani",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/backstage/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-components",
+      "title": "Search Components",
+      "description": "Find a component of your Backstage catalog and its links",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.backstage:search-components",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "backstageUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Backstage URL",
+      "description": "Address of your Backstage server, for example https://backstage.example.org"
+    },
+    {
+      "name": "backstageStaticToken",
+      "type": "password",
+      "required": false,
+      "title": "Static Backstage API token",
+      "description": "Only when the server wants a token. It is used instead of the Google sign-in"
+    },
+    {
+      "name": "backstageApiUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "Backstage API URL",
+      "description": "Only when the API has another address than the website"
+    },
+    {
+      "name": "iapOAuthClientId",
+      "type": "textfield",
+      "required": false,
+      "title": "Google OAuth Client ID for IAP",
+      "description": "Only for a server behind Google's Identity-Aware Proxy: the client ID of the proxy"
+    },
+    {
+      "name": "raycastOAuthClientId",
+      "type": "textfield",
+      "required": false,
+      "title": "Google OAuth Client ID for Sign-In",
+      "description": "Client ID of a Desktop app that you create in the same Google Cloud project"
+    },
+    {
+      "name": "googleClientSecret",
+      "type": "password",
+      "required": false,
+      "title": "Google OAuth Client Secret for Sign-In",
+      "description": "The secret that Google shows beside that Desktop app"
+    }
+  ],
+  "replaces": [
+    "raycast.backstage",
+    "45bb0347-70c0-44d3-aea1-be20cb5652e1"
+  ],
+  "capabilities": ["shell.open", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.serverless-framework-docs",
+  "slug": "serverless-framework-docs",
+  "name": "Serverless Framework Docs",
+  "version": "0.1.0",
+  "description": "Search the Serverless Framework documentation and open pages in your browser.",
+  "author": "yemilgr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/serverless-framework-docs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Documentation",
+      "subtitle": "Serverless Framework",
+      "description": "Find a page of the Serverless Framework documentation",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.serverless-framework-docs:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.serverless-framework-docs",
+    "8ad26f8f-fc8b-4e2c-ab70-e815f3165610"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

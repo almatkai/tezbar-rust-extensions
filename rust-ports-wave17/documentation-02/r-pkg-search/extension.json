@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.r-pkg-search",
+  "slug": "r-pkg-search",
+  "name": "Search R Packages",
+  "version": "0.1.0",
+  "description": "Search R packages on CRAN via r-pkg.org (METACRAN), view descriptions and dependencies, and copy the install code.",
+  "author": "grrrck",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/r-pkg-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search R Packages",
+      "subtitle": "r-pkg",
+      "description": "Find an R package and copy the code that installs it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.r-pkg-search:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultCopyAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "base",
+      "title": "Default Package Installation Method",
+      "description": "Which install code is copied first",
+      "data": [
+        {
+          "title": "Base R with install.packages()",
+          "value": "base"
+        },
+        {
+          "title": "Alternate Package Installation Method",
+          "value": "alt"
+        }
+      ]
+    },
+    {
+      "name": "defaultAlternateInstall",
+      "type": "dropdown",
+      "required": false,
+      "default": "pak",
+      "title": "Alternate Package Manager",
+      "description": "The package that installs in the alternate method",
+      "data": [
+        {
+          "title": "{pak}",
+          "value": "pak"
+        },
+        {
+          "title": "{remotes}",
+          "value": "remotes"
+        },
+        {
+          "title": "{devtools}",
+          "value": "devtools"
+        },
+        {
+          "title": "{pacman}",
+          "value": "pacman"
+        }
+      ]
+    },
+    {
+      "name": "defaultOpenAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "openURL",
+      "title": "Default Open Action",
+      "description": "The page that Enter opens",
+      "data": [
+        {
+          "title": "Open on r-pkg.org",
+          "value": "openRpkg"
+        },
+        {
+          "title": "Open on CRAN",
+          "value": "openCRAN"
+        },
+        {
+          "title": "Open Homepage",
+          "value": "openURL"
+        },
+        {
+          "title": "Open Bug Report",
+          "value": "openBug"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.r-pkg-search",
+    "be9dd503-4ed2-4b97-a755-90518c363523"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

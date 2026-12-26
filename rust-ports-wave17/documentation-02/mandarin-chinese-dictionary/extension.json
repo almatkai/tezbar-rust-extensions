@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mandarin-chinese-dictionary",
+  "slug": "mandarin-chinese-dictionary",
+  "name": "Mandarin Chinese Dictionary",
+  "version": "0.1.0",
+  "description": "Look up definitions of Chinese words and idioms in Taiwan's Educational Encyclopedia (教育百科) Mandarin dictionary.",
+  "author": "CofCat",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mandarin-chinese-dictionary/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "find-textual-definition",
+      "title": "Find Textual Definition",
+      "description": "Look up what a Chinese word or idiom means",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.mandarin-chinese-dictionary:find-textual-definition",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "label": "API Key",
+      "description": "Your own key from pedia.cloud.edu.tw/Home/OpenAPI"
+    }
+  ],
+  "replaces": [
+    "raycast.mandarin-chinese-dictionary",
+    "fcd939db-60a2-4998-813e-b01dcef0d3b8"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

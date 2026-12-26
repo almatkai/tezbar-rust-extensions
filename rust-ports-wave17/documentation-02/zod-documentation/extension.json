@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zod-documentation",
+  "slug": "zod-documentation",
+  "name": "Zod Docs",
+  "version": "0.1.0",
+  "description": "Search the Zod documentation for Zod 4 or Zod 3 and open pages in your browser.",
+  "author": "danieldeichfuss",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zod-documentation/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-documentation",
+      "title": "Search Zod Docs",
+      "description": "Find a page of the Zod 4 or Zod 3 documentation",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.zod-documentation:search-documentation",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.zod-documentation",
+    "ff9ebba0-e722-47b3-8f58-99f64b269adb"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

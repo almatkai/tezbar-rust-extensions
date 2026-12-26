@@ -1,0 +1,215 @@
+[
+  {
+    "slug": "code-smells",
+    "storeId": "270a70a5-e30e-438e-8f48-1326c2b962d3",
+    "storeUrl": "https://www.raycast.com/omorest/code-smells",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/code-smells/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "backstage",
+    "storeId": "45bb0347-70c0-44d3-aea1-be20cb5652e1",
+    "storeUrl": "https://www.raycast.com/yukukotani/backstage",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/backstage/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-components": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dotnet-api-browser",
+    "storeId": "a44a3c54-a7da-4ea6-9fc9-fc69bdd57142",
+    "storeUrl": "https://www.raycast.com/vcsjones/dotnet-api-browser",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dotnet-api-browser/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zod-documentation",
+    "storeId": "ff9ebba0-e722-47b3-8f58-99f64b269adb",
+    "storeUrl": "https://www.raycast.com/danieldeichfuss/zod-documentation",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zod-documentation/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-documentation": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "primer",
+    "storeId": "6e488fe6-e193-470c-bc03-76f53e71cd39",
+    "storeUrl": "https://www.raycast.com/cole/primer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/primer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "serverless-framework-docs",
+    "storeId": "8ad26f8f-fc8b-4e2c-ab70-e815f3165610",
+    "storeUrl": "https://www.raycast.com/yemilgr/serverless-framework-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/serverless-framework-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mandarin-chinese-dictionary",
+    "storeId": "fcd939db-60a2-4998-813e-b01dcef0d3b8",
+    "storeUrl": "https://www.raycast.com/IlyaL/mandarin-chinese-dictionary",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mandarin-chinese-dictionary/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "find-textual-definition": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "axios-docs",
+    "storeId": "b5ba42f1-44ed-4750-a9e6-b71bc910f1f3",
+    "storeUrl": "https://www.raycast.com/denizyoldas/axios-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/axios-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "directus",
+    "storeId": "98660a7d-31f6-4c0f-a2ad-e61e33400f6d",
+    "storeUrl": "https://www.raycast.com/bryantgillespie/directus",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/directus/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "directus": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "r-pkg-search",
+    "storeId": "be9dd503-4ed2-4b97-a755-90518c363523",
+    "storeUrl": "https://www.raycast.com/grrrck/r-pkg-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/r-pkg-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rehooks",
+    "storeId": "30c2284b-bf9c-43a0-ae7a-7a2603b16d3d",
+    "storeUrl": "https://www.raycast.com/Pyr33x/rehooks",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rehooks/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-hooks": "view",
+      "docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "trek",
+    "storeId": "9a87c3fa-af5c-4990-9d18-5411a351d4e4",
+    "storeUrl": "https://www.raycast.com/opti21/trek",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/trek/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view-all-basecamps": "view",
+      "view-projects": "view",
+      "quick-create-todo": "no-view",
+      "create-todo-default-list": "view",
+      "create-todo": "view",
+      "schedule-meeting": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "omg-lol",
+    "storeId": "dc7d03e8-16e8-44c6-a9ee-b8525028ae15",
+    "storeUrl": "https://www.raycast.com/danpalmer/omg-lol",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/omg-lol/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-paste": "view",
+      "create-paste-clipboard": "no-view",
+      "view-pastebin": "view",
+      "create-purl": "view",
+      "view-purls": "view",
+      "create-status": "view",
+      "view-statuses": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "improvmx",
+    "storeId": "71af4321-20c4-4964-b5b9-c3e98eae06ab",
+    "storeUrl": "https://www.raycast.com/ImprovMX/improvmx",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/improvmx/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-masked-email-address": "view",
+      "add-domain": "no-view",
+      "create-alias": "view",
+      "create-smtp-credentials": "view",
+      "open-dashboard": "no-view",
+      "manage-domain-and-aliases": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

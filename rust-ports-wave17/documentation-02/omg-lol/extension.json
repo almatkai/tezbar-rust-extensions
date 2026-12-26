@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.omg-lol",
+  "slug": "omg-lol",
+  "name": "omg.lol",
+  "version": "0.1.0",
+  "description": "Create and view pastes, PURLs and statuses in your omg.lol account, including pasting from the clipboard.",
+  "author": "danpalmer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/omg-lol/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-paste",
+      "title": "Create Paste",
+      "subtitle": "omg.lol",
+      "description": "Put a text into your pastebin and copy its address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.omg-lol:create-paste",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-paste-clipboard",
+      "title": "Create Paste from Clipboard",
+      "subtitle": "omg.lol",
+      "description": "Put the text of the clipboard into your pastebin under a random title",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.omg-lol:create-paste-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-pastebin",
+      "title": "View Pastebin",
+      "subtitle": "omg.lol",
+      "description": "See, copy or delete your pastes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.omg-lol:view-pastebin",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-purl",
+      "title": "Create PURL",
+      "subtitle": "omg.lol",
+      "description": "Make a short address that leads to a page",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.omg-lol:create-purl",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-purls",
+      "title": "View PURLs",
+      "subtitle": "omg.lol",
+      "description": "See, copy or delete your PURLs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.omg-lol:view-purls",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-status",
+      "title": "Create a New Status",
+      "subtitle": "omg.lol",
+      "description": "Post a status with an emoji",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.omg-lol:create-status",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-statuses",
+      "title": "View Statuses",
+      "subtitle": "omg.lol",
+      "description": "See, copy or delete your statuses",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.omg-lol:view-statuses",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The API key at the bottom of home.omg.lol/account"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": false,
+      "title": "Override username",
+      "description": "The omg.lol address to use. Without it, the one you registered first"
+    }
+  ],
+  "replaces": [
+    "raycast.omg-lol",
+    "dc7d03e8-16e8-44c6-a9ee-b8525028ae15"
+  ],
+  "capabilities": ["shell.open", "clipboard.read", "clipboard.write", "dialog.confirm", "settings.open", "navigation.popToRoot"],
+  "artifacts": {},
+  "files": {}
+}

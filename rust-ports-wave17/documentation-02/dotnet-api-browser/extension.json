@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dotnet-api-browser",
+  "slug": "dotnet-api-browser",
+  "name": ".NET API Browser",
+  "version": "0.1.0",
+  "description": "Search the .NET API catalog on Microsoft Learn and open the documentation in your browser.",
+  "author": "vcsjones",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dotnet-api-browser/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search .NET API Catalog",
+      "description": "Find a type, method or namespace of .NET",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "truncate",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "Truncate API Names",
+          "description": "Show names without their namespace"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dotnet-api-browser:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.dotnet-api-browser",
+    "a44a3c54-a7da-4ea6-9fc9-fc69bdd57142"
+  ],
+  "capabilities": ["shell.open"],
+  "artifacts": {},
+  "files": {}
+}

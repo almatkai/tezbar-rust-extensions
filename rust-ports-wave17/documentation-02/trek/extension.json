@@ -1,0 +1,184 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.trek",
+  "slug": "trek",
+  "name": "Trek",
+  "version": "0.1.0",
+  "description": "View Basecamp 4 projects and to-dos, create to-dos in a default or chosen list, add comments, and schedule meetings in Basecamp.",
+  "author": "opti21",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/trek/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-all-basecamps",
+      "title": "View All Basecamps",
+      "subtitle": "Basecamp",
+      "description": "Go through your Basecamps, projects, lists and to-dos",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.trek:view-all-basecamps",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-projects",
+      "title": "View Projects",
+      "subtitle": "Basecamp",
+      "description": "See the projects of your default Basecamp",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.trek:view-projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-create-todo",
+      "title": "Quick Create Todo",
+      "subtitle": "Basecamp",
+      "description": "Add a to-do to your default list without a window. Choose that list in View All Basecamps",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "todo-name",
+          "placeholder": "Describe this to-do...",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "todo-description",
+          "placeholder": "Add more details about this to-do...",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.trek:quick-create-todo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-todo-default-list",
+      "title": "Create Todo - Default List",
+      "subtitle": "Basecamp",
+      "description": "Add a to-do with people, day and notes to your default list. Choose that list in View All Basecamps",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.trek:create-todo-default-list",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-todo",
+      "title": "Create Todo",
+      "subtitle": "Basecamp",
+      "description": "Add a to-do to a list of any project",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.trek:create-todo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "schedule-meeting",
+      "title": "Schedule Meeting",
+      "subtitle": "Basecamp",
+      "description": "Put a meeting into the schedule of a project",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "copyMeetingUrl",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Copy Meeting URL",
+          "label": "Copy Meeting URL",
+          "description": "Copy the address of a new meeting"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.trek:schedule-meeting",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": false,
+      "title": "Basecamp Client ID",
+      "description": "Register an application of your own at launchpad.37signals.com/integrations and copy its client ID"
+    },
+    {
+      "name": "clientSecret",
+      "type": "password",
+      "required": false,
+      "title": "Basecamp Client Secret",
+      "description": "The client secret on the same page"
+    },
+    {
+      "name": "redirectUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "http://localhost/callback",
+      "title": "Redirect URI",
+      "description": "Exactly the redirect URI that you entered for that application"
+    }
+  ],
+  "replaces": [
+    "raycast.trek",
+    "9a87c3fa-af5c-4990-9d18-5411a351d4e4"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "dialog.confirm", "settings.open", "navigation.popToRoot"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.improvmx",
+  "slug": "improvmx",
+  "name": "ImprovMX",
+  "version": "0.1.0",
+  "description": "Create ImprovMX masked email addresses and aliases, add domains, create SMTP credentials and manage email forwarding.",
+  "author": "ImprovMX",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/improvmx/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-masked-email-address",
+      "title": "Create Masked Email Address",
+      "subtitle": "ImprovMX",
+      "description": "Make a random address that forwards to you, and copy it",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "default_domain",
+          "type": "textfield",
+          "required": false,
+          "title": "Default Domain",
+          "description": "With a domain here, the command makes the address at once instead of asking for the domain"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.improvmx:create-masked-email-address",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-domain",
+      "title": "Add Domain",
+      "subtitle": "ImprovMX",
+      "description": "Let ImprovMX forward the mail of one more domain",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "domain",
+          "placeholder": "DOMAIN",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.improvmx:add-domain",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-alias",
+      "title": "Create Alias",
+      "subtitle": "ImprovMX",
+      "description": "Make an address of your domain that forwards mail",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.improvmx:create-alias",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-smtp-credentials",
+      "title": "Create SMTP Credentials",
+      "subtitle": "ImprovMX",
+      "description": "Make a user name and password for sending mail. Needs a paid plan",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.improvmx:create-smtp-credentials",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-dashboard",
+      "title": "Open Dashboard",
+      "subtitle": "ImprovMX",
+      "description": "Open the ImprovMX website, already signed in",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.improvmx:open-dashboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-domain-and-aliases",
+      "title": "Manage Domain and Aliases",
+      "subtitle": "ImprovMX",
+      "description": "See your domains with their aliases and logs",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.improvmx:manage-domain-and-aliases",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_token",
+      "type": "password",
+      "required": true,
+      "title": "ImprovMX API Token",
+      "description": "Your own token from app.improvmx.com/api"
+    }
+  ],
+  "replaces": [
+    "raycast.improvmx",
+    "71af4321-20c4-4964-b5b9-c3e98eae06ab"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open", "navigation.popToRoot"],
+  "artifacts": {},
+  "files": {}
+}

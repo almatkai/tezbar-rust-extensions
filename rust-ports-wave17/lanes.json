@@ -603,5 +603,20 @@
     "claude-artifacts",
     "learning-snacks",
     "designer-excuses"
+  ],
+  "documentation-02": [
+    "code-smells",
+    "backstage",
+    "dotnet-api-browser",
+    "zod-documentation",
+    "primer",
+    "serverless-framework-docs",
+    "mandarin-chinese-dictionary",
+    "axios-docs",
+    "directus",
+    "r-pkg-search",
+    "trek",
+    "omg-lol",
+    "improvmx"
   ]
 }
