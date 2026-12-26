@@ -1,0 +1,185 @@
+[
+  {
+    "slug": "caschys-blog",
+    "storeId": "79767802-3086-4d0e-92e0-706ea7918084",
+    "storeUrl": "https://www.raycast.com/Olli0103/caschys-blog",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/caschys-blog/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "latest-articles": "view",
+      "submit-tip": "view",
+      "search-blog": "view",
+      "open-website": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "welcome-message",
+      "search-articles",
+      "get-latest-articles",
+      "submit-tip"
+    ]
+  },
+  {
+    "slug": "ccfddl",
+    "storeId": "dda5b04e-529f-4709-b747-6123c36e96dc",
+    "storeUrl": "https://www.raycast.com/ViGeng/ccfddl",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ccfddl/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "literal",
+    "storeId": "ec14a7bf-9a03-458a-ae07-80b49be6caa0",
+    "storeUrl": "https://www.raycast.com/OkanBilal/literal",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/literal/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "literal": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "namuwiki",
+    "storeId": "295b9c3f-1136-43dc-9b29-b7f3c7f52ace",
+    "storeUrl": "https://www.raycast.com/123period/namuwiki",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/namuwiki/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-documents": "view",
+      "recently-changed-documents": "view",
+      "trending-searches": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "personio",
+    "storeId": "3b46750c-e186-4c88-aa13-f0b78bdc3fd3",
+    "storeUrl": "https://www.raycast.com/boosteblume/personio",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/personio/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "trackTimeCommand": "view",
+      "addPastTimesCommand": "view",
+      "findEmployeeNumberCommand": "view",
+      "attendancesCommand": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "solidtime",
+    "storeId": "7ab31421-f59d-4726-ac03-ad628c2f693f",
+    "storeUrl": "https://www.raycast.com/cupcakearmy/solidtime",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/solidtime/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "manage-time": "view",
+      "manage-clients": "view",
+      "manage-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "balatro-compendium",
+    "storeId": "9bb50298-0f1f-42ce-a1b8-ed12d57255dc",
+    "storeUrl": "https://www.raycast.com/azyz/balatro-compendium",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/balatro-compendium/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "jokers": "view",
+      "tarot": "view",
+      "decks": "view",
+      "planets": "view",
+      "spectral": "view",
+      "voucher": "view",
+      "vouchersplus": "view",
+      "enhancements": "view",
+      "seals": "view",
+      "tags": "view",
+      "blinds": "view",
+      "boosters": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tennis-standings",
+    "storeId": "4bdc5bbe-e17a-40ab-b843-8c2e1b940d04",
+    "storeUrl": "https://www.raycast.com/Zalgo_123/tennis-standings",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tennis-standings/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "atp-live-rankings": "view",
+      "wta-live-rankings": "view",
+      "atp-race": "view",
+      "wta-race": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "surfs-up",
+    "storeId": "b16cf405-5cfd-4a44-9adb-699aa674f908",
+    "storeUrl": "https://www.raycast.com/comoser/surfs-up",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/surfs-up/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pritunl",
+    "storeId": "a80e0e5f-bf5b-459d-b444-ad709f2a2902",
+    "storeUrl": "https://www.raycast.com/maksym_prokopov/pritunl",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pritunl/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "steam-player-counts",
+    "storeId": "0e7cdc18-4791-40fb-bd1d-1570016e09a0",
+    "storeUrl": "https://www.raycast.com/okgloor/steam-player-counts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/steam-player-counts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "steamPlayerCounts": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.solidtime",
+  "slug": "solidtime",
+  "name": "Solidtime",
+  "version": "0.1.0",
+  "description": "Start and stop time tracking in Solidtime, and look after your projects and clients.",
+  "author": "cupcakearmy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/solidtime/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-time",
+      "title": "Manage Time Entries",
+      "description": "Start, stop, add and delete time entries",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.solidtime:manage-time",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-clients",
+      "title": "Manage Clients",
+      "description": "Add, rename, archive and delete clients",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.solidtime:manage-clients",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-projects",
+      "title": "Manage Projects",
+      "description": "Add, edit, archive and delete projects, or start a timer for one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.solidtime:manage-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "url",
+      "type": "textfield",
+      "required": true,
+      "default": "https://app.solidtime.io/",
+      "title": "Solidtime URL",
+      "description": "The address of Solidtime, or of your own server",
+      "placeholder": "https://app.solidtime.io/"
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Create one in the profile settings of Solidtime"
+    },
+    {
+      "name": "onTimeEntryAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "close",
+      "title": "Window behaviour on Time Entry action",
+      "description": "Whether the window closes after time was started or stopped",
+      "data": [
+        {
+          "title": "Close",
+          "value": "close"
+        },
+        {
+          "title": "Stay",
+          "value": "stay"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.solidtime",
+    "7ab31421-f59d-4726-ac03-ad628c2f693f"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

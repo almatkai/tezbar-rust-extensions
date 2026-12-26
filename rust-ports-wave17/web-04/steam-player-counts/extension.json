@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.steam-player-counts",
+  "slug": "steam-player-counts",
+  "name": "Steam Player Counts",
+  "version": "0.1.0",
+  "description": "See how many people play popular Steam games right now.",
+  "author": "okgloor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/steam-player-counts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "steamPlayerCounts",
+      "title": "Show Steam Player Counts",
+      "description": "List popular games with the number of people in them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.steam-player-counts:steamPlayerCounts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.steam-player-counts",
+    "0e7cdc18-4791-40fb-bd1d-1570016e09a0"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

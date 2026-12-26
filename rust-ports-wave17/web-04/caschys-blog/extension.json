@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.caschys-blog",
+  "slug": "caschys-blog",
+  "name": "Caschys Blog",
+  "version": "0.1.0",
+  "description": "Read and search the German tech blog stadt-bremerhaven.de, and prepare a tip for its editors as an email.",
+  "author": "Olli0103",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/caschys-blog/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "latest-articles",
+      "title": "Latest Articles",
+      "subtitle": "Caschys Blog",
+      "description": "Browse the newest articles by category and read them here",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.caschys-blog:latest-articles",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "submit-tip",
+      "title": "Submit Tip",
+      "subtitle": "Caschys Blog",
+      "description": "Write a tip for the editors and open it as an email draft",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.caschys-blog:submit-tip",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-blog",
+      "title": "Search Article Archive",
+      "subtitle": "Caschys Blog",
+      "description": "Find older articles by any word in them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.caschys-blog:search-blog",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-website",
+      "title": "Open Caschys Blog",
+      "subtitle": "Caschys Blog",
+      "description": "Open the blog in your browser",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.caschys-blog:open-website",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "postsPerPage",
+      "type": "textfield",
+      "required": false,
+      "default": "30",
+      "title": "Posts Per Page",
+      "description": "How many articles to ask for at a time, up to 50",
+      "placeholder": "30"
+    },
+    {
+      "name": "maxPosts",
+      "type": "textfield",
+      "required": false,
+      "default": "90",
+      "title": "Maximum Posts",
+      "description": "How many of the newest articles to load, up to 200",
+      "placeholder": "90"
+    }
+  ],
+  "replaces": [
+    "raycast.caschys-blog",
+    "79767802-3086-4d0e-92e0-706ea7918084"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

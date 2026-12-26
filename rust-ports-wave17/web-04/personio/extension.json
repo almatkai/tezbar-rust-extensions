@@ -1,0 +1,304 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.personio",
+  "slug": "personio",
+  "name": "Personio",
+  "version": "0.1.0",
+  "description": "Record your working time in Personio and look at your attendances.",
+  "author": "boosteblume",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/personio/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "trackTimeCommand",
+      "title": "Track Time",
+      "subtitle": "Personio",
+      "description": "Record today's work. Start and break are kept while the day goes on.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "employeeNumber",
+          "type": "textfield",
+          "required": true,
+          "title": "Employee Number",
+          "description": "Whose time is recorded. The command Find Employee Number shows it."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.personio:trackTimeCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "addPastTimesCommand",
+      "title": "Add Past Times",
+      "subtitle": "Personio",
+      "description": "Record working time of an earlier day",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "employeeNumber",
+          "type": "textfield",
+          "required": true,
+          "title": "Employee Number",
+          "description": "Whose time is recorded. The command Find Employee Number shows it."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.personio:addPastTimesCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "findEmployeeNumberCommand",
+      "title": "Find Employee Number",
+      "subtitle": "Personio",
+      "description": "Look up the number of a person in your company",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.personio:findEmployeeNumberCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "attendancesCommand",
+      "title": "Attendances",
+      "subtitle": "Personio",
+      "description": "See the working times of a month with their total",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "employeeNumber",
+          "type": "textfield",
+          "required": true,
+          "title": "Employee Number",
+          "description": "Whose attendances are shown. The command Find Employee Number shows it."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.personio:attendancesCommand",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": true,
+      "title": "Client ID",
+      "description": "From the API credentials of your company in Personio"
+    },
+    {
+      "name": "clientSecret",
+      "type": "password",
+      "required": true,
+      "title": "Client Secret",
+      "description": "The secret that belongs to the client ID"
+    },
+    {
+      "name": "timezone",
+      "type": "dropdown",
+      "required": true,
+      "title": "Timezone",
+      "description": "Working times are sent as the clock shows them in this zone",
+      "data": [
+        {
+          "title": "Berlin/Europe",
+          "value": "Europe/Berlin"
+        },
+        {
+          "title": "London/Europe",
+          "value": "Europe/London"
+        },
+        {
+          "title": "Rome/Europe",
+          "value": "Europe/Rome"
+        },
+        {
+          "title": "Stockholm/Europe",
+          "value": "Europe/Stockholm"
+        },
+        {
+          "title": "Tallinn/Europe",
+          "value": "Europe/Tallinn"
+        },
+        {
+          "title": "New York/America",
+          "value": "America/New_York"
+        },
+        {
+          "title": "Los Angeles/America",
+          "value": "America/Los_Angeles"
+        },
+        {
+          "title": "Tokyo/Asia",
+          "value": "Asia/Tokyo"
+        },
+        {
+          "title": "Etc/GMT",
+          "value": "Etc/GMT"
+        },
+        {
+          "title": "Etc/GMT+0",
+          "value": "Etc/GMT+0"
+        },
+        {
+          "title": "Etc/GMT+1",
+          "value": "Etc/GMT+1"
+        },
+        {
+          "title": "Etc/GMT+10",
+          "value": "Etc/GMT+10"
+        },
+        {
+          "title": "Etc/GMT+11",
+          "value": "Etc/GMT+11"
+        },
+        {
+          "title": "Etc/GMT+12",
+          "value": "Etc/GMT+12"
+        },
+        {
+          "title": "Etc/GMT+2",
+          "value": "Etc/GMT+2"
+        },
+        {
+          "title": "Etc/GMT+3",
+          "value": "Etc/GMT+3"
+        },
+        {
+          "title": "Etc/GMT+4",
+          "value": "Etc/GMT+4"
+        },
+        {
+          "title": "Etc/GMT+5",
+          "value": "Etc/GMT+5"
+        },
+        {
+          "title": "Etc/GMT+6",
+          "value": "Etc/GMT+6"
+        },
+        {
+          "title": "Etc/GMT+7",
+          "value": "Etc/GMT+7"
+        },
+        {
+          "title": "Etc/GMT+8",
+          "value": "Etc/GMT+8"
+        },
+        {
+          "title": "Etc/GMT+9",
+          "value": "Etc/GMT+9"
+        },
+        {
+          "title": "Etc/GMT-0",
+          "value": "Etc/GMT-0"
+        },
+        {
+          "title": "Etc/GMT-1",
+          "value": "Etc/GMT-1"
+        },
+        {
+          "title": "Etc/GMT-10",
+          "value": "Etc/GMT-10"
+        },
+        {
+          "title": "Etc/GMT-11",
+          "value": "Etc/GMT-11"
+        },
+        {
+          "title": "Etc/GMT-12",
+          "value": "Etc/GMT-12"
+        },
+        {
+          "title": "Etc/GMT-13",
+          "value": "Etc/GMT-13"
+        },
+        {
+          "title": "Etc/GMT-14",
+          "value": "Etc/GMT-14"
+        },
+        {
+          "title": "Etc/GMT-2",
+          "value": "Etc/GMT-2"
+        },
+        {
+          "title": "Etc/GMT-3",
+          "value": "Etc/GMT-3"
+        },
+        {
+          "title": "Etc/GMT-4",
+          "value": "Etc/GMT-4"
+        },
+        {
+          "title": "Etc/GMT-5",
+          "value": "Etc/GMT-5"
+        },
+        {
+          "title": "Etc/GMT-6",
+          "value": "Etc/GMT-6"
+        },
+        {
+          "title": "Etc/GMT-7",
+          "value": "Etc/GMT-7"
+        },
+        {
+          "title": "Etc/GMT-8",
+          "value": "Etc/GMT-8"
+        },
+        {
+          "title": "Etc/GMT-9",
+          "value": "Etc/GMT-9"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.personio",
+    "3b46750c-e186-4c88-aa13-f0b78bdc3fd3"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

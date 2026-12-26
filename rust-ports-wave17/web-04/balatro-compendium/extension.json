@@ -1,0 +1,244 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.balatro-compendium",
+  "slug": "balatro-compendium",
+  "name": "Balatro Compendium",
+  "version": "0.1.0",
+  "description": "Look up the cards of the game Balatro and what they do. Loaded once, then available offline.",
+  "author": "azyz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/balatro-compendium/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "jokers",
+      "title": "Jokers",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the jokers with their effect, price and how to unlock them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:jokers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tarot",
+      "title": "Tarot",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the tarot cards and their effects",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:tarot",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "decks",
+      "title": "Decks",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the decks and how to unlock them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:decks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "planets",
+      "title": "Planets",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the planet cards and the hands they improve",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:planets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "spectral",
+      "title": "Spectral",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the spectral cards and their effects",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:spectral",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "voucher",
+      "title": "Vouchers",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the vouchers and what they upgrade to",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:voucher",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "vouchersplus",
+      "title": "Vouchers+",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the upgraded vouchers and what they come from",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:vouchersplus",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "enhancements",
+      "title": "Enhancements",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the enhancements of playing cards",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:enhancements",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "seals",
+      "title": "Seals",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the seals and their effects",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:seals",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tags",
+      "title": "Tags",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the tags you get for skipping a blind",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:tags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "blinds",
+      "title": "Blinds",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the blinds and the score each one asks for",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:blinds",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "boosters",
+      "title": "Boosters",
+      "subtitle": "Balatro Compendium",
+      "description": "Browse the booster packs, their contents and prices",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.balatro-compendium:boosters",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.balatro-compendium",
+    "9bb50298-0f1f-42ce-a1b8-ed12d57255dc"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

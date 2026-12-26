@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pritunl",
+  "slug": "pritunl",
+  "name": "Connect Pritunl Vpn Tunnel",
+  "version": "0.1.0",
+  "description": "Turn one VPN connection of the Pritunl app on or off.",
+  "author": "maksym_prokopov",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pritunl/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Connect Pritunl Vpn Tunnel",
+      "description": "Connect the VPN, or disconnect it when it is connected",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.pritunl:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "connectionId",
+      "type": "textfield",
+      "required": true,
+      "title": "Pritunl Connection ID",
+      "description": "The ID that the command pritunl-client list shows"
+    },
+    {
+      "name": "connectionPin",
+      "type": "password",
+      "required": true,
+      "title": "Pritunl Pin",
+      "description": "The PIN of this connection. It is given only to Pritunl."
+    },
+    {
+      "name": "pritunlApp",
+      "type": "appPicker",
+      "required": true,
+      "title": "Pritunl App",
+      "description": "Where Pritunl is installed"
+    }
+  ],
+  "replaces": [
+    "raycast.pritunl",
+    "a80e0e5f-bf5b-459d-b444-ad709f2a2902"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

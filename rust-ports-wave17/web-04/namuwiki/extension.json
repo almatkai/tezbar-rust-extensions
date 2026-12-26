@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.namuwiki",
+  "slug": "namuwiki",
+  "name": "Namuwiki",
+  "version": "0.1.0",
+  "description": "Search the Korean wiki Namuwiki (나무위키) and see what was changed last.",
+  "author": "123period",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/namuwiki/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-documents",
+      "title": "Search Documents",
+      "subtitle": "Namuwiki",
+      "description": "Find a document by its title or its text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.namuwiki:search-documents",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recently-changed-documents",
+      "title": "View Recently Changed Documents",
+      "subtitle": "Namuwiki",
+      "description": "See the documents that were edited last",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.namuwiki:recently-changed-documents",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "trending-searches",
+      "title": "View Trending Searches",
+      "subtitle": "Namuwiki",
+      "description": "See what people search for now, while the wiki offers this ranking",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.namuwiki:trending-searches",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.namuwiki",
+    "295b9c3f-1136-43dc-9b29-b7f3c7f52ace"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

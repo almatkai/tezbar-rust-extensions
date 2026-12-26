@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tennis-standings",
+  "slug": "tennis-standings",
+  "name": "Tennis Standings",
+  "version": "0.1.0",
+  "description": "Follow the world rankings of tennis, by player and by country.",
+  "author": "Zalgo_123",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tennis-standings/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "atp-live-rankings",
+      "title": "ATP Live Rankings",
+      "description": "See how the men stand right now",
+      "mode": "view",
+      "keywords": [
+        "tennis"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.tennis-standings:atp-live-rankings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wta-live-rankings",
+      "title": "WTA Live Rankings",
+      "description": "See how the women stand right now",
+      "mode": "view",
+      "keywords": [
+        "tennis"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.tennis-standings:wta-live-rankings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "atp-race",
+      "title": "ATP Race Rankings",
+      "description": "See which men are on their way to the finals of the season",
+      "mode": "view",
+      "keywords": [
+        "tennis"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.tennis-standings:atp-race",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "wta-race",
+      "title": "WTA Race Rankings",
+      "description": "See which women are on their way to the finals of the season",
+      "mode": "view",
+      "keywords": [
+        "tennis"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.tennis-standings:wta-race",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.tennis-standings",
+    "4bdc5bbe-e17a-40ab-b843-8c2e1b940d04"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

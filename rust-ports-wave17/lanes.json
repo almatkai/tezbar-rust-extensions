@@ -675,6 +675,19 @@
     "mongodb-objectid",
     "uk-bank-holidays"
   ],
+  "web-04": [
+    "caschys-blog",
+    "ccfddl",
+    "literal",
+    "namuwiki",
+    "personio",
+    "solidtime",
+    "balatro-compendium",
+    "tennis-standings",
+    "surfs-up",
+    "pritunl",
+    "steam-player-counts"
+  ],
   "fun-04": [
     "fantasy-premier-league-rankings",
     "focus-flow",

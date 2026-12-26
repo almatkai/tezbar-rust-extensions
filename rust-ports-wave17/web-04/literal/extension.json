@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.literal",
+  "slug": "literal",
+  "name": "Literal",
+  "version": "0.1.0",
+  "description": "See your books at literal.club, change their reading status and review them.",
+  "author": "OkanBilal",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/literal/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "literal",
+      "title": "Search Books",
+      "subtitle": "Literal",
+      "description": "Browse the books you read, finished, dropped or want to read",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.literal:literal",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": true,
+      "title": "Email",
+      "description": "The email of your Literal account",
+      "placeholder": "name@example.com"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "The password of your Literal account. It is sent only to literal.club, to sign in."
+    }
+  ],
+  "replaces": [
+    "raycast.literal",
+    "ec14a7bf-9a03-458a-ae07-80b49be6caa0"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
