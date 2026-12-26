@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.easyvariable",
   "slug": "easyvariable",
   "name": "Easy Variable",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Describe a variable in any language and get English names in camelCase, PascalCase, snake_case, kebab-case or CONSTANT_CASE.",
   "author": "keleus",
   "icon": "resources/icon.png",
@@ -122,7 +122,7 @@
       "name": "openaiModel",
       "type": "textfield",
       "required": false,
-      "default": "gpt-3.5-turbo",
+      "default": "gpt-6-luna",
       "title": "OpenAI Model",
       "description": "Name of the model to ask."
     },

@@ -54,16 +54,16 @@ async fn ask(ctx: &ExtensionContext, service: &str, preferences: &Value, text: &
         "OpenAI" => {
             let or = |name, usual: &'static str| if setting(name).is_empty() { usual } else { setting(name) }.to_owned();
             let base = or("openaiBaseUrl", "https://api.openai.com/v1");
-            let chat = Chat { base: &base, model: &or("openaiModel", "gpt-3.5-turbo"), key: &key("openaiApiKey", "OpenAI API key")?, proxy: setting("httpProxy") };
-            chat.ask(text).await?
+            let (model, key) = (or("openaiModel", "gpt-6-luna"), key("openaiApiKey", "OpenAI API key")?);
+            Chat { base: &base, model: current(&base, &model), key: &key, proxy: setting("httpProxy"), setting: "OpenAI Model" }.ask(text).await?
         }
         "Deepseek" => {
             let key = key("deepseekApiKey", "Deepseek API key")?;
-            Chat { base: "https://api.deepseek.com", model: "deepseek-chat", key: &key, proxy: "" }.ask(text).await?
+            Chat { base: "https://api.deepseek.com", model: "deepseek-flash", key: &key, proxy: "", setting: "" }.ask(text).await?
         }
         "GLM" => {
             let key = key("glmApiKey", "GLM API key")?;
-            Chat { base: "https://open.bigmodel.cn/api/paas/v4", model: "glm-4-flash", key: &key, proxy: "" }.ask(text).await?
+            Chat { base: "https://open.bigmodel.cn/api/paas/v4", model: "glm-4.7-flash", key: &key, proxy: "", setting: "" }.ask(text).await?
         }
         "Tencent" => {
             let (id, secret) = (key("tencentSecretId", "Tencent SecretId")?, key("tencentSecretKey", "Tencent SecretKey")?);
@@ -80,21 +80,62 @@ async fn ask(ctx: &ExtensionContext, service: &str, preferences: &Value, text: &
     if answer.trim().is_empty() { Err("No translation found".into()) } else { Ok(vec![answer]) }
 }
 
+/// The model to ask OpenAI for: a saved one that it switched off, or does on 14 January 2027, is replaced
+/// by one of the same class. Another service may have a model of the same name, so it gets the saved one.
+/// Source: https://developers.openai.com/api/docs/deprecations
+fn current<'a>(base: &str, model: &'a str) -> &'a str {
+    if !base.starts_with("https://api.openai.com") {
+        return model;
+    }
+    match model {
+        "gpt-3.5-turbo" | "gpt-4.1-nano" | "gpt-5-nano" | "gpt-4o" | "gpt-4o-mini" | "gpt-4.1" | "gpt-4.1-mini" => "gpt-6-luna",
+        "gpt-5-mini" | "o4-mini" => "gpt-6.1-terra",
+        "gpt-4" | "gpt-4-turbo" | "gpt-5" | "o1" | "o3" | "o3-mini" => "gpt-6.2-sol",
+        other => other,
+    }
+}
+
 /// A chat service with OpenAI's interface.
 struct Chat<'a> {
     base: &'a str,
     model: &'a str,
     key: &'a str,
     proxy: &'a str,
+    /// The name of the setting that holds the model, if there is one.
+    setting: &'a str,
 }
 
 impl Chat<'_> {
-    async fn ask(&self, text: &str) -> Result<String, String> {
+    fn body(&self, text: &str) -> Value {
         let messages = json!([{"role": "system", "content": PROMPT}, {"role": "user", "content": text}]);
-        let body = json!({"model": self.model, "messages": messages, "temperature": 0.7, "stream": false});
+        let mut body = json!({"model": self.model, "messages": messages, "stream": false});
+        if ["gpt-5", "gpt-6", "o1", "o3", "o4"].iter().any(|start| self.model.starts_with(start)) {
+            // These models think first and accept no temperature.
+            if self.base.starts_with("https://api.openai.com") {
+                body["reasoning_effort"] = json!("low");
+            }
+            return body;
+        }
+        body["temperature"] = json!(0.7);
+        if ["deepseek-flash", "glm-4.7-flash"].contains(&self.model) && self.setting.is_empty() {
+            // Both think first unless they are told not to.
+            body["thinking"] = json!({"type": "disabled"});
+        }
+        body
+    }
+
+    async fn ask(&self, text: &str) -> Result<String, String> {
         let url = format!("{}/chat/completions", self.base.trim_end_matches('/'));
-        let request = Request::post(url, body).bearer(self.key).allow_http();
-        let reply = send(request, self.proxy).await?.success()?.json()?;
+        let request = Request::post(url, self.body(text)).bearer(self.key).allow_http();
+        let reply = send(request, self.proxy).await?;
+        if matches!(reply.status, 400 | 404) && reply.text().contains("model_not_found") {
+            let model = ui::clean_line(self.model, 100);
+            return Err(match self.setting {
+                "" => format!("The service has no model \"{model}\" any more. Look for an update of Easy Variable."),
+                setting => format!("The service has no model \"{model}\". Change \"{setting}\" in the extension settings."),
+            });
+        }
+        let reply = reply.success()?.json()?;
         let answer = reply["choices"][0]["message"]["content"].as_str().ok_or("The service gave no translation")?;
         Ok(ui::clean_line(answer, 1000))
     }
@@ -316,6 +357,21 @@ mod tests {
             by_class(odd, "trans-ce");
             entities(odd);
         }
+    }
+
+    #[test]
+    fn requests_name_current_models_and_fit_them() {
+        let openai = "https://api.openai.com/v1";
+        for (saved, used) in [("gpt-3.5-turbo", "gpt-6-luna"), ("gpt-5-mini", "gpt-6.1-terra"), ("gpt-4", "gpt-6.2-sol"), ("gpt-6-luna", "gpt-6-luna"), ("new", "new")] {
+            assert_eq!(current(openai, saved), used);
+            assert_eq!(current("http://localhost:1234/v1", saved), saved);
+        }
+        let body = |base, model, setting| Chat { base, model, key: "k", proxy: "", setting }.body("имя");
+        let luna = body(openai, "gpt-6-luna", "OpenAI Model");
+        assert_eq!((&luna["reasoning_effort"], &luna["temperature"]), (&json!("low"), &Value::Null));
+        let own = body("http://localhost:1234/v1", "m1", "OpenAI Model");
+        assert_eq!((&own["reasoning_effort"], &own["temperature"], &own["thinking"]), (&Value::Null, &json!(0.7), &Value::Null));
+        assert_eq!(body("https://api.deepseek.com", "deepseek-flash", "")["thinking"]["type"], "disabled");
     }
 
     #[test]

@@ -369,6 +369,32 @@ def test_named_asks_every_chosen_service(data):
         check_tencent(calls["tmt.tencentcloudapi.com"])
 
 
+def test_named_asks_current_models(data):
+    chosen = {"enableYoudaoTranslate": False, **{f"enable{name}Translate": True for name in ["OpenAI", "Deepseek", "GLM"]},
+              **{f"{name}ApiKey": "secret-key" for name in ["openai", "deepseek", "glm"]}}
+
+    def routes(method, name, path, query, headers, body):
+        asked = json.loads(body)
+        if asked["model"] == "gpt-99":
+            return 404, {"error": {"code": "model_not_found", "message": "secret-key"}}
+        sent[name] = asked
+        return 200, {"choices": [{"message": {"content": f"from {name.split('.')[1]}"}}]}
+    with web(routes) as (origin, _), port("easyvariable", data, origin=origin) as app:
+        for saved in [{}, {"openaiModel": "gpt-3.5-turbo"}]:
+            sent = {}
+            session, _ = app.open("named", preferences=chosen | saved)
+            view = app.search(session, "имя")
+            assert {"from openai", "from deepseek", "from bigmodel"} <= set(titles(view)), titles(view)
+            assert {name: body["model"] for name, body in sent.items()} == {
+                "api.openai.com": "gpt-6-luna", "api.deepseek.com": "deepseek-flash", "open.bigmodel.cn": "glm-4.7-flash"}
+            assert "temperature" not in sent["api.openai.com"] and "thinking" not in sent["api.openai.com"]
+            assert sent["api.deepseek.com"]["thinking"] == sent["open.bigmodel.cn"]["thinking"] == {"type": "disabled"}
+        session, _ = app.open("named", preferences=chosen | {"openaiModel": "gpt-99"})
+        view = app.search(session, "имя")
+        assert any('no model "gpt-99". Change "OpenAI Model"' in title for title in titles(view)), titles(view)
+        assert "secret-key" not in json.dumps(view)
+
+
 def check_tencent(call):
     """The signature as Tencent's documentation describes it."""
     headers, body = call[4], call[5]

@@ -30,6 +30,9 @@ GitHub licenses, the command list and Youdao answered through the built extensio
   The Tencent signature is recomputed in the protocol test.
 - **Easy Variable:** the original's text shortcuts for choosing a format are missing. The five formats are a list instead.
   "Raycast AI" uses Tezbar's own AI.
+- **Easy Variable, models:** the models of the original are switched off. OpenAI uses `gpt-6-luna`, Deepseek
+  `deepseek-flash` and GLM the free `glm-4.7-flash`. A saved OpenAI model that is gone or ends on 14 January 2027 is
+  replaced by its successor; a service at another base URL gets the name as it is typed.
 - **Better JSON:** half of a surrogate pair (`\ud83d` alone) becomes U+FFFD. Nesting is limited to 200 levels, and
   text over 400 KB cannot be edited in the form.
 - **Search text:** the app keeps the text in its search field when Better JSON opens a level or URL Designer
