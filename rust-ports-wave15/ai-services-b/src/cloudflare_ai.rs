@@ -17,6 +17,34 @@ const API: &str = "https://api.cloudflare.com/client/v4/accounts";
 const CONTEXT: usize = 25;
 const MODEL_PAGE: usize = 100;
 const REJECTED: &str = "Cloudflare rejected the account ID or API token. The token needs the Workers AI permission.";
+/// Fast and cheap. Cloudflare names it as a replacement for the models below.
+const DEFAULT_MODEL: &str = "@cf/zai-org/glm-4.7-flash";
+/// Text models that Cloudflare ended on 1 October 2025 and 30 May 2026, and that the settings or a saved
+/// conversation may still name. Source: https://developers.cloudflare.com/workers-ai/changelog/
+const ENDED: [&str; 17] = [
+    "@cf/deepseek-ai/deepseek-coder-6.7b-instruct-awq",
+    "@cf/deepseek-ai/deepseek-math-7b-instruct",
+    "@cf/google/gemma-3-12b-it",
+    "@cf/meta/llama-2-7b-chat-fp16",
+    "@cf/meta/llama-2-7b-chat-int8",
+    "@cf/meta/llama-3-8b-instruct",
+    "@cf/meta/llama-3-8b-instruct-awq",
+    "@cf/meta/llama-3.1-70b-instruct",
+    "@cf/meta/llama-3.1-8b-instruct",
+    "@cf/meta/llama-3.1-8b-instruct-awq",
+    "@cf/mistral/mistral-7b-instruct-v0.1",
+    "@cf/qwen/qwen1.5-14b-chat-awq",
+    "@cf/qwen/qwen1.5-7b-chat-awq",
+    "@hf/google/gemma-7b-it",
+    "@hf/mistral/mistral-7b-instruct-v0.2",
+    "@hf/nexusflow/starling-lm-7b-beta",
+    "@hf/nousresearch/hermes-2-pro-mistral-7b",
+];
+
+/// The model that answers in place of an ended one.
+fn current(model: &str) -> &str {
+    if ENDED.contains(&model) { DEFAULT_MODEL } else { model }
+}
 
 pub async fn handle(ctx: &ExtensionContext, command: &str, op: &str, payload: &Value, state: &mut Value) -> CoreResult {
     match op {
@@ -203,12 +231,12 @@ async fn start(ctx: &ExtensionContext, payload: &Value, state: &mut Value) -> Co
             if fault.key || kit::list(&saved["models"]).is_empty() {
                 return Ok(kit::trouble(state, "Query Cloudflare AI", "Could not load the models", &fault.text, false));
             }
-            state["models"] = saved["models"].clone();
+            state["models"] = kit::list(&saved["models"]).iter().filter(|m| m.as_str().is_some_and(|m| !ENDED.contains(&m))).cloned().collect();
             notice = Some(format!("Showing the models of the last time. {}", fault.text));
         }
     }
     let has = |model: &str| kit::list(&state["models"]).iter().any(|m| m == model);
-    let wanted = [ui::text(state, "model").to_owned(), kit::preference(payload, "defaultModel")];
+    let wanted = [ui::text(state, "model").to_owned(), kit::preference(payload, "defaultModel"), DEFAULT_MODEL.to_owned()];
     let chosen = wanted.into_iter().find(|m| has(m)).or_else(|| state["models"][0].as_str().map(str::to_owned));
     state["model"] = json!(chosen.unwrap_or_default());
     let reply = ask_view(state);
@@ -243,7 +271,7 @@ fn usable(models: &[Value]) -> Vec<String> {
         .iter()
         .filter(|m| m["task"]["name"] == "Text Generation" || ["llama", "mistral"].iter().any(|k| ui::text(m, "name").contains(k)))
         .map(|m| ui::text(m, "name").to_owned())
-        .filter(|name| safe_model(name))
+        .filter(|name| safe_model(name) && !ENDED.contains(&name.as_str()))
         .collect()
 }
 
@@ -320,7 +348,7 @@ fn talk_view(state: &mut Value, chat: &Value, run: Option<Arc<Run>>) -> Value {
         kit::panel(&mut row, &shown.markdown, vec![]);
         rows.push(row);
     }
-    let name = model_name(ui::text(chat, "model"));
+    let name = model_name(current(ui::text(chat, "model")));
     let props = json!({
         "navigationTitle": name,
         "searchBarPlaceholder": "Ask a follow-up question",
@@ -381,8 +409,9 @@ fn saved_view(state: &mut Value, store: &Value) -> Value {
 
 // ---- The service
 
-fn service(_: ExtensionContext, run: Arc<Run>, question: Question) -> Job {
+fn service(_: ExtensionContext, run: Arc<Run>, mut question: Question) -> Job {
     Box::pin(async move {
+        question.model = current(&question.model).to_owned();
         let settings = json!({"preferences": question.preferences});
         let wanted = [("accountId", "account ID"), ("apiToken", "API token")];
         if kit::missing(&settings, &mut json!({}), "Cloudflare", &wanted, "").is_some() {
@@ -409,7 +438,7 @@ fn body(question: &Question) -> Value {
     if model.contains("gpt-oss") {
         return json!({"input": messages});
     }
-    if ["llama", "mistral", "granite", "qwen", "gemma", "phi"].iter().any(|family| model.contains(family)) {
+    if ["llama", "mistral", "granite", "qwen", "gemma", "phi", "glm", "deepseek"].iter().any(|family| model.contains(family)) {
         return json!({"messages": messages});
     }
     if question.before.is_empty() {
@@ -431,6 +460,9 @@ fn result(status: u16, reply: &Value, token: &str) -> CoreResultOrFault {
     Err(match status {
         401 | 403 => Fault::key(REJECTED),
         _ if matches!(code, 6003 | 9106 | 9109 | 10000 | 10001) => Fault::key(REJECTED),
+        _ if code == 5007 || said.contains("No such model") => {
+            "Cloudflare no longer has this model. Choose another one in a new question, or change \"Default Model\" in the extension settings.".into()
+        }
         404 if said.is_empty() => "Cloudflare could not find this account or model.".into(),
         429 => "Cloudflare is limiting your requests, or the free allowance of today is used up. Try again later.".into(),
         500..=599 => format!("Cloudflare is having problems (HTTP {status}). Try again later.").into(),
@@ -498,7 +530,9 @@ mod tests {
             body(&Question { model: model.into(), before, text: "c".into(), ..Question::default() })
         };
         assert_eq!(ask("@cf/openai/gpt-oss-120b", &[])["input"][0]["content"], "c");
-        assert_eq!(kit::list(&ask("@cf/meta/llama-3-8b", &[("a", "b")])["messages"]).len(), 3);
+        for model in ["@cf/meta/llama-3-8b", DEFAULT_MODEL, "@cf/deepseek-ai/deepseek-v4.1-flash-1214"] {
+            assert_eq!(kit::list(&ask(model, &[("a", "b")])["messages"]).len(), 3, "{model}");
+        }
         assert_eq!(ask("@cf/other/x", &[]), json!({"prompt": "c"}));
         assert_eq!(ask("@cf/other/x", &[("a", "b")]), json!({"prompt": "Q: a\n\nA: b\n\nQ: c"}));
     }
@@ -509,8 +543,9 @@ mod tests {
         assert!(result(400, &error(9106, "Authentication failed"), "t").unwrap_err().key);
         assert!(result(403, &Value::Null, "t").unwrap_err().key);
         assert!(result(429, &error(4006, "neurons"), "t").unwrap_err().text.contains("allowance"));
-        let said = result(400, &error(5007, "No such model SECRET"), "SECRET").unwrap_err();
-        assert!(said.text.ends_with("No such model [hidden]") && !said.key, "{said:?}");
+        let said = result(400, &error(5006, "Bad input SECRET"), "SECRET").unwrap_err();
+        assert!(said.text.ends_with("Bad input [hidden]") && !said.key, "{said:?}");
+        assert!(result(400, &error(5007, "No such model"), "t").unwrap_err().text.contains("\"Default Model\""));
         assert!(result(200, &Value::Null, "t").unwrap_err().text.contains("could not read"));
         assert_eq!(result(200, &json!({"success": true, "result": 1}), "t"), Ok(json!(1)));
     }
@@ -525,5 +560,13 @@ mod tests {
         }
         let list = [json!({"name": "@cf/a/b", "task": {"name": "Text Generation"}}), json!({"name": "@cf/x/llama-guard"}), json!({"name": "@cf/a/image", "task": {"name": "Text-to-Image"}}), json!({"task": 1})];
         assert_eq!(usable(&list), ["@cf/a/b", "@cf/x/llama-guard"]);
+    }
+
+    #[test]
+    fn an_ended_model_is_replaced_and_not_offered() {
+        let old = "@cf/meta/llama-3.1-8b-instruct";
+        assert_eq!((current(old), current("@cf/a/b"), current(DEFAULT_MODEL)), (DEFAULT_MODEL, "@cf/a/b", DEFAULT_MODEL));
+        assert!(usable(&[json!({"name": old, "task": {"name": "Text Generation"}})]).is_empty());
+        assert!(!include_str!("../cloudflare-ai/extension.json").contains(old));
     }
 }

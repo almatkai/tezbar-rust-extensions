@@ -861,8 +861,8 @@ def test_minimax_keeps_what_arrived_when_the_window_closes(data):
 
 # ---- Cloudflare AI
 
-CLOUDFLARE = {"accountId": "acc1", "apiToken": KEY, "defaultModel": "@cf/meta/llama-3.1-8b-instruct"}
-MODELS = [("@cf/openai/gpt-oss-120b", "Text Generation"), ("@cf/meta/llama-3.1-8b-instruct", "Text Generation"),
+CLOUDFLARE = {"accountId": "acc1", "apiToken": KEY, "defaultModel": "@cf/zai-org/glm-4.7-flash"}
+MODELS = [("@cf/openai/gpt-oss-120b", "Text Generation"), ("@cf/zai-org/glm-4.7-flash", "Text Generation"),
           ("@cf/plain/model", "Text Generation"), ("@cf/some/painter", "Text-to-Image")]
 
 
@@ -895,7 +895,7 @@ def test_cloudflare_query_asks_follows_up_and_pins(data):
         view = port.act(session, action(view, "Refresh"))
         assert options(view) == [n for n, _ in MODELS[:3]] and picker(view)["value"] == CLOUDFLARE["defaultModel"], view
         view = port.search(session, "What is Rust?")
-        assert titles(view) == ["Ask: What is Rust?"] and items(view)[0]["subtitle"] == "Llama 3.1 8b Instruct", view
+        assert titles(view) == ["Ask: What is Rust?"] and items(view)[0]["subtitle"] == "Glm 4.7 Flash", view
         port.act(session, action(view, "Ask"))
         view = until(port, session)
         assert titles(view) == ["Q1: What is Rust?"] and "Answer 1 👋" in details(view)[0], view
@@ -943,6 +943,31 @@ def test_cloudflare_models_have_their_own_request_and_a_saved_list(data):
             assert len(items(view)) == 1 and "Answer 3" in details(view)[0], view
             _, view = port.open("query-cloudflare-ai", preferences={**CLOUDFLARE, "accountId": "../x"})
             assert "cannot have" in empty(view)["description"], view
+
+
+def test_cloudflare_replaces_a_saved_model_that_ended(data):
+    old = "@cf/meta/llama-3.1-8b-instruct"  # The default of version 0.1.0.
+    api = Cloudflare()
+    with web(api) as (origin, _):
+        with port_of("cloudflare-ai", data, origin) as port:
+            session, view = port.open("query-cloudflare-ai", preferences={**CLOUDFLARE, "defaultModel": old})
+            assert picker(view)["value"] == CLOUDFLARE["defaultModel"], view
+            port.act(session, action(port.search(session, "Q"), "Ask"))
+            until(port, session)
+        # A conversation of the old version still names the old model.
+        saved = [p for p in data.rglob("*.json") if CLOUDFLARE["defaultModel"] in p.read_text(encoding="utf-8")]
+        assert saved
+        for path in saved:
+            path.write_text(path.read_text(encoding="utf-8").replace(CLOUDFLARE["defaultModel"], old), encoding="utf-8")
+        with port_of("cloudflare-ai", data, origin) as port:
+            session, view = port.open("conversations", preferences=CLOUDFLARE)
+            port.act(session, action(view, "Continue Conversation"))
+            port.act(session, action(port.search(session, "More"), "Ask Follow-Up"))
+            view = until(port, session)
+            assert titles(view) == ["Q2: More", "Q1: Q"] and api.runs[1][0] == CLOUDFLARE["defaultModel"], api.runs
+            api.fail = (400, {"success": False, "errors": [{"code": 5007, "message": "No such model"}]})
+            port.act(session, action(port.search(session, "Third"), "Ask Follow-Up"))
+            assert "no longer has this model" in details(until(port, session))[0]
 
 
 def test_cloudflare_conversations_are_searched_pinned_and_deleted(data):

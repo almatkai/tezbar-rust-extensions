@@ -391,7 +391,7 @@ def gemini(answers):
     """A Gemini service that gives one prepared (status, text) after another."""
     def routes(method, host, path, query, headers, body):
         assert (method, host) == ("POST", "generativelanguage.googleapis.com") and not query
-        assert path == "/v1beta/models/gemini-2.5-flash-lite:generateContent"
+        assert path == "/v1beta/models/gemini-3.5-flash-lite:generateContent"
         assert {k.lower(): v for k, v in headers.items()}["x-goog-api-key"] == KEY
         status, answer = answers.pop(0)
         return status, {"candidates": [{"content": {"parts": [{"text": answer}]}}]}
@@ -442,7 +442,8 @@ def test_word4you_qwen_and_errors(data):
     def routes(method, host, path, query, headers, body):
         assert (host, path) == ("dashscope.aliyuncs.com", "/compatible-mode/v1/chat/completions")
         assert {k.lower(): v for k, v in headers.items()}["authorization"] == "Bearer " + KEY
-        assert json.loads(body)["model"] == "qwen-flash"
+        asked = json.loads(body)
+        assert (asked["model"], asked["enable_thinking"]) == ("qwen3.8-flash", False)
         return (401, {"error": KEY}) if first.pop() else (200, {"choices": [{"message": {"content": HOUSE}}]})
     first = [False, True]
     prefs = settings(data, aiProvider="qwen", qwenApiKey=KEY)
@@ -452,6 +453,28 @@ def test_word4you_qwen_and_errors(data):
         _, view = p.open("learn-word", preferences=prefs, arguments={"text": "house"})
         assert "房子" in text(view)
         p.open("learn-word", preferences={**prefs, "vocabularyBaseDir": str(data / "gone")}, error="does not exist")
+
+
+def test_word4you_replaces_a_saved_model_that_is_gone(data):
+    def routes(method, host, path, query, headers, body):
+        model = json.loads(body).get("model") or path.split("/")[-1].split(":")[0]
+        asked.append(model)
+        if model not in there:
+            return 404, {"error": KEY}
+        return 200, {"choices": [{"message": {"content": HOUSE}}], "candidates": [{"content": {"parts": [{"text": HOUSE}]}}]}
+    gemini, qwen = settings(data), settings(data, aiProvider="qwen", qwenApiKey=KEY)
+    with web(routes) as (origin, _), port("word4you", data, origin) as p:
+        for prefs, there, expected in [
+            (gemini | {"geminiModelName": "gemini-2.5-flash-lite"}, ["gemini-3.5-flash-lite"], ["gemini-2.5-flash-lite", "gemini-3.5-flash-lite"]),
+            (gemini | {"geminiModelName": "gemini-2.5-flash-lite"}, ["gemini-2.5-flash-lite"], ["gemini-2.5-flash-lite"]),
+            (qwen | {"qwenModelName": "qwen-flash"}, ["qwen3.8-flash"], ["qwen-flash", "qwen3.8-flash"]),
+        ]:
+            asked = []
+            _, view = p.open("learn-word", preferences=prefs, arguments={"text": "house"})
+            assert "房子" in text(view) and asked == expected, asked
+        there, asked = [], []
+        _, view = p.open("learn-word", preferences=qwen | {"qwenModelName": "qwen-99"}, arguments={"text": "house"})
+        assert 'no model "qwen-99". Change "QWEN Model Name"' in toast(view)[0] and asked == ["qwen-99"]
 
 
 def test_word4you_compose_words(data):

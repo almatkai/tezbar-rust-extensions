@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.cloudflare-ai",
   "slug": "cloudflare-ai",
   "name": "Cloudflare Workers AI",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Chat with Cloudflare Workers AI models like Llama, Mistral and Qwen, with follow-up questions and saved conversation history.",
   "author": "dharmin_nagar",
   "icon": "resources/icon.png",
@@ -72,85 +72,49 @@
       "name": "defaultModel",
       "type": "dropdown",
       "required": false,
-      "default": "@cf/meta/llama-3.1-8b-instruct",
+      "default": "@cf/zai-org/glm-4.7-flash",
       "title": "Default Model",
       "description": "The model chosen when the command opens.",
       "data": [
+        {
+          "title": "GLM 4.7 Flash (Recommended)",
+          "value": "@cf/zai-org/glm-4.7-flash"
+        },
         {
           "title": "Llama 3.3 70B Instruct FP8",
           "value": "@cf/meta/llama-3.3-70b-instruct-fp8-fast"
         },
         {
-          "title": "Llama 3.1 70B Instruct",
-          "value": "@cf/meta/llama-3.1-70b-instruct"
+          "title": "Llama 4 Scout 17B Instruct",
+          "value": "@cf/meta/llama-4-scout-17b-16e-instruct"
         },
         {
-          "title": "Llama 3.1 8B Instruct (Recommended)",
-          "value": "@cf/meta/llama-3.1-8b-instruct"
+          "title": "Mistral Small 3.1 24B Instruct",
+          "value": "@cf/mistralai/mistral-small-3.1-24b-instruct"
         },
         {
-          "title": "Llama 3.1 8B Instruct FP8",
-          "value": "@cf/meta/llama-3.1-8b-instruct-fp8"
-        },
-        {
-          "title": "Llama 3 8B Instruct",
-          "value": "@cf/meta/llama-3-8b-instruct"
-        },
-        {
-          "title": "Llama 3 8B Instruct AWQ",
-          "value": "@cf/meta/llama-3-8b-instruct-awq"
-        },
-        {
-          "title": "Llama 2 7B Chat FP16",
-          "value": "@cf/meta/llama-2-7b-chat-fp16"
-        },
-        {
-          "title": "Mistral 7B Instruct v0.1",
-          "value": "@cf/mistral/mistral-7b-instruct-v0.1"
-        },
-        {
-          "title": "Mistral 7B Instruct v0.2",
-          "value": "@cf/mistral/mistral-7b-instruct-v0.2-lora"
-        },
-        {
-          "title": "Mistral Nemo 12B Instruct",
-          "value": "@cf/mistral/mistral-nemo-12b-instruct-2407-lora"
-        },
-        {
-          "title": "Qwen 1.5 7B Chat AWQ",
-          "value": "@cf/qwen/qwen1.5-7b-chat-awq"
-        },
-        {
-          "title": "Qwen 1.5 14B Chat AWQ",
-          "value": "@cf/qwen/qwen1.5-14b-chat-awq"
+          "title": "Qwen 3.8 27B",
+          "value": "@cf/qwen/qwen3.8-27b"
         },
         {
           "title": "GPT OSS 120B",
           "value": "@cf/openai/gpt-oss-120b"
         },
         {
-          "title": "Gemma 7B Instruct",
-          "value": "@cf/google/gemma-7b-it-lora"
+          "title": "GPT OSS 20B",
+          "value": "@cf/openai/gpt-oss-20b"
         },
         {
-          "title": "Granite 8B Code Instruct",
-          "value": "@cf/ibm/granite-8b-code-instruct-128k"
+          "title": "Gemma 4 26B",
+          "value": "@cf/google/gemma-4-26b-a4b-it"
         },
         {
-          "title": "DeepSeek Coder 6.7B Instruct",
-          "value": "@cf/deepseek-ai/deepseek-coder-6.7b-instruct-awq"
+          "title": "Granite 4.0 H Micro",
+          "value": "@cf/ibm-granite/granite-4.0-h-micro"
         },
         {
-          "title": "DeepSeek Math 7B Instruct",
-          "value": "@cf/deepseek-ai/deepseek-math-7b-instruct"
-        },
-        {
-          "title": "Hermes 2 Pro Mistral 7B",
-          "value": "@hf/nousresearch/hermes-2-pro-mistral-7b"
-        },
-        {
-          "title": "Starling LM 7B Beta",
-          "value": "@hf/nexusflow/starling-lm-7b-beta"
+          "title": "DeepSeek V4.1 Flash",
+          "value": "@cf/deepseek-ai/deepseek-v4.1-flash-1214"
         }
       ]
     }

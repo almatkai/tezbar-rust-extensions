@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.word4you",
   "slug": "word4you",
   "name": "Word4you",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Have Google Gemini or Alibaba Qwen explain English words in English and Chinese, keep them in a Markdown notebook, and practise them.",
   "author": "gnehz972",
   "icon": "resources/icon.png",
@@ -144,10 +144,10 @@
       "name": "geminiModelName",
       "type": "textfield",
       "required": false,
-      "default": "gemini-2.5-flash-lite",
+      "default": "gemini-3.5-flash-lite",
       "title": "Gemini Model Name",
       "description": "The Gemini model that is asked",
-      "placeholder": "gemini-2.5-flash-lite"
+      "placeholder": "gemini-3.5-flash-lite"
     },
     {
       "name": "qwenApiKey",
@@ -161,10 +161,10 @@
       "name": "qwenModelName",
       "type": "textfield",
       "required": false,
-      "default": "qwen-flash",
+      "default": "qwen3.8-flash",
       "title": "QWEN Model Name",
       "description": "The Qwen model that is asked",
-      "placeholder": "qwen-flash"
+      "placeholder": "qwen3.8-flash"
     },
     {
       "name": "vocabularyBaseDir",

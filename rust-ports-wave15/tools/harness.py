@@ -29,6 +29,8 @@ MenuBarExtra.Submenu MenuBarExtra.Separator Tezbar.PreferenceSetup""".split())
 def nodes(root):
     """Every node of a view, depth first."""
     yield root
+    if (root.get("props") or {}).get("searchBarAccessory"):
+        yield from nodes(root["props"]["searchBarAccessory"])
     for child in root.get("children") or []:
         yield from nodes(child)
     if root.get("metadata"):

@@ -51,27 +51,57 @@ fn sentence_prompt(first: &str, second: &str) -> String {
     )
 }
 
-async fn ask(preferences: &Value, prompt: &str) -> Result<String, String> {
-    let qwen = preferences["aiProvider"] == "qwen";
-    let (key, model, fallback) =
-        if qwen { ("qwenApiKey", "qwenModelName", "qwen-flash") } else { ("geminiApiKey", "geminiModelName", "gemini-2.5-flash-lite") };
-    let key = ui::text(preferences, key).trim();
-    if key.is_empty() {
-        return Err(NO_KEY.into());
+const GEMINI: &str = "gemini-3.5-flash-lite";
+const QWEN: &str = "qwen3.8-flash";
+
+/// The current model for one that the settings may still hold and that the service ends, or no longer
+/// gives to everybody: https://ai.google.dev/gemini-api/docs/deprecations and
+/// https://www.alibabacloud.com/help/en/model-studio/model-depreciation
+fn successor(model: &str) -> Option<&'static str> {
+    match model {
+        "gemini-2.5-flash-lite" | "gemini-2.5-flash" | "gemini-2.0-flash" | "gemini-2.0-flash-lite" => Some(GEMINI),
+        "qwen-flash" | "qwen-turbo" => Some(QWEN),
+        _ => None,
     }
-    let model = Some(ui::text(preferences, model).trim()).filter(|m| !m.is_empty()).unwrap_or(fallback);
-    if !model.chars().all(|c| c.is_ascii_alphanumeric() || matches!(c, '-' | '.' | '_')) {
-        return Err("The model name in the settings is not valid".into());
-    }
-    let request = if qwen {
-        let body = json!({"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.7, "max_tokens": 1000});
+}
+
+fn request(qwen: bool, key: &str, model: &str, prompt: &str) -> web::Request {
+    if qwen {
+        let mut body = json!({"model": model, "messages": [{"role": "user", "content": prompt}], "temperature": 0.7, "max_tokens": 1000});
+        if model == QWEN {
+            // It would think first, which is slower and uses up the tokens of the answer.
+            body["enable_thinking"] = json!(false);
+        }
         web::Request::post("https://dashscope.aliyuncs.com/compatible-mode/v1/chat/completions", body).bearer(key)
     } else {
         let url = format!("https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent");
         web::Request::post(url, json!({"contents": [{"parts": [{"text": prompt}]}]})).header("x-goog-api-key", key)
-    };
-    let reply = request.timeout(60).send().await?;
-    if matches!(reply.status, 400 | 404) {
+    }
+    .timeout(60)
+}
+
+async fn ask(preferences: &Value, prompt: &str) -> Result<String, String> {
+    let qwen = preferences["aiProvider"] == "qwen";
+    let (key, model, fallback, title) =
+        if qwen { ("qwenApiKey", "qwenModelName", QWEN, "QWEN Model Name") } else { ("geminiApiKey", "geminiModelName", GEMINI, "Gemini Model Name") };
+    let key = ui::text(preferences, key).trim();
+    if key.is_empty() {
+        return Err(NO_KEY.into());
+    }
+    let mut model = Some(ui::text(preferences, model).trim()).filter(|m| !m.is_empty()).unwrap_or(fallback);
+    if !model.chars().all(|c| c.is_ascii_alphanumeric() || matches!(c, '-' | '.' | '_')) {
+        return Err("The model name in the settings is not valid".into());
+    }
+    let mut reply = request(qwen, key, model, prompt).send().await?;
+    // An older model from the settings is used as long as the service has it.
+    if let Some(next) = successor(model).filter(|_| reply.status == 404) {
+        model = next;
+        reply = request(qwen, key, model, prompt).send().await?;
+    }
+    if reply.status == 404 {
+        return Err(format!("The AI service has no model \"{}\". Change \"{title}\" in the settings.", ui::clean_line(model, 100)));
+    }
+    if reply.status == 400 {
         return Err("The AI service refused the request. Check the API key and the model name in the settings.".into());
     }
     let reply = reply.success()?.json()?;

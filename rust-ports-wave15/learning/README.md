@@ -21,6 +21,7 @@ Ten Raycast extensions for learning words, facts and scripts, written in Rust.
 - **Phonetic Typing** treats the whole search field as the sentence. Commit Word fixes a spelling, and Undo Last Word and Start Over leave words out, but the typed letters stay in the field, because a Tezbar extension cannot change the search field.
 - **Language to Language** has the same limit: the text typed to find a language stays in the field. The next screen ignores it.
 - **Word4You** commits the notebook after a change when Git is switched on. It pushes only with Sync with Git, after a confirmation. Sync merges entry by entry with the branch `main`.
+- **Word4You** starts with `gemini-3.5-flash-lite` or `qwen3.8-flash`. Google gives `gemini-2.5-flash-lite` only to users who had it before, and Alibaba ends `qwen-flash` on 1 March 2027. A model saved earlier is used as long as the service has it, then its successor.
 - **Pronounce the Word** asks Wikimedia Commons for a recording first. The three recordings of the dictionary service that were tried returned 404.
 - **Language Detector** marks results that `whatlang` calls unreliable as "not certain". Short texts often are.
 

@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.google-contacts",
   "slug": "google-contacts",
   "name": "Google Contacts",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Look up, add, change and delete people in your Google address book.",
   "author": "aic",
   "icon": "resources/icon.png",

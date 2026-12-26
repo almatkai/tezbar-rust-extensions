@@ -35,6 +35,9 @@ At most 50 conversations, 200 questions in each, and about 3 MB are kept; pinned
 - Manus: the extensions use version 1 of the API, as the originals do. It still answers, but the current
   documentation describes only version 2.
 - manus-manager sends the mode as `taskMode`. The original sends `mode`, which the API ignores.
+- Cloudflare: starts with `@cf/zai-org/glm-4.7-flash`, and offers only models of the current catalog. The settings and
+  conversations of version 0.1.0 can name models that Cloudflare ended, such as Llama 3.1 8B; the new default
+  answers in their place.
 - Cloudflare: answers appear when they are complete, not word by word. No length is requested, so the
   default limit of each model applies and can cut long answers.
 - The app cannot empty the search bar from an extension. After sending, the text stays there; it is not
