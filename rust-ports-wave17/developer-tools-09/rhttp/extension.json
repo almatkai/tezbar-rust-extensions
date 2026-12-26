@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rhttp",
+  "slug": "rhttp",
+  "name": "rhttp",
+  "version": "0.1.0",
+  "description": "An HTTP and GraphQL client with collections, environments, chained requests, a history and a JSON explorer.",
+  "author": "SebastianJarsve",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rhttp/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "HTTP Client",
+      "description": "Write, save and send HTTP requests.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.rhttp:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "preferredEditor",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Preferred Editor",
+      "description": "Name of the app that opens answers, such as Zed. Empty: the app your system uses for the file."
+    },
+    {
+      "name": "disableSSLVerification",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Disable SSL Verification",
+      "label": "Disable SSL verification for all requests",
+      "description": "Accepts any certificate, so others on the network could read or change what is sent. Only for test servers of your own."
+    }
+  ],
+  "replaces": [
+    "raycast.rhttp",
+    "3c0802e0-5436-411e-b5be-4eefb86b6558"
+  ],
+  "capabilities": ["apps.list", "clipboard.read", "clipboard.write", "dialog.confirm", "settings.open", "shell.open", "shell.openWithApp", "shell.reveal"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shadcn-vue",
+  "slug": "shadcn-vue",
+  "name": "Shadcn/Vue",
+  "version": "0.1.0",
+  "description": "Browse shadcn/vue documentation and components and copy their install commands.",
+  "author": "selemondev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shadcn-vue/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-documentation",
+      "title": "Show Documentation",
+      "description": "Browses shadcn/vue documentation.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.shadcn-vue:search-documentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-components",
+      "title": "Show Components",
+      "description": "Browses shadcn/vue components.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.shadcn-vue:search-components",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.shadcn-vue",
+    "c0a424c1-7b3e-4873-8b3f-5a4fb7015ce6"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

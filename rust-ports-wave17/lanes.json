@@ -500,6 +500,18 @@
     "braid",
     "lichess-org"
   ],
+  "developer-tools-09": [
+    "pm2",
+    "neon",
+    "virtualbox-power-switch",
+    "envoyer",
+    "moco",
+    "oss-browser",
+    "position-size-calculator",
+    "rhttp",
+    "android-versions",
+    "big-o"
+  ],
   "design-tools-02": [
     "wordpress-icon-finder",
     "remix-icon",
@@ -511,5 +523,21 @@
     "thingiverse",
     "sitespeakai",
     "risk-reward-calculator"
+  ],
+  "developer-tools-10": [
+    "pulsemcp",
+    "jsr",
+    "nuget",
+    "agent-ecosystem-map",
+    "raycast-nrm",
+    "helm-chart",
+    "daisyui",
+    "geoping",
+    "shadcn-svelte",
+    "hephaestus",
+    "design-skills",
+    "storybook-search",
+    "shadcn-vue",
+    "asyncapi"
   ]
 }

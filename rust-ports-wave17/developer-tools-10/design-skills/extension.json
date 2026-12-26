@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.design-skills",
+  "slug": "design-skills",
+  "name": "Design Skills",
+  "version": "0.1.0",
+  "description": "Browse, preview and install DESIGN.md brand design system files from awesome-design-md so your AI coding agent can match a brand's UI.",
+  "author": "shivraj-roy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/design-skills/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-design-skills",
+      "title": "Search Design Skills",
+      "subtitle": "Getdesign",
+      "description": "Browse and search DESIGN.md files from the awesome-design-md collection.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.design-skills:search-design-skills",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.design-skills",
+    "bde81599-625f-4c9f-9688-7856d75d2df1"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

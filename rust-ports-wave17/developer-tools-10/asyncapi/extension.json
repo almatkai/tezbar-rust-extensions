@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.asyncapi",
+  "slug": "asyncapi",
+  "name": "AsyncAPI",
+  "version": "0.1.0",
+  "description": "Validate AsyncAPI documents and open them in AsyncAPI Studio, typed in or from the clipboard.",
+  "author": "smoya",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/asyncapi/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "validate",
+      "title": "Validate AsyncAPI Document",
+      "description": "Validates a given AsyncAPI document",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.asyncapi:validate",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "validate-clipboard",
+      "title": "Validate AsyncAPI Document",
+      "subtitle": "From clipboard",
+      "description": "Validates an AsyncAPI document from clipboard",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.asyncapi:validate-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-in-studio",
+      "title": "Open AsyncAPI Document in Studio",
+      "description": "Opens a given AsyncAPI document with the AsyncAPI Studio",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.asyncapi:open-in-studio",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-in-studio-clipboard",
+      "title": "Open AsyncAPI Document in Studio",
+      "subtitle": "From clipboard",
+      "description": "Opens the AsyncAPI document from clipboard with the AsyncAPI Studio",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.asyncapi:open-in-studio-clipboard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.asyncapi",
+    "7f0361ab-8f00-4152-9cf6-fbce195ae7c2"
+  ],
+  "capabilities": ["shell.open", "clipboard.read", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

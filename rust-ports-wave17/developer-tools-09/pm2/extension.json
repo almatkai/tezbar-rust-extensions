@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pm2",
+  "slug": "pm2",
+  "name": "PM2",
+  "version": "0.1.0",
+  "description": "Shows what PM2 keeps running, and starts, stops, restarts, reloads or deletes it.",
+  "author": "litomore",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pm2/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "main",
+      "title": "PM2 List",
+      "description": "The processes of a running PM2, with their state and load.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.pm2:main",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "api",
+      "title": "PM2 API",
+      "description": "For other extensions. Tezbar does not pass their instructions on yet, so it only says so.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pm2:api",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "nodePath",
+      "type": "textfield",
+      "required": false,
+      "title": "node bin path",
+      "description": "Only for the example process. Empty: the Node.js found on this computer.",
+      "placeholder": "e.g. /opt/homebrew/bin/node"
+    },
+    {
+      "name": "pm2Home",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "PM2 Home Directory",
+      "description": "Empty: .pm2 in your home folder. On Windows, PM2 answers at one place whatever its folder is.",
+      "placeholder": "e.g. ~/.pm2"
+    }
+  ],
+  "replaces": [
+    "raycast.pm2",
+    "6b3787d6-2a14-4387-804b-576bb3085f3f"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

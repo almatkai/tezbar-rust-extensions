@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.daisyui",
+  "slug": "daisyui",
+  "name": "daisyUI Colors & Components",
+  "version": "0.1.0",
+  "description": "Browse daisyUI v5 colors and theme variations, and view component details and code snippets for Tailwind CSS projects.",
+  "author": "joeynotjoe_2",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/daisyui/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "daisyui-colors",
+      "title": "Search Colors",
+      "subtitle": "daisyUI",
+      "description": "Browse comprehensive daisyUI color palette with theme variations",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.daisyui:daisyui-colors",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "daisyui-components",
+      "title": "Search Components",
+      "subtitle": "daisyUI",
+      "description": "View detailed information and code snippets for daisyUI components",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.daisyui:daisyui-components",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.daisyui",
+    "d6bf4636-662b-47f6-accc-8572ff5260d1"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

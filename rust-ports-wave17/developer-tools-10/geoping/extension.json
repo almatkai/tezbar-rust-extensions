@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.geoping",
+  "slug": "geoping",
+  "name": "Geoping",
+  "version": "0.1.0",
+  "description": "Ping servers around the globe on Tailscale's DERP network and compare latency and availability by region.",
+  "author": "chiroyce",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/geoping/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ping",
+      "title": "Ping",
+      "subtitle": "Ping servers around the globe",
+      "description": "Compare latency and availability of servers around the globe",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.geoping:ping",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": false,
+      "default": "refresh",
+      "title": "Primary Action",
+      "description": "What Enter does on a region",
+      "data": [
+        {
+          "title": "Refresh",
+          "value": "refresh"
+        },
+        {
+          "title": "Copy Result",
+          "value": "copy"
+        },
+        {
+          "title": "Paste Result",
+          "value": "paste"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.geoping",
+    "9647d68c-100e-4514-a782-8d7176a69d1b"
+  ],
+  "capabilities": ["clipboard.write", "clipboard.pasteText"],
+  "artifacts": {},
+  "files": {}
+}

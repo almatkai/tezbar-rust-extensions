@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nuget",
+  "slug": "nuget",
+  "name": "NuGet",
+  "version": "0.1.0",
+  "description": "Search NuGet packages, view package details, and copy the dotnet add package, PackageReference or Install-Package command.",
+  "author": "lbergantin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nuget/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search NuGet Packages",
+      "description": "Search for NuGet packages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nuget:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "command-to-copy",
+      "type": "dropdown",
+      "required": true,
+      "default": "dotnet-cli",
+      "title": "Command to copy",
+      "description": "The form in which a package is copied and pasted",
+      "data": [
+        {
+          "title": "Package Manager",
+          "value": "package-manager"
+        },
+        {
+          "title": ".NET CLI",
+          "value": "dotnet-cli"
+        },
+        {
+          "title": "Package Reference",
+          "value": "package-reference"
+        },
+        {
+          "title": "Packet CLI",
+          "value": "packet-cli"
+        }
+      ]
+    },
+    {
+      "name": "nuget-channel",
+      "type": "dropdown",
+      "required": true,
+      "default": "stable",
+      "title": "Nuget channel",
+      "description": "Preview also finds versions that are not released yet",
+      "data": [
+        {
+          "title": "Stable",
+          "value": "stable"
+        },
+        {
+          "title": "Preview",
+          "value": "preview"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.nuget",
+    "1dd237ca-da19-4838-ad7f-ff885786069d"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "clipboard.pasteText"],
+  "artifacts": {},
+  "files": {}
+}

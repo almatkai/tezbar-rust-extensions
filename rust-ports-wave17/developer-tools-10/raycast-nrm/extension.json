@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-nrm",
+  "slug": "raycast-nrm",
+  "name": "NPM Registry Manager",
+  "version": "0.1.0",
+  "description": "Switch your npm registry between npm, Yarn, Taobao, npmMirror and cnpm, or a list of your own in a GitHub gist.",
+  "author": "lihzsky",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raycast-nrm/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "main",
+      "title": "Nrm",
+      "description": "Change the NPM registry address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-nrm:main",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "access-token",
+      "type": "password",
+      "required": false,
+      "title": "Personal Access Token",
+      "description": "Only for a list of your own: a GitHub token that may read your gists."
+    },
+    {
+      "name": "gist-id",
+      "type": "textfield",
+      "required": false,
+      "title": "Gist ID",
+      "description": "Only for a list of your own: the last part of the gist's address."
+    },
+    {
+      "name": "filename",
+      "type": "textfield",
+      "required": false,
+      "default": "register.json",
+      "title": "File Name",
+      "description": "The file in the gist. It holds a JSON list of entries with id, title, subtitle and registry."
+    }
+  ],
+  "replaces": [
+    "raycast.raycast-nrm",
+    "e25b075f-217a-497d-ab70-9f0a03b1b34c"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

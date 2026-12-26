@@ -1,0 +1,294 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.oss-browser",
+  "slug": "oss-browser",
+  "name": "OSS Browser",
+  "version": "0.1.0",
+  "description": "Files in Alibaba Cloud OSS: look at them, share, upload, download, rename and delete them.",
+  "author": "JinShi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/oss-browser/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "oss-manager",
+      "title": "Manage Aliyun OSS",
+      "description": "The folders and files of your buckets.",
+      "mode": "view",
+      "keywords": [
+        "OSS",
+        "Aliyun",
+        "Manage",
+        "Browser"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.oss-browser:oss-manager",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "region",
+      "type": "dropdown",
+      "required": true,
+      "title": "Region",
+      "description": "Where the bucket below is.",
+      "placeholder": "Enter Region",
+      "data": [
+        {
+          "title": "oss-cn-hangzhou",
+          "value": "oss-cn-hangzhou"
+        },
+        {
+          "title": "oss-cn-shanghai",
+          "value": "oss-cn-shanghai"
+        },
+        {
+          "title": "oss-cn-nanjing",
+          "value": "oss-cn-nanjing"
+        },
+        {
+          "title": "oss-cn-fuzhou",
+          "value": "oss-cn-fuzhou"
+        },
+        {
+          "title": "oss-cn-qingdao",
+          "value": "oss-cn-qingdao"
+        },
+        {
+          "title": "oss-cn-beijing",
+          "value": "oss-cn-beijing"
+        },
+        {
+          "title": "oss-cn-zhangjiakou",
+          "value": "oss-cn-zhangjiakou"
+        },
+        {
+          "title": "oss-cn-huhehaote",
+          "value": "oss-cn-huhehaote"
+        },
+        {
+          "title": "oss-cn-wulanchabu",
+          "value": "oss-cn-wulanchabu"
+        },
+        {
+          "title": "oss-cn-shenzhen",
+          "value": "oss-cn-shenzhen"
+        },
+        {
+          "title": "oss-cn-heyuan",
+          "value": "oss-cn-heyuan"
+        },
+        {
+          "title": "oss-cn-guangzhou",
+          "value": "oss-cn-guangzhou"
+        },
+        {
+          "title": "oss-cn-chengdu",
+          "value": "oss-cn-chengdu"
+        },
+        {
+          "title": "oss-cn-hongkong",
+          "value": "oss-cn-hongkong"
+        },
+        {
+          "title": "oss-us-west-1",
+          "value": "oss-us-west-1"
+        },
+        {
+          "title": "oss-us-east-1",
+          "value": "oss-us-east-1"
+        },
+        {
+          "title": "oss-ap-northeast-1",
+          "value": "oss-ap-northeast-1"
+        },
+        {
+          "title": "oss-ap-northeast-2",
+          "value": "oss-ap-northeast-2"
+        },
+        {
+          "title": "oss-ap-southeast-1",
+          "value": "oss-ap-southeast-1"
+        },
+        {
+          "title": "oss-ap-southeast-2",
+          "value": "oss-ap-southeast-2"
+        },
+        {
+          "title": "oss-ap-southeast-3",
+          "value": "oss-ap-southeast-3"
+        },
+        {
+          "title": "oss-ap-southeast-5",
+          "value": "oss-ap-southeast-5"
+        },
+        {
+          "title": "oss-ap-southeast-6",
+          "value": "oss-ap-southeast-6"
+        },
+        {
+          "title": "oss-ap-southeast-7",
+          "value": "oss-ap-southeast-7"
+        },
+        {
+          "title": "oss-ap-south-1",
+          "value": "oss-ap-south-1"
+        },
+        {
+          "title": "oss-eu-central-1",
+          "value": "oss-eu-central-1"
+        },
+        {
+          "title": "oss-eu-west-1",
+          "value": "oss-eu-west-1"
+        },
+        {
+          "title": "oss-me-east-1",
+          "value": "oss-me-east-1"
+        }
+      ]
+    },
+    {
+      "name": "accessKeyId",
+      "type": "textfield",
+      "required": true,
+      "title": "AccessKeyId",
+      "description": "Best of a RAM user who may use only this storage.",
+      "placeholder": "Enter AccessKeyId"
+    },
+    {
+      "name": "accessKeySecret",
+      "type": "password",
+      "required": true,
+      "title": "AccessKeySecret",
+      "description": "Signs the requests and is never sent.",
+      "placeholder": "Enter AccessKeySecret"
+    },
+    {
+      "name": "bucket",
+      "type": "textfield",
+      "required": true,
+      "title": "Bucket",
+      "description": "The bucket that opens first.",
+      "placeholder": "Enter Bucket"
+    },
+    {
+      "name": "endPoint",
+      "type": "textfield",
+      "required": false,
+      "title": "EndPoint",
+      "description": "Empty: the public address of the region.",
+      "placeholder": "http(s)://"
+    },
+    {
+      "name": "useCustomDomain",
+      "type": "checkbox",
+      "required": false,
+      "label": "Use Custom Domain",
+      "description": "The endpoint is a domain of your own that stands for the bucket."
+    },
+    {
+      "name": "pageSize",
+      "type": "textfield",
+      "required": false,
+      "default": "100",
+      "title": "Page Size",
+      "description": "How many entries are loaded at a time, from 1 to 1000.",
+      "placeholder": "Enter Page Size"
+    },
+    {
+      "name": "downloadLoc",
+      "type": "directory",
+      "required": false,
+      "title": "File Download Location",
+      "description": "Empty: your desktop.",
+      "placeholder": "Select File Download Location"
+    },
+    {
+      "name": "streamThreshold",
+      "type": "dropdown",
+      "required": false,
+      "default": "50",
+      "title": "Download by Stream Threshold",
+      "description": "Files above this size are transferred in the background, and a notification tells the end.",
+      "data": [
+        {
+          "title": "10M",
+          "value": "10"
+        },
+        {
+          "title": "50M",
+          "value": "50"
+        },
+        {
+          "title": "100M",
+          "value": "100"
+        },
+        {
+          "title": "200M",
+          "value": "200"
+        }
+      ]
+    },
+    {
+      "name": "stickBookmark",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Stick Bookmarks on Top in Root",
+      "description": "Bookmarked folders come first when a bucket opens."
+    },
+    {
+      "name": "copyUrlAfterUpload",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Copy Url After Upload",
+      "description": "The link to a private file works for 30 minutes."
+    },
+    {
+      "name": "renameFileAs",
+      "type": "dropdown",
+      "required": false,
+      "default": "originalName",
+      "title": "Rename Uploaded File as",
+      "description": "The name an uploaded file gets in the bucket.",
+      "data": [
+        {
+          "title": "Original Name",
+          "value": "originalName"
+        },
+        {
+          "title": "MD5 of File Content",
+          "value": "md5OfContent"
+        },
+        {
+          "title": "Named with Date Suffix",
+          "value": "namedWithDate"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.oss-browser",
+    "aa2f8b3f-bf5a-4b65-90ca-ee759088e815"
+  ],
+  "capabilities": ["background.release", "background.retain", "clipboard.write", "dialog.confirm", "notifications.show", "settings.open", "shell.open", "shell.reveal"],
+  "artifacts": {},
+  "files": {}
+}

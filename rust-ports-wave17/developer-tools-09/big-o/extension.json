@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.big-o",
+  "slug": "big-o",
+  "name": "Big-O",
+  "version": "0.1.0",
+  "description": "A short reference of time complexities, from O(1) to O(n!), ready to copy.",
+  "author": "shayneo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/big-o/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "big-o",
+      "title": "Big O",
+      "description": "Common growth rates, from constant to factorial.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.big-o:big-o",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.big-o",
+    "abb45e52-1cf1-44e7-ad30-b94a7294d9d0"
+  ],
+  "capabilities": ["clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

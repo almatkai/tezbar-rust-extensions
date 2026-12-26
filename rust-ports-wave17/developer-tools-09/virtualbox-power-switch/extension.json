@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.virtualbox-power-switch",
+  "slug": "virtualbox-power-switch",
+  "name": "VirtualBox Power Switch",
+  "version": "0.1.0",
+  "description": "Turns the virtual machines of VirtualBox on and off, and deletes them.",
+  "author": "diogo_ferrer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/virtualbox-power-switch/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Manage VMs",
+      "subtitle": "VirtualBox",
+      "description": "See your virtual machines and switch, or delete, one of them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.virtualbox-power-switch:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.virtualbox-power-switch",
+    "dff5d821-f71c-4f61-94d4-308753bf7da6"
+  ],
+  "capabilities": ["dialog.confirm", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

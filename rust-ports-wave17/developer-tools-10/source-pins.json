@@ -1,0 +1,223 @@
+[
+  {
+    "slug": "pulsemcp",
+    "storeId": "72672e22-ffff-433c-9b9a-aba723cbcc7a",
+    "storeUrl": "https://www.raycast.com/ismi/pulsemcp",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pulsemcp/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-servers": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jsr",
+    "storeId": "640eaf23-2cf0-44ee-a064-6f7e34b824b5",
+    "storeUrl": "https://www.raycast.com/j3lte/jsr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jsr/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-jsr": "view"
+    },
+    "aiToolsNotPorted": [
+      "search",
+      "get-package",
+      "get-readme",
+      "get-versions",
+      "get-dependencies",
+      "get-dependents",
+      "get-downloads",
+      "list-scope-packages",
+      "get-stats",
+      "get-package-manifest",
+      "get-score-breakdown"
+    ]
+  },
+  {
+    "slug": "nuget",
+    "storeId": "1dd237ca-da19-4838-ad7f-ff885786069d",
+    "storeUrl": "https://www.raycast.com/lbergantin/nuget",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nuget/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "agent-ecosystem-map",
+    "storeId": "368bcb9e-d480-46eb-b48d-74995c24024f",
+    "storeUrl": "https://www.raycast.com/spyrae/agent-ecosystem-map",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/agent-ecosystem-map/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-ecosystem": "view",
+      "agents": "view",
+      "rules": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-nrm",
+    "storeId": "e25b075f-217a-497d-ab70-9f0a03b1b34c",
+    "storeUrl": "https://www.raycast.com/lihzsky/raycast-nrm",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-nrm/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "main": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "helm-chart",
+    "storeId": "dd810ae0-edc4-4044-9805-0a2dccd38039",
+    "storeUrl": "https://www.raycast.com/eunchurn/helm-chart",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/helm-chart/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "daisyui",
+    "storeId": "d6bf4636-662b-47f6-accc-8572ff5260d1",
+    "storeUrl": "https://www.raycast.com/joeynotjoe_2/daisyui",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/daisyui/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "daisyui-colors": "view",
+      "daisyui-components": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "geoping",
+    "storeId": "9647d68c-100e-4514-a782-8d7176a69d1b",
+    "storeUrl": "https://www.raycast.com/chiroyce/geoping",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/geoping/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ping": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shadcn-svelte",
+    "storeId": "3a0bb73e-0bef-447b-9999-55295a97c0c6",
+    "storeUrl": "https://www.raycast.com/selemondev/shadcn-svelte",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shadcn-svelte/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-documentation": "view",
+      "search-components": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hephaestus",
+    "storeId": "8cb20ee4-1834-4f03-a5cb-4e8675ec6a0f",
+    "storeUrl": "https://www.raycast.com/sharker_alice_sharker/hephaestus",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hephaestus/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "json2Swift": "view",
+      "json2ObjectiveC": "view",
+      "jsonFormat": "view",
+      "json2Typescript": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "design-skills",
+    "storeId": "bde81599-625f-4c9f-9688-7856d75d2df1",
+    "storeUrl": "https://www.raycast.com/shivraj-roy/design-skills",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/design-skills/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-design-skills": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "storybook-search",
+    "storeId": "0d00afb6-392c-43eb-ae37-4d5e244b0475",
+    "storeUrl": "https://www.raycast.com/nakaakist/storybook-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/storybook-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shadcn-vue",
+    "storeId": "c0a424c1-7b3e-4873-8b3f-5a4fb7015ce6",
+    "storeUrl": "https://www.raycast.com/selemondev/shadcn-vue",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shadcn-vue/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-documentation": "view",
+      "search-components": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "asyncapi",
+    "storeId": "7f0361ab-8f00-4152-9cf6-fbce195ae7c2",
+    "storeUrl": "https://www.raycast.com/smoya/asyncapi",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/asyncapi/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "validate": "view",
+      "validate-clipboard": "no-view",
+      "open-in-studio": "view",
+      "open-in-studio-clipboard": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.storybook-search",
+  "slug": "storybook-search",
+  "name": "Storybook Search",
+  "version": "0.1.0",
+  "description": "Search components and stories in your Storybook by title and open them.",
+  "author": "nakaakist",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/storybook-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Components",
+      "description": "Search Storybook components",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.storybook-search:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "baseUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Storybook Server Base URL",
+      "description": "The address where your Storybook runs",
+      "placeholder": "http://localhost:6006"
+    },
+    {
+      "name": "nameFilterRegExp",
+      "type": "textfield",
+      "required": false,
+      "title": "RegExp to filter story names",
+      "description": "Only stories whose name fits this expression are shown, for example ^Docs$. Empty shows all.",
+      "placeholder": "^Docs$"
+    }
+  ],
+  "replaces": [
+    "raycast.storybook-search",
+    "0d00afb6-392c-43eb-ae37-4d5e244b0475"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

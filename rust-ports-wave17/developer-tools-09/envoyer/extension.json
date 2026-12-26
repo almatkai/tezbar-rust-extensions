@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.envoyer",
+  "slug": "envoyer",
+  "name": "Envoyer",
+  "version": "0.1.0",
+  "description": "Your Laravel Envoyer projects, with their last deployment and a way to start the next one.",
+  "author": "thijsdewitt",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/envoyer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "List Envoyer Projects",
+      "subtitle": "Envoyer",
+      "description": "Find a project, look at its last deployment or deploy it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 1000,
+      "launcher": {
+        "id": "extcmd:raycast.envoyer:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "envoyer_api_key",
+      "type": "password",
+      "required": true,
+      "title": "Envoyer API Key",
+      "description": "Made in your Envoyer profile. To start deployments, it needs the scope deployments:create.",
+      "placeholder": "Enter your Envoyer API Key"
+    },
+    {
+      "name": "open_on_deploy",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Open project on deploy",
+      "label": "Open project on deploy",
+      "description": "Shows the project in the browser after a deployment was started."
+    }
+  ],
+  "replaces": [
+    "raycast.envoyer",
+    "033cc235-e9ce-461e-ad55-acf074c42051"
+  ],
+  "capabilities": ["dialog.confirm", "settings.open", "shell.open", "window.visibility"],
+  "artifacts": {},
+  "files": {}
+}

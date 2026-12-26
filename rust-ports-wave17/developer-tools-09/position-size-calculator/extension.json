@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.position-size-calculator",
+  "slug": "position-size-calculator",
+  "name": "Position Size Calculator",
+  "version": "0.1.0",
+  "description": "Works out the size of a trade from your capital, the risk you accept, the stop loss and the targets.",
+  "author": "akhilesh_dalvi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/position-size-calculator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Calculate Position Size",
+      "description": "How many units to trade for the risk you accept.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.position-size-calculator:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "capital",
+      "type": "textfield",
+      "required": true,
+      "default": "200000",
+      "title": "Trading Capital",
+      "description": "The capital the form starts with."
+    },
+    {
+      "name": "riskPercent",
+      "type": "textfield",
+      "required": true,
+      "default": "1.0",
+      "title": "Risk per Trade (%)",
+      "description": "The share of the capital you risk in one trade."
+    },
+    {
+      "name": "currencyCode",
+      "type": "dropdown",
+      "required": true,
+      "default": "USD",
+      "title": "Currency",
+      "description": "The sign shown with amounts. Nothing is converted.",
+      "data": [
+        {
+          "title": "🇺🇸 $ USD - US Dollar",
+          "value": "USD"
+        },
+        {
+          "title": "🇮🇳 ₹ INR - Indian Rupee",
+          "value": "INR"
+        },
+        {
+          "title": "🇪🇺 € EUR - Euro",
+          "value": "EUR"
+        },
+        {
+          "title": "🇯🇵 ¥ JPY - Japanese Yen",
+          "value": "JPY"
+        },
+        {
+          "title": "🇬🇧 £ GBP - British Pound",
+          "value": "GBP"
+        },
+        {
+          "title": "🇦🇺 A$ AUD - Australian Dollar",
+          "value": "AUD"
+        },
+        {
+          "title": "🇨🇦 C$ CAD - Canadian Dollar",
+          "value": "CAD"
+        },
+        {
+          "title": "🇨🇭 CHF CHF - Swiss Franc",
+          "value": "CHF"
+        },
+        {
+          "title": "🇨🇳 ¥ CNY - Chinese Yuan Renminbi",
+          "value": "CNY"
+        },
+        {
+          "title": "🇭🇰 HK$ HKD - Hong Kong Dollar",
+          "value": "HKD"
+        },
+        {
+          "title": "🇰🇷 ₩ KRW - South Korean Won",
+          "value": "KRW"
+        },
+        {
+          "title": "🇸🇬 S$ SGD - Singapore Dollar",
+          "value": "SGD"
+        },
+        {
+          "title": "🇳🇿 NZ$ NZD - New Zealand Dollar",
+          "value": "NZD"
+        },
+        {
+          "title": "🇧🇷 R$ BRL - Brazilian Real",
+          "value": "BRL"
+        },
+        {
+          "title": "🇷🇺 ₽ RUB - Russian Ruble",
+          "value": "RUB"
+        },
+        {
+          "title": "🇿🇦 R ZAR - South African Rand",
+          "value": "ZAR"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.position-size-calculator",
+    "7020010b-5d2d-4188-b8a6-2b08bbcd1de2"
+  ],
+  "capabilities": ["clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

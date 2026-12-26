@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "pm2",
+    "storeId": "6b3787d6-2a14-4387-804b-576bb3085f3f",
+    "storeUrl": "https://www.raycast.com/litomore/pm2",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pm2/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "main": "view",
+      "api": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "neon",
+    "storeId": "50c3a514-df47-4096-b613-54fb83b62948",
+    "storeUrl": "https://www.raycast.com/xmok/neon",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/neon/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-api-keys": "view",
+      "list-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "virtualbox-power-switch",
+    "storeId": "dff5d821-f71c-4f61-94d4-308753bf7da6",
+    "storeUrl": "https://www.raycast.com/diogo_ferrer/virtualbox-power-switch",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/virtualbox-power-switch/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "envoyer",
+    "storeId": "033cc235-e9ce-461e-ad55-acf074c42051",
+    "storeUrl": "https://www.raycast.com/thijsdewitt/envoyer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/envoyer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "moco",
+    "storeId": "a4050a36-9f77-4658-ad59-9f6946d912c0",
+    "storeUrl": "https://www.raycast.com/eviscares/moco",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/moco/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "moco": "view",
+      "moco_today": "view",
+      "moco_menu_bar": "menu-bar",
+      "start_timer": "view",
+      "edit_timer": "view",
+      "menu_bar_tools": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "oss-browser",
+    "storeId": "aa2f8b3f-bf5a-4b65-90ca-ee759088e815",
+    "storeUrl": "https://www.raycast.com/JinShi/oss-browser",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/oss-browser/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "oss-manager": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "position-size-calculator",
+    "storeId": "7020010b-5d2d-4188-b8a6-2b08bbcd1de2",
+    "storeUrl": "https://www.raycast.com/akhilesh_dalvi/position-size-calculator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/position-size-calculator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rhttp",
+    "storeId": "3c0802e0-5436-411e-b5be-4eefb86b6558",
+    "storeUrl": "https://www.raycast.com/SebastianJarsve/rhttp",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rhttp/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "android-versions",
+    "storeId": "124962c4-a672-4eb0-aa93-e606cc650804",
+    "storeUrl": "https://www.raycast.com/bruce3x/android-versions",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/android-versions/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-android-version": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "big-o",
+    "storeId": "abb45e52-1cf1-44e7-ad30-b94a7294d9d0",
+    "storeUrl": "https://www.raycast.com/shayneo/big-o",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/big-o/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "big-o": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

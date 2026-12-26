@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pulsemcp",
+  "slug": "pulsemcp",
+  "name": "PulseMCP",
+  "version": "0.1.0",
+  "description": "Search the PulseMCP registry of MCP servers (Model Context Protocol), sorted by popularity or name, with setup and connection details. Needs your own PulseMCP API key.",
+  "author": "ismi",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pulsemcp/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-servers",
+      "title": "Search MCP Servers",
+      "subtitle": "PulseMCP",
+      "description": "Search and discover MCP servers from the PulseMCP registry",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.pulsemcp:search-servers",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your own PulseMCP API key. PulseMCP gives one out on request; see pulsemcp.com/api."
+    },
+    {
+      "name": "tenantId",
+      "type": "textfield",
+      "required": true,
+      "title": "Tenant ID",
+      "description": "The tenant ID that PulseMCP sent you together with the API key."
+    }
+  ],
+  "replaces": [
+    "raycast.pulsemcp",
+    "72672e22-ffff-433c-9b9a-aba723cbcc7a"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

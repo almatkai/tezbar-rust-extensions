@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hephaestus",
+  "slug": "hephaestus",
+  "name": "Hephaestus - JSON Tools",
+  "version": "0.1.0",
+  "description": "Convert JSON to Swift, Objective-C or TypeScript models, and format and beautify JSON.",
+  "author": "sharker_alice_sharker",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hephaestus/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "json2Swift",
+      "title": "json2Swift",
+      "description": "Convert JSON to Swift",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hephaestus:json2Swift",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json2ObjectiveC",
+      "title": "json2ObjectiveC",
+      "description": "Convert JSON to Objective-C",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hephaestus:json2ObjectiveC",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "jsonFormat",
+      "title": "jsonFormat",
+      "description": "Format and beautify JSON content",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hephaestus:jsonFormat",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "json2Typescript",
+      "title": "json2Typescript",
+      "description": "Convert JSON to Typescript",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hephaestus:json2Typescript",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.hephaestus",
+    "8cb20ee4-1834-4f03-a5cb-4e8675ec6a0f"
+  ],
+  "capabilities": ["clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

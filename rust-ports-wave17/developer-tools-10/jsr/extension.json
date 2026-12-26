@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jsr",
+  "slug": "jsr",
+  "name": "JSR",
+  "version": "0.1.0",
+  "description": "Search JavaScript and TypeScript packages on JSR, view package details, and copy install commands for npm, pnpm, Yarn, Deno and Bun.",
+  "author": "j3lte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/jsr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-jsr",
+      "title": "Search Packages",
+      "subtitle": "JSR",
+      "description": "Search for packages on JSR.io",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.jsr:search-jsr",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openWebsiteByDefault",
+      "type": "checkbox",
+      "required": false,
+      "label": "Open Website by Default",
+      "description": "Open JSR.io instead of showing the details"
+    }
+  ],
+  "replaces": [
+    "raycast.jsr",
+    "640eaf23-2cf0-44ee-a064-6f7e34b824b5"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shadcn-svelte",
+  "slug": "shadcn-svelte",
+  "name": "Shadcn/Svelte",
+  "version": "0.1.0",
+  "description": "Browse shadcn-svelte documentation and UI components, and copy their npm, yarn or other add commands.",
+  "author": "selemondev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shadcn-svelte/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-documentation",
+      "title": "Show Documentation",
+      "description": "Browses shadcn/svelte documentation.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.shadcn-svelte:search-documentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-components",
+      "title": "Show Components",
+      "description": "Browses shadcn/svelte components.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.shadcn-svelte:search-components",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.shadcn-svelte",
+    "3a0bb73e-0bef-447b-9999-55295a97c0c6"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.neon",
+  "slug": "neon",
+  "name": "Neon",
+  "version": "0.1.0",
+  "description": "Neon's Postgres projects with their branches, databases and computes, and your API keys.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/neon/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-api-keys",
+      "title": "List API Keys",
+      "description": "See your API keys, create one or revoke one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.neon:list-api-keys",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-projects",
+      "title": "List Projects",
+      "description": "Open, create, change or delete a project and look into its branches.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.neon:list-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Made in the Neon console, under account settings or in an organization.",
+      "placeholder": "xx...xx"
+    }
+  ],
+  "replaces": [
+    "raycast.neon",
+    "50c3a514-df47-4096-b613-54fb83b62948"
+  ],
+  "capabilities": ["clipboard.write", "dialog.confirm", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}
