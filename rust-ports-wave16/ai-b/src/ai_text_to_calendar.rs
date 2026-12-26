@@ -8,7 +8,7 @@ use serde_json::Value;
 use tezbar_extension_sdk::{self as sdk, CoreResult, ExtensionContext};
 use tezbar_port_kit::ui;
 
-const DEFAULT_MODEL: &str = "gpt-4o-mini";
+const DEFAULT_MODEL: &str = "gpt-6-luna";
 /// A browser and Tezbar both refuse an address that is much longer.
 const MAX_DETAILS: usize = 900;
 
@@ -19,7 +19,8 @@ pub async fn handle(ctx: &ExtensionContext, _command: &str, _op: &str, payload: 
     let (base, model, language) = (base.trim_end_matches('/'), or("model", DEFAULT_MODEL), or("language", "English"));
     let text = kit::selection(ctx, kit::MAX_TEXT).await?;
     let system = task(&language, Local::now().naive_local());
-    let question = Question { key: &key, base, model: &model, system: &system, user: text.trim(), temperature: 0.2, json: true };
+    let (user, setting) = (text.trim(), "Model Name");
+    let question = Question { key: &key, base, model: &model, system: &system, user, temperature: 0.2, json: true, setting };
     let answer = openai::ask(&question).await.map_err(|fault| fault.text)?;
     let link = event(&answer.text)?;
     ui::copy_text(ctx, &link, "").await?;

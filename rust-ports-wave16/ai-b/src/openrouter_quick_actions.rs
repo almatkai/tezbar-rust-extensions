@@ -17,7 +17,9 @@ use tezbar_port_kit::{
 
 const COMPLETIONS: &str = "https://openrouter.ai/api/v1/chat/completions";
 const GENERATION: &str = "https://openrouter.ai/api/v1/generation";
-const DEFAULT_MODEL: &str = "google/gemini-2.5-flash";
+const DEFAULT_MODEL: &str = "google/gemini-3.5-flash-lite";
+/// The default until version 0.1.0. OpenRouter no longer has it, and Google names the new default in its place.
+const OLD_DEFAULT: &str = "google/gemini-2.5-flash";
 const MAX_BODY: usize = 4 * 1024 * 1024;
 const REDRAW: Duration = Duration::from_millis(220);
 
@@ -37,7 +39,7 @@ impl Plan {
         let own = |name: &str| set(&format!("{name}_{command}")).or_else(|| set(name));
         Ok(Self {
             key: kit::key(payload, "apikey", "OpenRouter API key")?,
-            model: own("model").unwrap_or_else(|| DEFAULT_MODEL.into()),
+            model: own("model").filter(|model| model != OLD_DEFAULT).unwrap_or_else(|| DEFAULT_MODEL.into()),
             sort: own("provider_sort").unwrap_or_default(),
             prompt: set(&format!("prompt_{command}")).unwrap_or_default(),
         })
@@ -410,6 +412,7 @@ mod tests {
         let body = global.body("a", false);
         assert_eq!((&body["model"], &body["provider"]["sort"], body["messages"].as_array().map(Vec::len)), (&json!("a/b"), &json!("latency"), Some(1)));
         assert_eq!(plan("custom", json!({"model": ""})).body("a", true)["model"], DEFAULT_MODEL);
+        assert_eq!(plan("custom", json!({"model_custom": "google/gemini-2.5-flash"})).body("a", true)["model"], "google/gemini-3.5-flash-lite");
         assert!(plan("custom", json!({})).body("a", true)["provider"].is_null());
     }
 

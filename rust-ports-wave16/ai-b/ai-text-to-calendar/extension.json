@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.ai-text-to-calendar",
   "slug": "ai-text-to-calendar",
   "name": "AI Text to Calendar",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Select text about an appointment and get a filled-in Google Calendar event.",
   "author": "izm51",
   "icon": "resources/icon.png",
@@ -41,7 +41,7 @@
           "name": "model",
           "type": "textfield",
           "required": false,
-          "default": "gpt-4o-mini",
+          "default": "gpt-6-luna",
           "title": "Model Name",
           "description": "Model that reads the text"
         },

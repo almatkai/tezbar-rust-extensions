@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.grammaring",
   "slug": "grammaring",
   "name": "Grammaring",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Correct grammar and spelling without changing your style. Questions in {curly braces} are replaced by their answers.",
   "author": "valenradovich",
   "icon": "resources/icon.png",
@@ -65,29 +65,17 @@
       "name": "model",
       "type": "dropdown",
       "required": true,
-      "default": "gpt-4o-mini",
+      "default": "gpt-6-luna",
       "title": "AI Model",
-      "description": "OpenAI model that corrects the text. A model that OpenAI switched off is replaced by its successor.",
+      "description": "OpenAI model that corrects the text. An older choice that OpenAI switched off is replaced by its successor.",
       "data": [
         {
-          "title": "GPT-4o Mini (Default)",
-          "value": "gpt-4o-mini"
+          "title": "GPT-6 Luna (Default)",
+          "value": "gpt-6-luna"
         },
         {
-          "title": "GPT-4.1 Mini",
-          "value": "gpt-4.1-mini"
-        },
-        {
-          "title": "GPT-4.1 Nano",
-          "value": "gpt-4.1-nano"
-        },
-        {
-          "title": "GPT-5 Mini",
-          "value": "gpt-5-mini"
-        },
-        {
-          "title": "GPT-5 Nano",
-          "value": "gpt-5-nano"
+          "title": "GPT-6.1 Terra",
+          "value": "gpt-6.1-terra"
         }
       ]
     }

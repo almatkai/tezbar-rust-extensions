@@ -23,11 +23,13 @@ completions service, `src/kit.rs` has small helpers, `src/secrets.rs` keeps the 
 
 ## Different from the originals
 
-- OpenAI has switched off `gpt-3.5-turbo` (explain-command), and `gpt-4.1-nano`, `gpt-5-mini` and `gpt-5-nano`
-  (grammaring). The successors OpenAI names are used instead: `gpt-6-luna` and `gpt-6.1-terra`.
-  `gpt-4o-mini` and `gpt-4.1-mini` end on 14 January 2027; when OpenAI no longer knows them, the request is
-  repeated once with `gpt-6-luna`. The view shows the model that answered. Another service than OpenAI always
-  gets the model from the settings. Source: https://developers.openai.com/api/docs/deprecations
+- explain-command, grammaring and ai-text-to-calendar use `gpt-6-luna`; grammaring also offers `gpt-6.1-terra`. The
+  models of the originals are switched off or end on 14 January 2027. A choice saved earlier still works: a model that
+  is gone is replaced by its successor, and `gpt-4o`, `gpt-4.1` and their mini versions are used until OpenAI no longer
+  knows them, then the request is repeated once with `gpt-6-luna`. The view shows the model that answered. Another
+  service than OpenAI always gets the model from the settings. Source: https://developers.openai.com/api/docs/deprecations
+- openrouter-quick-actions starts with `google/gemini-3.5-flash-lite`, because OpenRouter no longer has
+  `google/gemini-2.5-flash`. The old default is replaced where it was saved.
 - mem0 uses version 3 of the API, the current one, and waits until the memories of a text are ready.
 - openrouter-quick-actions writes costs in dollars. The original says "cents" for amounts that are dollars.
 

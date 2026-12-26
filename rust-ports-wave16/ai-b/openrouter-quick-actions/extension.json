@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.openrouter-quick-actions",
   "slug": "openrouter-quick-actions",
   "name": "Openrouter Quick Actions",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Summarize, proofread or change the selected text with any model on OpenRouter.",
   "author": "hugo_gresse",
   "icon": "resources/icon.png",
@@ -326,7 +326,7 @@
       "name": "model",
       "type": "textfield",
       "required": true,
-      "default": "google/gemini-2.5-flash",
+      "default": "google/gemini-3.5-flash-lite",
       "title": "OpenRouter Model ID",
       "description": "Model ID from openrouter.ai/models"
     },

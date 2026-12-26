@@ -254,7 +254,7 @@ def test_grammaring_replaces_the_selection_or_the_clipboard(data):
         with port_of("grammaring", data, origin, select=NOTHING, read="") as port:
             port.open("fix-fact-text", preferences=GRAMMAR, error="Select or copy some text")
     assert [s["body"]["messages"][1]["content"] for s in seen] == ["he dont know", "Привет мир"]
-    assert seen[0]["body"]["model"] == "gpt-4o-mini"
+    assert seen[0]["body"]["model"] == "gpt-6-luna" and "temperature" not in seen[0]["body"]
 
 
 def test_grammaring_never_pastes_a_failure(data):
@@ -283,10 +283,22 @@ def test_grammaring_form_copies_and_recovers(data):
 def test_a_model_that_is_gone_is_replaced_once(data):
     gone = (404, {"error": {"code": "model_not_found", "message": "The model does not exist"}})
     routes, seen = replies(gone, chat("ok"), gone)
+    saved = GRAMMAR | {"model": "gpt-4o-mini"}  # The default of version 0.1.0.
     with web(routes) as (origin, _), port_of("grammaring", data, origin, select="a", paste=True) as port:
-        port.open("fix-fact-text", preferences=GRAMMAR)
-        port.open("fix-fact-text", preferences=GRAMMAR, error="The model does not exist")
+        port.open("fix-fact-text", preferences=saved)
+        port.open("fix-fact-text", preferences=saved, error='OpenAI has no model "gpt-6-luna". Change "AI Model"')
     assert [s["body"]["model"] for s in seen] == ["gpt-4o-mini", "gpt-6-luna"] * 2
+    typed = {"apiKey": KEY, "model": "gpt-99"}
+    with web(routes) as (origin, _), port_of("ai-text-to-calendar", data, origin, select="Lunch") as port:
+        port.open("ai-text-to-calendar", preferences=typed, error='OpenAI has no model "gpt-99". Change "Model Name"')
+    assert [s["body"]["model"] for s in seen[4:]] == ["gpt-99"]
+
+
+def test_openrouter_replaces_the_old_default(data):
+    routes, seen = replies(chat("ok"))
+    with web(routes) as (origin, _), port_of("openrouter-quick-actions", data, origin, select="a", paste=True) as port:
+        port.open("execute", preferences={"apikey": KEY, "model": "google/gemini-2.5-flash"})
+    assert [s["body"]["model"] for s in seen] == ["google/gemini-3.5-flash-lite"]
 
 
 # ---- Commands without a view
@@ -332,7 +344,7 @@ def test_calendar_opens_and_copies_an_event(data):
             "action": "TEMPLATE", "text": "Обед с Ann", "dates": "20270105T120000/20270105T140000",
             "details": "See https://x.example/?a=1&b=2", "location": "Café", "trp": "false"}
     body = seen[0]["body"]
-    assert (body["model"], body["response_format"], body["messages"][1]["content"]) == ("gpt-4o-mini", {"type": "json_object"}, "Lunch tomorrow")
+    assert (body["model"], body["response_format"], body["messages"][1]["content"]) == ("gpt-6-luna", {"type": "json_object"}, "Lunch tomorrow")
     assert "Russian" in body["messages"][0]["content"]
 
 
@@ -655,7 +667,7 @@ def test_openrouter_streams_with_its_costs(data):
         go.set()
         view = until(port, session, lambda v: labels(v["root"]).get("Provider") == "Vertex")
         assert markdown(view) == "Кратко: чай"
-        assert labels(view["root"]) == {"Model": "google/gemini-2.5-flash", "Request Cost": "$0.00012", "Provider": "Vertex",
+        assert labels(view["root"]) == {"Model": "google/gemini-3.5-flash-lite", "Request Cost": "$0.00012", "Provider": "Vertex",
                                         "Latency": "321 ms", "Duration": "1.50 s"}
         port.act(session, action(view, "Copy Results"))
         port.act(session, action(view, "Paste Results"))
@@ -676,7 +688,7 @@ def test_openrouter_commands_use_their_own_settings(data):
         for command in ["proofread", "custom"]:
             session, _ = port.open(command, preferences=own)
             assert markdown(until(port, session)) == "ok"
-    assert [(s["model"], s["provider"]) for s in seen] == [("a/b", {"sort": "latency"}), ("google/gemini-2.5-flash", {"sort": "price"})]
+    assert [(s["model"], s["provider"]) for s in seen] == [("a/b", {"sort": "latency"}), ("google/gemini-3.5-flash-lite", {"sort": "price"})]
     assert [s["messages"][0]["content"][:5] for s in seen] == ["Fix t", "Rhyme"]
 
 
@@ -715,7 +727,7 @@ def test_openrouter_replaces_the_selection(data):
             port.open("execute", preferences=ROUTER, error=words)
         assert len(calls(port, "paste")) == 2
     assert [len(s["messages"]) for s in seen[:2]] == [2, 1]
-    assert (seen[0]["model"], seen[1]["model"]) == ("c/d", "google/gemini-2.5-flash")
+    assert (seen[0]["model"], seen[1]["model"]) == ("c/d", "google/gemini-3.5-flash-lite")
     with port_of("openrouter-quick-actions", data, select=NOTHING) as port:
         port.open("execute", preferences=ROUTER, error="No text is selected")
 

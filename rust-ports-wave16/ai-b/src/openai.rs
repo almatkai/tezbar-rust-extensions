@@ -16,6 +16,8 @@ pub struct Question<'a> {
     pub temperature: f64,
     /// The answer has to be a JSON object.
     pub json: bool,
+    /// The name of the setting that holds the model, if there is one.
+    pub setting: &'a str,
 }
 
 #[derive(Debug, PartialEq)]
@@ -25,13 +27,14 @@ pub struct Answer {
     pub model: String,
 }
 
-/// OpenAI switched some models off that these extensions offer. `Some((new, gone))` gives the model
-/// OpenAI names in their place, and whether the old one is gone already (as of December 2026).
+/// OpenAI switched models off that the settings may still hold. `Some((new, gone))` gives a current
+/// model of the same class, and whether the old one is gone already (as of December 2026).
 /// Source: https://developers.openai.com/api/docs/deprecations
 fn successor(model: &str) -> Option<(&'static str, bool)> {
     Some(match model {
         "gpt-3.5-turbo" | "gpt-4.1-nano" | "gpt-5-nano" => ("gpt-6-luna", true),
-        "gpt-5-mini" => ("gpt-6.1-terra", true),
+        "gpt-5-mini" | "o4-mini" => ("gpt-6.1-terra", true),
+        "gpt-4" | "gpt-4-turbo" | "gpt-5" | "o1" | "o3" | "o3-mini" => ("gpt-6.2-sol", true),
         "gpt-4o" | "gpt-4.1" | "gpt-4o-mini" | "gpt-4.1-mini" => ("gpt-6-luna", false),
         _ => return None,
     })
@@ -95,6 +98,10 @@ fn answer(reply: Reply, question: &Question<'_>, model: &str) -> Result<Answer, 
         200..=299 => {}
         401 => return Err(Fault::key(format!("{service} rejected the API key. Check it in the extension settings."))),
         429 if code == "insufficient_quota" => return Err(format!("{service} says this account has no credit left. Check its billing page.").into()),
+        400 | 404 if code == "model_not_found" && !question.setting.is_empty() => {
+            let (model, setting) = (ui::clean_line(model, 100), question.setting);
+            return Err(format!("{service} has no model \"{model}\". Change \"{setting}\" in the extension settings.").into());
+        }
         404 if said.is_empty() => return Err(format!("{service} does not know the model or the address. Check them in the extension settings.").into()),
         404 => return Err(format!("{service} could not find what was asked for: {said}").into()),
         _ => {
@@ -146,8 +153,20 @@ mod tests {
         assert!(read(429, json!({"error": {"code": "insufficient_quota"}})).unwrap_err().text.contains("credit"));
         assert!(read(429, json!({})).unwrap_err().text.contains("rate limiting"));
         assert!(read(404, json!({"error": {"message": "No model"}})).unwrap_err().text.contains("No model"));
+        let gone = Reply { status: 404, headers: Default::default(), body: br#"{"error": {"code": "model_not_found", "message": "x"}}"#.to_vec() };
+        let told = answer(gone, &Question { base: OPENAI, setting: "AI Model", ..Question::default() }, "m-1").unwrap_err().text;
+        assert_eq!(told, "OpenAI has no model \"m-1\". Change \"AI Model\" in the extension settings.");
         assert!(!read(400, json!({"error": {"message": "sk-1 is wrong"}})).unwrap_err().text.contains("sk-1"));
         assert!(read(503, json!({})).unwrap_err().text.contains("503"));
+    }
+
+    #[test]
+    fn saved_models_have_successors() {
+        assert_eq!((successor("gpt-5-mini"), successor("gpt-5-nano")), (Some(("gpt-6.1-terra", true)), Some(("gpt-6-luna", true))));
+        assert_eq!((successor("gpt-4"), successor("gpt-4.1-mini")), (Some(("gpt-6.2-sol", true)), Some(("gpt-6-luna", false))));
+        for current in ["gpt-6-luna", "gpt-6.1-terra", "gpt-6.2-sol", "my-model"] {
+            assert_eq!(successor(current), None);
+        }
     }
 
     #[test]
