@@ -174,7 +174,7 @@ async fn send(ctx: &ExtensionContext, payload: &Value, state: &mut Value, text: 
     let id = if open { ui::text(&screen, "chat").to_owned() } else { kit::new_id()? };
     let mut chat = chat(ctx, &id).await?;
     chat.id.clone_from(&id);
-    let model = api::fitting(current_model(ctx, payload).await?, picture.is_some());
+    let model = current_model(ctx, payload).await?;
     let name = picture.as_ref().map(|picture| picture.name.clone()).unwrap_or_default();
     let turn = Turn { id: kit::new_id()?, question: text.to_owned(), answer: String::new(), picture: name };
     let extra = json!({"chat": id, "turn": turn, "model": model});
@@ -260,13 +260,9 @@ fn ask_view(state: &mut Value, payload: &Value, model: &'static str) -> Value {
         actions.push(view.act("Show Current Answer", "push", json!({"screen": "chat", "chat": chat, "q": "", "live": true})));
     }
     actions.extend(helpers(&mut view, picture.as_deref()));
-    let used = api::name(api::fitting(model, picture.is_some()));
-    let mut text = format!("# Ask Mistral\n\nThe answer comes from **{used}**. Type a question and press Enter.");
+    let mut text = format!("# Ask Mistral\n\nThe answer comes from **{}**. Type a question and press Enter.", api::name(model));
     if let Some(picture) = &picture {
         text += &format!("\n\n📎 {} goes with the question.", ui::escape_markdown(&picture.name));
-        if used != api::name(model) {
-            text += &format!(" {} cannot see pictures.", api::name(model));
-        }
     }
     let mut row = kit::row("ask", "Ask Question", "", "💬", &[], &actions);
     kit::aside(&mut row, &text, vec![]);

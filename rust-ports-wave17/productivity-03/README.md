@@ -25,6 +25,10 @@ Nothing was dropped, and no extension is for macOS only.
   connection that the user creates, and shows the steps. It lists the first 25 pages for a search.
 - **synonyms**: a word is looked up with Enter, not on every pause in typing, so half-typed words cost nothing.
   The answer appears in one piece. The default models for Groq, Together.ai, Fireworks.ai and Anthropic are current ones (checked on 2026-12-25), because models of the original are retired.
+  OpenAI starts with `gpt-6-luna`, and a saved model that OpenAI switched off or ends on 14 January 2027 is replaced by
+  its successor. Words are read aloud with `tts-1` until OpenAI ends it on 6 January 2027, then with the chat model
+  `gpt-audio-1.5`, because OpenAI offers no other plain speech model. That one costs more and may not say every word exactly;
+  the setting "OpenAI API Key" says so.
 - **obsidian-link-opener**: only `http` and `https` addresses are listed, not `mailto:` or `obsidian:`. Of the
   patterns under "Excluded files", plain names and paths work, other regular expressions do not. The first 100
   matches are shown.

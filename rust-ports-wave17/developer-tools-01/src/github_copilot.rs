@@ -15,16 +15,11 @@ const AGENTS: &str = "https://api.githubcopilot.com/agents";
 const TOKENS: (&str, &str) = ("Create a Token", "https://github.com/settings/personal-access-tokens");
 const FEATURES: &str = "https://github.com/settings/copilot/features";
 const RECENT: &str = "repositories";
-/// The models GitHub documents for tasks, for when it does not list them.
-const MODELS: [(&str, &str); 7] = [
-    ("claude-sonnet-4.6", "Claude Sonnet 4.6"),
-    ("claude-opus-4.6", "Claude Opus 4.6"),
-    ("gpt-5.4", "GPT-5.4"),
-    ("gpt-5.3-codex", "GPT-5.3-Codex"),
-    ("gpt-5.2-codex", "GPT-5.2-Codex"),
-    ("claude-sonnet-4.5", "Claude Sonnet 4.5"),
-    ("claude-opus-4.5", "Claude Opus 4.5"),
-];
+/// For when GitHub does not list its models. Of the seven that it documents for tasks, it has retired
+/// six by October 2026, and it does not say under which names tasks take the newer ones.
+/// Sources: https://docs.github.com/en/rest/agent-tasks/agent-tasks and
+/// https://docs.github.com/en/copilot/reference/ai-models/supported-models
+const MODELS: [(&str, &str); 1] = [("gpt-5.3-codex", "GPT-5.3-Codex")];
 
 // ---------------------------------------------------------------- GitHub
 

@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.speech-to-text",
   "slug": "speech-to-text",
   "name": "Speech to Text",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Turns speech into text with Whisper at Groq: records your microphone or takes a sound file, copies the text and keeps a history.",
   "author": "facundo_prieto",
   "icon": "resources/icon.png",
@@ -68,7 +68,7 @@
       "required": true,
       "default": "whisper-large-v3",
       "title": "Transcription Model",
-      "description": "The large model hears best, the turbo model answers faster. Groq has switched Distil Whisper off, so Tezbar uses the turbo model for it.",
+      "description": "The large model hears best, the turbo model answers faster.",
       "data": [
         {
           "title": "Whisper Large v3",
@@ -77,10 +77,6 @@
         {
           "title": "Whisper Large v3 Turbo",
           "value": "whisper-large-v3-turbo"
-        },
-        {
-          "title": "Distil Whisper",
-          "value": "distil-whisper-large-v3-en"
         }
       ]
     },

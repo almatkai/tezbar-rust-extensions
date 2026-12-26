@@ -38,8 +38,8 @@ no lists of shots.
 - **password-store**: generate, insert, rename and delete need the `pass` program, which is usually missing
   on Windows. Reading works there with GnuPG alone.
 - **pass** and **password-store** read one-time codes from `otpauth://totp/` links only.
-- **speech-to-text**: Groq has retired the Distil model; the turbo model that Groq names as its successor is
-  used for that setting. One recording ends after 13 minutes, the size that Groq accepts.
+- **speech-to-text**: Groq has retired the Distil model, so it is no longer offered. For a saved choice the
+  turbo model is used, which Groq names as its successor. One recording ends after 13 minutes, the size that Groq accepts.
 - **substack**: Substack has no public interface for drafts. The port does what Substack's editor does, and that
   can change. Text of drafts with parts that Markdown does not have can only be edited in Substack.
 - AI tools of the original extensions are not ported.

@@ -567,6 +567,22 @@ def test_claude_models(data):
         assert titles(port.act(session, action(view, "Delete Model"))) == ["Default"]
 
 
+def test_claude_replaces_a_saved_model_that_was_retired(data):
+    routes, seen = claude_of(said("Fine"))
+    with web(routes) as (origin, _), port_of("claude", data, origin, confirm=YES) as port:
+        session, view = port.open("model", preferences=CLAUDE)
+        form = port.act(session, action(view, "Create Model"))
+        submit(port, session, form, "Save Model", name="Old", option="claude-sonnet-4-20250514", temperature="0.5", max_tokens="100")
+        own, view = port.open("ask", preferences=CLAUDE)
+        choice = next(o["props"]["value"] for o in dropdown(view)["children"] if o["props"]["title"] == "Old")
+        port.act(own, dropdown(view)["props"]["actionId"], value=choice)
+        view = port.search(own, "Hi")
+        port.act(own, action(view, "Get Answer"))
+        view = answered(port, own, "Hi")
+        assert "Fine" in detail(view, "Hi")
+        assert seen[0]["body"]["model"] == "claude-sonnet-5-5" and "temperature" not in seen[0]["body"]
+
+
 # ---- Browser AI
 
 BROWSER = {"apikey": "gsk_" + KEY, "model": "a-model"}

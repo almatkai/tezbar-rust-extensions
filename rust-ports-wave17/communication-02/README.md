@@ -60,7 +60,8 @@ sent. Run with `tools/remote.py communication-02`.
   to be entered again, because they are not kept. A folder is uploaded with hidden files such as `.env`; the question
   before it names twelve files, the hidden ones first, and counts the others.
 - **Slack Summarizer**: OpenAI ends the models the original names, so every name that starts with `gpt-4` or
-  `gpt-3.5` is replaced by `gpt-6-luna`. Reads at most 10,000 messages of a channel.
+  `gpt-3.5` is replaced by `gpt-6-luna`. `gpt-5`, `gpt-5-mini` and `gpt-5-nano`, switched off in December 2026,
+  are replaced by `gpt-6.2-sol`, `gpt-6.1-terra` and `gpt-6-luna`. Reads at most 10,000 messages of a channel.
 - **Rain radar**: shows about one picture a second. Whether the change of pictures flickers in the app was not
   looked at.
 - The tools for Raycast AI and the widgets of the originals are not part of the port.

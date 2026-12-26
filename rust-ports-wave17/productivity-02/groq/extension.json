@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.groq",
   "slug": "groq",
   "name": "Groq",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "Rewrites, translates or explains the selected text with fast models on Groq, and keeps conversations with them.",
   "author": "ilian",
   "icon": "resources/icon.png",
@@ -41,10 +41,6 @@
             {
               "value": "openai/gpt-oss-20b",
               "title": "GPT OSS 20B 131k"
-            },
-            {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
             },
             {
               "value": "qwen/qwen3.8-27b",
@@ -100,10 +96,6 @@
               "title": "GPT OSS 20B 131k"
             },
             {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
-            },
-            {
               "value": "qwen/qwen3.8-27b",
               "title": "Qwen 3.8 27B 131k"
             }
@@ -155,10 +147,6 @@
             {
               "value": "openai/gpt-oss-20b",
               "title": "GPT OSS 20B 131k"
-            },
-            {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
             },
             {
               "value": "qwen/qwen3.8-27b",
@@ -214,10 +202,6 @@
               "title": "GPT OSS 20B 131k"
             },
             {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
-            },
-            {
               "value": "qwen/qwen3.8-27b",
               "title": "Qwen 3.8 27B 131k"
             }
@@ -271,10 +255,6 @@
               "title": "GPT OSS 20B 131k"
             },
             {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
-            },
-            {
               "value": "qwen/qwen3.8-27b",
               "title": "Qwen 3.8 27B 131k"
             }
@@ -326,10 +306,6 @@
             {
               "value": "openai/gpt-oss-20b",
               "title": "GPT OSS 20B 131k"
-            },
-            {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
             },
             {
               "value": "qwen/qwen3.8-27b",
@@ -401,10 +377,6 @@
               "title": "GPT OSS 20B 131k"
             },
             {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
-            },
-            {
               "value": "qwen/qwen3.8-27b",
               "title": "Qwen 3.8 27B 131k"
             }
@@ -474,10 +446,6 @@
               "title": "GPT OSS 20B 131k"
             },
             {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
-            },
-            {
               "value": "qwen/qwen3.8-27b",
               "title": "Qwen 3.8 27B 131k"
             }
@@ -529,10 +497,6 @@
             {
               "value": "openai/gpt-oss-20b",
               "title": "GPT OSS 20B 131k"
-            },
-            {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
             },
             {
               "value": "qwen/qwen3.8-27b",
@@ -588,10 +552,6 @@
               "title": "GPT OSS 20B 131k"
             },
             {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
-            },
-            {
               "value": "qwen/qwen3.8-27b",
               "title": "Qwen 3.8 27B 131k"
             }
@@ -643,10 +603,6 @@
             {
               "value": "openai/gpt-oss-20b",
               "title": "GPT OSS 20B 131k"
-            },
-            {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
             },
             {
               "value": "qwen/qwen3.8-27b",
@@ -702,10 +658,6 @@
               "title": "GPT OSS 20B 131k"
             },
             {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
-            },
-            {
               "value": "qwen/qwen3.8-27b",
               "title": "Qwen 3.8 27B 131k"
             }
@@ -757,10 +709,6 @@
             {
               "value": "openai/gpt-oss-20b",
               "title": "GPT OSS 20B 131k"
-            },
-            {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
             },
             {
               "value": "qwen/qwen3.8-27b",
@@ -816,10 +764,6 @@
               "title": "GPT OSS 20B 131k"
             },
             {
-              "value": "qwen/qwen3.6-27b",
-              "title": "Qwen 3.6 27B 131k"
-            },
-            {
               "value": "qwen/qwen3.8-27b",
               "title": "Qwen 3.8 27B 131k"
             }
@@ -863,10 +807,6 @@
         {
           "value": "openai/gpt-oss-20b",
           "title": "GPT OSS 20B 131k"
-        },
-        {
-          "value": "qwen/qwen3.6-27b",
-          "title": "Qwen 3.6 27B 131k"
         },
         {
           "value": "qwen/qwen3.8-27b",

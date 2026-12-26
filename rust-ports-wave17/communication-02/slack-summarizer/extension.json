@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.slack-summarizer",
   "slug": "slack-summarizer",
   "name": "Slack Summarizer",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Catch up on a Slack channel or thread: an OpenAI model turns the messages into a few points.",
   "author": "hassan_ahmed",
   "icon": "resources/icon.png",

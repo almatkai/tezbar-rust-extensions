@@ -20,11 +20,17 @@ pub struct Access {
     pub prompt: String,
 }
 
-/// OpenAI switched off most GPT-3.5 and GPT-4 models in October 2026 and ends GPT-4.1, the default
-/// of the original, on January 14, 2027. It names this one in its place.
+/// OpenAI switched off most GPT-3.5 and GPT-4 models in October 2026 and the first GPT-5 ones in December,
+/// and ends GPT-4.1, the default of the original, on January 14, 2027. These are current models of the same class.
 /// Source: https://developers.openai.com/api/docs/deprecations
 fn current(model: &str) -> &str {
-    if model.is_empty() || model.starts_with("gpt-4") || model.starts_with("gpt-3.5") { "gpt-6-luna" } else { model }
+    match model {
+        "" | "gpt-5-nano" => "gpt-6-luna",
+        "gpt-5-mini" | "o4-mini" => "gpt-6.1-terra",
+        "gpt-5" | "o1" | "o3" | "o3-mini" => "gpt-6.2-sol",
+        _ if model.starts_with("gpt-4") || model.starts_with("gpt-3.5") => "gpt-6-luna",
+        _ => model,
+    }
 }
 
 fn no_key(title: &str, message: &str) -> Fault {
@@ -54,7 +60,7 @@ impl Access {
             _ if code == "insufficient_quota" => Fault::titled("No Credit", "OpenAI says that this account has no credit left. Check its billing page."),
             401 => no_key("Key Not Accepted", "OpenAI did not accept the API key. Check it in the extension settings."),
             _ if status == 404 || code == "model_not_found" => {
-                Fault::setup("Unknown Model", format!("OpenAI does not offer the model “{}” to this key. Enter another one in the extension settings.", self.model)).link("Show OpenAI Models", MODELS)
+                Fault::setup("Unknown Model", format!("OpenAI does not offer the model “{}” to this key. Change “OpenAI Model” in the extension settings.", self.model)).link("Show OpenAI Models", MODELS)
             }
             429 => Fault::titled("Too Many Requests", "OpenAI limits your requests. Wait a minute, then regenerate the summary."),
             500..=599 => Fault::titled("Service Trouble", format!("OpenAI has problems at the moment (HTTP {status}). Try again later.")),
@@ -222,6 +228,7 @@ mod tests {
     #[test]
     fn models_that_ended_are_replaced() {
         assert_eq!((current("gpt-4.1"), current(""), current("gpt-3.5-turbo"), current("gpt-6.2-sol"), current("my-model")), ("gpt-6-luna", "gpt-6-luna", "gpt-6-luna", "gpt-6.2-sol", "my-model"));
+        assert_eq!((current("gpt-5"), current("gpt-5-mini"), current("gpt-5-nano"), current("gpt-5.4-mini")), ("gpt-6.2-sol", "gpt-6.1-terra", "gpt-6-luna", "gpt-5.4-mini"));
         assert!(Access::new(&json!({"openaiApiKey": " "})).err().unwrap().settings);
     }
 

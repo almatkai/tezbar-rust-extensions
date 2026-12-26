@@ -3,6 +3,7 @@
 Every test has its own home folder. Windows, Chrome and the lamp program are stand-ins and services
 answer from a local server, so nothing real is opened, moved, switched or changed.
 """
+import base64
 from contextlib import contextmanager
 import functools
 import json
@@ -630,7 +631,7 @@ def test_synonyms_with_openai(data):
         assert sections(view) == ["From Italian to English"]
         host, path, headers, body = calls[-1]
         assert (host, path, headers["authorization"]) == ("api.openai.com", "/v1/chat/completions", "Bearer sk-synthetic")
-        assert body["model"] == "gpt-4.1-mini" and body["response_format"] == {"type": "json_object"}
+        assert (body["model"], body["reasoning_effort"], body["response_format"]) == ("gpt-6-luna", "low", {"type": "json_object"})
         press(port, session, view, "Copy to Clipboard", items(view)[0])
         assert sent(port, "clipboard.write")[-1]["text"] == "joyful"
         press(port, session, view, "Pronounce", items(view)[1])
@@ -662,6 +663,40 @@ def test_synonyms_with_openai(data):
     with extension("synonyms", data, models(calls)) as (port, _, _):
         port.features = []
     calls.clear()
+
+
+def test_synonyms_after_openai_ended_its_models(data):
+    calls, usual, ended = [], models([]), [404, {"gpt-99"}]
+
+    def routes(host, path, query, headers):
+        body = json.loads(headers["raw"])
+        calls.append((path, body))
+        if path == "/v1/audio/speech" or body["model"] in ended[1]:
+            return ended[0], {"error": {"code": "model_not_found", "message": "It does not exist"}}
+        if body["model"] == "gpt-audio-1.5":
+            return 200, {"choices": [{"message": {"content": None, "audio": {"data": base64.b64encode(b"ID3 synthetic").decode()}}}]}
+        return usual(host, path, query, headers)
+
+    settings = {"llmProvider": "openai", "openaiApiKey": "sk-synthetic"}
+    with extension("synonyms", data, routes) as (port, _, _):
+        session, _ = port.open("find-synonyms", preferences={**settings, "openaiModel": "gpt-4.1-mini"})
+        view = press(port, session, port.search(session, "gioioso"), "Find Synonyms")
+        assert titles(view) == ["joyful", "merry"] and calls[-1][1]["model"] == "gpt-6-luna"
+        press(port, session, view, "Pronounce", items(view)[1])
+        assert sent(port, "audio.play")[-1]["path"].endswith(".mp3")
+        assert [path for path, _ in calls[-2:]] == ["/v1/audio/speech", "/v1/chat/completions"]
+        body = calls[-1][1]
+        assert body["audio"] == {"voice": "ash", "format": "mp3"} and body["messages"][-1]["content"] == "merry"
+        # When that model has ended, too, the user learns why nothing is heard.
+        ended[1].add("gpt-audio-1.5")
+        for status in (404, 410, 400):
+            ended[0] = status
+            port.act(session, action(view, "Pronounce", items(view)[1]), error="OpenAI no longer has the models")
+        assert len(sent(port, "audio.play")) == 1
+        ended[0] = 404
+        session, _ = port.open("find-synonyms", preferences={**settings, "openaiModel": "gpt-99"})
+        view = press(port, session, port.search(session, "gioioso"), "Find Synonyms")
+        assert 'no model "gpt-99". Change "OpenAI Model"' in said(view), said(view)
 
 
 def test_synonyms_with_other_services(data):

@@ -751,11 +751,11 @@ def test_mistral_sends_pictures_and_can_be_stopped(data):
     (data / "note.txt").write_text("text")
     with web(routes) as (origin, _), port_of("mistral", data, origin, read=lambda call: clip[call["format"]]) as port:
         session, view = port.open("ask", preferences={"apiKey": KEY, "defaultModel": "codestral-latest"})
-        assert "Codestral" in aside(view, "Ask Question")
+        assert "Mistral Small" in aside(view, "Ask Question"), "Codestral ends on 31 December 2026"
         do(port, session, view, "Use Clipboard Image", error="no picture")
         clip["image"] = {"data": PNG, "mimeType": "image/png"}
         view = do(port, session, view, "Use Clipboard Image")
-        assert "Mistral Small" in aside(view, "Ask Question") and "cannot see pictures" in aside(view, "Ask Question")
+        assert "Mistral Small" in aside(view, "Ask Question") and "goes with the question" in aside(view, "Ask Question")
         page = do(port, session, view, "Quick Look")
         assert PNG in page["root"]["props"]["markdown"]
         view = back(port, session, page)
@@ -882,7 +882,7 @@ def test_speech_becomes_text(data):
         port.act(session, action(view, "Transcribe Again", items(view)[0]))
         view = until(port, session, ready)
         assert "Новый текст" in dumps(view) and calls(port, "copy")[-1]["text"] == "Новый текст"
-        assert b'name="temperature"\r\n\r\n0.5' in seen[-1][2] and b"whisper-1" in seen[-1][2]
+        assert b"gpt-transcribe" in seen[-1][2] and b"temperature" not in seen[-1][2], "a choice of version 0.1.0 still works"
         assert len(items(port.search(session, "новый"))) == 1 and empty(port.search(session, "zzz")) == "No Matching Recordings"
         view = port.search(session, "")
         files = sorted((port.data / "recordings").glob("*.wav"))

@@ -70,7 +70,7 @@ impl Extension for Adapter {
 
     fn version(&self) -> &'static str {
         match self.0 {
-            "browser-ai" | "openai-gpt" | "whisper-dictation" => "0.1.1",
+            "browser-ai" | "claude" | "openai-gpt" | "whisper-dictation" => "0.1.1",
             _ => env!("CARGO_PKG_VERSION"),
         }
     }

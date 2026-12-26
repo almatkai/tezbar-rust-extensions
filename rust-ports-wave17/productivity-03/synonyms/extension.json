@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.synonyms",
   "slug": "synonyms",
   "name": "Synonyms",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Finds synonyms and translations of a word or phrase in 20 languages with the AI service of your choice.",
   "author": "xmorse",
   "icon": "resources/icon.png",
@@ -83,13 +83,13 @@
       "required": false,
       "title": "OpenAI API Key",
       "label": "",
-      "description": "Your key from OpenAI. With it, words can also be read aloud."
+      "description": "Your key from OpenAI. With it, words can also be read aloud (\"Pronounce\"). OpenAI ends its plain voice on January 6, 2027. From then on a chat model with a voice reads the words, which costs more."
     },
     {
       "name": "openaiModel",
       "type": "textfield",
       "required": false,
-      "default": "gpt-4.1-mini",
+      "default": "gpt-6-luna",
       "title": "OpenAI Model",
       "label": "Model for OpenAI",
       "description": "The name of the OpenAI model."

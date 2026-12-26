@@ -80,7 +80,7 @@ impl Extension for Adapter {
 
     fn version(&self) -> &'static str {
         match self.0 {
-            "groq" => "0.1.1",
+            "groq" => "0.1.2",
             _ => env!("CARGO_PKG_VERSION"),
         }
     }

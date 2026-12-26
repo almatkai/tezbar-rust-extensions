@@ -42,7 +42,8 @@ On Windows a menu bar item is an icon in the notification area.
   Here the user pastes a token.
 - `github-copilot`: logs, custom agents and the list of models come from an address GitHub does not
   document. It may refuse personal tokens. Then the log is replaced by a hint to open the task in the
-  browser, custom agents are not offered, and the models GitHub documents are listed.
+  browser, custom agents are not offered, and only "Auto" and GPT-5.3-Codex can be chosen. GitHub has
+  retired the other models that it documents for tasks.
 - `github-copilot`: the original also offers Copilot models to Raycast AI, and has "Refresh AI
   Models". Tezbar has no place for that.
 - `github-for-enterprise`: "Unsafe HTTPS" (certificates the server signed itself) was not tried with a

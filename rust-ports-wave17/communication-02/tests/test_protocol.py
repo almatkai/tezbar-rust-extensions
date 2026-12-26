@@ -513,6 +513,13 @@ def test_slack_thread_summary(data):
         site.table[CHAT] = stream("Done")
         press(port, session, "Regenerate")
         assert says(settle(port, session)) == "Done"
+        # A saved model that OpenAI switched off is replaced; an unknown one is named together with its setting.
+        for saved, used in [("gpt-5-mini", "gpt-6.1-terra"), ("gpt-99", "gpt-99")]:
+            site.table[CHAT] = stream("Done") if saved != used else (404, {"error": {"code": "model_not_found"}})
+            other, _ = port.open("summarize-thread", preferences={**OWN, "defaultOpenaiModel": saved}, arguments={"thread": LINK})
+            found = says(settle(port, other))
+            assert site.of(CHAT)[-1].sent["model"] == used
+            assert found == "Done" if saved != used else "gpt-99" in found and "“OpenAI Model”" in found, found
         # Slack's own refusals name the way out.
         site.table[REPLIES] = {"ok": False, "error": "missing_scope"}
         press(port, session, "Regenerate")

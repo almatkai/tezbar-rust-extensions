@@ -15,18 +15,18 @@ const ADDRESS: &str = "https://api.mistral.ai/v1/chat/completions";
 const MAX_PICTURE: usize = 10 * 1024 * 1024;
 
 pub const DEFAULT: &str = "mistral-small-latest";
-const VISION: &str = DEFAULT;
-/// Identifier and name. Codestral is the only one that cannot see pictures.
-pub const MODELS: [(&str, &str); 5] = [
+/// Identifier and name. All of them can see pictures.
+pub const MODELS: [(&str, &str); 4] = [
     (DEFAULT, "Mistral Small"),
     ("mistral-medium-latest", "Mistral Medium"),
     ("mistral-large-latest", "Mistral Large"),
     ("ministral-14b-latest", "Ministral 14B"),
-    ("codestral-latest", "Codestral"),
 ];
 
 /// A model that can be used, for a saved or configured identifier. Mistral has switched off the
-/// Pixtral models and names a successor for each.
+/// Pixtral models and names a successor for each. Codestral ends on 31 December 2026 without one;
+/// Mistral Small, which Mistral also describes as a coding model, takes its place.
+/// Source: https://docs.mistral.ai/models/overview
 pub fn model(wanted: &str) -> &'static str {
     let wanted = match wanted {
         "pixtral-12b-latest" => "ministral-14b-latest",
@@ -38,11 +38,6 @@ pub fn model(wanted: &str) -> &'static str {
 
 pub fn name(model: &str) -> &'static str {
     MODELS.iter().find(|(id, _)| *id == model).map_or("Mistral", |(_, name)| name)
-}
-
-/// The model for a question that may come with a picture.
-pub fn fitting(model: &'static str, picture: bool) -> &'static str {
-    if picture && model == "codestral-latest" { VISION } else { model }
 }
 
 pub struct Picture {
@@ -163,8 +158,8 @@ mod tests {
     #[test]
     fn retired_models_have_successors() {
         assert_eq!((model("pixtral-12b-latest"), model("pixtral-large-latest")), ("ministral-14b-latest", "mistral-medium-latest"));
-        assert_eq!((model(""), model("gone"), model("codestral-latest")), (DEFAULT, DEFAULT, "codestral-latest"));
-        assert_eq!((fitting("codestral-latest", true), fitting("codestral-latest", false)), (VISION, "codestral-latest"));
+        assert_eq!((model(""), model("gone"), model("codestral-latest")), (DEFAULT, DEFAULT, DEFAULT));
+        assert_eq!(model("mistral-large-latest"), "mistral-large-latest");
     }
 
     #[test]

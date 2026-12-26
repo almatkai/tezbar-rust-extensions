@@ -27,10 +27,12 @@ without a window, `src/stream.rs` reads answers piece by piece, `src/programs.rs
 
 ## Different from the originals
 
-- mistral: Pixtral 12B ended on 31 December 2025 and Pixtral Large on 31 May 2026. The two choices stay valid and
-  now use Ministral 14B and Mistral Medium. Codestral cannot see pictures, so a question with a picture goes to Mistral Small.
-- advanced-speech-to-text: the default is `gpt-transcribe`. `whisper-1` and `gpt-4o-transcribe` can still be chosen, but
-  OpenAI switches them off on 26 February 2027. Texts are formatted by `gpt-6-luna` in place of `gpt-4o-mini`.
+- mistral: Pixtral 12B ended on 31 December 2025, Pixtral Large on 31 May 2026, and Codestral ends on 31 December 2026.
+  They are no longer offered. A saved choice now uses Ministral 14B, Mistral Medium and Mistral Small. Mistral names
+  no successor for Codestral, but describes Mistral Small as a coding model, too.
+- advanced-speech-to-text: speech always goes to `gpt-transcribe`, because OpenAI switches `whisper-1` and
+  `gpt-4o-transcribe` off on 26 February 2027. The settings for the model and the temperature, which only those took,
+  are gone. Texts are formatted by `gpt-6-luna` in place of `gpt-4o-mini`.
 - dash-off: the original uses the Google client of Raycast. Here the user needs one, and `email-selected-text` says so when it is
   missing. It does not open the form by itself.
 - getsound uses the system's own player, so nothing has to be installed.
@@ -49,8 +51,7 @@ without a window, `src/stream.rs` reads answers piece by piece, `src/programs.rs
 - lastpass: a copied password can stay in the clipboard history, because the app has no hidden way to copy.
 - rsync-commands: variables that the command before sets are not visible to rsync, SSH cannot ask for a password, and
   wildcards are filled in only on macOS.
-- mistral: takes only what is in the clipboard now, not the clipboard history, and no HEIC pictures. `codestral-latest`
-  ends on 31 December 2026, and Mistral names no successor. After that the extension asks to choose another model.
+- mistral: takes only what is in the clipboard now, not the clipboard history, and no HEIC pictures.
 - advanced-speech-to-text: a recording is at most 13 minutes long, because OpenAI takes files up to 25 MB.
 - dash-off sends plain text only.
 - getsound: when the next track cannot be loaded for some minutes, the music ends without a message.

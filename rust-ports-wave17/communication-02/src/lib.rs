@@ -67,7 +67,10 @@ impl Extension for Adapter {
     }
 
     fn version(&self) -> &'static str {
-        env!("CARGO_PKG_VERSION")
+        match self.0 {
+            "slack-summarizer" => "0.1.1",
+            _ => env!("CARGO_PKG_VERSION"),
+        }
     }
 
     fn commands(&self) -> &'static [&'static str] {

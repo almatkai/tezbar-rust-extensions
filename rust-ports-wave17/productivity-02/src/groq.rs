@@ -22,10 +22,9 @@ struct Model {
     price: (f64, f64),
 }
 
-const MODELS: [Model; 4] = [
-    Model { id: "openai/gpt-oss-120b", name: "GPT OSS 120B", price: (0.15, 0.6) },
-    Model { id: "openai/gpt-oss-20b", name: "GPT OSS 20B", price: (0.075, 0.3) },
-    Model { id: "qwen/qwen3.6-27b", name: "Qwen 3.6 27B", price: (0.6, 3.0) },
+const MODELS: [Model; 3] = [
+    Model { id: "openai/gpt-oss-120b", name: "GPT OSS 120B", price: (0.33, 0.71) },
+    Model { id: "openai/gpt-oss-20b", name: "GPT OSS 20B", price: (0.17, 0.36) },
     Model { id: "qwen/qwen3.8-27b", name: "Qwen 3.8 27B", price: (0.8, 4.0) },
 ];
 
@@ -62,15 +61,20 @@ fn known(id: &str) -> Option<&'static Model> {
 }
 
 /// The model of a command. "global" means the one for all commands. So does a model that Groq no
-/// longer has: the default of the coding command is one.
+/// longer has: the default of the coding command is one. Only Qwen 3.6 has a named successor.
+/// Source: https://console.groq.com/docs/deprecations
 fn model(payload: &Value, own: &str) -> &'static str {
-    [own, "model"].iter().find_map(|name| known(&kit::preference(payload, name))).unwrap_or(&MODELS[0]).id
+    let saved = |name: &&str| match kit::preference(payload, name).as_str() {
+        "qwen/qwen3.6-27b" => known("qwen/qwen3.8-27b"),
+        id => known(id),
+    };
+    [own, "model"].iter().find_map(saved).unwrap_or(&MODELS[0]).id
 }
 
 fn refusal(status: u16, body: &Value) -> Option<Fault> {
     let code = ui::text(&body["error"], "code");
     if status == 404 || matches!(code, "model_not_found" | "model_decommissioned") {
-        return Some("Groq no longer offers this model. Choose another one in the extension settings.".into());
+        return Some("Groq no longer offers this model. Change \"Model\" in the extension settings.".into());
     }
     None
 }
@@ -514,7 +518,8 @@ mod tests {
         let of = |own: &str, all: &str| model(&json!({"preferences": {"model_coding": own, "model": all}}), "model_coding");
         assert_eq!(of("codellama-70b-instruct", "qwen/qwen3.8-27b"), "qwen/qwen3.8-27b");
         assert_eq!(of("global", "openai/gpt-oss-20b"), "openai/gpt-oss-20b");
-        assert_eq!(of("qwen/qwen3.6-27b", "openai/gpt-oss-20b"), "qwen/qwen3.6-27b");
+        assert_eq!(of("qwen/qwen3.6-27b", "openai/gpt-oss-20b"), "qwen/qwen3.8-27b");
+        assert_eq!(of("global", "qwen/qwen3.6-27b"), "qwen/qwen3.8-27b");
         assert_eq!(of("", "old"), "openai/gpt-oss-120b");
     }
 
@@ -530,7 +535,9 @@ mod tests {
     #[test]
     fn costs_follow_the_price_list() {
         let usage = json!({"prompt_tokens": 1_000_000, "completion_tokens": 500_000});
-        assert!((cost("openai/gpt-oss-120b", &usage).unwrap() - 0.45).abs() < 1e-9);
+        for (model, dollars) in [("openai/gpt-oss-120b", 0.685), ("openai/gpt-oss-20b", 0.35), ("qwen/qwen3.8-27b", 2.8)] {
+            assert!((cost(model, &usage).unwrap() - dollars).abs() < 1e-9, "{model}");
+        }
         assert_eq!(cost("openai/gpt-oss-120b", &json!({"prompt_tokens": -5})), None);
         assert_eq!(cost("other", &usage), None);
     }

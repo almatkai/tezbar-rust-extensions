@@ -28,7 +28,8 @@ finds the browser tab and `src/html.rs` (wave 14) turns HTML into Markdown.
   `gpt-6.1-terra`, `gpt-6.2-sol` and `gpt-6.3-astra`, and a field for any other model ID. Models from GPT-5 on ignore temperature, top P and the penalties, which the form says.
   Source: https://developers.openai.com/api/docs/deprecations
 - claude: the list of models comes from the account. Claude 4.7 and later refuse a temperature, so it is sent only to
-  older models. The default model may write 16,000 tokens, because its thinking counts.
+  older models. The default model may write 16,000 tokens, because its thinking counts. A saved model that Anthropic
+  has retired is replaced by the successor Anthropic names.
 - browser-ai: OpenRouter no longer has the default model of the original. The default is `google/gemma-4-31b-it:free`,
   and the result shows the name of the model.
 - browser-ai: `youtube` gets the captions the way YouTube's Android app does, because the captions of the web page

@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.mistral",
   "slug": "mistral",
   "name": "Mistral",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ask Mistral AI with your own API key, continue earlier conversations and set a system prompt.",
   "author": "colinlienard",
   "icon": "resources/icon.png",
@@ -105,18 +105,6 @@
         {
           "title": "Ministral 14B",
           "value": "ministral-14b-latest"
-        },
-        {
-          "title": "Codestral (code)",
-          "value": "codestral-latest"
-        },
-        {
-          "title": "Pixtral 12B (now Ministral 14B)",
-          "value": "pixtral-12b-latest"
-        },
-        {
-          "title": "Pixtral Large (now Mistral Medium)",
-          "value": "pixtral-large-latest"
         }
       ]
     }

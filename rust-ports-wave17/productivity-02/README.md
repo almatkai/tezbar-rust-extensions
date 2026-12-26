@@ -27,7 +27,7 @@ published in August 2023. `raycast-gemini`, already ported, does the same job wi
 
 ## Different from the originals
 
-- Models that no longer exist are replaced: in groq by the models it offers now, in read-ai by `gpt-6.1-terra`,
+- Models that no longer exist are replaced: in groq by the models it offers now (a saved Qwen 3.6 by Qwen 3.8), in read-ai by `gpt-6.1-terra`,
   `gpt-6.2-sol` and, for pictures, `gpt-6-luna`, in tl-dr-ai-summary-tool by `glm-4.7-flash`.
 - OpenAI ends `tts-1` on 6 January 2027. When OpenAI no longer knows it, openai-speak and read-ai repeat the
   request with `gpt-audio-1.5`.

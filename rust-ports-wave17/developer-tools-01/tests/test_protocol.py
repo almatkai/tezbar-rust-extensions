@@ -604,14 +604,15 @@ def test_copilot_new_task(data):
         form = press(port, session, port.search(session, ""), "Create Task Here", "a/c")
         assert fields(form)["branch"]["defaultValue"] == "main" and "otherBranch" in fields(form)
         choices = [o["title"] for o in items(form, "Form.Dropdown.Item")]
-        assert "Docs writer" in choices and "Claude Sonnet 4.6" in choices, choices
+        assert "Docs writer" in choices and "GPT-5.3-Codex" in choices, choices
+        assert not {"Claude Sonnet 4.6", "GPT-5.4", "GPT-5.2-Codex"} & set(choices), "GitHub has retired them"
         form = press(port, session, form, "Create Task", prompt=" ", branch="main")
         assert fields(form)["prompt"]["error"] and not made
-        given = {"prompt": "Почини 😀", "branch": "main", "otherBranch": "wip", "customAgent": "docs", "model": "gpt-5.4"}
+        given = {"prompt": "Почини 😀", "branch": "main", "otherBranch": "wip", "customAgent": "docs", "model": "gpt-5.3-codex"}
         form = press(port, session, form, "Create Task", **given)
         assert "coding agent" in json.dumps(form["effects"]) and fields(form)["prompt"]["defaultValue"] == "Почини 😀"
         view = press(port, session, form, "Create Task", **given)
-        assert made[-1] == {"prompt": "Почини 😀", "create_pull_request": False, "base_ref": "wip", "model": "gpt-5.4", "custom_agent": "docs"}
+        assert made[-1] == {"prompt": "Почини 😀", "create_pull_request": False, "base_ref": "wip", "model": "gpt-5.3-codex", "custom_agent": "docs"}
         press(port, session, view, "Open in Browser")
         assert opened(port) == ["https://github.com/a/c/tasks/task%209"]
         _, view = port.open("create-task", preferences=COPILOT)

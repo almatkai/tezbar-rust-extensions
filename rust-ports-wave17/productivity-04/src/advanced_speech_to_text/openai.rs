@@ -11,18 +11,17 @@ const SPEECH: &str = "https://api.openai.com/v1/audio/transcriptions";
 const CHAT: &str = "https://api.openai.com/v1/chat/completions";
 /// OpenAI's successor of gpt-4o-mini, which the original used.
 const WRITER: &str = "gpt-6-luna";
-/// The newest model for speech. OpenAI switches the two others off on 2027-02-26.
-pub const DEFAULT: &str = "gpt-transcribe";
-const OLDER: [&str; 2] = ["gpt-4o-transcribe", "whisper-1"];
+/// The only model for recordings that stays: OpenAI switches `gpt-4o-transcribe` and `whisper-1`, which
+/// version 0.1.0 also offered, off on 2027-02-26. It takes no temperature.
+/// Source: https://developers.openai.com/api/docs/deprecations
+const LISTENER: &str = "gpt-transcribe";
 
 /// What the settings say about both requests.
 #[derive(Clone)]
 pub struct Options {
     key: String,
-    pub model: &'static str,
     language: String,
     prompt: String,
-    temperature: String,
     /// The user's own instructions for e-mail, Slack and reports.
     own: [String; 3],
 }
@@ -30,28 +29,20 @@ pub struct Options {
 impl Options {
     pub fn new(payload: &Value) -> Result<Self, String> {
         let of = |name: &str| kit::preference(payload, name);
-        let (language, temperature) = (of("language"), of("temperature"));
-        let number = temperature.parse::<f64>().unwrap_or(0.0).clamp(0.0, 1.0);
+        let language = of("language");
         Ok(Self {
             key: kit::key(payload, "openaiApiKey", "OpenAI API key")?,
-            model: OLDER.into_iter().find(|model| *model == of("model")).unwrap_or(DEFAULT),
             language: if language == "auto" { String::new() } else { language },
             prompt: of("prompt"),
-            temperature: number.to_string(),
             own: [of("customPromptEmail"), of("customPromptSlack"), of("customPromptReport")],
         })
     }
 
-    /// The fields that go with the sound. The newest model has other ones than its predecessors.
+    /// The fields that go with the sound.
     fn fields(&self) -> Vec<(&'static str, String)> {
-        let mut out = vec![("model", self.model.to_owned())];
-        let newest = self.model == DEFAULT;
-        if !newest {
-            out.push(("response_format", "json".into()));
-            out.push(("temperature", self.temperature.clone()));
-        }
+        let mut out = vec![("model", LISTENER.to_owned())];
         if !self.language.is_empty() {
-            out.push((if newest { "languages[]" } else { "language" }, self.language.clone()));
+            out.push(("languages[]", self.language.clone()));
         }
         if !self.prompt.is_empty() {
             out.push(("prompt", self.prompt.clone()));
@@ -78,6 +69,10 @@ fn refusal(reply: &Reply, options: &Options) -> Fault {
         429 if body["error"]["code"] == "insufficient_quota" => "Your OpenAI account has no credit left.".into(),
         429 => "OpenAI is receiving too many requests. Wait a moment and try again.".into(),
         413 => "The recording is too large for OpenAI.".into(),
+        // The models are not in the settings, because there is only one for each task.
+        _ if body["error"]["code"] == "model_not_found" => {
+            format!("OpenAI no longer has a model that this extension needs. Look for an update of Advanced Speech to Text. OpenAI said: {told}").into()
+        }
         500.. => format!("OpenAI has a problem of its own (error {}). Try again later.", reply.status).into(),
         status if told.is_empty() => format!("OpenAI refused the request (error {status}).").into(),
         _ => format!("OpenAI said: {told}").into(),
@@ -123,16 +118,11 @@ mod tests {
     }
 
     #[test]
-    fn each_model_gets_its_own_fields() {
-        let all = json!({"model": "gpt-transcribe", "language": "ru", "prompt": " Тезбар ", "temperature": "0.5"});
-        let newest = options(all.clone()).fields();
-        assert_eq!(newest, [("model", "gpt-transcribe".to_owned()), ("languages[]", "ru".into()), ("prompt", "Тезбар".into())]);
-        let mut old = all;
-        old["model"] = json!("whisper-1");
-        let old = options(old).fields();
-        assert!(old.contains(&("temperature", "0.5".into())) && old.contains(&("language", "ru".into())));
-        let plain = options(json!({"model": "?", "language": "auto", "temperature": "NaN"}));
-        assert_eq!(plain.fields(), [("model", DEFAULT.to_owned())]);
+    fn older_choices_do_not_change_the_request() {
+        // Settings that version 0.1.0 had.
+        let old = options(json!({"model": "whisper-1", "language": "ru", "prompt": " Тезбар ", "temperature": "0.5"}));
+        assert_eq!(old.fields(), [("model", "gpt-transcribe".to_owned()), ("languages[]", "ru".into()), ("prompt", "Тезбар".into())]);
+        assert_eq!(options(json!({"language": "auto"})).fields(), [("model", "gpt-transcribe".to_owned())]);
         assert!(Options::new(&json!({})).is_err());
     }
 
@@ -151,6 +141,7 @@ mod tests {
         assert!(said(401, told.clone()).key && !said(401, told.clone()).text.contains("sk-1"));
         assert_eq!(said(400, told.clone()).text, "OpenAI said: Bad [hidden] key");
         assert!(said(429, told).text.contains("credit") && said(429, Value::Null).text.contains("too many"));
+        assert!(said(404, json!({"error": {"code": "model_not_found", "message": "x"}})).text.contains("Look for an update"));
         assert!(said(502, Value::Null).text.contains("502") && said(404, json!([])).text.contains("404"));
     }
 }

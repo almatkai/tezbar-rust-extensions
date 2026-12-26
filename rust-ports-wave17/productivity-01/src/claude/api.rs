@@ -138,6 +138,21 @@ pub fn takes_temperature(id: &str) -> bool {
     (1..=4).contains(&generation(id).0) && generation(id) < (4, 7)
 }
 
+/// The model Anthropic names in place of one it has retired. An account no longer lists those, but a
+/// model the user saved may still name one.
+/// Source: https://platform.claude.com/docs/en/about-claude/model-deprecations
+fn successor(id: &str) -> &str {
+    let dated = id.rsplit_once('-').filter(|(_, date)| date.len() == 8 && date.bytes().all(|b| b.is_ascii_digit()));
+    match dated.map_or(id, |(name, _)| name) {
+        "claude-opus-4-5" => "claude-opus-5-6",
+        "claude-sonnet-4-5" => "claude-sonnet-5-6",
+        "claude-opus-4-1" | "claude-opus-4" | "claude-3-opus" => "claude-opus-4-8",
+        "claude-sonnet-4" | "claude-3-7-sonnet" | "claude-3-5-sonnet" | "claude-3-sonnet" => "claude-sonnet-5-5",
+        "claude-3-5-haiku" | "claude-3-haiku" => "claude-haiku-4-5-20251001",
+        _ => id,
+    }
+}
+
 fn body(question: &Question, model: &Model, skip: usize) -> Value {
     let mut messages = vec![];
     for (asked, answered) in question.before.iter().skip(skip) {
@@ -223,9 +238,13 @@ pub async fn answer(ctx: ExtensionContext, run: Arc<Run>, question: Question) ->
         return Err(fault);
     }
     let wanted = ui::text(&question.model, "option");
-    let listed = if wanted.is_empty() { available.first() } else { available.iter().find(|m| m.id == wanted) };
+    let find = |id: &str| available.iter().find(|m| m.id == id);
+    let listed = if wanted.is_empty() { available.first() } else { find(wanted).or_else(|| find(successor(wanted))) };
     // A model that is not in the list may still answer; the service decides.
-    let model = listed.cloned().unwrap_or_else(|| Model { id: wanted.into(), name: wanted.into(), reads: MANY, writes: 4096 });
+    let model = listed.cloned().unwrap_or_else(|| {
+        let id = successor(wanted);
+        Model { id: id.into(), name: id.into(), reads: MANY, writes: 4096 }
+    });
     run.add("model", model.name.as_str());
     let skip = too_many(&question, &model).await;
     let mut body = body(&question, &model, skip);
@@ -273,6 +292,15 @@ mod tests {
         }
         for id in ["claude-opus-4-7", "claude-opus-5", "claude-sonnet-5-6", "claude-fable-5-2", "claude-next", ""] {
             assert!(!takes_temperature(id), "{id}");
+        }
+    }
+
+    #[test]
+    fn only_retired_models_have_a_successor() {
+        assert_eq!(successor("claude-sonnet-4-5-20250929"), "claude-sonnet-5-6");
+        assert_eq!((successor("claude-opus-4-20250514"), successor("claude-opus-4-1")), ("claude-opus-4-8", "claude-opus-4-8"));
+        for id in ["claude-opus-4-6", "claude-sonnet-4-6", "claude-haiku-4-5-20251001", "claude-next", ""] {
+            assert_eq!(successor(id), id);
         }
     }
 

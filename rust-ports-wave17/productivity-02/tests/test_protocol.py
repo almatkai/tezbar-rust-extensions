@@ -219,7 +219,7 @@ def test_groq_works_on_the_selected_text(data):
                                                 {"role": "user", "content": "selected_text:\n Hello *you* "}], command
             assert (sent["body"]["model"], sent["body"]["stream"]) == ("openai/gpt-oss-120b", True)
             facts = labels(view["root"])
-            assert (facts["Model"], facts["Question Tokens"], facts["Cost"]) == ("GPT OSS 120B", "1000", "$0.000450")
+            assert (facts["Model"], facts["Question Tokens"], facts["Cost"]) == ("GPT OSS 120B", "1000", "$0.000685")
             private(port, view)
         do(port, session, view, "Copy Answer")
         assert "Pasted" in notice(do(port, session, view, "Paste Answer"))
@@ -234,7 +234,8 @@ def test_groq_answers_again_with_other_settings(data):
         view = until(port, session)
         assert markdown(view) == "One" and labels(view["root"]) == {}
         models = do(port, session, view, "Answer With Another Model")
-        assert "Current" in texts(row(models, "Qwen 3.6 27B")) and len(items(models)) == 4
+        # The saved model ended in September 2026.
+        assert "Current" in texts(row(models, "Qwen 3.8 27B")) and len(items(models)) == 3
         # The list stays while nothing was chosen.
         assert port.refresh(session)["mode"] == "unchanged"
         view = port.act(session, models["root"]["props"]["backActionId"])
@@ -249,7 +250,7 @@ def test_groq_answers_again_with_other_settings(data):
         view = until(port, session)
         assert markdown(view).startswith("Three") and "cut off" in markdown(view)
     assert [(s["body"]["model"], s["body"]["temperature"], s["body"]["stream"]) for s in seen] == [
-        ("qwen/qwen3.6-27b", 0.8, False), ("openai/gpt-oss-20b", 0.8, False), ("openai/gpt-oss-20b", 0.2, False)]
+        ("qwen/qwen3.8-27b", 0.8, False), ("openai/gpt-oss-20b", 0.8, False), ("openai/gpt-oss-20b", 0.2, False)]
 
 
 def test_groq_failures_are_readable_and_end(data):

@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.claude",
   "slug": "claude",
   "name": "Claude",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Ask Claude with your own API key, continue conversations, keep good answers and set up your own models.",
   "author": "florisdobber",
   "icon": "resources/icon.png",

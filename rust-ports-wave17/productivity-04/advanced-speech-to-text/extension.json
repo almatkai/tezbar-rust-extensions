@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.advanced-speech-to-text",
   "slug": "advanced-speech-to-text",
   "name": "Advanced Speech to Text",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Dictate with your own OpenAI key and get plain text, a chat message, an email or a report. Needs SoX.",
   "author": "inakitajes",
   "icon": "resources/icon.png",
@@ -58,28 +58,6 @@
       "required": true,
       "title": "OpenAI API Key",
       "description": "Your key from platform.openai.com. Recordings are sent to OpenAI."
-    },
-    {
-      "name": "model",
-      "type": "dropdown",
-      "required": false,
-      "default": "gpt-transcribe",
-      "title": "Speech Model",
-      "description": "The model that turns speech into text. OpenAI ends the two older ones on 2027-02-26.",
-      "data": [
-        {
-          "title": "GPT Transcribe (newest)",
-          "value": "gpt-transcribe"
-        },
-        {
-          "title": "GPT-4o Transcribe",
-          "value": "gpt-4o-transcribe"
-        },
-        {
-          "title": "Whisper",
-          "value": "whisper-1"
-        }
-      ]
     },
     {
       "name": "language",
@@ -141,36 +119,6 @@
       "required": false,
       "title": "Custom Prompt",
       "description": "Names, terms or context that help OpenAI understand you"
-    },
-    {
-      "name": "temperature",
-      "type": "dropdown",
-      "required": false,
-      "default": "0",
-      "title": "Temperature",
-      "description": "Only for the two older models: how freely they interpret unclear speech",
-      "data": [
-        {
-          "title": "0 (strict)",
-          "value": "0"
-        },
-        {
-          "title": "0.2",
-          "value": "0.2"
-        },
-        {
-          "title": "0.5",
-          "value": "0.5"
-        },
-        {
-          "title": "0.8",
-          "value": "0.8"
-        },
-        {
-          "title": "1.0 (free)",
-          "value": "1.0"
-        }
-      ]
     },
     {
       "name": "customPromptEmail",

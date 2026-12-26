@@ -55,7 +55,10 @@ impl Extension for Adapter {
     }
 
     fn version(&self) -> &'static str {
-        env!("CARGO_PKG_VERSION")
+        match self.0 {
+            "advanced-speech-to-text" | "mistral" => "0.1.1",
+            _ => env!("CARGO_PKG_VERSION"),
+        }
     }
 
     fn commands(&self) -> &'static [&'static str] {

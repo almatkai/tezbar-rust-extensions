@@ -3,7 +3,7 @@
   "id": "com.tezbar.native.github-copilot",
   "slug": "github-copilot",
   "name": "GitHub Copilot",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Gives tasks and issues to the GitHub Copilot coding agent, shows how they go and what your plan has left.",
   "author": "timrogers",
   "icon": "resources/icon.png",
