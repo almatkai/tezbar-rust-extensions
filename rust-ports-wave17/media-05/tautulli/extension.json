@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tautulli",
+  "slug": "tautulli",
+  "name": "Tautulli",
+  "version": "0.1.0",
+  "description": "See who is watching your Plex server right now, and how it is streamed.",
+  "author": "joshandromidas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tautulli/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view-tautulli-streams",
+      "title": "View Tautulli Streams",
+      "description": "Lists the active streams and keeps them up to date",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": 3000,
+      "launcher": {
+        "id": "extcmd:raycast.tautulli:view-tautulli-streams",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "tautulliUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Tautulli URL",
+      "description": "Where your Tautulli runs, with http:// or https:// and the port.",
+      "placeholder": "http://192.168.0.123:8181"
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Tautulli API Key",
+      "description": "Shown in Tautulli under Settings > Web Interface > API.",
+      "placeholder": "***************"
+    }
+  ],
+  "replaces": [
+    "raycast.tautulli",
+    "c30618c6-1cc2-459f-9c07-c51bb249552c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.foundry-cast-cli",
+  "slug": "foundry-cast-cli",
+  "name": "Foundry Cast CLI",
+  "version": "0.1.0",
+  "description": "Run cast from Foundry: decode calldata, read the chain, sign and verify messages, compute addresses. Needs Foundry.",
+  "author": "merklefruit",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/foundry-cast-cli/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Foundry Cast",
+      "subtitle": "CLI for Ethereum developers",
+      "description": "Forms for the commands of Foundry's program cast",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.foundry-cast-cli:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "AlchemyAPIKey",
+      "type": "password",
+      "required": true,
+      "title": "Alchemy API Key",
+      "description": "A key from alchemy.com. Commands that read the chain ask Alchemy's nodes with it."
+    }
+  ],
+  "replaces": [
+    "raycast.foundry-cast-cli",
+    "bac34ae2-d728-4a68-91a1-3e2a121e58ea"
+  ],
+  "capabilities": ["clipboard.write", "dialog.confirm", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.certificate-viewer",
+  "slug": "certificate-viewer",
+  "name": "Certificate Viewer",
+  "version": "0.1.0",
+  "description": "Read the X.509 certificates in your clipboard, or fetch and inspect those of a server.",
+  "author": "gamerslouis",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/certificate-viewer/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "decode-certificate",
+      "title": "Decode Certificate",
+      "description": "Read the certificates in the clipboard",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.certificate-viewer:decode-certificate",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "download-certificate",
+      "title": "Download Certificate",
+      "description": "Fetch the certificates that a server shows",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.certificate-viewer:download-certificate",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.certificate-viewer",
+    "b313a1f5-4111-4e08-bb40-ab7ca304ea2b"
+  ],
+  "capabilities": ["clipboard.read", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.arc-helper",
+  "slug": "arc-helper",
+  "name": "Arc Helper",
+  "version": "0.1.0",
+  "description": "A companion for the game ARC Raiders: items, enemies, quests, traders, event times, maps and your blueprints.",
+  "author": "pcho",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/arc-helper/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-items",
+      "title": "Search Items",
+      "subtitle": "Arc Helper",
+      "description": "Find an item and see how to craft, recycle or find it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.arc-helper:search-items",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-arcs",
+      "title": "Search ARCs",
+      "subtitle": "Arc Helper",
+      "description": "The ARC machines and what they drop",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.arc-helper:search-arcs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-quests",
+      "title": "Search Quests",
+      "subtitle": "Arc Helper",
+      "description": "Quests with their goals, needed items and rewards",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.arc-helper:search-quests",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "event-timers",
+      "title": "Event Timers",
+      "subtitle": "Arc Helper",
+      "description": "Events that run now or start soon, by map",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.arc-helper:event-timers",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "traders",
+      "title": "Browse Traders",
+      "subtitle": "Arc Helper",
+      "description": "What each trader sells, and Ermal's barter offers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.arc-helper:traders",
+        "recommendation": 0
+      },
+      "refreshMs": 60000
+    },
+    {
+      "name": "open-map",
+      "title": "Open Map",
+      "subtitle": "Arc Helper",
+      "description": "Open an interactive map of the game in the browser",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.arc-helper:open-map",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "blueprints",
+      "title": "My Blueprints",
+      "subtitle": "Arc Helper",
+      "description": "Mark the blueprints you have and count duplicates",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.arc-helper:blueprints",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.arc-helper",
+    "25d8595b-757b-40f8-9d1b-17b79edabdf7"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

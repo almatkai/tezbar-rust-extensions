@@ -1,0 +1,133 @@
+[
+  {
+    "slug": "certificate-viewer",
+    "storeId": "b313a1f5-4111-4e08-bb40-ab7ca304ea2b",
+    "storeUrl": "https://www.raycast.com/gamerslouis/certificate-viewer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/certificate-viewer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "decode-certificate": "view",
+      "download-certificate": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "foundry-cast-cli",
+    "storeId": "bac34ae2-d728-4a68-91a1-3e2a121e58ea",
+    "storeUrl": "https://www.raycast.com/merklefruit/foundry-cast-cli",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/foundry-cast-cli/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rayterm",
+    "storeId": "371d1d8e-6036-4610-aef7-0fda6221c504",
+    "storeUrl": "https://www.raycast.com/EvanZhouDev/rayterm",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rayterm/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "open-rayterm": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "watchkey",
+    "storeId": "8c5c04e2-40dc-4809-817b-c42c8f3f9f71",
+    "storeUrl": "https://www.raycast.com/etheirystech/watchkey",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/watchkey/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "set-key": "view",
+      "get-key": "view",
+      "delete-key": "view",
+      "update-key": "view",
+      "import-key": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "orca",
+    "storeId": "94e48e57-4582-4e9c-88dd-62f1c38e81df",
+    "storeUrl": "https://www.raycast.com/dmitry_s/orca",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/orca/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-agents": "view",
+      "agents-summary": "no-view",
+      "add-prompt": "view",
+      "run-prompt": "no-view",
+      "ask-bot": "view",
+      "ask-default-bot": "view",
+      "list-automations": "view",
+      "list-projects": "view",
+      "search-sessions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "supabase",
+    "storeId": "a726f233-8c25-42cb-8c2b-19882bcf8d9e",
+    "storeUrl": "https://www.raycast.com/keito4/supabase",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/supabase/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tembo",
+    "storeId": "ba7dc7e3-6df6-4481-96b3-18a40eecbbf9",
+    "storeUrl": "https://www.raycast.com/tembo/tembo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tembo/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-task": "view",
+      "view-tasks": "view",
+      "menubar-tasks": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "create-task",
+      "view-tasks"
+    ]
+  },
+  {
+    "slug": "storybook-launcher",
+    "storeId": "bd466826-aa72-4bb2-9c96-5f641633dedb",
+    "storeUrl": "https://www.raycast.com/vrn/storybook-launcher",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/storybook-launcher/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

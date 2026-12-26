@@ -1,0 +1,214 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fantasy-premier-league-rankings",
+  "slug": "fantasy-premier-league-rankings",
+  "name": "Fantasy Premier League",
+  "version": "0.1.0",
+  "description": "Follow your Fantasy Premier League team: live points, leagues, fixtures, players and prices.",
+  "author": "hwb",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fantasy-premier-league-rankings/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "my-team",
+      "title": "My Team",
+      "subtitle": "Fantasy Premier League",
+      "description": "Your players and their points this gameweek, as a list or on a pitch",
+      "mode": "view",
+      "keywords": [
+        "fpl"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fantasy-premier-league-rankings:my-team",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "price-changes",
+      "title": "Price Changes",
+      "subtitle": "Fantasy Premier League",
+      "description": "Players whose price may go up or down soon",
+      "mode": "view",
+      "keywords": [
+        "fpl"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fantasy-premier-league-rankings:price-changes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "players",
+      "title": "Search Players",
+      "subtitle": "Fantasy Premier League",
+      "description": "Find a player and compare price, form and next matches",
+      "mode": "view",
+      "keywords": [
+        "fpl"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fantasy-premier-league-rankings:players",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "fixtures",
+      "title": "Fixtures",
+      "subtitle": "Fantasy Premier League",
+      "description": "Matches and results of each gameweek and how hard they are",
+      "mode": "view",
+      "keywords": [
+        "fpl"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fantasy-premier-league-rankings:fixtures",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "Gameweek History",
+      "subtitle": "Fantasy Premier League",
+      "description": "How your team did in every gameweek of the season",
+      "mode": "view",
+      "keywords": [
+        "fpl"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fantasy-premier-league-rankings:history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "rankings",
+      "title": "Mini-Leagues",
+      "subtitle": "Fantasy Premier League",
+      "description": "Your classic leagues and their tables",
+      "mode": "view",
+      "keywords": [
+        "fpl",
+        "rankings"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fantasy-premier-league-rankings:rankings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Live Points in Menu Bar",
+      "subtitle": "Fantasy Premier League",
+      "description": "Keep your points of the gameweek in the menu bar",
+      "mode": "menu-bar",
+      "keywords": [
+        "fpl"
+      ],
+      "interval": "15m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fantasy-premier-league-rankings:menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-team",
+      "title": "Open My Team",
+      "subtitle": "Fantasy Premier League",
+      "description": "Open your team on the FPL website",
+      "mode": "no-view",
+      "keywords": [
+        "fpl"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.fantasy-premier-league-rankings:open-team",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "userTeamId",
+      "type": "textfield",
+      "required": false,
+      "title": "Team ID",
+      "description": "The number after /entry/ in the address of your Points page. Leave it empty and the commands ask for it once."
+    }
+  ],
+  "replaces": [
+    "raycast.fantasy-premier-league-rankings",
+    "d6306449-6167-44f8-9140-04ac7b6f68ab"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

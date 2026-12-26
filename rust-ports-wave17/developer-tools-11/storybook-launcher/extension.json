@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.storybook-launcher",
+  "slug": "storybook-launcher",
+  "name": "Storybook Launcher",
+  "version": "0.1.0",
+  "description": "Search the stories of your published Storybooks and open them in the browser.",
+  "author": "vrn",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/storybook-launcher/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Storybook",
+      "description": "Find a story and open it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.storybook-launcher:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.storybook-launcher",
+    "bd466826-aa72-4bb2-9c96-5f641633dedb"
+  ],
+  "capabilities": ["clipboard.write", "dialog.confirm", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

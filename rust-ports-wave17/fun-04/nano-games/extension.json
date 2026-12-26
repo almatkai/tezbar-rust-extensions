@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nano-games",
+  "slug": "nano-games",
+  "name": "Nano Games",
+  "version": "0.1.0",
+  "description": "A small Snake game made of braille dots. Steer by typing WASD or HJKL.",
+  "author": "alexi.build",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nano-games/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "play-nano-snake",
+      "title": "Play Nano Snake",
+      "description": "Play Snake. Type W, A, S, D or H, J, K, L to turn.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.nano-games:play-nano-snake",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.nano-games",
+    "1f7d1938-1a2d-4a76-a811-ee13efd95b08"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

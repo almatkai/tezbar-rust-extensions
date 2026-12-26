@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ideate",
+  "slug": "ideate",
+  "name": "Ideate",
+  "version": "0.1.0",
+  "description": "Start projects from presets: a folder is made, your command runs in it and your editor opens it.",
+  "author": "B9O2",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ideate/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-project",
+      "title": "Create Project",
+      "description": "Makes a project from one of your presets",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.ideate:create-project",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-init-preset",
+      "title": "Add Preset",
+      "description": "Saves a folder, a command and an application for new projects",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ideate:add-init-preset",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-presets",
+      "title": "Manage Presets",
+      "description": "Lists your presets to change or delete them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ideate:manage-presets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ideate",
+    "f4f0d8df-9149-43e1-b3f2-383c8f4f835c"
+  ],
+  "capabilities": [
+    "apps.list",
+    "dialog.confirm",
+    "shell.openWithApp"
+  ],
+  "artifacts": {},
+  "files": {}
+}

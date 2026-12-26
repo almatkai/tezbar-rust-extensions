@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.productlane",
+  "slug": "productlane",
+  "name": "Productlane",
+  "version": "0.1.0",
+  "description": "Write down what a customer said and send it to your Productlane workspace.",
+  "author": "dimagrossman",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/productlane/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Submit Insight",
+      "subtitle": "Productlane",
+      "description": "Sends feedback to Productlane and copies its address",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.productlane:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "A key that may write threads. Create it in Productlane under Settings > API.",
+      "placeholder": "See https://productlane.com/settings/api"
+    },
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": true,
+      "title": "Default Email",
+      "description": "Filled in as the sender of each insight; you can change it in the form.",
+      "placeholder": "your@email.com"
+    }
+  ],
+  "replaces": [
+    "raycast.productlane",
+    "bf634595-ac2a-487b-a315-1398c74db4f0"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

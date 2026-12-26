@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.disney",
+  "slug": "disney",
+  "name": "Disney",
+  "version": "0.1.0",
+  "description": "Look up Disney characters by name, film or TV show and keep your favorites.",
+  "author": "andreaselia",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/disney/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Disney Characters",
+      "description": "Find a character and see where it appears",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.disney:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "showImages",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Show Images",
+      "description": "Shows a picture of each character in the list."
+    }
+  ],
+  "replaces": [
+    "raycast.disney",
+    "c0811857-620c-4d59-897b-acf42e5e94db"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

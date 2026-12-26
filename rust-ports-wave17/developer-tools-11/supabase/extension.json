@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.supabase",
+  "slug": "supabase",
+  "name": "Supabase",
+  "version": "0.1.0",
+  "description": "Find your Supabase projects and their database branches, open them in the dashboard and copy their references.",
+  "author": "keito4",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/supabase/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "list-projects",
+      "title": "List Projects",
+      "description": "Your projects and their branches",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.supabase:list-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "Access Token",
+      "description": "Make one at https://supabase.com/dashboard/account/tokens"
+    }
+  ],
+  "replaces": [
+    "raycast.supabase",
+    "a726f233-8c25-42cb-8c2b-19882bcf8d9e"
+  ],
+  "capabilities": ["clipboard.write", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

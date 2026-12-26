@@ -1,0 +1,160 @@
+[
+  {
+    "slug": "fantasy-premier-league-rankings",
+    "storeId": "d6306449-6167-44f8-9140-04ac7b6f68ab",
+    "storeUrl": "https://www.raycast.com/hwb/fantasy-premier-league-rankings",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fantasy-premier-league-rankings/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "my-team": "view",
+      "price-changes": "view",
+      "players": "view",
+      "fixtures": "view",
+      "history": "view",
+      "rankings": "view",
+      "menu-bar": "menu-bar",
+      "open-team": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "focus-flow",
+    "storeId": "4d897e59-2b41-4cf0-a550-8d6ccafa2df6",
+    "storeUrl": "https://www.raycast.com/Ek217/focus-flow",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/focus-flow/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-team": "view",
+      "menu-bar": "menu-bar",
+      "join-team": "view",
+      "team-settings": "view",
+      "start-session": "no-view",
+      "stop-session": "no-view",
+      "leaderboard": "view",
+      "modify-session": "view",
+      "my-stats": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fathom-analytics-stats",
+    "storeId": "f5c3c06e-2c20-45c5-89ab-88a1d01cc85e",
+    "storeUrl": "https://www.raycast.com/yannglt/fathom-analytics-stats",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fathom-analytics-stats/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "browse-pageviews": "view",
+      "browse-referrers": "view",
+      "browse-devices": "view",
+      "browse-browsers": "view",
+      "browse-countries": "view",
+      "current-visitors-menu-bar": "menu-bar",
+      "current-visitors": "no-view",
+      "open-dashboard": "no-view",
+      "open-site-settings": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "arc-helper",
+    "storeId": "25d8595b-757b-40f8-9d1b-17b79edabdf7",
+    "storeUrl": "https://www.raycast.com/pcho/arc-helper",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/arc-helper/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-items": "view",
+      "search-arcs": "view",
+      "search-quests": "view",
+      "event-timers": "view",
+      "traders": "view",
+      "open-map": "view",
+      "blueprints": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "disney",
+    "storeId": "c0811857-620c-4d59-897b-acf42e5e94db",
+    "storeUrl": "https://www.raycast.com/andreaselia/disney",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/disney/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "donut",
+    "storeId": "8eff59d2-064c-45c9-b87c-ceab29574209",
+    "storeUrl": "https://www.raycast.com/Visual-Studio-Coder/donut",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/donut/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "show-donut": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nano-games",
+    "storeId": "1f7d1938-1a2d-4a76-a811-ee13efd95b08",
+    "storeUrl": "https://www.raycast.com/alexi.build/nano-games",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nano-games/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "play-nano-snake": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cocktail-db",
+    "storeId": "e88a2290-1555-40e1-978d-6c9b13aff9a0",
+    "storeUrl": "https://www.raycast.com/xmok/cocktail-db",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cocktail-db/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-cocktail-by-name": "view",
+      "search-cocktail-by-ingredient": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "public-bug-bounty-and-vulnerability-disclosure-programs",
+    "storeId": "801943c4-86ca-4897-97e7-dd2f34acf2ed",
+    "storeUrl": "https://www.raycast.com/securibee/public-bug-bounty-and-vulnerability-disclosure-programs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/public-bug-bounty-and-vulnerability-disclosure-programs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

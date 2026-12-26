@@ -1,0 +1,216 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fathom-analytics-stats",
+  "slug": "fathom-analytics-stats",
+  "name": "Fathom Analytics Stats",
+  "version": "0.1.0",
+  "description": "See the pages, sources, devices, browsers and countries of a website in Fathom Analytics, and who is there now.",
+  "author": "yannglt",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fathom-analytics-stats/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "browse-pageviews",
+      "title": "Browse Pageviews",
+      "subtitle": "Fathom Analytics Stats",
+      "description": "The most viewed pages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics-stats:browse-pageviews",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-referrers",
+      "title": "Browse Referrers",
+      "subtitle": "Fathom Analytics Stats",
+      "description": "Where your visitors come from",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics-stats:browse-referrers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-devices",
+      "title": "Browse Devices",
+      "subtitle": "Fathom Analytics Stats",
+      "description": "Visits by kind of device",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics-stats:browse-devices",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-browsers",
+      "title": "Browse Browsers",
+      "subtitle": "Fathom Analytics Stats",
+      "description": "Visits by browser",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics-stats:browse-browsers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-countries",
+      "title": "Browse Countries",
+      "subtitle": "Fathom Analytics Stats",
+      "description": "Visits by country",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics-stats:browse-countries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "current-visitors-menu-bar",
+      "title": "Current Visitors Menu Bar",
+      "subtitle": "Fathom Analytics Stats",
+      "description": "Keep the number of people on your website in the menu bar",
+      "mode": "menu-bar",
+      "interval": "60s",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics-stats:current-visitors-menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "current-visitors",
+      "title": "Current Visitors",
+      "subtitle": "Fathom Analytics Stats",
+      "description": "Tell how many people are on your website now",
+      "mode": "no-view",
+      "interval": "60s",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics-stats:current-visitors",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-dashboard",
+      "title": "Open Dashboard",
+      "subtitle": "Fathom Analytics Stats",
+      "description": "Open the website's statistics on usefathom.com",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics-stats:open-dashboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-site-settings",
+      "title": "Open Site Settings",
+      "subtitle": "Fathom Analytics Stats",
+      "description": "Open the website's settings on usefathom.com",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom-analytics-stats:open-site-settings",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create one in Fathom under Settings, API. Reading is enough.",
+      "placeholder": "API token"
+    },
+    {
+      "name": "siteId",
+      "type": "textfield",
+      "required": true,
+      "title": "Site ID",
+      "description": "The short code of the website, shown in its settings in Fathom.",
+      "placeholder": "Site ID"
+    }
+  ],
+  "replaces": [
+    "raycast.fathom-analytics-stats",
+    "f5c3c06e-2c20-45c5-89ab-88a1d01cc85e"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

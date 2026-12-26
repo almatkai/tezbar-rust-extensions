@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tembo",
+  "slug": "tembo",
+  "name": "Tembo",
+  "version": "0.1.0",
+  "description": "Give coding tasks to Tembo's agents, and follow your tasks in a list and in the menu bar.",
+  "author": "tembo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tembo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "subtitle": "Tembo",
+      "description": "Give Tembo a new coding task",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tembo:create-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-tasks",
+      "title": "View Tasks",
+      "subtitle": "Tembo",
+      "description": "The latest tasks of your organization",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tembo:view-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menubar-tasks",
+      "title": "Tembo in Menubar",
+      "subtitle": "Tembo",
+      "description": "Shows how many tasks are active in the menu bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tembo:menubar-tasks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Tembo API Key",
+      "description": "From the Tembo dashboard: Settings, API Keys. Run Tembo in Menubar again after a change.",
+      "placeholder": "Your Tembo API key"
+    }
+  ],
+  "replaces": [
+    "raycast.tembo",
+    "ba7dc7e3-6df6-4481-96b3-18a40eecbbf9"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "apple-tv-remote",
+    "storeId": "8041c8cb-bc66-4351-a9eb-e57df23c5fd9",
+    "storeUrl": "https://www.raycast.com/camschroedes/apple-tv-remote",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/apple-tv-remote/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "remote": "view",
+      "ask": "no-view",
+      "setup": "view",
+      "launch-app": "view",
+      "play-pause": "no-view",
+      "home": "no-view",
+      "menubar": "menu-bar",
+      "up": "no-view",
+      "down": "no-view",
+      "left": "no-view",
+      "right": "no-view",
+      "select": "no-view",
+      "back": "no-view",
+      "volume-up": "no-view",
+      "volume-down": "no-view",
+      "skip-forward": "no-view",
+      "skip-back": "no-view",
+      "context-menu": "no-view",
+      "app-switcher": "no-view",
+      "control-center": "no-view",
+      "sleep": "no-view",
+      "wake": "no-view",
+      "screensaver": "no-view",
+      "type-text": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "remote-key",
+      "launch-app",
+      "play-content",
+      "power"
+    ]
+  },
+  {
+    "slug": "psn",
+    "storeId": "65769e59-d6aa-4dae-818c-9c554fced1ae",
+    "storeUrl": "https://www.raycast.com/kylinwowo/psn",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/psn/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "trophy": "no-view",
+      "recently-trophy": "view",
+      "recently-played": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "dokploy",
+    "storeId": "1ebce929-3f84-4e73-a181-da38ba1399df",
+    "storeUrl": "https://www.raycast.com/xmok/dokploy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dokploy/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "instances": "view",
+      "deploy-service": "view",
+      "deployments": "view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": [
+      "list-instances",
+      "list-projects",
+      "list-services",
+      "get-service",
+      "get-service-logs",
+      "list-deployments",
+      "get-deployment-logs",
+      "deploy-service",
+      "control-service"
+    ]
+  },
+  {
+    "slug": "ideate",
+    "storeId": "f4f0d8df-9149-43e1-b3f2-383c8f4f835c",
+    "storeUrl": "https://www.raycast.com/b9o2/ideate",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ideate/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-project": "view",
+      "add-init-preset": "view",
+      "manage-presets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "webbites",
+    "storeId": "7bf941b0-94e3-4490-a5b9-d5200cd193b3",
+    "storeUrl": "https://www.raycast.com/elias_ruiz_monserrat/webbites",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/webbites/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "webbites": "view",
+      "save-to-webbites": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tautulli",
+    "storeId": "c30618c6-1cc2-459f-9c07-c51bb249552c",
+    "storeUrl": "https://www.raycast.com/joshandromidas/tautulli",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tautulli/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view-tautulli-streams": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "productlane",
+    "storeId": "bf634595-ac2a-487b-a315-1398c74db4f0",
+    "storeUrl": "https://www.raycast.com/dimagrossman/productlane",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/productlane/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

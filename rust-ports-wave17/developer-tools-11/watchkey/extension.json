@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.watchkey",
+  "slug": "watchkey",
+  "name": "Watchkey",
+  "version": "0.1.0",
+  "description": "Keep secrets in the store of your system behind Touch ID, Apple Watch or Windows Hello. Needs the program watchkey.",
+  "author": "etheirystech",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/watchkey/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "set-key",
+      "title": "Set Key",
+      "subtitle": "Watchkey",
+      "description": "Store a new secret",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.watchkey:set-key",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-key",
+      "title": "Get Key",
+      "subtitle": "Watchkey",
+      "description": "Copy a stored secret",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.watchkey:get-key",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "delete-key",
+      "title": "Delete Key",
+      "subtitle": "Watchkey",
+      "description": "Delete a stored secret",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.watchkey:delete-key",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "update-key",
+      "title": "Update Key",
+      "subtitle": "Watchkey",
+      "description": "Give a stored secret a new value",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.watchkey:update-key",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import-key",
+      "title": "Import Key",
+      "subtitle": "Watchkey",
+      "description": "Take over an item that is already in the keychain",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS"],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.watchkey:import-key",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.watchkey",
+    "8c5c04e2-40dc-4809-817b-c42c8f3f9f71"
+  ],
+  "capabilities": ["clipboard.write", "dialog.confirm", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

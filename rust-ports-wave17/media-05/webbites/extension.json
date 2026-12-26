@@ -1,0 +1,91 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.webbites",
+  "slug": "webbites",
+  "name": "WebBites",
+  "version": "0.1.0",
+  "description": "Find your WebBites bookmarks as pictures or as a list, and save addresses and notes there.",
+  "author": "elias_ruiz_monserrat",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/webbites/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "webbites",
+      "title": "WebBites",
+      "description": "Searches your bookmarks and notes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.webbites:webbites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "save-to-webbites",
+      "title": "Save to Webbites",
+      "description": "Saves an address as a bookmark and any other text as a note",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "content",
+          "placeholder": "Enter URL or text to save",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.webbites:save-to-webbites",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": true,
+      "title": "Email",
+      "description": "The e-mail address of your WebBites account.",
+      "placeholder": "Enter your email"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "The password of your WebBites account. It is sent to WebBites only.",
+      "placeholder": "Enter your password"
+    }
+  ],
+  "replaces": [
+    "raycast.webbites",
+    "7bf941b0-94e3-4490-a5b9-d5200cd193b3"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -618,5 +618,33 @@
     "trek",
     "omg-lol",
     "improvmx"
+  ],
+  "media-05": [
+    "apple-tv-remote",
+    "dokploy",
+    "ideate",
+    "webbites",
+    "tautulli",
+    "productlane"
+  ],
+  "developer-tools-11": [
+    "certificate-viewer",
+    "foundry-cast-cli",
+    "watchkey",
+    "orca",
+    "supabase",
+    "tembo",
+    "storybook-launcher"
+  ],
+  "fun-04": [
+    "fantasy-premier-league-rankings",
+    "focus-flow",
+    "fathom-analytics-stats",
+    "arc-helper",
+    "disney",
+    "donut",
+    "nano-games",
+    "cocktail-db",
+    "public-bug-bounty-and-vulnerability-disclosure-programs"
   ]
 }

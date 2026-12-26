@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cocktail-db",
+  "slug": "cocktail-db",
+  "name": "Cocktail DB",
+  "version": "0.1.0",
+  "description": "Find drinks on TheCocktailDB by name or ingredient and read how to mix them.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cocktail-db/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-cocktail-by-name",
+      "title": "Search Cocktail by Name",
+      "description": "Find drinks by their name",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "name",
+          "placeholder": "Name",
+          "required": false,
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cocktail-db:search-cocktail-by-name",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-cocktail-by-ingredient",
+      "title": "Search Cocktail by Ingredient",
+      "description": "Find drinks that contain an ingredient",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "ingredient",
+          "placeholder": "Ingredient",
+          "required": true,
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cocktail-db:search-cocktail-by-ingredient",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": false,
+      "title": "API Key",
+      "description": "The key for thecocktaildb.com. Supporters get their own; the test key 1 works with limits and is meant for trying the service out."
+    }
+  ],
+  "replaces": [
+    "raycast.cocktail-db",
+    "e88a2290-1555-40e1-978d-6c9b13aff9a0"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

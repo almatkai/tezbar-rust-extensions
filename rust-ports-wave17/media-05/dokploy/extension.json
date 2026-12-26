@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dokploy",
+  "slug": "dokploy",
+  "name": "Dokploy",
+  "version": "0.1.0",
+  "description": "Run your Dokploy servers: projects, services, deployments, logs, Docker and server health.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dokploy/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "instances",
+      "title": "Instances",
+      "description": "Your Dokploy servers with their projects, services, Docker, storages and users",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 3000,
+      "launcher": {
+        "id": "extcmd:raycast.dokploy:instances",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "deploy-service",
+      "title": "Deploy Service",
+      "description": "Finds a service on any of your instances to deploy, start or stop it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 3000,
+      "launcher": {
+        "id": "extcmd:raycast.dokploy:deploy-service",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "deployments",
+      "title": "Deployments",
+      "description": "The latest deployment of every application and stack, newest first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 3000,
+      "launcher": {
+        "id": "extcmd:raycast.dokploy:deployments",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Server Health",
+      "description": "Shows disk, memory and containers of your instances in the menu bar",
+      "mode": "menu-bar",
+      "interval": "15m",
+      "preferences": [
+        {
+          "name": "diskThreshold",
+          "type": "textfield",
+          "required": false,
+          "default": "90",
+          "title": "Disk Warning Threshold",
+          "description": "The item warns when the disk of an instance is this full, in percent."
+        },
+        {
+          "name": "showIcon",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Show Menu Bar Icon",
+          "label": "Show icon",
+          "description": "Turn this off and run the command again to remove the item."
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.dokploy:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.dokploy",
+    "1ebce929-3f84-4e73-a181-da38ba1399df"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.focus-flow",
+  "slug": "focus-flow",
+  "name": "Focusflow - a Study Clock",
+  "version": "0.1.0",
+  "description": "Time your study sessions and compare them with friends on a leaderboard kept in a Discord channel.",
+  "author": "Ek217",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/focus-flow/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-team",
+      "title": "Create a Flow",
+      "description": "Start a team with the webhook of a Discord channel.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.focus-flow:create-team",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Focus Menubar",
+      "subtitle": "FocusFlow",
+      "description": "Show the running session in the menu bar and start or stop it there.",
+      "mode": "menu-bar",
+      "interval": "10s",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.focus-flow:menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "join-team",
+      "title": "Join a Flow",
+      "description": "Join a team with its code.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.focus-flow:join-team",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "team-settings",
+      "title": "Manage Your Flow",
+      "description": "Copy the code of your team, reset its leaderboard or leave it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.focus-flow:team-settings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-session",
+      "title": "Start a Focus Session",
+      "description": "Start counting your study time.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.focus-flow:start-session",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-session",
+      "title": "Stop a Focus Session",
+      "description": "Stop counting and save the session.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.focus-flow:stop-session",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "leaderboard",
+      "title": "View Your Flow Leaderboard",
+      "description": "See how long everyone in your team has studied.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.focus-flow:leaderboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "modify-session",
+      "title": "Modify Last Session",
+      "description": "Correct the length of your last session or delete it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.focus-flow:modify-session",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-stats",
+      "title": "My Stats",
+      "description": "See your study time and your place in the team.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.focus-flow:my-stats",
+        "recommendation": 0
+      },
+      "refreshMs": 15000
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.focus-flow",
+    "4d897e59-2b41-4cf0-a550-8d6ccafa2df6"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

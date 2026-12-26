@@ -1,0 +1,176 @@
+//! Text that only this user may read: the Tembo key for the menu bar item, which works on after a
+//! restart without the settings. An encrypted file in the extension's own folder on Windows, the
+//! login keychain on macOS. After the accepted lane `developer-tools-09`.
+use std::{path::PathBuf, sync::Mutex};
+use tezbar_extension_sdk::ExtensionContext;
+
+static LOCK: Mutex<()> = Mutex::new(());
+
+async fn blocking<T: Send + 'static>(ctx: &ExtensionContext, name: &str, work: impl FnOnce(PathBuf) -> Result<T, String> + Send + 'static) -> Result<T, String> {
+    let path = ctx.paths.data_dir.join(format!("{name}.protected"));
+    let job = move || {
+        let _guard = crate::kit::lock(&LOCK);
+        work(path)
+    };
+    tokio::task::spawn_blocking(job).await.map_err(|_| "Reading private data was interrupted")?
+}
+
+/// The saved text, or an empty one.
+pub async fn load(ctx: &ExtensionContext, name: &str) -> Result<String, String> {
+    blocking(ctx, name, |path| {
+        let bytes = platform::load(&path)?.unwrap_or_default();
+        String::from_utf8(bytes).map_err(|_| "The saved private data is damaged".into())
+    })
+    .await
+}
+
+pub async fn save(ctx: &ExtensionContext, name: &str, secret: &str) -> Result<(), String> {
+    let secret = secret.to_owned();
+    blocking(ctx, name, move |path| platform::save(&path, secret.as_bytes())).await
+}
+
+pub async fn remove(ctx: &ExtensionContext, name: &str) -> Result<(), String> {
+    blocking(ctx, name, |path| platform::remove(&path)).await
+}
+
+#[cfg(windows)]
+mod platform {
+    use std::{fs, io::{ErrorKind, Write}, path::Path, ptr};
+    use windows_sys::Win32::{
+        Foundation::LocalFree,
+        Security::Cryptography::{CryptProtectData, CryptUnprotectData, CRYPTPROTECT_UI_FORBIDDEN, CRYPT_INTEGER_BLOB},
+    };
+
+    pub fn load(path: &Path) -> Result<Option<Vec<u8>>, String> {
+        match fs::read(path) {
+            Ok(bytes) => crypt(&bytes, false).map(Some),
+            Err(error) if error.kind() == ErrorKind::NotFound => Ok(None),
+            Err(_) => Err("Could not read the saved private data".into()),
+        }
+    }
+
+    pub fn save(path: &Path, bytes: &[u8]) -> Result<(), String> {
+        let sealed = crypt(bytes, true)?;
+        let write = || -> std::io::Result<()> {
+            let folder = path.parent().unwrap_or(Path::new("."));
+            fs::create_dir_all(folder)?;
+            let mut temp = tempfile::NamedTempFile::new_in(folder)?;
+            temp.write_all(&sealed)?;
+            temp.as_file().sync_all()?;
+            temp.persist(path)?;
+            Ok(())
+        };
+        write().map_err(|_| "Could not save the private data".into())
+    }
+
+    pub fn remove(path: &Path) -> Result<(), String> {
+        match fs::remove_file(path) {
+            Err(error) if error.kind() != ErrorKind::NotFound => Err("Could not delete the saved private data".into()),
+            _ => Ok(()),
+        }
+    }
+
+    fn crypt(bytes: &[u8], protect: bool) -> Result<Vec<u8>, String> {
+        let input = CRYPT_INTEGER_BLOB {
+            cbData: bytes.len().try_into().map_err(|_| "The private data is too large")?,
+            pbData: bytes.as_ptr().cast_mut(),
+        };
+        let mut output = CRYPT_INTEGER_BLOB::default();
+        let flags = CRYPTPROTECT_UI_FORBIDDEN;
+        // SAFETY: `input` borrows `bytes` for the call only. On success Windows hands over a
+        // buffer of `cbData` bytes, which is copied and then freed exactly once.
+        unsafe {
+            let ok = if protect {
+                CryptProtectData(&input, ptr::null(), ptr::null(), ptr::null(), ptr::null(), flags, &mut output)
+            } else {
+                CryptUnprotectData(&input, ptr::null_mut(), ptr::null(), ptr::null(), ptr::null(), flags, &mut output)
+            };
+            if ok == 0 || output.pbData.is_null() {
+                return Err("Windows could not unlock the saved private data for this user".into());
+            }
+            let result = std::slice::from_raw_parts(output.pbData, output.cbData as usize).to_vec();
+            LocalFree(output.pbData.cast());
+            Ok(result)
+        }
+    }
+}
+
+/// Test builds never touch the login keychain: a scrambled file stands in for it.
+#[cfg(all(target_os = "macos", any(test, feature = "fixture-network")))]
+mod platform {
+    use std::{fs, io::ErrorKind, path::Path};
+
+    fn scramble(bytes: &[u8]) -> Vec<u8> {
+        bytes.iter().map(|byte| byte ^ 0xa5).collect()
+    }
+
+    pub fn load(path: &Path) -> Result<Option<Vec<u8>>, String> {
+        match fs::read(path) {
+            Ok(bytes) => Ok(Some(scramble(&bytes))),
+            Err(error) if error.kind() == ErrorKind::NotFound => Ok(None),
+            Err(_) => Err("Could not read the saved private data from the keychain".into()),
+        }
+    }
+
+    pub fn save(path: &Path, bytes: &[u8]) -> Result<(), String> {
+        fs::create_dir_all(path.parent().unwrap_or(Path::new(".")))
+            .and_then(|()| fs::write(path, scramble(bytes)))
+            .map_err(|_| "Could not save the private data to the keychain".into())
+    }
+
+    pub fn remove(path: &Path) -> Result<(), String> {
+        match fs::remove_file(path) {
+            Err(error) if error.kind() != ErrorKind::NotFound => Err("Could not delete the saved private data from the keychain".into()),
+            _ => Ok(()),
+        }
+    }
+}
+
+#[cfg(all(target_os = "macos", not(any(test, feature = "fixture-network"))))]
+mod platform {
+    use security_framework::passwords::{delete_generic_password, get_generic_password, set_generic_password};
+    use std::path::Path;
+
+    /// The path of the extension's folder is the account, so extensions stay apart.
+    const SERVICE: &str = "com.tezbar.native.developer-tools-11";
+    const NOT_FOUND: i32 = -25300;
+
+    pub fn load(path: &Path) -> Result<Option<Vec<u8>>, String> {
+        match get_generic_password(SERVICE, &path.to_string_lossy()) {
+            Ok(bytes) => Ok(Some(bytes)),
+            Err(error) if error.code() == NOT_FOUND => Ok(None),
+            Err(_) => Err("Could not read the saved private data from the keychain".into()),
+        }
+    }
+
+    pub fn save(path: &Path, bytes: &[u8]) -> Result<(), String> {
+        set_generic_password(SERVICE, &path.to_string_lossy(), bytes).map_err(|_| "Could not save the private data to the keychain".into())
+    }
+
+    pub fn remove(path: &Path) -> Result<(), String> {
+        match delete_generic_password(SERVICE, &path.to_string_lossy()) {
+            Err(error) if error.code() != NOT_FOUND => Err("Could not delete the saved private data from the keychain".into()),
+            _ => Ok(()),
+        }
+    }
+}
+
+#[cfg(all(test, windows))]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn saved_text_is_encrypted_and_comes_back() {
+        let folder = tempfile::tempdir().unwrap();
+        let path = folder.path().join("a.protected");
+        assert_eq!(platform::load(&path).unwrap(), None);
+        platform::save(&path, "secret-Тайна".as_bytes()).unwrap();
+        assert!(!std::fs::read(&path).unwrap().windows(6).any(|part| part == b"secret"));
+        assert_eq!(platform::load(&path).unwrap().unwrap(), "secret-Тайна".as_bytes());
+        std::fs::write(&path, b"junk").unwrap();
+        assert!(platform::load(&path).unwrap_err().contains("unlock"));
+        platform::remove(&path).unwrap();
+        platform::remove(&path).unwrap();
+        assert_eq!(platform::load(&path).unwrap(), None);
+    }
+}

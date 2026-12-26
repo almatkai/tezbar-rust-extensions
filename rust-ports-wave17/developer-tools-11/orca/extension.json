@@ -1,0 +1,311 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.orca",
+  "slug": "orca",
+  "name": "Orca",
+  "version": "0.1.0",
+  "description": "See which Orca agents wait for you, start agents from saved prompts, ask your bots, and browse automations, projects and past sessions.",
+  "author": "dmitry_s",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/orca/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-agents",
+      "title": "List All Agents",
+      "subtitle": "Orca",
+      "description": "The agents and terminals open in Orca, with the waiting ones on top",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "refreshMs": 5000,
+      "launcher": {
+        "id": "extcmd:raycast.orca:list-agents",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "agents-summary",
+      "title": "Show Waiting Agents",
+      "subtitle": "Orca",
+      "description": "Opens the list of agents with a summary of who waits in its title",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.orca:agents-summary",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-prompt",
+      "title": "Add Prompt",
+      "subtitle": "Orca",
+      "description": "Save a prompt that starts an agent in a project",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.orca:add-prompt",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "run-prompt",
+      "title": "Run Prompt",
+      "subtitle": "Orca",
+      "description": "Pick a saved prompt and send it to an agent",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "extra",
+          "placeholder": "Add to the prompt",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.orca:run-prompt",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ask-bot",
+      "title": "Ask Bot",
+      "subtitle": "Orca",
+      "description": "Send a question to one of your bots and read its answer",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 1500,
+      "launcher": {
+        "id": "extcmd:raycast.orca:ask-bot",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ask-default-bot",
+      "title": "Ask Default Bot",
+      "subtitle": "Orca",
+      "description": "Send a question to your default bot and read its answer",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "prompt",
+          "placeholder": "Your Question",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 1500,
+      "launcher": {
+        "id": "extcmd:raycast.orca:ask-default-bot",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-automations",
+      "title": "List Automations",
+      "subtitle": "Orca",
+      "description": "Look at the scheduled automations and run one now",
+      "mode": "view",
+      "keywords": [
+        "schedule",
+        "cron"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.orca:list-automations",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-projects",
+      "title": "List Projects",
+      "subtitle": "Orca",
+      "description": "Open a project or one of its worktrees in Orca",
+      "mode": "view",
+      "keywords": [
+        "repo",
+        "worktree",
+        "workspace"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.orca:list-projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-sessions",
+      "title": "Search Sessions",
+      "subtitle": "Orca",
+      "description": "Search the text of past conversations with agents",
+      "mode": "view",
+      "keywords": [
+        "history",
+        "conversations"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.orca:search-sessions",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "summaryMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "sessions",
+      "title": "Summary of Agents",
+      "description": "What Show Waiting Agents puts into the title of its list.",
+      "data": [
+        {
+          "title": "Waiting Sessions, by Project and Name",
+          "value": "sessions"
+        },
+        {
+          "title": "Counts Only (2 waiting · 1 working)",
+          "value": "counts"
+        }
+      ]
+    },
+    {
+      "name": "groupBy",
+      "type": "dropdown",
+      "required": false,
+      "default": "project",
+      "title": "Group List By",
+      "description": "How agents are grouped below those that wait for you or finished unseen.",
+      "data": [
+        {
+          "title": "Project",
+          "value": "project"
+        },
+        {
+          "title": "Status",
+          "value": "status"
+        }
+      ]
+    },
+    {
+      "name": "agentFilter",
+      "type": "dropdown",
+      "required": false,
+      "default": "all-agents",
+      "title": "Agent Types",
+      "description": "What the list of agents and its summary include.",
+      "data": [
+        {
+          "title": "All Agents",
+          "value": "all-agents"
+        },
+        {
+          "title": "Claude Only",
+          "value": "claude"
+        },
+        {
+          "title": "Codex Only",
+          "value": "codex"
+        },
+        {
+          "title": "All Terminals, Including Plain Shells",
+          "value": "everything"
+        }
+      ]
+    },
+    {
+      "name": "defaultBot",
+      "type": "directory",
+      "required": false,
+      "title": "Default Bot",
+      "description": "The folder of the bot for Ask Default Bot, inside ~/.orca/bots. Without one you pick a bot each time."
+    },
+    {
+      "name": "orcaPath",
+      "type": "textfield",
+      "required": false,
+      "default": "/Applications/Orca.app/Contents/Resources/bin/orca",
+      "title": "Orca CLI Path",
+      "description": "The program orca inside the Orca app. On Windows the default stands for its usual place there."
+    }
+  ],
+  "replaces": [
+    "raycast.orca",
+    "94e48e57-4582-4e9c-88dd-62f1c38e81df"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read",
+    "settings.open",
+    "shell.open",
+    "shell.reveal",
+    "window.launchCommand",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}
