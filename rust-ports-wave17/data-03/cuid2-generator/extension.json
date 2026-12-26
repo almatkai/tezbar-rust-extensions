@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cuid2-generator",
+  "slug": "cuid2-generator",
+  "name": "Cuid2 Generator",
+  "version": "0.1.0",
+  "description": "Make collision-resistant cuid2 ids and copy them.",
+  "author": "gilbarbara",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cuid2-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate",
+      "title": "Generate Cuid2",
+      "description": "Copy one new cuid2 id, or as many as you type, up to 500",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "numberOfIdsToGenerate",
+          "type": "text",
+          "placeholder": "1",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cuid2-generator:generate",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cuid2-generator",
+    "4432d72d-f25c-42f4-ac5e-b871773694b7"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.keeper-security",
+  "slug": "keeper-security",
+  "name": "Keeper Security",
+  "version": "0.1.0",
+  "description": "Work with your Keeper vault through Keeper Commander, and make passwords and passphrases.",
+  "author": "keepersecurity",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/keeper-security/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "my-vault",
+      "title": "My Vault",
+      "subtitle": "Keeper Security",
+      "description": "Browse your records, copy their values and share them once",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.keeper-security:my-vault",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-password",
+      "title": "Generate Password",
+      "subtitle": "Keeper Security",
+      "description": "Make a password with the length and characters you choose",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.keeper-security:generate-password",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-password-quick",
+      "title": "Generate Password - Quick",
+      "subtitle": "Keeper Security",
+      "description": "Make and copy a password of 20 characters at once",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.keeper-security:generate-password-quick",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-passphrase",
+      "title": "Generate Passphrase",
+      "subtitle": "Keeper Security",
+      "description": "Make and copy a passphrase of 24 words",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.keeper-security:generate-passphrase",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "http://localhost:9092",
+      "title": "Keeper Service Mode API URL",
+      "description": "Where the Service Mode of Keeper Commander answers. http works only for this computer, anything else needs https."
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Keeper Service Mode API Key",
+      "description": "The key Keeper Commander prints when the service is created"
+    }
+  ],
+  "replaces": [
+    "raycast.keeper-security",
+    "077ad412-7d34-473f-be99-eb9c3cf06099"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cardpointers",
+  "slug": "cardpointers",
+  "name": "CardPointers",
+  "version": "0.1.0",
+  "description": "Look up credit cards and card offers in the public data of CardPointers.",
+  "author": "emcro",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cardpointers/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-cards",
+      "title": "Search Cards",
+      "subtitle": "CardPointers",
+      "description": "Find a credit card by name and see its fees, earnings and features",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "cardName",
+          "placeholder": "Card Name",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cardpointers:search-cards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "top-cards",
+      "title": "View Top 10 Cards",
+      "subtitle": "CardPointers",
+      "description": "See the ten best welcome offers for credit cards of this month",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cardpointers:top-cards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-offers",
+      "title": "Search Offers",
+      "subtitle": "CardPointers",
+      "description": "Find an Amex or Chase offer by shop and see its terms",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "offerName",
+          "placeholder": "Offer/Store Name",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cardpointers:search-offers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "top-offers",
+      "title": "View Newest Offers",
+      "subtitle": "CardPointers",
+      "description": "See the latest Amex and Chase offers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cardpointers:top-offers",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cardpointers",
+    "7766613c-037f-488a-b839-a8a2db6e9d46"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

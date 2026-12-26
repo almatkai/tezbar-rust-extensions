@@ -1,0 +1,197 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.5devs",
+  "slug": "5devs",
+  "name": "5Devs",
+  "version": "0.1.0",
+  "description": "Made-up Brazilian test data: people, companies, vehicles, card numbers and technical values with valid check digits.",
+  "author": "gustavofior",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/5devs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "empresa",
+      "title": "Company",
+      "subtitle": "Name, CNPJ, State registration",
+      "description": "Invent a company with CNPJ, state registration and address",
+      "mode": "view",
+      "keywords": [
+        "empresa",
+        "dados",
+        "gerador",
+        "razao social",
+        "cnpj",
+        "inscricao estadual"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.5devs:empresa",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "pessoa",
+      "title": "Person",
+      "subtitle": "Name, CPF, RG, birth date",
+      "description": "Invent a person with CPF, RG, family and address",
+      "mode": "view",
+      "keywords": [
+        "pessoa",
+        "dados",
+        "gerador",
+        "nome",
+        "sobrenome",
+        "cpf",
+        "rg",
+        "data de nascimento"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.5devs:pessoa",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "endereco",
+      "title": "Address",
+      "subtitle": "Street, number, city, state, CEP",
+      "description": "Pick a street address with its CEP from ViaCEP",
+      "mode": "view",
+      "keywords": [
+        "endereco",
+        "dados",
+        "gerador",
+        "logradouro",
+        "numero",
+        "bairro",
+        "cidade",
+        "estado",
+        "cep"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.5devs:endereco",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "veiculo",
+      "title": "Vehicle",
+      "subtitle": "Brand, model, year, plate, color",
+      "description": "Invent a vehicle with plate and Renavam",
+      "mode": "view",
+      "keywords": [
+        "veiculo",
+        "dados",
+        "gerador",
+        "marca",
+        "modelo",
+        "ano",
+        "placa",
+        "cor"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.5devs:veiculo",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cartao",
+      "title": "Card",
+      "subtitle": "CVV, expiration, number, holder",
+      "description": "Make up a card number for testing payment forms; it is not a real card",
+      "mode": "view",
+      "keywords": [
+        "cartão",
+        "dados",
+        "gerador",
+        "cvv",
+        "expiração",
+        "numero"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.5devs:cartao",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "uteis",
+      "title": "Utilities",
+      "subtitle": "UUID, IP, MAC, hash",
+      "description": "Make up IP and MAC addresses, UUIDs, a time zone and a device",
+      "mode": "view",
+      "keywords": [
+        "uteis",
+        "dados",
+        "gerador",
+        "tipo",
+        "valor",
+        "uuid",
+        "ip",
+        "ipv6",
+        "mac",
+        "hash"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.5devs:uteis",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.5devs",
+    "e05e78c7-7723-44b9-89d9-e64f2f4345b9"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

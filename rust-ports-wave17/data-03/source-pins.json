@@ -1,0 +1,88 @@
+[
+  {
+    "slug": "5devs",
+    "storeId": "e05e78c7-7723-44b9-89d9-e64f2f4345b9",
+    "storeUrl": "https://www.raycast.com/gustavofior/5devs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/5devs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "empresa": "view",
+      "pessoa": "view",
+      "endereco": "view",
+      "veiculo": "view",
+      "cartao": "view",
+      "uteis": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cardpointers",
+    "storeId": "7766613c-037f-488a-b839-a8a2db6e9d46",
+    "storeUrl": "https://www.raycast.com/emcro/cardpointers",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cardpointers/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-cards": "view",
+      "top-cards": "view",
+      "search-offers": "view",
+      "top-offers": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rclone-raycast",
+    "storeId": "bd2781a5-531f-46e3-ad12-b27e0ee8c2a1",
+    "storeUrl": "https://www.raycast.com/rclone/rclone-raycast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rclone-raycast/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-remotes": "view",
+      "create-remote": "view",
+      "run-operation": "view",
+      "start-daemon": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "keeper-security",
+    "storeId": "077ad412-7d34-473f-be99-eb9c3cf06099",
+    "storeUrl": "https://www.raycast.com/keepersecurity/keeper-security",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/keeper-security/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "my-vault": "view",
+      "generate-password": "view",
+      "generate-password-quick": "view",
+      "generate-passphrase": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cuid2-generator",
+    "storeId": "4432d72d-f25c-42f4-ac5e-b871773694b7",
+    "storeUrl": "https://www.raycast.com/gilbarbara/cuid2-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cuid2-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

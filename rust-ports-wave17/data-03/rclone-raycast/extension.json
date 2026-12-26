@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rclone-raycast",
+  "slug": "rclone-raycast",
+  "name": "rclone",
+  "version": "0.1.0",
+  "description": "Manage the remotes of rclone, and copy, move, sync, delete and mount files with it.",
+  "author": "rclone",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rclone-raycast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-remotes",
+      "title": "List Remotes",
+      "subtitle": "rclone",
+      "description": "Look at, change and remove your remotes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.rclone-raycast:list-remotes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-remote",
+      "title": "Create Remote",
+      "subtitle": "rclone",
+      "description": "Set up a cloud storage or server for rclone",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.rclone-raycast:create-remote",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "run-operation",
+      "title": "Run Operation",
+      "subtitle": "rclone",
+      "description": "Copy, move, sync, delete or mount files and watch the progress",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 1000,
+      "launcher": {
+        "id": "extcmd:raycast.rclone-raycast:run-operation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-daemon",
+      "title": "Start Daemon",
+      "subtitle": "rclone",
+      "description": "See whether your rclone daemon runs, stop it, or copy the command that starts it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.rclone-raycast:start-daemon",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.rclone-raycast",
+    "bd2781a5-531f-46e3-ad12-b27e0ee8c2a1"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}
