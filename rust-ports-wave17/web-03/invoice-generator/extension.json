@@ -1,0 +1,848 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.invoice-generator",
+  "slug": "invoice-generator",
+  "name": "Invoice Generator",
+  "version": "0.1.0",
+  "description": "Fill in an invoice and save it as a PDF in the Downloads folder. invoice-generator.com makes the PDF.",
+  "author": "alexs",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/invoice-generator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-invoice",
+      "title": "Generate Invoice",
+      "description": "Write an invoice and save it as a PDF",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.invoice-generator:generate-invoice",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Free at invoice-generator.com: sign in, then open Settings, Developer, API Keys."
+    },
+    {
+      "name": "name",
+      "type": "textfield",
+      "required": true,
+      "title": "Name",
+      "description": "Who sends the invoice"
+    },
+    {
+      "name": "address",
+      "type": "textfield",
+      "required": false,
+      "title": "Address",
+      "description": "Your address. Each comma starts a new line."
+    },
+    {
+      "name": "logoUrl",
+      "type": "textfield",
+      "required": false,
+      "title": "Logo URL",
+      "description": "The web address of a picture for the top of the invoice"
+    },
+    {
+      "name": "invoiceNumberPrefix",
+      "type": "textfield",
+      "required": false,
+      "title": "Invoice Number Prefix",
+      "description": "What every invoice number starts with"
+    },
+    {
+      "name": "invoiceDateFormat",
+      "type": "textfield",
+      "required": true,
+      "default": "MMMM D, YYYY",
+      "title": "Invoice Date Format",
+      "description": "How the date is written, in the letters of moment.js: DD.MM.YYYY gives 24.12.2026."
+    },
+    {
+      "name": "defaultCurrency",
+      "type": "dropdown",
+      "required": false,
+      "default": "USD",
+      "title": "Default Currency",
+      "description": "The currency a new invoice starts with",
+      "data": [
+        {
+          "title": "ADB Unit of Account",
+          "value": "XUA"
+        },
+        {
+          "title": "Afghani",
+          "value": "AFN"
+        },
+        {
+          "title": "Algerian Dinar",
+          "value": "DZD"
+        },
+        {
+          "title": "Argentine Peso",
+          "value": "ARS"
+        },
+        {
+          "title": "Armenian Dram",
+          "value": "AMD"
+        },
+        {
+          "title": "Aruban Florin",
+          "value": "AWG"
+        },
+        {
+          "title": "Australian Dollar",
+          "value": "AUD"
+        },
+        {
+          "title": "Azerbaijan Manat",
+          "value": "AZN"
+        },
+        {
+          "title": "Bahamian Dollar",
+          "value": "BSD"
+        },
+        {
+          "title": "Bahraini Dinar",
+          "value": "BHD"
+        },
+        {
+          "title": "Baht",
+          "value": "THB"
+        },
+        {
+          "title": "Balboa",
+          "value": "PAB"
+        },
+        {
+          "title": "Barbados Dollar",
+          "value": "BBD"
+        },
+        {
+          "title": "Belarusian Ruble",
+          "value": "BYN"
+        },
+        {
+          "title": "Belize Dollar",
+          "value": "BZD"
+        },
+        {
+          "title": "Bermudian Dollar",
+          "value": "BMD"
+        },
+        {
+          "title": "Bolívar Soberano",
+          "value": "VES"
+        },
+        {
+          "title": "Bolívar Soberano",
+          "value": "VED"
+        },
+        {
+          "title": "Boliviano",
+          "value": "BOB"
+        },
+        {
+          "title": "Brazilian Real",
+          "value": "BRL"
+        },
+        {
+          "title": "Brunei Dollar",
+          "value": "BND"
+        },
+        {
+          "title": "Bulgarian Lev",
+          "value": "BGN"
+        },
+        {
+          "title": "Burundi Franc",
+          "value": "BIF"
+        },
+        {
+          "title": "Cabo Verde Escudo",
+          "value": "CVE"
+        },
+        {
+          "title": "Canadian Dollar",
+          "value": "CAD"
+        },
+        {
+          "title": "Cayman Islands Dollar",
+          "value": "KYD"
+        },
+        {
+          "title": "CFA Franc BCEAO",
+          "value": "XOF"
+        },
+        {
+          "title": "CFA Franc BEAC",
+          "value": "XAF"
+        },
+        {
+          "title": "CFP Franc",
+          "value": "XPF"
+        },
+        {
+          "title": "Chilean Peso",
+          "value": "CLP"
+        },
+        {
+          "title": "Colombian Peso",
+          "value": "COP"
+        },
+        {
+          "title": "Comorian Franc",
+          "value": "KMF"
+        },
+        {
+          "title": "Congolese Franc",
+          "value": "CDF"
+        },
+        {
+          "title": "Convertible Mark",
+          "value": "BAM"
+        },
+        {
+          "title": "Cordoba Oro",
+          "value": "NIO"
+        },
+        {
+          "title": "Costa Rican Colon",
+          "value": "CRC"
+        },
+        {
+          "title": "Cuban Peso",
+          "value": "CUP"
+        },
+        {
+          "title": "Czech Koruna",
+          "value": "CZK"
+        },
+        {
+          "title": "Dalasi",
+          "value": "GMD"
+        },
+        {
+          "title": "Danish Krone",
+          "value": "DKK"
+        },
+        {
+          "title": "Denar",
+          "value": "MKD"
+        },
+        {
+          "title": "Djibouti Franc",
+          "value": "DJF"
+        },
+        {
+          "title": "Dobra",
+          "value": "STN"
+        },
+        {
+          "title": "Dominican Peso",
+          "value": "DOP"
+        },
+        {
+          "title": "Dong",
+          "value": "VND"
+        },
+        {
+          "title": "East Caribbean Dollar",
+          "value": "XCD"
+        },
+        {
+          "title": "Egyptian Pound",
+          "value": "EGP"
+        },
+        {
+          "title": "El Salvador Colon",
+          "value": "SVC"
+        },
+        {
+          "title": "Ethiopian Birr",
+          "value": "ETB"
+        },
+        {
+          "title": "Euro",
+          "value": "EUR"
+        },
+        {
+          "title": "Falkland Islands Pound",
+          "value": "FKP"
+        },
+        {
+          "title": "Fiji Dollar",
+          "value": "FJD"
+        },
+        {
+          "title": "Forint",
+          "value": "HUF"
+        },
+        {
+          "title": "Ghana Cedi",
+          "value": "GHS"
+        },
+        {
+          "title": "Gibraltar Pound",
+          "value": "GIP"
+        },
+        {
+          "title": "Gourde",
+          "value": "HTG"
+        },
+        {
+          "title": "Guarani",
+          "value": "PYG"
+        },
+        {
+          "title": "Guinean Franc",
+          "value": "GNF"
+        },
+        {
+          "title": "Guyana Dollar",
+          "value": "GYD"
+        },
+        {
+          "title": "Hong Kong Dollar",
+          "value": "HKD"
+        },
+        {
+          "title": "Hryvnia",
+          "value": "UAH"
+        },
+        {
+          "title": "Iceland Krona",
+          "value": "ISK"
+        },
+        {
+          "title": "Indian Rupee",
+          "value": "INR"
+        },
+        {
+          "title": "Iranian Rial",
+          "value": "IRR"
+        },
+        {
+          "title": "Iraqi Dinar",
+          "value": "IQD"
+        },
+        {
+          "title": "Jamaican Dollar",
+          "value": "JMD"
+        },
+        {
+          "title": "Jordanian Dinar",
+          "value": "JOD"
+        },
+        {
+          "title": "Kenyan Shilling",
+          "value": "KES"
+        },
+        {
+          "title": "Kina",
+          "value": "PGK"
+        },
+        {
+          "title": "Kuwaiti Dinar",
+          "value": "KWD"
+        },
+        {
+          "title": "Kwanza",
+          "value": "AOA"
+        },
+        {
+          "title": "Kyat",
+          "value": "MMK"
+        },
+        {
+          "title": "Lao Kip",
+          "value": "LAK"
+        },
+        {
+          "title": "Lari",
+          "value": "GEL"
+        },
+        {
+          "title": "Lebanese Pound",
+          "value": "LBP"
+        },
+        {
+          "title": "Lek",
+          "value": "ALL"
+        },
+        {
+          "title": "Lempira",
+          "value": "HNL"
+        },
+        {
+          "title": "Leone",
+          "value": "SLE"
+        },
+        {
+          "title": "Liberian Dollar",
+          "value": "LRD"
+        },
+        {
+          "title": "Libyan Dinar",
+          "value": "LYD"
+        },
+        {
+          "title": "Lilangeni",
+          "value": "SZL"
+        },
+        {
+          "title": "Loti",
+          "value": "LSL"
+        },
+        {
+          "title": "Malagasy Ariary",
+          "value": "MGA"
+        },
+        {
+          "title": "Malawi Kwacha",
+          "value": "MWK"
+        },
+        {
+          "title": "Malaysian Ringgit",
+          "value": "MYR"
+        },
+        {
+          "title": "Mauritius Rupee",
+          "value": "MUR"
+        },
+        {
+          "title": "Mexican Peso",
+          "value": "MXN"
+        },
+        {
+          "title": "Mexican Unidad de Inversion (UDI)",
+          "value": "MXV"
+        },
+        {
+          "title": "Moldovan Leu",
+          "value": "MDL"
+        },
+        {
+          "title": "Moroccan Dirham",
+          "value": "MAD"
+        },
+        {
+          "title": "Mozambique Metical",
+          "value": "MZN"
+        },
+        {
+          "title": "Mvdol",
+          "value": "BOV"
+        },
+        {
+          "title": "Naira",
+          "value": "NGN"
+        },
+        {
+          "title": "Nakfa",
+          "value": "ERN"
+        },
+        {
+          "title": "Namibia Dollar",
+          "value": "NAD"
+        },
+        {
+          "title": "Nepalese Rupee",
+          "value": "NPR"
+        },
+        {
+          "title": "Netherlands Antillean Guilder",
+          "value": "ANG"
+        },
+        {
+          "title": "New Israeli Sheqel",
+          "value": "ILS"
+        },
+        {
+          "title": "New Taiwan Dollar",
+          "value": "TWD"
+        },
+        {
+          "title": "New Zealand Dollar",
+          "value": "NZD"
+        },
+        {
+          "title": "Ngultrum",
+          "value": "BTN"
+        },
+        {
+          "title": "North Korean Won",
+          "value": "KPW"
+        },
+        {
+          "title": "Norwegian Krone",
+          "value": "NOK"
+        },
+        {
+          "title": "Ouguiya",
+          "value": "MRU"
+        },
+        {
+          "title": "Pa’anga",
+          "value": "TOP"
+        },
+        {
+          "title": "Pakistan Rupee",
+          "value": "PKR"
+        },
+        {
+          "title": "Pataca",
+          "value": "MOP"
+        },
+        {
+          "title": "Peso Convertible",
+          "value": "CUC"
+        },
+        {
+          "title": "Peso Uruguayo",
+          "value": "UYU"
+        },
+        {
+          "title": "Philippine Peso",
+          "value": "PHP"
+        },
+        {
+          "title": "Pound Sterling",
+          "value": "GBP"
+        },
+        {
+          "title": "Pula",
+          "value": "BWP"
+        },
+        {
+          "title": "Qatari Rial",
+          "value": "QAR"
+        },
+        {
+          "title": "Quetzal",
+          "value": "GTQ"
+        },
+        {
+          "title": "Rand",
+          "value": "ZAR"
+        },
+        {
+          "title": "Rial Omani",
+          "value": "OMR"
+        },
+        {
+          "title": "Riel",
+          "value": "KHR"
+        },
+        {
+          "title": "Romanian Leu",
+          "value": "RON"
+        },
+        {
+          "title": "Rufiyaa",
+          "value": "MVR"
+        },
+        {
+          "title": "Rupiah",
+          "value": "IDR"
+        },
+        {
+          "title": "Russian Ruble",
+          "value": "RUB"
+        },
+        {
+          "title": "Rwanda Franc",
+          "value": "RWF"
+        },
+        {
+          "title": "Saint Helena Pound",
+          "value": "SHP"
+        },
+        {
+          "title": "Saudi Riyal",
+          "value": "SAR"
+        },
+        {
+          "title": "SDR (Special Drawing Right)",
+          "value": "XDR"
+        },
+        {
+          "title": "Serbian Dinar",
+          "value": "RSD"
+        },
+        {
+          "title": "Seychelles Rupee",
+          "value": "SCR"
+        },
+        {
+          "title": "Singapore Dollar",
+          "value": "SGD"
+        },
+        {
+          "title": "Sol",
+          "value": "PEN"
+        },
+        {
+          "title": "Solomon Islands Dollar",
+          "value": "SBD"
+        },
+        {
+          "title": "Som",
+          "value": "KGS"
+        },
+        {
+          "title": "Somali Shilling",
+          "value": "SOS"
+        },
+        {
+          "title": "Somoni",
+          "value": "TJS"
+        },
+        {
+          "title": "South Sudanese Pound",
+          "value": "SSP"
+        },
+        {
+          "title": "Sri Lanka Rupee",
+          "value": "LKR"
+        },
+        {
+          "title": "Sucre",
+          "value": "XSU"
+        },
+        {
+          "title": "Sudanese Pound",
+          "value": "SDG"
+        },
+        {
+          "title": "Surinam Dollar",
+          "value": "SRD"
+        },
+        {
+          "title": "Swedish Krona",
+          "value": "SEK"
+        },
+        {
+          "title": "Swiss Franc",
+          "value": "CHF"
+        },
+        {
+          "title": "Syrian Pound",
+          "value": "SYP"
+        },
+        {
+          "title": "Taka",
+          "value": "BDT"
+        },
+        {
+          "title": "Tala",
+          "value": "WST"
+        },
+        {
+          "title": "Tanzanian Shilling",
+          "value": "TZS"
+        },
+        {
+          "title": "Tenge",
+          "value": "KZT"
+        },
+        {
+          "title": "Trinidad and Tobago Dollar",
+          "value": "TTD"
+        },
+        {
+          "title": "Tugrik",
+          "value": "MNT"
+        },
+        {
+          "title": "Tunisian Dinar",
+          "value": "TND"
+        },
+        {
+          "title": "Turkish Lira",
+          "value": "TRY"
+        },
+        {
+          "title": "Turkmenistan New Manat",
+          "value": "TMT"
+        },
+        {
+          "title": "UAE Dirham",
+          "value": "AED"
+        },
+        {
+          "title": "Uganda Shilling",
+          "value": "UGX"
+        },
+        {
+          "title": "Unidad de Fomento",
+          "value": "CLF"
+        },
+        {
+          "title": "Unidad de Valor Real",
+          "value": "COU"
+        },
+        {
+          "title": "Unidad Previsional",
+          "value": "UYW"
+        },
+        {
+          "title": "Uruguay Peso en Unidades Indexadas (UI)",
+          "value": "UYI"
+        },
+        {
+          "title": "US Dollar",
+          "value": "USD"
+        },
+        {
+          "title": "Uzbekistan Sum",
+          "value": "UZS"
+        },
+        {
+          "title": "Vatu",
+          "value": "VUV"
+        },
+        {
+          "title": "WIR Euro",
+          "value": "CHE"
+        },
+        {
+          "title": "WIR Franc",
+          "value": "CHW"
+        },
+        {
+          "title": "Won",
+          "value": "KRW"
+        },
+        {
+          "title": "Yemeni Rial",
+          "value": "YER"
+        },
+        {
+          "title": "Yen",
+          "value": "JPY"
+        },
+        {
+          "title": "Yuan Renminbi",
+          "value": "CNY"
+        },
+        {
+          "title": "Zambian Kwacha",
+          "value": "ZMW"
+        },
+        {
+          "title": "Zimbabwe Dollar",
+          "value": "ZWL"
+        },
+        {
+          "title": "Zloty",
+          "value": "PLN"
+        }
+      ]
+    },
+    {
+      "name": "defaultLocale",
+      "type": "dropdown",
+      "required": false,
+      "default": "en-US",
+      "title": "Default Locale",
+      "description": "The language a new invoice starts with",
+      "data": [
+        {
+          "title": "English",
+          "value": "en-US"
+        },
+        {
+          "title": "French",
+          "value": "fr-FR"
+        },
+        {
+          "title": "German",
+          "value": "de-DE"
+        },
+        {
+          "title": "Spanish",
+          "value": "es-ES"
+        },
+        {
+          "title": "Thai",
+          "value": "th-TH"
+        }
+      ]
+    },
+    {
+      "name": "termsAndConditions",
+      "type": "textfield",
+      "required": false,
+      "title": "Terms and Conditions",
+      "description": "Your terms. With a text here, the form has a field for them."
+    },
+    {
+      "name": "defaultIncludeAddress",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Default Include Address",
+      "description": "A new invoice starts with your address."
+    },
+    {
+      "name": "defaultIncludeTax",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Default Include Tax",
+      "description": "A new invoice starts with the fields for the tax."
+    },
+    {
+      "name": "includeAmountPaid",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Include Amount Paid",
+      "description": "The form asks for the amount that is already paid."
+    },
+    {
+      "name": "includePaymentTerms",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Include Payment Terms",
+      "description": "The form asks for the payment terms."
+    },
+    {
+      "name": "includeShipping",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Include Shipping",
+      "description": "The form asks for shipping costs and a shipping address."
+    }
+  ],
+  "replaces": [
+    "raycast.invoice-generator",
+    "2f175ef9-e2dd-4e98-a509-8b53bd82961d"
+  ],
+  "capabilities": ["dialog.confirm", "shell.reveal", "shell.open", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

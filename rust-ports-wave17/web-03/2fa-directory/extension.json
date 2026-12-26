@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.2fa-directory",
+  "slug": "2fa-directory",
+  "name": "2FA Directory",
+  "version": "0.1.0",
+  "description": "Look up which websites offer a second factor at sign-in, which kinds, and where to set it up.",
+  "author": "andreaselia",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/2fa-directory/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search 2FA Directory",
+      "description": "Find a website and its second factors",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.2fa-directory:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.2fa-directory",
+    "bddce731-340d-4591-8c15-eae0b1ac2357"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

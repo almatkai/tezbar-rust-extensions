@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.monorepo-manager",
+  "slug": "monorepo-manager",
+  "name": "Manage Monorepo Projects/Workspaces",
+  "version": "0.1.0",
+  "description": "Browse monorepo workspaces and their packages on your machine, and open them in VS Code, Terminal or other apps.",
+  "author": "tung-dang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/monorepo-manager/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manageMonorepo",
+      "title": "Manage Monorepo",
+      "description": "Find your Yarn and npm workspaces with their packages, and open them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.monorepo-manager:manageMonorepo",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "rootSourceFolder",
+      "type": "directory",
+      "required": true,
+      "default": "",
+      "title": "Root Source Folder Path",
+      "description": "The folder that holds all your projects",
+      "placeholder": "/Users/your-name/sources/"
+    },
+    {
+      "name": "cacheDuration",
+      "type": "textfield",
+      "required": false,
+      "default": "86400000",
+      "title": "Cache Duration",
+      "description": "How long the list of projects is kept, in milliseconds. 86400000 is one day",
+      "placeholder": "86400000"
+    },
+    {
+      "name": "slackRedirectLink",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Slack Channel Redirection Link",
+      "description": "An address that opens a Slack channel. {query} stands for the channel that the package names",
+      "placeholder": "https://<your-workspace>.slack.com/app_redirect?channel={query}"
+    },
+    {
+      "name": "mainFieldName",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Field in `package.json` File Containing Detail of a Package",
+      "description": "The field where your packages keep their team, Slack channel and Jira project. Without it these are not shown"
+    }
+  ],
+  "replaces": [
+    "raycast.monorepo-manager",
+    "0958acec-2282-42af-bf65-db8137b07312"
+  ],
+  "capabilities": [
+    "apps.list",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

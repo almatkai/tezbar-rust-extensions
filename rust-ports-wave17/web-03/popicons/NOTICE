@@ -1,0 +1,7 @@
+Popicons for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/popicons/
+by lucaschultz. See licenses/RAYCAST-LICENSE.
+The icons are loaded from the service of Popicons when the command runs. They are MIT-licensed,
+Copyright (c) 2023 Filip Grkinic, Zaydek Michels-Gualtieri. See licenses/POPICONS-LICENSE.
+Product names belong to their owners; no affiliation is implied.

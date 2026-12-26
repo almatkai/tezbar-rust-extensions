@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.charged",
+  "slug": "charged",
+  "name": "Charged: Starknet Shortcuts",
+  "version": "0.1.0",
+  "description": "Tools for Starknet developers: conversions, hashes, the Cairo Book, projects, network figures, and contracts to read from or to prepare a transaction for.",
+  "author": "apoorv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/charged/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "starknetConverterCommand",
+      "title": "Starknet Converter",
+      "subtitle": "Charged",
+      "description": "See a value as felt, hex, text, selector, U256 and Big3",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.charged:starknetConverterCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cairoBookCommand",
+      "title": "Starknet Cairo Book",
+      "subtitle": "Charged",
+      "description": "Find and read a chapter of the Cairo Book",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.charged:cairoBookCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "starknetEcosystemSearchCommand",
+      "title": "Starknet Ecosystem",
+      "subtitle": "Charged",
+      "description": "Find projects that are built on Starknet",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.charged:starknetEcosystemSearchCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "starknetStatsCommand",
+      "title": "Starknet Stats",
+      "subtitle": "Charged",
+      "description": "See the speed, the fees and the number of blocks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.charged:starknetStatsCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "starknetChadsCommand",
+      "title": "Starknet Chads",
+      "subtitle": "Charged",
+      "description": "The list of known Starknet builders, whose server has closed",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.charged:starknetChadsCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "starknetUtilsCommand",
+      "title": "Starknet Utils",
+      "subtitle": "Charged",
+      "description": "Calculate hashes and addresses and look up constants",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.charged:starknetUtilsCommand",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "starknetTransactionBuilderCommand",
+      "title": "Starknet Transaction Builder",
+      "subtitle": "Charged",
+      "description": "Read from a contract, or prepare a transaction to sign elsewhere",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.charged:starknetTransactionBuilderCommand",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.charged",
+    "f112215a-f3cd-4201-8015-b821ae3a63d6"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

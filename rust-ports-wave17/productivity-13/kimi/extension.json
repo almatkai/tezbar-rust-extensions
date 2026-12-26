@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kimi",
+  "slug": "kimi",
+  "name": "Kimi",
+  "version": "0.1.0",
+  "description": "Chat with Moonshot AI's Kimi models, continue conversations, save answers, and customize models.",
+  "author": "degouville",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kimi/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ask",
+      "title": "Ask Question",
+      "subtitle": "Kimi",
+      "description": "Ask Kimi a question and go on with the conversation",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kimi:ask",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "saved",
+      "title": "Saved Answers",
+      "subtitle": "Kimi",
+      "description": "Find the answers you have saved",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kimi:saved",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "history",
+      "title": "History",
+      "subtitle": "Kimi",
+      "description": "Look through your earlier questions and answers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kimi:history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "conversation",
+      "title": "Conversations",
+      "subtitle": "Kimi",
+      "description": "Continue, pin or remove earlier conversations",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kimi:conversation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "model",
+      "title": "Models",
+      "subtitle": "Kimi",
+      "description": "Choose the default model and create your own ones with instructions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kimi:model",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "label": "Kimi API Key",
+      "description": "Your own key. You can create one at platform.kimi.ai"
+    },
+    {
+      "name": "useStream",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Stream Responses",
+      "label": "Show the answer while it is written",
+      "description": "Without this the answer appears when it is complete"
+    },
+    {
+      "name": "isAutoLoad",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Auto-load",
+      "label": "Start with the selected text",
+      "description": "Put the text selected in the app in front into the question"
+    },
+    {
+      "name": "isAutoFullInput",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Use Full Text Input",
+      "label": "Start with the form for long questions",
+      "description": "Open the form with several lines when you begin a conversation"
+    }
+  ],
+  "replaces": [
+    "raycast.kimi",
+    "219cd5c6-6805-4554-b4ba-0d0fe87a4663"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "selection.read",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

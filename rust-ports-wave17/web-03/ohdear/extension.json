@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ohdear",
+  "slug": "ohdear",
+  "name": "Oh Dear",
+  "version": "0.1.0",
+  "description": "See your Oh Dear monitors with their uptime, response times and the results of every check.",
+  "author": "andreaselia",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ohdear/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Monitors",
+      "subtitle": "Oh Dear",
+      "description": "Search your monitors by name, address or tag and see their checks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.ohdear:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create it at ohdear.app under your account, API Tokens. Read access is enough."
+    }
+  ],
+  "replaces": [
+    "raycast.ohdear",
+    "f156a8b8-d1a7-4c9e-ac07-1fa87988e4ec"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

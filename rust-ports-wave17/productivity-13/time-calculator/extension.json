@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.time-calculator",
+  "slug": "time-calculator",
+  "name": "Time Addition Calculator",
+  "version": "0.1.0",
+  "description": "Add up hours from multiple time entries in HH:MM or decimal format, and see the total in both formats for timesheets.",
+  "author": "marc.cinema",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/time-calculator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "calculate-time",
+      "title": "Calculate Time",
+      "subtitle": "Time Calculator",
+      "description": "Calculate total hours from multiple time entries",
+      "mode": "view",
+      "keywords": [
+        "hours",
+        "time",
+        "calculate",
+        "add",
+        "sum",
+        "total"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.time-calculator:calculate-time",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.time-calculator",
+    "4b1bb792-8b5d-4e1d-9dea-51e953eb7489"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.smallpdf",
+  "slug": "smallpdf",
+  "name": "Smallpdf",
+  "version": "0.1.0",
+  "description": "Open any Smallpdf tool, such as compress, convert, merge, split or translate PDF and chat with a PDF, from one list.",
+  "author": "farisaziz12",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/smallpdf/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "smallpdf-tools",
+      "title": "Smallpdf Tools",
+      "description": "Quick access to all the Smallpdf tools",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.smallpdf:smallpdf-tools",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.smallpdf",
+    "e7abc02f-5d99-401b-97d4-be754eb42e5e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.moodist",
+  "slug": "moodist",
+  "name": "Moodist",
+  "version": "0.1.0",
+  "description": "Mix 80+ ambient sounds like rain, nature, city and white noise for focus and sleep, save presets, set a sleep timer and control it from the menu bar.",
+  "author": "chandlervdw",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/moodist/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "mix-sounds",
+      "title": "Mix Sounds",
+      "description": "Browse, play, and mix ambient sounds with individual and master volume",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.moodist:mix-sounds",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-playback",
+      "title": "Toggle Playback",
+      "description": "Pause or resume the current mix",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.moodist:toggle-playback",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Moodist Menu Bar",
+      "description": "Keep the controls for the mix in the menu bar or system tray, also when nothing plays",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.moodist:menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-presets",
+      "title": "Manage Presets",
+      "description": "Save, load, pin, and delete sound mix presets",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.moodist:manage-presets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "load-preset",
+      "title": "Play Preset",
+      "description": "Play a saved preset by its name or a part of it",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "preset",
+          "placeholder": "Preset name",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.moodist:load-preset",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "set-timer",
+      "title": "Set Sleep Timer",
+      "subtitle": "Moodist",
+      "description": "Pause the mix after a set time",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.moodist:set-timer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-all",
+      "title": "Stop All Sounds",
+      "subtitle": "Moodist",
+      "description": "Stop every sound and clear the mix",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.moodist:stop-all",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultVolume",
+      "type": "dropdown",
+      "required": false,
+      "default": "50",
+      "title": "Default Volume",
+      "description": "Volume for a sound you add to the mix",
+      "data": [
+        {
+          "title": "10%",
+          "value": "10"
+        },
+        {
+          "title": "25%",
+          "value": "25"
+        },
+        {
+          "title": "50%",
+          "value": "50"
+        },
+        {
+          "title": "75%",
+          "value": "75"
+        },
+        {
+          "title": "100%",
+          "value": "100"
+        }
+      ]
+    },
+    {
+      "name": "showMenuBarCount",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show Sound Count in Menu Bar",
+      "label": "Show count",
+      "description": "Show how many sounds play next to the icon. The Windows system tray has no room for it."
+    }
+  ],
+  "replaces": [
+    "raycast.moodist",
+    "9431e190-4f90-4dc0-8aef-0cedcc38c4d3"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "dialog.confirm",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

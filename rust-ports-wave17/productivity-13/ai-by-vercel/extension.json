@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ai-by-vercel",
+  "slug": "ai-by-vercel",
+  "name": "AI by Vercel",
+  "version": "0.1.0",
+  "description": "Ask AI models through the Vercel AI Gateway, compare answers from multiple models, and save your conversations.",
+  "author": "ridemountainpig",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ai-by-vercel/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "refresh-models",
+      "title": "Refresh Vercel AI Models",
+      "description": "Load the current list of AI Gateway models that the Ask commands offer",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-by-vercel:refresh-models",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ask-vercel-ai",
+      "title": "Ask Vercel AI",
+      "description": "Ask questions using Vercel AI",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-by-vercel:ask-vercel-ai",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ask-compare-models",
+      "title": "Ask Compare Models",
+      "description": "Ask a question and compare responses from multiple AI models",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-by-vercel:ask-compare-models",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "tokenPassOnly",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Token Pass",
+      "label": "Use Token Pass only",
+      "description": "Both Ask commands then use only models of Vercel Token Pass and never go on with paid providers."
+    },
+    {
+      "name": "AI_GATEWAY_API_KEY",
+      "type": "password",
+      "required": true,
+      "title": "AI Gateway API Key",
+      "description": "Your own key for the AI Gateway. You can create one at vercel.com"
+    },
+    {
+      "name": "AI_MODEL",
+      "type": "textfield",
+      "required": false,
+      "default": "openai/gpt-oss-120b",
+      "title": "AI Model",
+      "description": "One or more models to choose from, separated by commas, such as \"openai/gpt-oss-120b,anthropic/claude-haiku-4.5\". All names are at https://vercel.com/ai-gateway/models"
+    }
+  ],
+  "replaces": [
+    "raycast.ai-by-vercel",
+    "bade3741-3b3d-41f1-ab5d-c7ea58088f1b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

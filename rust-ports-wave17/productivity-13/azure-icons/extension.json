@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.azure-icons",
+  "slug": "azure-icons",
+  "name": "Azure Icons",
+  "version": "0.1.0",
+  "description": "Browse hundreds of Azure resource icons and copy them for your cloud architecture diagrams.",
+  "author": "tiago_duarte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/azure-icons/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "azure-icons",
+      "title": "Azure Icons",
+      "subtitle": "Browse Icons",
+      "description": "Browse the entire catalog of Azure Icons",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.azure-icons:azure-icons",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.azure-icons",
+    "2fa81feb-72f5-4d35-b3eb-23c08fde202e"
+  ],
+  "capabilities": [
+    "clipboard.writeFiles",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

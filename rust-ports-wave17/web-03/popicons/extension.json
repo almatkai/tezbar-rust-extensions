@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.popicons",
+  "slug": "popicons",
+  "name": "Popicons",
+  "version": "0.1.0",
+  "description": "Find an icon of the Popicons set and copy it as SVG, as JSX or by its name.",
+  "author": "lucaschultz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/popicons/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "browse-popicons",
+      "title": "Browse Popicons",
+      "description": "Search the icons in three styles and copy one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.popicons:browse-popicons",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "color",
+      "type": "textfield",
+      "required": false,
+      "default": "currentColor",
+      "title": "Color",
+      "description": "A CSS color for the lines and areas of a copied icon. Without one, the icon keeps its own colors.",
+      "placeholder": "currentColor"
+    },
+    {
+      "name": "iconPreviewSize",
+      "type": "dropdown",
+      "required": false,
+      "default": "medium",
+      "title": "Icon Preview Size",
+      "description": "How large the icons are in the grid",
+      "data": [
+        {
+          "title": "Small",
+          "value": "small"
+        },
+        {
+          "title": "Medium",
+          "value": "medium"
+        },
+        {
+          "title": "Large",
+          "value": "large"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.popicons",
+    "204fe4d1-af30-4c01-9be2-0e5e9ba5fe96"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

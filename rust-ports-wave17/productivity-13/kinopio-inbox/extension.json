@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kinopio-inbox",
+  "slug": "kinopio-inbox",
+  "name": "Kinopio Inbox",
+  "version": "0.1.0",
+  "description": "Add cards to your Kinopio inbox and open your inbox.",
+  "author": "pirijan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kinopio-inbox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "add-card",
+      "title": "Add Card",
+      "description": "Add cards to your Kinopio inbox",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.kinopio-inbox:add-card",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-inbox",
+      "title": "Open Inbox",
+      "description": "Open your Kinopio inbox",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.kinopio-inbox:open-inbox",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your own key. You find it in Kinopio under User, Settings, API Key"
+    }
+  ],
+  "replaces": [
+    "raycast.kinopio-inbox",
+    "23661083-aeb1-4c91-8541-855b37a65215"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

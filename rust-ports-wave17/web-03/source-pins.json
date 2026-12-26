@@ -1,0 +1,149 @@
+[
+  {
+    "slug": "trovu",
+    "storeId": "0dd1a3c5-753e-498b-87e8-62b851a2a78e",
+    "storeUrl": "https://www.raycast.com/jorges/trovu",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/trovu/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "popicons",
+    "storeId": "204fe4d1-af30-4c01-9be2-0e5e9ba5fe96",
+    "storeUrl": "https://www.raycast.com/lucaschultz/popicons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/popicons/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "browse-popicons": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "charged",
+    "storeId": "f112215a-f3cd-4201-8015-b821ae3a63d6",
+    "storeUrl": "https://www.raycast.com/apoorv/charged",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/charged/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "starknetConverterCommand": "view",
+      "cairoBookCommand": "view",
+      "starknetEcosystemSearchCommand": "view",
+      "starknetStatsCommand": "view",
+      "starknetChadsCommand": "view",
+      "starknetUtilsCommand": "view",
+      "starknetTransactionBuilderCommand": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "invoice-generator",
+    "storeId": "2f175ef9-e2dd-4e98-a509-8b53bd82961d",
+    "storeUrl": "https://www.raycast.com/alexs/invoice-generator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/invoice-generator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-invoice": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lucky-surf",
+    "storeId": "7ac906cf-7910-4a08-bb0b-de5d6e275c0a",
+    "storeUrl": "https://www.raycast.com/popalay/lucky-surf",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lucky-surf/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "lucky-surf": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ohdear",
+    "storeId": "f156a8b8-d1a7-4c9e-ac07-1fa87988e4ec",
+    "storeUrl": "https://www.raycast.com/oh-dear/ohdear",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ohdear/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "anycoffee",
+    "storeId": "54bd0381-7cd0-4f16-8a0e-9a310ff9687d",
+    "storeUrl": "https://www.raycast.com/aymericio/anycoffee",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/anycoffee/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "roasters": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tynyfy",
+    "storeId": "cca7445a-8e11-47f5-ac42-786ca29f5949",
+    "storeUrl": "https://www.raycast.com/kusthi/tynyfy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tynyfy/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "tynyfy": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "2fa-directory",
+    "storeId": "bddce731-340d-4591-8c15-eae0b1ac2357",
+    "storeUrl": "https://www.raycast.com/andreaselia/2fa-directory",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/2fa-directory/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "early-tools-news",
+    "storeId": "aa6544a1-28c2-47a0-8d5b-dbc61993880c",
+    "storeUrl": "https://www.raycast.com/julianpaul/early-tools-news",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/early-tools-news/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "early-tools-news": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.early-tools-news",
+  "slug": "early-tools-news",
+  "name": "early.tools news",
+  "version": "0.1.0",
+  "description": "Read what founders of small companies write about their work, as collected by early.tools.",
+  "author": "julianpaul",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/early-tools-news/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "early-tools-news",
+      "title": "Show News",
+      "subtitle": "early.tools",
+      "description": "List the newest articles by founders",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 45000,
+      "launcher": {
+        "id": "extcmd:raycast.early-tools-news:early-tools-news",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.early-tools-news",
+    "aa6544a1-28c2-47a0-8d5b-dbc61993880c"
+  ],
+  "capabilities": ["shell.open", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

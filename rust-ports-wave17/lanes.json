@@ -500,6 +500,16 @@
     "braid",
     "lichess-org"
   ],
+  "web-03": [
+    "trovu",
+    "popicons",
+    "charged",
+    "invoice-generator",
+    "lucky-surf",
+    "ohdear",
+    "2fa-directory",
+    "early-tools-news"
+  ],
   "developer-tools-09": [
     "pm2",
     "neon",
@@ -511,6 +521,17 @@
     "rhttp",
     "android-versions",
     "big-o"
+  ],
+  "productivity-13": [
+    "kimi",
+    "ai-by-vercel",
+    "url-editor-pro",
+    "smallpdf",
+    "moodist",
+    "monorepo-manager",
+    "time-calculator",
+    "kinopio-inbox",
+    "azure-icons"
   ],
   "design-tools-02": [
     "wordpress-icon-finder",

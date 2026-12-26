@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.url-editor-pro",
+  "slug": "url-editor-pro",
+  "name": "URL Editor Pro",
+  "version": "0.1.0",
+  "description": "Parse and edit any URL, including query parameters and custom schemes, copy it, save it to history, use templates and generate a QR code.",
+  "author": "CoyoteWaltz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/url-editor-pro/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "url-editor-pro",
+      "title": "URL Editor Pro",
+      "description": "Take an address apart, change its parts and copy the result",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.url-editor-pro:url-editor-pro",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.url-editor-pro",
+    "a971dfc2-ef89-4d11-95c6-bf2eb022e75a"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

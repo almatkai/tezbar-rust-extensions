@@ -1,0 +1,148 @@
+[
+  {
+    "slug": "kimi",
+    "storeId": "219cd5c6-6805-4554-b4ba-0d0fe87a4663",
+    "storeUrl": "https://www.raycast.com/degouville/kimi",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kimi/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ask": "view",
+      "saved": "view",
+      "history": "view",
+      "conversation": "view",
+      "model": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ai-by-vercel",
+    "storeId": "bade3741-3b3d-41f1-ab5d-c7ea58088f1b",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/ai-by-vercel",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ai-by-vercel/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "refresh-models": "no-view",
+      "ask-vercel-ai": "view",
+      "ask-compare-models": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "url-editor-pro",
+    "storeId": "a971dfc2-ef89-4d11-95c6-bf2eb022e75a",
+    "storeUrl": "https://www.raycast.com/CoyoteWaltz/url-editor-pro",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/url-editor-pro/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "url-editor-pro": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "smallpdf",
+    "storeId": "e7abc02f-5d99-401b-97d4-be754eb42e5e",
+    "storeUrl": "https://www.raycast.com/farisaziz12/smallpdf",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/smallpdf/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "smallpdf-tools": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "moodist",
+    "storeId": "9431e190-4f90-4dc0-8aef-0cedcc38c4d3",
+    "storeUrl": "https://www.raycast.com/chandlervdw/moodist",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/moodist/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "mix-sounds": "view",
+      "toggle-playback": "no-view",
+      "menu-bar": "menu-bar",
+      "manage-presets": "view",
+      "load-preset": "no-view",
+      "set-timer": "view",
+      "stop-all": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "list-sounds",
+      "play-sounds",
+      "stop-sounds",
+      "play-preset"
+    ]
+  },
+  {
+    "slug": "monorepo-manager",
+    "storeId": "0958acec-2282-42af-bf65-db8137b07312",
+    "storeUrl": "https://www.raycast.com/tung-dang/monorepo-manager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/monorepo-manager/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "manageMonorepo": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "time-calculator",
+    "storeId": "4b1bb792-8b5d-4e1d-9dea-51e953eb7489",
+    "storeUrl": "https://www.raycast.com/marc.cinema/time-calculator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/time-calculator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "calculate-time": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kinopio-inbox",
+    "storeId": "23661083-aeb1-4c91-8541-855b37a65215",
+    "storeUrl": "https://www.raycast.com/pirijan/kinopio-inbox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kinopio-inbox/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "add-card": "view",
+      "open-inbox": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "azure-icons",
+    "storeId": "2fa81feb-72f5-4d35-b3eb-23c08fde202e",
+    "storeUrl": "https://www.raycast.com/tiago_duarte/azure-icons",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/azure-icons/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "azure-icons": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]
