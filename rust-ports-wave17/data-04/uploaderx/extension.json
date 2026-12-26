@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.uploaderx",
+  "slug": "uploaderx",
+  "name": "UploaderX",
+  "version": "0.1.0",
+  "description": "Uploads files and copied images to your own S3-compatible storage or BunnyCDN and copies the links.",
+  "author": "scisaif",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/uploaderx/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-cloud-providers",
+      "title": "Manage Cloud Providers",
+      "subtitle": "UploaderX",
+      "description": "Add your storages with their keys, change them, and choose the default one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.uploaderx:manage-cloud-providers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upload-files",
+      "title": "Upload Files",
+      "subtitle": "UploaderX",
+      "description": "Choose files and upload them to one of your storages",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.uploaderx:upload-files",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recent-uploads",
+      "title": "Recent Uploads",
+      "subtitle": "UploaderX",
+      "description": "Find the links of your last fifty uploads",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.uploaderx:recent-uploads",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upload-clipboard",
+      "title": "Upload from Clipboard",
+      "subtitle": "UploaderX",
+      "description": "Upload the copied image to your default storage at once",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.uploaderx:upload-clipboard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.uploaderx",
+    "09e28f10-d04e-4fea-a03c-094dc218bc68"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

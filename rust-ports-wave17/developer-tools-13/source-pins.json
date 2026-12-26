@@ -1,0 +1,169 @@
+[
+  {
+    "slug": "typst-symbols",
+    "storeId": "5db89f4e-1414-4b66-b550-515ff4c4fc3c",
+    "storeUrl": "https://www.raycast.com/JeffersonDing/typst-symbols",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/typst-symbols/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "elm-search",
+    "storeId": "2b4e053c-5f09-452f-b46d-0410ba49d5af",
+    "storeUrl": "https://www.raycast.com/HenriqueBuss/elm-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/elm-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "nameSearch": "view",
+      "typeSearch": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "devin",
+    "storeId": "bb4e8b25-9bc7-497d-be59-0f46e64e2b26",
+    "storeUrl": "https://www.raycast.com/anthony_quach/devin",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/devin/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "sessions": "view",
+      "create-session": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "httpperf",
+    "storeId": "d114519e-da5e-4294-a626-7f36c2410e26",
+    "storeUrl": "https://www.raycast.com/liluo/httpperf",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/httpperf/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "analyze": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "momentum",
+    "storeId": "67342c22-b3e8-42c0-9ab9-d856768c729f",
+    "storeUrl": "https://www.raycast.com/leondaz/momentum",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/momentum/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "project-empty": "no-view",
+      "project-node": "no-view",
+      "project-vite": "no-view",
+      "project-react": "no-view",
+      "project-vue": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "oci",
+    "storeId": "1bfef43b-32fd-41a1-a21b-37b800920e11",
+    "storeUrl": "https://www.raycast.com/xmok/oci",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/oci/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "core": "view",
+      "email-delivery": "view",
+      "nosql-database": "view",
+      "object-storage": "view",
+      "vault": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "scss-compile",
+    "storeId": "1bc99163-c577-4b47-98ed-7df2f5fddbf2",
+    "storeUrl": "https://www.raycast.com/SuoweiHu/scss-compile",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/scss-compile/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "cmd_quickCompile": "view",
+      "cmd_watchCompile": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nft-search",
+    "storeId": "704e2070-fa39-4586-81c9-620b24d88fe7",
+    "storeUrl": "https://www.raycast.com/Glaze/nft-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nft-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sensible",
+    "storeId": "26583e13-0dfe-412e-9a25-d25e55848d1a",
+    "storeUrl": "https://www.raycast.com/michaelschultz/sensible",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sensible/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "usememos",
+    "storeId": "74041f68-9bf6-49e1-bc1a-d7a925bd9fc5",
+    "storeUrl": "https://www.raycast.com/zrr1999/usememos",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/usememos/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-memos": "view",
+      "open-memos": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "holopin",
+    "storeId": "e1f0f7b7-f2bd-4527-94ad-45f87d6f1ec5",
+    "storeUrl": "https://www.raycast.com/timoransky/holopin",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/holopin/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "showStickers": "view",
+      "showBoard": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

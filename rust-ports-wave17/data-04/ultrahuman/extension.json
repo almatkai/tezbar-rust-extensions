@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ultrahuman",
+  "slug": "ultrahuman",
+  "name": "Ultrahuman",
+  "version": "0.1.0",
+  "description": "Shows the recovery, sleep, movement, heart rate and steps your Ultrahuman ring has measured.",
+  "author": "joshmillgate",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ultrahuman/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ultrahuman-summary",
+      "title": "Ultrahuman Summary",
+      "description": "Show the measurements of today",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.ultrahuman:ultrahuman-summary",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ultrahuman-summary-yesterday",
+      "title": "Ultrahuman Yesterday Summary",
+      "description": "Show the measurements of yesterday",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.ultrahuman:ultrahuman-summary-yesterday",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ultrahuman-sleep",
+      "title": "Ultrahuman Sleep",
+      "description": "Show last night in detail",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.ultrahuman:ultrahuman-sleep",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": false,
+      "title": "Email Address",
+      "description": "Only for the data of somebody who shares it with you. Leave it empty for your own.",
+      "placeholder": "you@example.com"
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "A personal API token from the Ultrahuman developer portal",
+      "placeholder": "Enter your Ultrahuman API key"
+    }
+  ],
+  "replaces": [
+    "raycast.ultrahuman",
+    "740f5ef5-39a5-4b3b-afa7-f727135ec3ca"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

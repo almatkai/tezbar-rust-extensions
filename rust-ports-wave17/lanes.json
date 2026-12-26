@@ -734,5 +734,32 @@
     "awork",
     "mailboxlayer",
     "twitch-logs"
+  ],
+  "data-04": [
+    "lipsum",
+    "tiktoken",
+    "wrap-unwrap",
+    "privatebin",
+    "ultrahuman",
+    "laravel-shift",
+    "uploaderx",
+    "raycast-diki",
+    "devpod",
+    "rocket-chat",
+    "unogs",
+    "logtail",
+    "foodle-recipes"
+  ],
+  "developer-tools-13": [
+    "typst-symbols",
+    "elm-search",
+    "devin",
+    "httpperf",
+    "momentum",
+    "oci",
+    "scss-compile",
+    "sensible",
+    "usememos",
+    "holopin"
   ]
 }

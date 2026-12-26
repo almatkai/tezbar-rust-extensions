@@ -1,0 +1,210 @@
+[
+  {
+    "slug": "lipsum",
+    "storeId": "95bc4ddf-69c7-47ff-8d38-f6ab4ac63284",
+    "storeUrl": "https://www.raycast.com/seita1996/lipsum",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lipsum/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-dummy-text": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tiktoken",
+    "storeId": "9ee10ef6-9543-41b6-a235-b3683858386d",
+    "storeUrl": "https://www.raycast.com/Envl/tiktoken",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tiktoken/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "encode": "view",
+      "decode": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wrap-unwrap",
+    "storeId": "ef4d3786-c8ad-40d0-9131-99a0864246b3",
+    "storeUrl": "https://www.raycast.com/chrismessina/wrap-unwrap",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wrap-unwrap/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "wrap-text": "no-view",
+      "unwrap-text": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "privatebin",
+    "storeId": "a50f5234-7792-43a6-9cbb-59feef47e82a",
+    "storeUrl": "https://www.raycast.com/sedlacek-martin/privatebin",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/privatebin/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ultrahuman",
+    "storeId": "740f5ef5-39a5-4b3b-afa7-f727135ec3ca",
+    "storeUrl": "https://www.raycast.com/joshmillgate/ultrahuman",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ultrahuman/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ultrahuman-summary": "view",
+      "ultrahuman-summary-yesterday": "view",
+      "ultrahuman-sleep": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "laravel-shift",
+    "storeId": "8c02a4a6-8094-47fc-b36a-1a937ab106ed",
+    "storeUrl": "https://www.raycast.com/denniseilander/laravel-shift",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/laravel-shift/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "generate-shift": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "uploaderx",
+    "storeId": "09e28f10-d04e-4fea-a03c-094dc218bc68",
+    "storeUrl": "https://www.raycast.com/scisaif/uploaderx",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/uploaderx/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "manage-cloud-providers": "view",
+      "upload-files": "view",
+      "recent-uploads": "view",
+      "upload-clipboard": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "raycast-diki",
+    "storeId": "17053224-5fc6-4186-a964-647fab3890bb",
+    "storeUrl": "https://www.raycast.com/blazej_kustra/raycast-diki",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-diki/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "devpod",
+    "storeId": "1053c322-debb-4f7e-9101-cb547a2b8e1c",
+    "storeUrl": "https://www.raycast.com/nicholasq/devpod",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/devpod/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "workspaces-manage": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "curto-io-url-shortener",
+    "storeId": "371aab5e-f5a6-47b3-aa67-24c9ef7fc89e",
+    "storeUrl": "https://www.raycast.com/birobirobiro/curto-io-url-shortener",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/curto-io-url-shortener/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rocket-chat",
+    "storeId": "3cd4fc7d-2d0d-446b-bfec-b4f5a9922137",
+    "storeUrl": "https://www.raycast.com/alex-w0/rocket-chat",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rocket-chat/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "set-status": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "unogs",
+    "storeId": "145d9a64-9612-4790-8bf6-3b7ea1a37b51",
+    "storeUrl": "https://www.raycast.com/mohitkyadav/unogs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/unogs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "logtail",
+    "storeId": "3e2489f3-2c9e-402f-be3c-65766d871556",
+    "storeUrl": "https://www.raycast.com/Cavallando/logtail",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/logtail/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "query-logs": "view",
+      "saved-queries": "view",
+      "add-metadata": "view",
+      "metadata": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "foodle-recipes",
+    "storeId": "7d927ab3-fb09-4b47-bbfc-df23bef5acab",
+    "storeUrl": "https://www.raycast.com/skroll/foodle-recipes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/foodle-recipes/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "recipe-for": "view",
+      "recipe-with": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

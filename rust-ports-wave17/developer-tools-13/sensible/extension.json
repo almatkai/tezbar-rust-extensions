@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sensible",
+  "slug": "sensible",
+  "name": "Sensible - Document Data Extraction",
+  "version": "0.1.0",
+  "description": "Extract structured data from PDFs and other documents with Sensible.so by choosing a file and a document type.",
+  "author": "michaelschultz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sensible/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Run Extraction",
+      "subtitle": "Sensible",
+      "description": "Extract structured data from documents using Sensible.so",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.sensible:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "sensible_api_key",
+      "type": "password",
+      "required": true,
+      "title": "Sensible API Key",
+      "description": "Located at app.sensible.so/account"
+    }
+  ],
+  "replaces": [
+    "raycast.sensible",
+    "26583e13-0dfe-412e-9a25-d25e55848d1a"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

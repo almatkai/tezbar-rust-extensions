@@ -1,0 +1,106 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.laravel-shift",
+  "slug": "laravel-shift",
+  "name": "Laravel Shift for Docker",
+  "version": "0.1.0",
+  "description": "Writes the Docker command that runs a Laravel Shift on a project of this computer.",
+  "author": "denniseilander",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/laravel-shift/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-shift",
+      "title": "Generate Shift Command",
+      "subtitle": "Laravel Shift for Docker",
+      "description": "Choose a Shift and a project, and copy the command for the terminal",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.laravel-shift:generate-shift",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "dockerToken",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "Docker Token",
+      "description": "The token of your Shift for Docker license. It becomes part of the copied command.",
+      "placeholder": "Your Docker token"
+    },
+    {
+      "name": "gitAuthorName",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Git Author Name",
+      "description": "The author of the commits a Shift makes",
+      "placeholder": "The name of the Git author"
+    },
+    {
+      "name": "gitAuthorEmail",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Git Author Email",
+      "description": "The email address in the commits a Shift makes",
+      "placeholder": "The email address of the Git author"
+    },
+    {
+      "name": "mountOption",
+      "type": "dropdown",
+      "required": true,
+      "default": "delegated",
+      "title": "Mount Option",
+      "description": "How Docker gets at the project. Z is for Linux with SELinux.",
+      "data": [
+        {
+          "title": "delegated",
+          "value": "delegated"
+        },
+        {
+          "title": "Z",
+          "value": "Z"
+        }
+      ]
+    },
+    {
+      "name": "closeAfterCopy",
+      "type": "checkbox",
+      "required": true,
+      "default": false,
+      "title": "Close the window after copying the command",
+      "label": "Enabled",
+      "description": "Hide Tezbar as soon as the command is copied"
+    }
+  ],
+  "replaces": [
+    "raycast.laravel-shift",
+    "8c02a4a6-8094-47fc-b36a-1a937ab106ed"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

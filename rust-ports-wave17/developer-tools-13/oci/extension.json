@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.oci",
+  "slug": "oci",
+  "name": "Oracle Cloud",
+  "version": "0.1.0",
+  "description": "Manage Oracle Cloud Infrastructure (OCI): view instances, Object Storage buckets and objects, NoSQL tables, vaults and secrets, and email domains.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/oci/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "core",
+      "title": "Manage Core Services",
+      "subtitle": "Oracle Cloud",
+      "description": "Manage Instances and more",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.oci:core",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "email-delivery",
+      "title": "Manage Email Domains and Approved Senders",
+      "subtitle": "Oracle Cloud",
+      "description": "Manage Email Delivery",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "view",
+          "type": "dropdown",
+          "placeholder": "View",
+          "required": true,
+          "data": [
+            {
+              "title": "Email Domains",
+              "value": "email-domains"
+            },
+            {
+              "title": "Approved Senders",
+              "value": "approved-senders"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.oci:email-delivery",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "nosql-database",
+      "title": "Manage NoSQL Databases",
+      "subtitle": "Oracle Cloud",
+      "description": "Manage NoSQL Databases",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.oci:nosql-database",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "object-storage",
+      "title": "Manage Object Storage Services",
+      "subtitle": "Oracle Cloud",
+      "description": "Manage Object Storage & Archive Storage",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.oci:object-storage",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "vault",
+      "title": "Manage Vaults",
+      "subtitle": "Oracle Cloud",
+      "description": "Manage Vaults",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.oci:vault",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.oci",
+    "1bfef43b-32fd-41a1-a21b-37b800920e11"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

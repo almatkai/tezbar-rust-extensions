@@ -1,0 +1,76 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.holopin",
+  "slug": "holopin",
+  "name": "Holopin",
+  "version": "0.1.0",
+  "description": "View your Holopin developer stickers in a grid and see your Holopin sticker board.",
+  "author": "timoransky",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/holopin/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "showStickers",
+      "title": "Show Stickers",
+      "subtitle": "Holopin",
+      "description": "Show Holopin stickers in a grid",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.holopin:showStickers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "showBoard",
+      "title": "Show Board",
+      "subtitle": "Holopin",
+      "description": "Show Holopin board",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.holopin:showBoard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "Your Holopin username"
+    }
+  ],
+  "replaces": [
+    "raycast.holopin",
+    "e1f0f7b7-f2bd-4527-94ad-45f87d6f1ec5"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

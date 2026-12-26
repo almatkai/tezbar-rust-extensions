@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tiktoken",
+  "slug": "tiktoken",
+  "name": "Tiktoken",
+  "version": "0.1.0",
+  "description": "Counts the OpenAI tokens of the selected text, shows their numbers, and turns token numbers back into text.",
+  "author": "Envl",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tiktoken/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "encode",
+      "title": "Encode",
+      "subtitle": "Tiktoken",
+      "description": "Show the tokens of the selected text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.tiktoken:encode",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "decode",
+      "title": "Decode",
+      "subtitle": "Tiktoken",
+      "description": "Show the text of a selected list of token numbers, such as [9906, 1917]",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.tiktoken:decode",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "encoding",
+      "type": "dropdown",
+      "required": true,
+      "default": "o200k_base",
+      "title": "Encoding",
+      "description": "The vocabulary to use. Each one is loaded from OpenAI once, when it is first needed (up to 4 MB).",
+      "data": [
+        {
+          "title": "gpt2",
+          "value": "gpt2"
+        },
+        {
+          "title": "r50k_base",
+          "value": "r50k_base"
+        },
+        {
+          "title": "p50k_base",
+          "value": "p50k_base"
+        },
+        {
+          "title": "p50k_edit",
+          "value": "p50k_edit"
+        },
+        {
+          "title": "cl100k_base",
+          "value": "cl100k_base"
+        },
+        {
+          "title": "o200k_base",
+          "value": "o200k_base"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.tiktoken",
+    "9ee10ef6-9543-41b6-a235-b3683858386d"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

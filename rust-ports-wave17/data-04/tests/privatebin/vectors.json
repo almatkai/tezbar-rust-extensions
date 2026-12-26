@@ -1,0 +1,44 @@
+{
+ "cases": [
+  {
+   "key": "AAECAwQFBgcICQoLDA0ODxAREhMUFRYXGBkaGxwdHh8=",
+   "base58": "1thX6LZfHDZZKUs92febYZhYRcXddmzfzF2NvTkPNE",
+   "salt": "AQIDBAUGBwg=",
+   "iv": "8OHSw7Sllod4aVpLPC0eDw==",
+   "password": "",
+   "format": "plaintext",
+   "burn": false,
+   "aad": "[[\"8OHSw7Sllod4aVpLPC0eDw==\",\"AQIDBAUGBwg=\",100000,256,128,\"aes\",\"gcm\",\"zlib\"],\"plaintext\",0,0]",
+   "data": "{\"paste\":\"Hello, Привет 🚀\"}",
+   "blob": "q1YqSCwuSVWyUvJIzcnJ11G4MP9iw4UdFzZd2HqxSeHD/FkNSrUA",
+   "ct": "2GRiy/OVVNyK+nFvMnjEatqCQm3a44oLIkzOOpmLDZikGZl+2NzhFy9EED/KJoc7HqKqh0No3g=="
+  },
+  {
+   "key": "/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v7+/v4=",
+   "base58": "JAQ5MVHbCkSYRzXunsrNuM2m1LS859PGveHfoYPAmcvZ",
+   "salt": "obLD1OX2Bxg=",
+   "iv": "CQkJCQkJCQkJCQkJCQkJCQ==",
+   "password": "пароль-7",
+   "format": "markdown",
+   "burn": true,
+   "aad": "[[\"CQkJCQkJCQkJCQkJCQkJCQ==\",\"obLD1OX2Bxg=\",100000,256,128,\"aes\",\"gcm\",\"zlib\"],\"markdown\",0,1]",
+   "data": "{\"attachment\":\"data:text/plain;base64,YWJj\",\"attachment_name\":\"a.txt\",\"paste\":\"# Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline # Title\\n\\nline \"}",
+   "blob": "q1ZKLClJTM7ITc0rUbJSSkksSbQqSa0o0S/ISczMs05KLE41M9GJDPfKUtJBUhqfl5ibqmSllKhXUlGipKNUkFhcAuIrK4RkluSkxuTF5OVk5qUqjPJH+fTkK9UCAA==",
+   "ct": "MjOUlTV5cKK4w/LrzzPAvMFPK2fhkfVOBpNGhnPKDZAzKqCnU2f/6zb4KpXjE4pwACGDX6hQjHL0NxSq92xS+47rcpmHabQEZ+LDdIkET4IXrhRxyvuy0CrvYhm4tg4qagcPpDZft5lsWvg73Mw="
+  }
+ ],
+ "base58": [
+  [
+   "000001ff",
+   "119p"
+  ],
+  [
+   "68656c6c6f",
+   "Cn8eVZg"
+  ],
+  [
+   "",
+   ""
+  ]
+ ]
+}

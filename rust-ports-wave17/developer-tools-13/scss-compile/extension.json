@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.scss-compile",
+  "slug": "scss-compile",
+  "name": "SCSS Compile",
+  "version": "0.1.0",
+  "description": "Compile SCSS (Sass) files to CSS, with a watch mode that recompiles on changes and saved settings for quick recompiles.",
+  "author": "SuoweiHu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/scss-compile/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "cmd_quickCompile",
+      "title": "Quick Compile SCSS",
+      "subtitle": "with last compiled setting",
+      "description": "Quickly compile SCSS file into CSS file; And save last compiled setting, so developer and quickly recompile with the same setting without having to configure again.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.scss-compile:cmd_quickCompile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "cmd_watchCompile",
+      "title": "Watch Compile SCSS",
+      "subtitle": "or Compile Once",
+      "description": "Compile SCSS file into CSS file. The developer can either choose to compile only once, or use the --watch option to monitor changes and recompile automatically.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.scss-compile:cmd_watchCompile",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "pref_compilerPath",
+      "type": "textfield",
+      "required": true,
+      "default": "/opt/homebrew/bin/sass",
+      "title": "Compiler Path (sass)",
+      "description": "Path to the SCSS compiler (sass)",
+      "placeholder": "/opt/homebrew/bin/sass"
+    },
+    {
+      "name": "pref_delBefCompile",
+      "type": "dropdown",
+      "required": true,
+      "default": "delete-css-sourcemap",
+      "title": "Before Compile",
+      "description": "Whether to delete the style.css/style.css.map before the compilation",
+      "data": [
+        {
+          "title": "Do Not Delete",
+          "value": "no-delete"
+        },
+        {
+          "title": "Delete CSS only",
+          "value": "delete-css"
+        },
+        {
+          "title": "Delete CSS and SourceMap",
+          "value": "delete-css-sourcemap"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.scss-compile",
+    "1bc99163-c577-4b47-98ed-7df2f5fddbf2"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "shell.reveal"
+  ],
+  "artifacts": {},
+  "files": {}
+}

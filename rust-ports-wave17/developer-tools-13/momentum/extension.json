@@ -1,0 +1,496 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.momentum",
+  "slug": "momentum",
+  "name": "Momentum",
+  "version": "0.1.0",
+  "description": "Create new Vite, React, Vue, Node.js or empty projects and open them in your favorite code editor.",
+  "author": "leondaz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/momentum/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "project-empty",
+      "title": "Create Empty Project",
+      "description": "Create an Empty project",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "projectName",
+          "placeholder": "my_new_project",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preferences": [
+        {
+          "name": "editor",
+          "type": "appPicker",
+          "required": true,
+          "default": "Visual Studio Code",
+          "title": "Preferred IDE",
+          "description": "Choose your favourite IDE",
+          "placeholder": "code"
+        },
+        {
+          "name": "projectsLocation",
+          "type": "directory",
+          "required": true,
+          "default": "~/projects",
+          "title": "Projects location",
+          "description": "Location to save your newly created projects",
+          "placeholder": "~/projects"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.momentum:project-empty",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "project-node",
+      "title": "Create Node Project",
+      "description": "Create a Node.js project",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "projectName",
+          "placeholder": "my_new_project",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preferences": [
+        {
+          "name": "pkgManager",
+          "type": "dropdown",
+          "required": true,
+          "default": "npm",
+          "title": "Default package Manager",
+          "description": "Package Manager",
+          "placeholder": "npm",
+          "data": [
+            {
+              "title": "npm",
+              "value": "npm"
+            },
+            {
+              "title": "yarn",
+              "value": "yarn"
+            },
+            {
+              "title": "pnpm",
+              "value": "pnpm"
+            },
+            {
+              "title": "bun",
+              "value": "bun"
+            }
+          ]
+        },
+        {
+          "name": "editor",
+          "type": "appPicker",
+          "required": true,
+          "default": "Visual Studio Code",
+          "title": "Preferred IDE",
+          "description": "Choose your favourite IDE",
+          "placeholder": "code"
+        },
+        {
+          "name": "projectsLocation",
+          "type": "directory",
+          "required": true,
+          "default": "~/projects",
+          "title": "Projects location",
+          "description": "Location to save your newly created projects",
+          "placeholder": "~/projects"
+        },
+        {
+          "name": "eslint",
+          "type": "checkbox",
+          "required": true,
+          "default": true,
+          "title": "Linting",
+          "label": "Adds Eslint",
+          "description": "Add Eslint @recommended to the newly created project"
+        },
+        {
+          "name": "typescript",
+          "type": "checkbox",
+          "required": true,
+          "default": true,
+          "title": "Use Typescript",
+          "label": "Use Typescript",
+          "description": "Use Typescript instead of Javascript"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.momentum:project-node",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "project-vite",
+      "title": "Create Vite Project",
+      "description": "Create a Vite project",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "projectName",
+          "placeholder": "my_new_project",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "template",
+          "placeholder": "Choose a vite template",
+          "type": "dropdown",
+          "required": true,
+          "data": [
+            {
+              "title": "Vanilla (Javascript)",
+              "value": "vanilla"
+            },
+            {
+              "title": "Vanila (Typescript)",
+              "value": "vanilla-ts"
+            },
+            {
+              "title": "React (Javascript)",
+              "value": "react"
+            },
+            {
+              "title": "React (Typescript)",
+              "value": "react-ts"
+            },
+            {
+              "title": "Vue (Javascript)",
+              "value": "vue"
+            },
+            {
+              "title": "Vue (Typescript)",
+              "value": "vue-ts"
+            },
+            {
+              "title": "Svelte (Javascript)",
+              "value": "svelte"
+            },
+            {
+              "title": "Svelte (Typescipt)",
+              "value": "svelte-ts"
+            },
+            {
+              "title": "Lit (Javascript)",
+              "value": "lit"
+            },
+            {
+              "title": "Lit (Typescript)",
+              "value": "lit-ts"
+            },
+            {
+              "title": "Preact (Typescript)",
+              "value": "preact-ts"
+            },
+            {
+              "title": "Solid (Javascript)",
+              "value": "solid"
+            },
+            {
+              "title": "Solid (Typescript)",
+              "value": "solid-ts"
+            },
+            {
+              "title": "Qwik (Javascript)",
+              "value": "qwik"
+            },
+            {
+              "title": "Qwik (Typescript)",
+              "value": "qwik-ts"
+            },
+            {
+              "title": "Last used",
+              "value": "last-used"
+            }
+          ]
+        }
+      ],
+      "preferences": [
+        {
+          "name": "pkgManager",
+          "type": "dropdown",
+          "required": true,
+          "default": "npm",
+          "title": "Default package Manager",
+          "description": "Package Manager",
+          "placeholder": "npm",
+          "data": [
+            {
+              "title": "npm",
+              "value": "npm"
+            },
+            {
+              "title": "yarn",
+              "value": "yarn"
+            },
+            {
+              "title": "pnpm",
+              "value": "pnpm"
+            },
+            {
+              "title": "bun",
+              "value": "bun"
+            }
+          ]
+        },
+        {
+          "name": "editor",
+          "type": "appPicker",
+          "required": true,
+          "default": "Visual Studio Code",
+          "title": "Preferred IDE",
+          "description": "Choose your favourite IDE",
+          "placeholder": "code"
+        },
+        {
+          "name": "projectsLocation",
+          "type": "directory",
+          "required": true,
+          "default": "~/projects",
+          "title": "Projects location",
+          "description": "Location to save your newly created projects",
+          "placeholder": "~/projects"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.momentum:project-vite",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "project-react",
+      "title": "Create React Project in JS",
+      "description": "Create a project based on React & Javascript",
+      "mode": "no-view",
+      "keywords": [
+        "react",
+        "js",
+        "ts",
+        "javascript",
+        "typescript"
+      ],
+      "arguments": [
+        {
+          "name": "projectName",
+          "placeholder": "my_new_project",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preferences": [
+        {
+          "name": "typescript",
+          "type": "checkbox",
+          "required": true,
+          "default": true,
+          "title": "Use Typescript",
+          "label": "Use Typescript",
+          "description": "Use Typescript instead of Javascript"
+        },
+        {
+          "name": "pkgManager",
+          "type": "dropdown",
+          "required": true,
+          "default": "npm",
+          "title": "Default package Manager",
+          "description": "Package Manager",
+          "placeholder": "npm",
+          "data": [
+            {
+              "title": "npm",
+              "value": "npm"
+            },
+            {
+              "title": "yarn",
+              "value": "yarn"
+            },
+            {
+              "title": "pnpm",
+              "value": "pnpm"
+            },
+            {
+              "title": "bun",
+              "value": "bun"
+            }
+          ]
+        },
+        {
+          "name": "editor",
+          "type": "appPicker",
+          "required": true,
+          "default": "Visual Studio Code",
+          "title": "Preferred IDE",
+          "description": "Choose your favourite IDE",
+          "placeholder": "code"
+        },
+        {
+          "name": "projectsLocation",
+          "type": "directory",
+          "required": true,
+          "default": "~/projects",
+          "title": "Projects location",
+          "description": "Location to save your newly created projects",
+          "placeholder": "~/projects"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.momentum:project-react",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "project-vue",
+      "title": "Create Vue Project",
+      "description": "Create a project based on Vue",
+      "mode": "no-view",
+      "keywords": [
+        "vue",
+        "js",
+        "ts",
+        "javascript",
+        "typescript"
+      ],
+      "arguments": [
+        {
+          "name": "projectName",
+          "placeholder": "my_new_project",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "preferences": [
+        {
+          "name": "typescript",
+          "type": "checkbox",
+          "required": true,
+          "default": true,
+          "title": "Use Typescript",
+          "label": "Use Typescript",
+          "description": "Use Typescript instead of Javascript"
+        },
+        {
+          "name": "pkgManager",
+          "type": "dropdown",
+          "required": true,
+          "default": "npm",
+          "title": "Default package Manager",
+          "description": "Package Manager",
+          "placeholder": "npm",
+          "data": [
+            {
+              "title": "npm",
+              "value": "npm"
+            },
+            {
+              "title": "yarn",
+              "value": "yarn"
+            },
+            {
+              "title": "pnpm",
+              "value": "pnpm"
+            },
+            {
+              "title": "bun",
+              "value": "bun"
+            }
+          ]
+        },
+        {
+          "name": "editor",
+          "type": "appPicker",
+          "required": true,
+          "default": "Visual Studio Code",
+          "title": "Preferred IDE",
+          "description": "Choose your favourite IDE",
+          "placeholder": "code"
+        },
+        {
+          "name": "projectsLocation",
+          "type": "directory",
+          "required": true,
+          "default": "~/projects",
+          "title": "Projects location",
+          "description": "Location to save your newly created projects",
+          "placeholder": "~/projects"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.momentum:project-vue",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "showEditorFirst",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show editor before setup is finished",
+      "label": "Show editor first",
+      "description": "Opens the editor set for the command before the command finishes running"
+    }
+  ],
+  "replaces": [
+    "raycast.momentum",
+    "67342c22-b3e8-42c0-9ab9-d856768c729f"
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.openWithApp"
+  ],
+  "artifacts": {},
+  "files": {}
+}

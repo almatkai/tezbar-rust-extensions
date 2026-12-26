@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lipsum",
+  "slug": "lipsum",
+  "name": "Japanese Lorem Ipsum Generator",
+  "version": "0.1.0",
+  "description": "Copies Japanese or English dummy text of an exact length.",
+  "author": "seita1996",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lipsum/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-dummy-text",
+      "title": "Generate Dummy Text",
+      "description": "Copy dummy text with the number of characters you type, at most 10,000",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "numberOfChars",
+          "required": false,
+          "type": "text",
+          "description": "Number of characters to generate",
+          "placeholder": "Number of characters"
+        },
+        {
+          "name": "language",
+          "required": false,
+          "type": "dropdown",
+          "placeholder": "Select Language",
+          "data": [
+            {
+              "title": "Japanese",
+              "value": "ja"
+            },
+            {
+              "title": "English",
+              "value": "en"
+            }
+          ],
+          "description": "Language of the dummy text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lipsum:generate-dummy-text",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "defaultLanguage",
+      "type": "dropdown",
+      "required": false,
+      "default": "ja",
+      "title": "Default Language",
+      "description": "Used when no language is chosen with the command",
+      "data": [
+        {
+          "title": "Japanese",
+          "value": "ja"
+        },
+        {
+          "title": "English",
+          "value": "en"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.lipsum",
+    "95bc4ddf-69c7-47ff-8d38-f6ab4ac63284"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.unogs",
+  "slug": "unogs",
+  "name": "Unogs",
+  "version": "0.1.0",
+  "description": "Shows in which countries Netflix has a title, and with which audio and subtitles, from the uNoGS database.",
+  "author": "mohitkyadav",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/unogs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Unogs",
+      "subtitle": "Unogs",
+      "description": "Find a Netflix title and the countries that have it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.unogs:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "rapidApiKey",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "RapidAPI Key",
+      "description": "Your key at RapidAPI, after subscribing to https://rapidapi.com/unogs/api/unogs/"
+    }
+  ],
+  "replaces": [
+    "raycast.unogs",
+    "145d9a64-9612-4790-8bf6-3b7ea1a37b51"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

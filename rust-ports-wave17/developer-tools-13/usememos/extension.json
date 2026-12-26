@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.usememos",
+  "slug": "usememos",
+  "name": "Usememos",
+  "version": "0.1.0",
+  "description": "List and browse your memos from a self-hosted Memos (usememos) server and open the Memos web app.",
+  "author": "zrr1999",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/usememos/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-memos",
+      "title": "List Memos",
+      "description": "List all memos",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.usememos:list-memos",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-memos",
+      "title": "Open Memos Web",
+      "description": "Jump to a memos web page",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.usememos:open-memos",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openAiApiKey",
+      "type": "password",
+      "required": false,
+      "title": "OpenAI API Key",
+      "description": "API Key is used to authenticate with OpenAI API"
+    },
+    {
+      "name": "model",
+      "type": "textfield",
+      "required": true,
+      "default": "gpt-6-luna",
+      "title": "Model",
+      "description": "Model is used to specify the model to use"
+    },
+    {
+      "name": "openAiBasePath",
+      "type": "textfield",
+      "required": false,
+      "title": "OpenAI Base Path (Optional)",
+      "description": "Base Path is used to override base path with OpenAI API"
+    },
+    {
+      "name": "language",
+      "type": "dropdown",
+      "required": true,
+      "default": "zh-CN",
+      "title": "Language",
+      "description": "LLM will use this language to generate content",
+      "data": [
+        {
+          "title": "English",
+          "value": "en-US"
+        },
+        {
+          "title": "Chinese",
+          "value": "zh-CN"
+        }
+      ]
+    },
+    {
+      "name": "memosServerUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Memos Server URL",
+      "description": "URL is used to connect to the memos server"
+    },
+    {
+      "name": "memosServerToken",
+      "type": "password",
+      "required": true,
+      "title": "Memos Server Token",
+      "description": "Token is used to authenticate with the memos server"
+    }
+  ],
+  "replaces": [
+    "raycast.usememos",
+    "74041f68-9bf6-49e1-bc1a-d7a925bd9fc5"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

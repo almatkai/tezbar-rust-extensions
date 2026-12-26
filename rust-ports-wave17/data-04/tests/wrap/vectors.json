@@ -1,0 +1,422 @@
+{
+ "widths": [
+  20,
+  40,
+  80,
+  5
+ ],
+ "options": [
+  [
+   true,
+   false,
+   false
+  ],
+  [
+   false,
+   true,
+   false
+  ],
+  [
+   true,
+   true,
+   true
+  ],
+  [
+   true,
+   false,
+   true
+  ]
+ ],
+ "cases": [
+  {
+   "text": "Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\nAlpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+   "wrap": [
+    "Alpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu Alpha beta\ngamma delta epsilon\nzeta eta theta iota\nkappa lambda mu",
+    "Alpha beta gamma delta epsilon zeta eta\ntheta iota kappa lambda mu Alpha beta\ngamma delta epsilon zeta eta theta iota\nkappa lambda mu",
+    "Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu Alpha beta\ngamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "Alpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu Alpha beta\ngamma delta epsilon\nzeta eta theta iota\nkappa lambda mu"
+   ],
+   "unwrap": [
+    "Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu"
+   ]
+  },
+  {
+   "text": "one\r\ntwo\rthree\n\n\n\nfour  \nfive\\\nsix\\\\\nseven",
+   "wrap": [
+    "one two three\n\n\n\nfour  \nfive\\\nsix\\\\ seven",
+    "one two three\n\n\n\nfour  \nfive\\\nsix\\\\ seven",
+    "one two three\n\n\n\nfour  \nfive\\\nsix\\\\ seven",
+    "one two three\n\n\n\nfour  \nfive\\\nsix\\\\ seven"
+   ],
+   "unwrap": [
+    "one two three\n\nfour  \nfive\\\nsix\\\\ seven",
+    "one two three\n\n\n\nfour  \nfive\\\nsix\\\\ seven",
+    "one two three\n\n\n\nfour  \nfive\\\nsix\\\\ seven",
+    "one two three\n\nfour  \nfive\\\nsix\\\\ seven"
+   ]
+  },
+  {
+   "text": "- Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n  more words here\n  - [x] Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n1. first\n   second\n10) ten\n\n    code after a blank",
+   "wrap": [
+    "- Alpha beta gamma\n  delta epsilon zeta\n  eta theta iota\n  kappa lambda mu\n  more words here\n  - [x] Alpha beta\n        gamma delta\n        epsilon zeta\n        eta theta\n        iota kappa\n        lambda mu\n1. first second\n10) ten\n\n    code after a blank",
+    "- Alpha beta gamma delta epsilon zeta\n  eta theta iota kappa lambda mu more\n  words here\n  - [x] Alpha beta gamma delta epsilon\n        zeta eta theta iota kappa lambda\n        mu\n1. first second\n10) ten\n\n    code after a blank",
+    "- Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu more words\n  here\n  - [x] Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n1. first second\n10) ten\n\n    code after a blank",
+    "- Alpha beta gamma\n  delta epsilon zeta\n  eta theta iota\n  kappa lambda mu\n  more words here\n  - [x] Alpha beta\n        gamma delta\n        epsilon zeta\n        eta theta\n        iota kappa\n        lambda mu\n1. first second\n10) ten\n\n    code after a blank"
+   ],
+   "unwrap": [
+    "- Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu more words here\n  - [x] Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n1. first second\n10) ten\n\n    code after a blank",
+    "- Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu more words here\n  - [x] Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n1. first second\n10) ten\n\n    code after a blank",
+    "- Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu more words here\n  - [x] Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n1. first second\n10) ten\n\n    code after a blank",
+    "- Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu more words here\n  - [x] Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n1. first second\n10) ten\n\n    code after a blank"
+   ]
+  },
+  {
+   "text": "> Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n> next line\n>\n> > deeper Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n>no space",
+   "wrap": [
+    "> Alpha beta gamma\n> delta epsilon zeta\n> eta theta iota\n> kappa lambda mu\n> next line\n>\n> > deeper Alpha\n> > beta gamma delta\n> > epsilon zeta eta\n> > theta iota kappa\n> > lambda mu\n>no space",
+    "> Alpha beta gamma delta epsilon zeta\n> eta theta iota kappa lambda mu next\n> line\n>\n> > deeper Alpha beta gamma delta\n> > epsilon zeta eta theta iota kappa\n> > lambda mu\n>no space",
+    "> Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu next line\n>\n> > deeper Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n>no space",
+    "> Alpha beta gamma\n> delta epsilon zeta\n> eta theta iota\n> kappa lambda mu\n> next line\n>\n> > deeper Alpha\n> > beta gamma delta\n> > epsilon zeta eta\n> > theta iota kappa\n> > lambda mu\n>no space"
+   ],
+   "unwrap": [
+    "> Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu next line\n\n> > deeper Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n>no space",
+    "> Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu next line\n\n> > deeper Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n>no space",
+    "> Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu next line\n\n> > deeper Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n>no space",
+    "> Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu next line\n\n> > deeper Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n>no space"
+   ]
+  },
+  {
+   "text": "1. outer item\n   > quoted text in the item\n   > goes on\n> root quote\n>next",
+   "wrap": [
+    "1. outer item\n   > quoted text in\n   > the item goes\n   > on\n> root quote next",
+    "1. outer item\n   > quoted text in the item goes on\n> root quote next",
+    "1. outer item\n   > quoted text in the item goes on\n> root quote next",
+    "1. outer item\n   > quoted text in\n   > the item goes\n   > on\n> root quote next"
+   ],
+   "unwrap": [
+    "1. outer item\n   > quoted text in the item goes on\n> root quote next",
+    "1. outer item\n   > quoted text in the item goes on\n> root quote next",
+    "1. outer item\n   > quoted text in the item goes on\n> root quote next",
+    "1. outer item\n   > quoted text in the item goes on\n> root quote next"
+   ]
+  },
+  {
+   "text": "# Heading that is much longer than the width\nProse\n---\nTitle\n===\n* * *\n_ _ _\n***\n",
+   "wrap": [
+    "# Heading that is much longer than the width\nProse\n---\nTitle\n===\n* * *\n_ _ _\n***\n",
+    "# Heading that is much longer than the width\nProse\n---\nTitle\n===\n* * *\n_ _ _\n***\n",
+    "# Heading that is much longer than the width\nProse\n---\nTitle\n===\n* * *\n_ _ _\n***\n",
+    "# Heading that is much longer than the width\nProse\n---\nTitle\n===\n* * *\n_ _ _\n***\n"
+   ],
+   "unwrap": [
+    "# Heading that is much longer than the width\nProse\n---\nTitle\n===\n* * *\n_ _ _\n***",
+    "# Heading that is much longer than the width\nProse\n---\nTitle\n===\n* * *\n_ _ _\n***\n",
+    "# Heading that is much longer than the width\nProse\n---\nTitle\n===\n* * *\n_ _ _\n***\n",
+    "# Heading that is much longer than the width\nProse\n---\nTitle\n===\n* * *\n_ _ _\n***"
+   ]
+  },
+  {
+   "text": "```js\nconst x = 1;   \n```not a closer\n\n\n```\nafter the fence\nmore\n~~~\n> quoted code\n~~~",
+   "wrap": [
+    "```js\nconst x = 1;   \n```not a closer\n\n\n```\nafter the fence more\n~~~\n> quoted code\n~~~",
+    "```js\nconst x = 1;   \n```not a closer\n\n\n```\nafter the fence more\n~~~\n> quoted code\n~~~",
+    "```js\nconst x = 1;   \n```not a closer\n\n\n```\nafter the fence more\n~~~\n> quoted code\n~~~",
+    "```js\nconst x = 1;   \n```not a closer\n\n\n```\nafter the fence more\n~~~\n> quoted code\n~~~"
+   ],
+   "unwrap": [
+    "```js\nconst x = 1;   \n```not a closer\n\n\n```\nafter the fence more\n~~~\n> quoted code\n~~~",
+    "```js\nconst x = 1;   \n```not a closer\n\n\n```\nafter the fence more\n~~~\n> quoted code\n~~~",
+    "```js\nconst x = 1;   \n```not a closer\n\n\n```\nafter the fence more\n~~~\n> quoted code\n~~~",
+    "```js\nconst x = 1;   \n```not a closer\n\n\n```\nafter the fence more\n~~~\n> quoted code\n~~~"
+   ]
+  },
+  {
+   "text": "| a | b |\n|---|:-:|\n| 1 | 2 |\nafter | table\n\nplain | pipe\n--- | ---\nx | y\nz",
+   "wrap": [
+    "| a | b |\n|---|:-:|\n| 1 | 2 |\nafter | table\n\nplain | pipe\n--- | ---\nx | y\nz",
+    "| a | b |\n|---|:-:|\n| 1 | 2 |\nafter | table\n\nplain | pipe\n--- | ---\nx | y\nz",
+    "| a | b |\n|---|:-:|\n| 1 | 2 |\nafter | table\n\nplain | pipe\n--- | ---\nx | y\nz",
+    "| a | b |\n|---|:-:|\n| 1 | 2 |\nafter | table\n\nplain | pipe\n--- | ---\nx | y\nz"
+   ],
+   "unwrap": [
+    "| a | b |\n|---|:-:|\n| 1 | 2 |\nafter | table\n\nplain | pipe\n--- | ---\nx | y\nz",
+    "| a | b |\n|---|:-:|\n| 1 | 2 |\nafter | table\n\nplain | pipe\n--- | ---\nx | y\nz",
+    "| a | b |\n|---|:-:|\n| 1 | 2 |\nafter | table\n\nplain | pipe\n--- | ---\nx | y\nz",
+    "| a | b |\n|---|:-:|\n| 1 | 2 |\nafter | table\n\nplain | pipe\n--- | ---\nx | y\nz"
+   ]
+  },
+  {
+   "text": "<div>\nAlpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n</div>\n<!-- a comment -->\n<b>bold</b> inline Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n[ref]: https://example.com/a b\n[^1]: note",
+   "wrap": [
+    "<div>\nAlpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu\n</div>\n<!-- a comment -->\n<b>bold</b> inline\nAlpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu\n[ref]: https://example.com/a b\n[^1]: note",
+    "<div>\nAlpha beta gamma delta epsilon zeta eta\ntheta iota kappa lambda mu\n</div>\n<!-- a comment -->\n<b>bold</b> inline Alpha beta gamma\ndelta epsilon zeta eta theta iota kappa\nlambda mu\n[ref]: https://example.com/a b\n[^1]: note",
+    "<div>\nAlpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n</div>\n<!-- a comment -->\n<b>bold</b> inline Alpha beta gamma delta epsilon zeta eta theta iota kappa\nlambda mu\n[ref]: https://example.com/a b\n[^1]: note",
+    "<div>\nAlpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu\n</div>\n<!-- a comment -->\n<b>bold</b> inline\nAlpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu\n[ref]: https://example.com/a b\n[^1]: note"
+   ],
+   "unwrap": [
+    "<div>\nAlpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n</div>\n<!-- a comment -->\n<b>bold</b> inline Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n[ref]: https://example.com/a b\n[^1]: note",
+    "<div>\nAlpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n</div>\n<!-- a comment -->\n<b>bold</b> inline Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n[ref]: https://example.com/a b\n[^1]: note",
+    "<div>\nAlpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n</div>\n<!-- a comment -->\n<b>bold</b> inline Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n[ref]: https://example.com/a b\n[^1]: note",
+    "<div>\nAlpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n</div>\n<!-- a comment -->\n<b>bold</b> inline Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n[ref]: https://example.com/a b\n[^1]: note"
+   ]
+  },
+  {
+   "text": "Read [the long label of a link](https://example.com/some/path_(x)/page) and `a code span` or ``two `ticks` here`` <https://example.com/x> <a@example.com> [a][b] end of it",
+   "wrap": [
+    "Read [the long label of a link](https://example.com/some/path_(x)/page) and `a code span` or\n``two `ticks` here`` <https://example.com/x> <a@example.com> [a][b] end\nof it",
+    "Read [the long label of a link](https://example.com/some/path_(x)/page) and `a code span` or ``two `ticks` here`` <https://example.com/x> <a@example.com> [a][b] end\nof it",
+    "Read [the long label of a link](https://example.com/some/path_(x)/page) and `a code span` or ``two `ticks` here`` <https://example.com/x> <a@example.com> [a][b] end of it",
+    "Read [the long label of a link](https://example.com/some/path_(x)/page) and `a code span` or\n``two `ticks` here`` <https://example.com/x> <a@example.com> [a][b] end\nof it"
+   ],
+   "unwrap": [
+    "Read [the long label of a link](https://example.com/some/path_(x)/page) and `a code span` or ``two `ticks` here`` <https://example.com/x> <a@example.com> [a][b] end of it",
+    "Read [the long label of a link](https://example.com/some/path_(x)/page) and `a code span` or ``two `ticks` here`` <https://example.com/x> <a@example.com> [a][b] end of it",
+    "Read [the long label of a link](https://example.com/some/path_(x)/page) and `a code span` or ``two `ticks` here`` <https://example.com/x> <a@example.com> [a][b] end of it",
+    "Read [the long label of a link](https://example.com/some/path_(x)/page) and `a code span` or ``two `ticks` here`` <https://example.com/x> <a@example.com> [a][b] end of it"
+   ]
+  },
+  {
+   "text": "See [code](https://example.com) and [outer [inner] label](x y) done",
+   "wrap": [
+    "See [code](https://example.com) and [outer [inner] label](x y) done",
+    "See [code](https://example.com) and [outer [inner] label](x y) done",
+    "See [code](https://example.com) and [outer [inner] label](x y) done",
+    "See [code](https://example.com) and [outer [inner] label](x y) done"
+   ],
+   "unwrap": [
+    "See [code](https://example.com) and [outer [inner] label](x y) done",
+    "See [code](https://example.com) and [outer [inner] label](x y) done",
+    "See [code](https://example.com) and [outer [inner] label](x y) done",
+    "See [code](https://example.com) and [outer [inner] label](x y) done"
+   ]
+  },
+  {
+   "text": "well-\nknown inter­\nesting 5-\n10 a -\nb `foo-\nbar` baz-\ńx Binde-\nWörter слово-\nперенос 漢-\n字 [t](http://a-\nb) end-\n(no)",
+   "wrap": [
+    "well- known inter­\nesting 5- 10 a - b\n`foo- bar` baz- ́x Binde-\nWörter слово-\nперенос 漢- 字 [t](http://a- b)\nend- (no)",
+    "well- known inter­ esting 5- 10 a - b\n`foo- bar` baz- ́x Binde- Wörter слово- перенос\n漢- 字 [t](http://a- b) end- (no)",
+    "well- known inter­ esting 5- 10 a - b `foo- bar` baz- ́x Binde- Wörter слово- перенос\n漢- 字 [t](http://a- b) end- (no)",
+    "well- known inter­\nesting 5- 10 a - b\n`foo- bar` baz- ́x Binde-\nWörter слово-\nперенос 漢- 字 [t](http://a- b)\nend- (no)"
+   ],
+   "unwrap": [
+    "well-known interesting 5-10 a - b `foo- bar` baz- ́x Binde-Wörter слово-перенос 漢-字 [t](http://a- b) end- (no)",
+    "well-known inter­esting 5-10 a - b `foo- bar` baz- ́x Binde-Wörter слово-перенос 漢-字 [t](http://a- b) end- (no)",
+    "well-known interesting 5-10 a - b `foo- bar` baz- ́x Binde-Wörter слово-перенос 漢-字 [t](http://a- b) end- (no)",
+    "well-known interesting 5-10 a - b `foo- bar` baz- ́x Binde-Wörter слово-перенос 漢-字 [t](http://a- b) end- (no)"
+   ]
+  },
+  {
+   "text": "• Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n    • inner item\n        • third\n— dash item\n  – other dash Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+   "wrap": [
+    "• Alpha beta gamma\n  delta epsilon zeta\n  eta theta iota\n  kappa lambda mu\n    • inner item\n        • third —\n          dash item\n          – other\n          dash Alpha\n          beta gamma\n          delta\n          epsilon\n          zeta eta\n          theta iota\n          kappa\n          lambda mu",
+    "• Alpha beta gamma delta epsilon zeta\n  eta theta iota kappa lambda mu\n    • inner item\n        • third — dash item – other dash\n          Alpha beta gamma delta epsilon\n          zeta eta theta iota kappa\n          lambda mu",
+    "• Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n    • inner item\n        • third — dash item – other dash Alpha beta gamma delta epsilon zeta eta\n          theta iota kappa lambda mu",
+    "• Alpha beta gamma\n  delta epsilon zeta\n  eta theta iota\n  kappa lambda mu\n    • inner item\n        • third —\n          dash item\n          – other\n          dash Alpha\n          beta gamma\n          delta\n          epsilon\n          zeta eta\n          theta iota\n          kappa\n          lambda mu"
+   ],
+   "unwrap": [
+    "• Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n    • inner item\n        • third — dash item – other dash Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "• Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n    • inner item\n        • third — dash item – other dash Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "• Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n    • inner item\n      • third\n— dash item\n  – other dash Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "• Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n    • inner item\n      • third\n— dash item\n  – other dash Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu"
+   ]
+  },
+  {
+   "text": "   - three\n     - five\n - one\ntext after\n\n    - four\n\n- a\n        - b",
+   "wrap": [
+    "   - three\n     - five\n - one text after\n\n    - four\n\n- a\n        - b",
+    "   - three\n     - five\n - one text after\n\n    - four\n\n- a\n        - b",
+    "   - three\n     - five\n - one text after\n\n    - four\n\n- a\n        - b",
+    "   - three\n     - five\n - one text after\n\n    - four\n\n- a\n        - b"
+   ],
+   "unwrap": [
+    "   - three\n     - five\n - one text after\n\n    - four\n\n- a\n        - b",
+    "   - three\n     - five\n - one text after\n\n    - four\n\n- a\n        - b",
+    "  - three\n    - five\n- one text after\n\n- four\n\n- a\n  - b",
+    "  - three\n    - five\n- one text after\n\n- four\n\n- a\n  - b"
+   ]
+  },
+  {
+   "text": "word word word word - delta > quote --- next === x *** y # z 1. w + plus 2) k • bullet end",
+   "wrap": [
+    "word word word word -\ndelta > quote ---\nnext === x *** y # z 1.\nw + plus 2) k •\nbullet end",
+    "word word word word - delta > quote ---\nnext === x *** y # z 1. w + plus 2) k •\nbullet end",
+    "word word word word - delta > quote --- next === x *** y # z 1. w + plus 2) k •\nbullet end",
+    "word word word word -\ndelta > quote ---\nnext === x *** y # z 1.\nw + plus 2) k •\nbullet end"
+   ],
+   "unwrap": [
+    "word word word word - delta > quote --- next === x *** y # z 1. w + plus 2) k • bullet end",
+    "word word word word - delta > quote --- next === x *** y # z 1. w + plus 2) k • bullet end",
+    "word word word word - delta > quote --- next === x *** y # z 1. w + plus 2) k • bullet end",
+    "word word word word - delta > quote --- next === x *** y # z 1. w + plus 2) k • bullet end"
+   ]
+  },
+  {
+   "text": "漢字漢字漢字漢字 かなかなかな 漢字漢字漢字漢字 👩‍👩‍👧👩‍👩‍👧 emoji 🚀🚀🚀 Привет мир, это длинная строка текста",
+   "wrap": [
+    "漢字漢字漢字漢字 かなかなかな\n漢字漢字漢字漢字\n👩‍👩‍👧👩‍👩‍👧\nemoji 🚀🚀🚀 Привет\nмир, это длинная\nстрока текста",
+    "漢字漢字漢字漢字 かなかなかな 漢字漢字漢字漢字\n👩‍👩‍👧👩‍👩‍👧 emoji 🚀🚀🚀 Привет\nмир, это длинная строка текста",
+    "漢字漢字漢字漢字 かなかなかな 漢字漢字漢字漢字 👩‍👩‍👧👩‍👩‍👧 emoji 🚀🚀🚀 Привет мир, это длинная\nстрока текста",
+    "漢字漢字漢字漢字 かなかなかな\n漢字漢字漢字漢字\n👩‍👩‍👧👩‍👩‍👧\nemoji 🚀🚀🚀 Привет\nмир, это длинная\nстрока текста"
+   ],
+   "unwrap": [
+    "漢字漢字漢字漢字 かなかなかな 漢字漢字漢字漢字 👩‍👩‍👧👩‍👩‍👧 emoji 🚀🚀🚀 Привет мир, это длинная строка текста",
+    "漢字漢字漢字漢字 かなかなかな 漢字漢字漢字漢字 👩‍👩‍👧👩‍👩‍👧 emoji 🚀🚀🚀 Привет мир, это длинная строка текста",
+    "漢字漢字漢字漢字 かなかなかな 漢字漢字漢字漢字 👩‍👩‍👧👩‍👩‍👧 emoji 🚀🚀🚀 Привет мир, это длинная строка текста",
+    "漢字漢字漢字漢字 かなかなかな 漢字漢字漢字漢字 👩‍👩‍👧👩‍👩‍👧 emoji 🚀🚀🚀 Привет мир, это длинная строка текста"
+   ]
+  },
+  {
+   "text": "\t- tabbed item with a lot of words to wrap here\n\tcontinuation\n\n\tcode by tab\n  \tmixed code\n   three spaces prose",
+   "wrap": [
+    "\t- tabbed item\n\t  with a lot of\n\t  words to wrap\n\t  here\n\t  continuation\n\n\tcode by tab\n  \tmixed code\nthree spaces prose",
+    "\t- tabbed item with a lot of words to\n\t  wrap here continuation\n\n\tcode by tab\n  \tmixed code\nthree spaces prose",
+    "\t- tabbed item with a lot of words to wrap here continuation\n\n\tcode by tab\n  \tmixed code\nthree spaces prose",
+    "\t- tabbed item\n\t  with a lot of\n\t  words to wrap\n\t  here\n\t  continuation\n\n\tcode by tab\n  \tmixed code\nthree spaces prose"
+   ],
+   "unwrap": [
+    "\t- tabbed item with a lot of words to wrap here continuation\n\n\tcode by tab\n  \tmixed code\n   three spaces prose",
+    "\t- tabbed item with a lot of words to wrap here continuation\n\n\tcode by tab\n  \tmixed code\n   three spaces prose",
+    "- tabbed item with a lot of words to wrap here continuation\n\n\tcode by tab\n  \tmixed code\n   three spaces prose",
+    "- tabbed item with a lot of words to wrap here continuation\n\n\tcode by tab\n  \tmixed code\n   three spaces prose"
+   ]
+  },
+  {
+   "text": " nbsp start\nnext line　wide﻿bom   many   spaces\n   \n \nend",
+   "wrap": [
+    "nbsp start next line\nwide bom many spaces\n\n\nend",
+    "nbsp start next line wide bom many\nspaces\n\n\nend",
+    "nbsp start next line wide bom many spaces\n\n\nend",
+    "nbsp start next line\nwide bom many spaces\n\n\nend"
+   ],
+   "unwrap": [
+    " nbsp start next line　wide﻿bom   many   spaces\n\nend",
+    " nbsp start next line　wide﻿bom   many   spaces\n\n\nend",
+    " nbsp start next line　wide﻿bom   many   spaces\n\n\nend",
+    " nbsp start next line　wide﻿bom   many   spaces\n\nend"
+   ]
+  },
+  {
+   "text": "a 0 b  c `x` Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+   "wrap": [
+    "a 0 b  c `x`\nAlpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu",
+    "a 0 b  c `x` Alpha beta gamma\ndelta epsilon zeta eta theta iota kappa\nlambda mu",
+    "a 0 b  c `x` Alpha beta gamma delta epsilon zeta eta theta iota kappa\nlambda mu",
+    "a 0 b  c `x`\nAlpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu"
+   ],
+   "unwrap": [
+    "a 0 b  c `x` Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "a 0 b  c `x` Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "a 0 b  c `x` Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "a 0 b  c `x` Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu"
+   ]
+  },
+  {
+   "text": "- [ ] task Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n- [X] done\n- [x]no\n-no item\n- \n-\n123456789. wide\n   > q\n1234567890. not an item",
+   "wrap": [
+    "- [ ] task Alpha\n      beta gamma\n      delta epsilon\n      zeta eta theta\n      iota kappa\n      lambda mu\n- [X] done\n- [x]no -no item\n- -\n123456789. wide\n   > q\n1234567890. not an\nitem",
+    "- [ ] task Alpha beta gamma delta\n      epsilon zeta eta theta iota kappa\n      lambda mu\n- [X] done\n- [x]no -no item\n- -\n123456789. wide\n   > q\n1234567890. not an item",
+    "- [ ] task Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n- [X] done\n- [x]no -no item\n- -\n123456789. wide\n   > q\n1234567890. not an item",
+    "- [ ] task Alpha\n      beta gamma\n      delta epsilon\n      zeta eta theta\n      iota kappa\n      lambda mu\n- [X] done\n- [x]no -no item\n- -\n123456789. wide\n   > q\n1234567890. not an\nitem"
+   ],
+   "unwrap": [
+    "- [ ] task Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n- [X] done\n- [x]no -no item\n-  -\n123456789. wide\n   > q\n1234567890. not an item",
+    "- [ ] task Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n- [X] done\n- [x]no -no item\n-  -\n123456789. wide\n   > q\n1234567890. not an item",
+    "- [ ] task Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n- [X] done\n- [x]no -no item\n-  -\n123456789. wide\n   > q\n1234567890. not an item",
+    "- [ ] task Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n- [X] done\n- [x]no -no item\n-  -\n123456789. wide\n   > q\n1234567890. not an item"
+   ]
+  },
+  {
+   "text": "text\n    indented continuation\n\n    code\n    more code\n- item\n    in list\n> - quoted item Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu\n> continuation",
+   "wrap": [
+    "text\n    indented continuation\n\n    code\n    more code\n- item in list\n> - quoted item\n>   Alpha beta gamma\n>   delta epsilon\n>   zeta eta theta\n>   iota kappa\n>   lambda mu\n>   continuation",
+    "text\n    indented continuation\n\n    code\n    more code\n- item in list\n> - quoted item Alpha beta gamma delta\n>   epsilon zeta eta theta iota kappa\n>   lambda mu continuation",
+    "text\n    indented continuation\n\n    code\n    more code\n- item in list\n> - quoted item Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda\n>   mu continuation",
+    "text\n    indented continuation\n\n    code\n    more code\n- item in list\n> - quoted item\n>   Alpha beta gamma\n>   delta epsilon\n>   zeta eta theta\n>   iota kappa\n>   lambda mu\n>   continuation"
+   ],
+   "unwrap": [
+    "text\n    indented continuation\n\n    code\n    more code\n- item in list\n> - quoted item Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu continuation",
+    "text\n    indented continuation\n\n    code\n    more code\n- item in list\n> - quoted item Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu continuation",
+    "text\n    indented continuation\n\n    code\n    more code\n- item in list\n> - quoted item Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu continuation",
+    "text\n    indented continuation\n\n    code\n    more code\n- item in list\n> - quoted item Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu continuation"
+   ]
+  },
+  {
+   "text": "<https://example.com/a very> [unclosed](x Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu `tick Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+   "wrap": [
+    "<https://example.com/a\nvery> [unclosed](x\nAlpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu `tick\nAlpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu",
+    "<https://example.com/a very>\n[unclosed](x Alpha beta gamma delta\nepsilon zeta eta theta iota kappa lambda\nmu `tick Alpha beta gamma delta epsilon\nzeta eta theta iota kappa lambda mu",
+    "<https://example.com/a very> [unclosed](x Alpha beta gamma delta epsilon zeta\neta theta iota kappa lambda mu `tick Alpha beta gamma delta epsilon zeta eta\ntheta iota kappa lambda mu",
+    "<https://example.com/a\nvery> [unclosed](x\nAlpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu `tick\nAlpha beta gamma\ndelta epsilon zeta\neta theta iota kappa\nlambda mu"
+   ],
+   "unwrap": [
+    "<https://example.com/a very> [unclosed](x Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu `tick Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "<https://example.com/a very> [unclosed](x Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu `tick Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "<https://example.com/a very> [unclosed](x Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu `tick Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu",
+    "<https://example.com/a very> [unclosed](x Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu `tick Alpha beta gamma delta epsilon zeta eta theta iota kappa lambda mu"
+   ]
+  },
+  {
+   "text": "",
+   "wrap": [
+    "",
+    "",
+    "",
+    ""
+   ],
+   "unwrap": [
+    "",
+    "",
+    "",
+    ""
+   ]
+  },
+  {
+   "text": "\n\n",
+   "wrap": [
+    "\n\n",
+    "\n\n",
+    "\n\n",
+    "\n\n"
+   ],
+   "unwrap": [
+    "",
+    "\n\n",
+    "\n\n",
+    ""
+   ]
+  },
+  {
+   "text": "trailing hard  \n",
+   "wrap": [
+    "trailing hard  \n",
+    "trailing hard  \n",
+    "trailing hard  \n",
+    "trailing hard  \n"
+   ],
+   "unwrap": [
+    "trailing hard  ",
+    "trailing hard  \n",
+    "trailing hard  \n",
+    "trailing hard  "
+   ]
+  },
+  {
+   "text": "x\\",
+   "wrap": [
+    "x\\",
+    "x\\",
+    "x\\",
+    "x\\"
+   ],
+   "unwrap": [
+    "x\\",
+    "x\\",
+    "x\\",
+    "x\\"
+   ]
+  }
+ ]
+}

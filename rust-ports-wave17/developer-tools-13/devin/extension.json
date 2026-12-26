@@ -1,0 +1,116 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.devin",
+  "slug": "devin",
+  "name": "Devin",
+  "version": "0.1.0",
+  "description": "Browse and search your Devin AI sessions, review recent activity, create new sessions and send follow-up messages.",
+  "author": "anthony_quach",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/devin/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "sessions",
+      "title": "Devin",
+      "subtitle": "Devin",
+      "description": "Browse Devin sessions, inspect recent activity, and manage active work.",
+      "mode": "view",
+      "keywords": [
+        "devin",
+        "list",
+        "browse",
+        "history",
+        "manage"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.devin:sessions",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-session",
+      "title": "Create Session",
+      "subtitle": "Devin",
+      "description": "Create a new Devin session.",
+      "mode": "view",
+      "keywords": [
+        "new",
+        "prompt",
+        "start"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.devin:create-session",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Devin API Key",
+      "description": "Personal API Key (apk_user_) or Service API Key (apk_) used to access Devin's v1 API.",
+      "placeholder": "apk_user_..."
+    },
+    {
+      "name": "appBaseUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "https://app.devin.ai",
+      "title": "Devin App URL",
+      "description": "Base URL used when opening sessions in the Devin web app.",
+      "placeholder": "https://app.devin.ai"
+    },
+    {
+      "name": "apiBaseUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "https://api.devin.ai/v1",
+      "title": "Devin API URL",
+      "description": "Base URL for the Devin API. Leave the default unless you're using a custom deployment.",
+      "placeholder": "https://api.devin.ai/v1"
+    },
+    {
+      "name": "currentUserEmail",
+      "type": "textfield",
+      "required": false,
+      "title": "My Devin Email",
+      "description": "Used to separate your sessions from everyone else's in the main list.",
+      "placeholder": "you@company.com"
+    }
+  ],
+  "replaces": [
+    "raycast.devin",
+    "bb4e8b25-9bc7-497d-be59-0f46e64e2b26"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

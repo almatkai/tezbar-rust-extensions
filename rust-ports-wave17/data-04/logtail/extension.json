@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.logtail",
+  "slug": "logtail",
+  "name": "Logtail",
+  "version": "0.1.0",
+  "description": "Searches your logs at Logtail, now Better Stack Telemetry, and keeps your queries.",
+  "author": "Cavallando",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/logtail/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "query-logs",
+      "title": "Query Logs",
+      "description": "Search the logs of a source with the query language of Live Tail",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.logtail:query-logs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "saved-queries",
+      "title": "View Saved Queries",
+      "description": "Run or remove the queries you have saved",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.logtail:saved-queries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-metadata",
+      "title": "Add Metadata Tag",
+      "description": "Name a field of your logs that the details should show",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.logtail:add-metadata",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "metadata",
+      "title": "View Metadata Tags",
+      "description": "Change or remove the fields you have added to the details",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.logtail:metadata",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "logtailApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Logtail API Key",
+      "description": "A Telemetry API token from the settings of your team at Better Stack"
+    }
+  ],
+  "replaces": [
+    "raycast.logtail",
+    "3e2489f3-2c9e-402f-be3c-65766d871556"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

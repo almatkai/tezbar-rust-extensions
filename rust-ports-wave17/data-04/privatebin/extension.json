@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.privatebin",
+  "slug": "privatebin",
+  "name": "PrivateBin",
+  "version": "0.1.0",
+  "description": "Shares a text or a file through a PrivateBin server. Everything is encrypted on this computer first.",
+  "author": "sedlacek-martin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/privatebin/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create",
+      "title": "Create Paste",
+      "subtitle": "PrivateBin",
+      "description": "Encrypt a text or a file and copy a link to it",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "url",
+          "type": "textfield",
+          "required": true,
+          "title": "PrivateBin service URL",
+          "description": "The address of a PrivateBin server, for example https://privatebin.net"
+        },
+        {
+          "name": "includePassword",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Include password with copied URL",
+          "label": "Include",
+          "description": "Copy the password in a second line below the link"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.privatebin:create",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.privatebin",
+    "a50f5234-7792-43a6-9cbb-59feef47e82a"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

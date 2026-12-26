@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rocket-chat",
+  "slug": "rocket-chat",
+  "name": "Rocket.Chat",
+  "version": "0.1.0",
+  "description": "Finds teams, channels and people on your Rocket.Chat server and changes your status.",
+  "author": "alex-w0",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rocket-chat/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search",
+      "subtitle": "Rocket.Chat",
+      "description": "Find a team, a channel or a person and open the chat in the browser",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.rocket-chat:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "set-status",
+      "title": "Set Status",
+      "subtitle": "Rocket.Chat",
+      "description": "Appear as online, away, busy or offline",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.rocket-chat:set-status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "baseUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Base URL",
+      "description": "The address of your Rocket.Chat server. It has to begin with https://, except in your own network.",
+      "placeholder": "https://chat.example.com"
+    },
+    {
+      "name": "userId",
+      "type": "textfield",
+      "required": true,
+      "title": "UserId",
+      "description": "Shown together with a new personal access token in your account"
+    },
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "AccessToken",
+      "description": "A personal access token, made in your account under Personal Access Tokens"
+    }
+  ],
+  "replaces": [
+    "raycast.rocket-chat",
+    "3cd4fc7d-2d0d-446b-bfec-b4f5a9922137"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

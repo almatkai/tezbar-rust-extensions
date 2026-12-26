@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.httpperf",
+  "slug": "httpperf",
+  "name": "HTTP Performance Analyzer",
+  "version": "0.1.0",
+  "description": "Measure HTTP and HTTPS request performance for a URL: DNS lookup, TCP connection, TLS handshake and content transfer times, visualized.",
+  "author": "liluo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/httpperf/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "analyze",
+      "title": "Analyze HTTP Performance",
+      "subtitle": "HTTP Performance Analyzer",
+      "description": "Measure and visualize HTTP request performance metrics",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": {
+        "id": "extcmd:raycast.httpperf:analyze",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.httpperf",
+    "d114519e-da5e-4294-a626-7f36c2410e26"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

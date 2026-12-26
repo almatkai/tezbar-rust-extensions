@@ -1,0 +1,154 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wrap-unwrap",
+  "slug": "wrap-unwrap",
+  "name": "Wrap Unwrap",
+  "version": "0.1.0",
+  "description": "Breaks the selected or copied text at a column, or joins its lines into paragraphs. Markdown stays intact.",
+  "author": "chrismessina",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wrap-unwrap/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "wrap-text",
+      "title": "Wrap Text",
+      "description": "Break the lines of a text at the chosen column",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "width",
+          "type": "textfield",
+          "required": false,
+          "default": "80",
+          "title": "Wrap Column",
+          "description": "The longest line, in characters, at least 20. Anything but a whole number above zero means 80.",
+          "placeholder": "80"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.wrap-unwrap:wrap-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "unwrap-text",
+      "title": "Unwrap Text",
+      "description": "Join the broken lines of a text into paragraphs",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "hyphenation",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Hyphenation",
+          "label": "Strip Soft Hyphens",
+          "description": "Remove the invisible character for an optional line break (U+00AD) at the end of a joined line. Ordinary hyphens always stay."
+        },
+        {
+          "name": "keepBlankLines",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Blank Lines",
+          "label": "Keep Blank Lines",
+          "description": "Keep several blank lines between paragraphs instead of one"
+        },
+        {
+          "name": "flattenBullets",
+          "type": "checkbox",
+          "required": false,
+          "default": false,
+          "title": "Bullet Indentation",
+          "label": "Strip Bullet Indentation",
+          "description": "Indent lists by two spaces for each level, whatever the copied text had in front of the bullets"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.wrap-unwrap:unwrap-text",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "source",
+      "type": "dropdown",
+      "required": false,
+      "default": "selection",
+      "title": "Preferred Source",
+      "description": "Where to look for the text first. The other one is used when nothing is there.",
+      "data": [
+        {
+          "title": "Selected Text",
+          "value": "selection"
+        },
+        {
+          "title": "Clipboard",
+          "value": "clipboard"
+        }
+      ]
+    },
+    {
+      "name": "action",
+      "type": "dropdown",
+      "required": false,
+      "default": "paste",
+      "title": "Primary Action",
+      "description": "What happens with the finished text",
+      "data": [
+        {
+          "title": "Paste",
+          "value": "paste"
+        },
+        {
+          "title": "Copy",
+          "value": "copy"
+        }
+      ]
+    },
+    {
+      "name": "hideHUD",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "HUD",
+      "label": "Hide HUD",
+      "description": "Say nothing when the text was pasted or copied"
+    }
+  ],
+  "replaces": [
+    "raycast.wrap-unwrap",
+    "ef4d3786-c8ad-40d0-9131-99a0864246b3"
+  ],
+  "capabilities": [
+    "clipboard.pasteText",
+    "clipboard.read",
+    "clipboard.write",
+    "selection.read",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

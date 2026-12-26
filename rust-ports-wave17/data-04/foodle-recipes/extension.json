@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.foodle-recipes",
+  "slug": "foodle-recipes",
+  "name": "Foodle Recipes",
+  "version": "0.1.0",
+  "description": "Finds recipes by name or ingredients with the search engine Foodle and shows them without the page around them.",
+  "author": "skroll",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/foodle-recipes/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "recipe-for",
+      "title": "Search Recipe",
+      "subtitle": "Foodle Recipes",
+      "description": "Find recipes by the name of the dish",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "name",
+          "placeholder": "Name",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.foodle-recipes:recipe-for",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "recipe-with",
+      "title": "Search Recipe With",
+      "subtitle": "Foodle Recipes",
+      "description": "Find recipes for the ingredients you have",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "ingredients",
+          "placeholder": "Ingredients",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.foodle-recipes:recipe-with",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.foodle-recipes",
+    "7d927ab3-fb09-4b47-bbfc-df23bef5acab"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

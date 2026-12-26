@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.elm-search",
+  "slug": "elm-search",
+  "name": "Elm Search",
+  "version": "0.1.0",
+  "description": "Search Elm packages by name, or by type signature, author and module, and open their documentation.",
+  "author": "HenriqueBuss",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/elm-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "nameSearch",
+      "title": "Search Package Name",
+      "subtitle": "Elm",
+      "description": "Search packages by name and open them in the official package website or on the dark mode version of it",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "theme",
+          "type": "dropdown",
+          "required": false,
+          "default": "light",
+          "title": "Theme",
+          "description": "If you choose the dark theme, packages will be opened in https://dark.elm.dmy.fr instead of the usual https://package.elm-lang.org",
+          "data": [
+            {
+              "title": "Light",
+              "value": "light"
+            },
+            {
+              "title": "Dark",
+              "value": "dark"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.elm-search:nameSearch",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "typeSearch",
+      "title": "Search Types",
+      "subtitle": "Elm",
+      "description": "Search packages by type, author, module and package name. Uses https://klaftertief.github.io/elm-search",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.elm-search:typeSearch",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.elm-search",
+    "2b4e053c-5f09-452f-b46d-0410ba49d5af"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

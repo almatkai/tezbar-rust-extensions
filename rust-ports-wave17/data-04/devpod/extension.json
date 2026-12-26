@@ -1,0 +1,59 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.devpod",
+  "slug": "devpod",
+  "name": "DevPod",
+  "version": "0.1.0",
+  "description": "Lists your DevPod workspaces, starts, stops and deletes them, and writes the command for a new one.",
+  "author": "nicholasq",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/devpod/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "workspaces-manage",
+      "title": "DevPod Workspaces",
+      "description": "See your workspaces and start, stop or delete them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.devpod:workspaces-manage",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "devPodPath",
+      "type": "textfield",
+      "required": true,
+      "title": "DevPod CLI Path",
+      "description": "The full path of the DevPod command line program",
+      "placeholder": "/absolute/path/to/devpod"
+    }
+  ],
+  "replaces": [
+    "raycast.devpod",
+    "1053c322-debb-4f7e-9101-cb547a2b8e1c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-diki",
+  "slug": "raycast-diki",
+  "name": "Diki Translate",
+  "version": "0.1.0",
+  "description": "Looks up English and Polish words in the dictionary Diki.pl, with suggestions while you type.",
+  "author": "blazej_kustra",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raycast-diki/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Diki Translate",
+      "description": "Find an English or Polish word and open its translation",
+      "mode": "view",
+      "keywords": [
+        "diki",
+        "translate",
+        "suggestions",
+        "autocomplete"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-diki:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.raycast-diki",
+    "17053224-5fc6-4186-a964-647fab3890bb"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}
