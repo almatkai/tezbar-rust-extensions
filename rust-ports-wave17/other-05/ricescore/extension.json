@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ricescore",
+  "slug": "ricescore",
+  "name": "RICE Score",
+  "version": "0.1.0",
+  "description": "Calculate a RICE prioritization score (reach, impact, confidence, effort) and copy the value or a Markdown table.",
+  "author": "tonka3000",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ricescore/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "RICE score",
+      "description": "Work out the RICE score of a project",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ricescore:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ricescore",
+    "52d71b7f-fbd5-4b1b-b9b6-f5e13abff1b4"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

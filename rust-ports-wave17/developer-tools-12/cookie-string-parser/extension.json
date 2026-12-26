@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cookie-string-parser",
+  "slug": "cookie-string-parser",
+  "name": "Cookie String",
+  "version": "0.1.0",
+  "description": "Parse an HTTP cookie string into readable key-value pairs, edit it and convert it to a JSON object.",
+  "author": "NicolasMontone",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cookie-string-parser/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Parse Cookie String",
+      "description": "Read, change and copy the cookies of a cookie string",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "cookies",
+          "placeholder": "Foo=test;Bar=hello;",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.cookie-string-parser:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.cookie-string-parser",
+    "892c15cd-8577-4420-aea3-c359bc1d5604"
+  ],
+  "capabilities": ["clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

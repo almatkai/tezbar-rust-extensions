@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mongodb-objectid",
+  "slug": "mongodb-objectid",
+  "name": "MongoDB ObjectId",
+  "version": "0.1.0",
+  "description": "Convert a MongoDB ObjectId to its timestamp, or create an ObjectId from a timestamp.",
+  "author": "tssujt",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mongodb-objectid/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "convert-objectid-to-timestamp",
+      "title": "Convert ObjectId to Timestamp",
+      "description": "See when a MongoDB ObjectId was made",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "objectid",
+          "placeholder": "ObjectId",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.mongodb-objectid:convert-objectid-to-timestamp",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "convert-timestamp-to-objectid",
+      "title": "Convert Timestamp to ObjectId",
+      "description": "Make a MongoDB ObjectId for a point in time",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "timestamp",
+          "placeholder": "timestamp",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.mongodb-objectid:convert-timestamp-to-objectid",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.mongodb-objectid",
+    "8394c0d5-d91a-41d1-b829-c230e79485b0"
+  ],
+  "capabilities": ["clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.advice-slip",
+  "slug": "advice-slip",
+  "name": "Advice Slip",
+  "version": "0.1.0",
+  "description": "A piece of advice, picked at random by adviceslip.com.",
+  "author": "pernielsentikaer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/advice-slip/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-advice",
+      "title": "Get Advice",
+      "description": "Read a piece of advice and ask for another one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.advice-slip:get-advice",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.advice-slip",
+    "85cbc5d8-a29f-4abb-9a36-b71fb7c7e25c"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mound-for-pile",
+  "slug": "mound-for-pile",
+  "name": "Mound",
+  "version": "0.1.0",
+  "description": "Write into your journals of the app Pile and read what is there.",
+  "author": "desmondsofua",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mound-for-pile/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Create Post",
+      "subtitle": "Pile",
+      "description": "Add a post to a journal, or make a new journal",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mound-for-pile:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.mound-for-pile",
+    "78ee9b5e-f23d-4f18-bc59-629492e69c7e"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

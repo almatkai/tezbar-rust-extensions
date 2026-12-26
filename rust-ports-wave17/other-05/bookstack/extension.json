@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bookstack",
+  "slug": "bookstack",
+  "name": "BookStack",
+  "version": "0.1.0",
+  "description": "Search your BookStack documentation for pages, chapters and books, and browse all books and shelves.",
+  "author": "huskii",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bookstack/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-command",
+      "title": "Search Documentation",
+      "subtitle": "BookStack",
+      "description": "Search pages, chapters, books and shelves on your BookStack server",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bookstack:search-command",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-all-books",
+      "title": "Show All Books",
+      "subtitle": "BookStack",
+      "description": "List the books on your BookStack server",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bookstack:show-all-books",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-all-shelves",
+      "title": "Show All Shelves",
+      "subtitle": "BookStack",
+      "description": "List the shelves on your BookStack server",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.bookstack:show-all-shelves",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "baseUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "BookStack Base URL",
+      "description": "The address of your BookStack server, with https:// or, at home, http://",
+      "placeholder": "https://example.bookstack.com"
+    },
+    {
+      "name": "tokenId",
+      "type": "password",
+      "required": true,
+      "title": "BookStack API Token ID",
+      "description": "Create a token in your BookStack profile under API Tokens. It is sent only to your server.",
+      "placeholder": "Enter your token ID here"
+    },
+    {
+      "name": "tokenSecret",
+      "type": "password",
+      "required": true,
+      "title": "BookStack API Token Secret",
+      "description": "The secret that BookStack showed when it created the token",
+      "placeholder": "Enter your token secret here"
+    }
+  ],
+  "replaces": [
+    "raycast.bookstack",
+    "de3f4080-d106-48bf-91b7-a29b7f0214b8"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

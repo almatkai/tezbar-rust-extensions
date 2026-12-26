@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.uk-bank-holidays",
+  "slug": "uk-bank-holidays",
+  "name": "UK Bank Holidays",
+  "version": "0.1.0",
+  "description": "See upcoming UK bank holidays for England and Wales, and check when the next bank holiday is.",
+  "author": "kud",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/uk-bank-holidays/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Upcoming Bank Holidays in England and Wales",
+      "description": "List the coming bank holidays in England and Wales",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.uk-bank-holidays:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "next-holiday",
+      "title": "Next UK Bank Holiday",
+      "description": "Say when the next bank holiday in England and Wales is",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.uk-bank-holidays:next-holiday",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.uk-bank-holidays",
+    "9950c27d-b1f5-4aad-a560-b6f3a8400891"
+  ],
+  "capabilities": ["clipboard.write", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

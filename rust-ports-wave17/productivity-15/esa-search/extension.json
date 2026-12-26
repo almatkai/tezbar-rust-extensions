@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.esa-search",
+  "slug": "esa-search",
+  "name": "esa Search",
+  "version": "0.1.0",
+  "description": "Find the posts of your esa.io teams and begin new ones. Not made by esa.",
+  "author": "kawamataryo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/esa-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchPost",
+      "title": "Search Post",
+      "subtitle": "esa",
+      "description": "Find posts with the words and options of the esa search",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "keyword",
+          "placeholder": "keyword",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.esa-search:searchPost",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createPost",
+      "title": "Create Post",
+      "subtitle": "esa",
+      "description": "Open the page for a new post in the browser",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.esa-search:createPost",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "isShowDetail",
+      "type": "dropdown",
+      "required": false,
+      "default": "false",
+      "title": "Detail Screen",
+      "description": "Begin with the text of the posts beside the list",
+      "data": [
+        {
+          "value": "true",
+          "title": "Yes"
+        },
+        {
+          "value": "false",
+          "title": "No"
+        }
+      ]
+    },
+    {
+      "name": "primaryTeamName",
+      "type": "textfield",
+      "required": true,
+      "title": "Team Name",
+      "description": "The part before .esa.io in the address of your team",
+      "placeholder": "esa"
+    },
+    {
+      "name": "primaryToken",
+      "type": "password",
+      "required": true,
+      "title": "Token",
+      "description": "An access token with the right to read, made in esa under Settings > Applications",
+      "placeholder": "xxx"
+    },
+    {
+      "name": "secondaryTeamName",
+      "type": "textfield",
+      "required": false,
+      "title": "Secondary Team Name",
+      "description": "Another team that you can switch to",
+      "placeholder": "esa"
+    },
+    {
+      "name": "secondaryToken",
+      "type": "password",
+      "required": false,
+      "title": "Secondary Token",
+      "description": "The access token of that team",
+      "placeholder": "xxx"
+    }
+  ],
+  "replaces": [
+    "raycast.esa-search",
+    "228b17bf-91e4-4cf3-b82b-8230b4fb7424"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.svg-studio",
+  "slug": "svg-studio",
+  "name": "SVG Studio",
+  "version": "0.1.0",
+  "description": "Edit SVG code, see it as a picture and copy it as SVG or PNG.",
+  "author": "gaosunhao",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/svg-studio/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Open SVG Studio",
+      "description": "Edit SVG code and look at the picture",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.svg-studio:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.svg-studio",
+    "269665b5-9ae9-4a8e-9854-69e511a85af2"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.writeImage"
+  ],
+  "artifacts": {},
+  "files": {}
+}

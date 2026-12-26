@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.gitee",
+  "slug": "gitee",
+  "name": "Gitee",
+  "version": "0.1.0",
+  "description": "Search Gitee repositories, list your repositories and issues, and check your Gitee notifications.",
+  "author": "koinzhang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/gitee/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "my-issues",
+      "title": "My Issues",
+      "subtitle": "Gitee",
+      "description": "List issues assigned to you or created by you.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.gitee:my-issues",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-repositories",
+      "title": "My Repositories",
+      "subtitle": "Gitee",
+      "description": "List your public or private repositories by name.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.gitee:my-repositories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notifications",
+      "title": "Notifications",
+      "subtitle": "Gitee",
+      "description": "List inbox notifications.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.gitee:notifications",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-repositories",
+      "title": "Search Repositories",
+      "subtitle": "Gitee",
+      "description": "Search public repositories globally in Gitee.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.gitee:search-repositories",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "Personal access tokens",
+      "description": "A personal access token of your Gitee account. Make one at gitee.com under Settings, Personal access tokens."
+    }
+  ],
+  "replaces": [
+    "raycast.gitee",
+    "5fe2b7d1-01fb-42cd-9b46-e66c168857f4"
+  ],
+  "capabilities": ["clipboard.write", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

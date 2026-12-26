@@ -1,0 +1,134 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.promptnote",
+  "slug": "promptnote",
+  "name": "PromptNote",
+  "version": "0.1.0",
+  "description": "Your prompts from PromptNote: find and copy them, write new versions, and sort them with tags and favorites.",
+  "author": "dimpurr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/promptnote/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-notes",
+      "title": "Search Notes",
+      "description": "Find a note by title or tag",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.promptnote:search-notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-note",
+      "title": "Create Note",
+      "description": "Write a prompt with a title and tags",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.promptnote:create-note",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-capture",
+      "title": "Quick Capture",
+      "description": "Put a text into a note, or into a new one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.promptnote:quick-capture",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "browse-tags",
+      "title": "Browse Tags",
+      "description": "See your tags as a tree and the notes of each",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.promptnote:browse-tags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorites",
+      "title": "Favorites",
+      "description": "See the notes that hold a favorite snippet",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.promptnote:favorites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "archive",
+      "title": "Archived",
+      "description": "See the notes you put away, and bring them back",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.promptnote:archive",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.promptnote",
+    "d6068b97-9af4-425a-995e-fbb454b41f0b"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

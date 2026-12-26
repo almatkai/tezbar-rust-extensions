@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.clipyai",
+  "slug": "clipyai",
+  "name": "Clipyai",
+  "version": "0.1.0",
+  "description": "Let OpenAI models improve, explain or summarize what you copied, text or picture, with your own shortcuts, a chat and a history. The clipboard is sent only when you start an action.",
+  "author": "strikeraryu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/clipyai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "clipyai",
+      "title": "Clipyai",
+      "description": "Work on the clipboard with an OpenAI model",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.clipyai:clipyai",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "OpenAI API Key",
+      "description": "A key from platform.openai.com/api-keys. It is sent only to api.openai.com."
+    },
+    {
+      "name": "model",
+      "type": "dropdown",
+      "required": false,
+      "default": "gpt-6-luna",
+      "title": "Model",
+      "description": "Luna is the fastest and cheapest, Sol thinks the longest",
+      "data": [
+        {
+          "title": "GPT-6 Luna",
+          "value": "gpt-6-luna"
+        },
+        {
+          "title": "GPT-6.1 Terra",
+          "value": "gpt-6.1-terra"
+        },
+        {
+          "title": "GPT-6.2 Sol",
+          "value": "gpt-6.2-sol"
+        }
+      ]
+    },
+    {
+      "name": "temperature",
+      "type": "textfield",
+      "required": false,
+      "default": "0.7",
+      "title": "Temperature",
+      "description": "From 0 (always alike) to 2 (surprising). GPT-6.2 Sol does not use it.",
+      "placeholder": "0.7"
+    },
+    {
+      "name": "maxTokens",
+      "type": "textfield",
+      "required": false,
+      "default": "1000",
+      "title": "Max Tokens",
+      "description": "The longest answer allowed, from 1 to 100000 tokens",
+      "placeholder": "1000"
+    },
+    {
+      "name": "historyLimit",
+      "type": "textfield",
+      "required": false,
+      "default": "20",
+      "title": "History Limit",
+      "description": "How many actions the history keeps, at most 200. With 0 it keeps none.",
+      "placeholder": "20"
+    }
+  ],
+  "replaces": [
+    "raycast.clipyai",
+    "273b7a0a-2cdb-4ba4-ae74-ea72502086b8"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

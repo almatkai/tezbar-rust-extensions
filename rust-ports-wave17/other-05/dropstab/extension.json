@@ -1,0 +1,143 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.dropstab",
+  "slug": "dropstab",
+  "name": "DropsTab",
+  "version": "0.1.0",
+  "description": "Look up crypto prices, exchange pairs, gainers and losers on DropsTab, and open wallets and transactions in blockchain explorers.",
+  "author": "nikolayqwerty",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/dropstab/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-crypto",
+      "title": "Search Crypto",
+      "description": "Find a coin and its price on DropsTab",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dropstab:search-crypto",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-wallet",
+      "title": "Wallet and Transaction Explorer",
+      "description": "Open a wallet or a transaction in a blockchain explorer",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "startAddressOrHash",
+          "description": "Wallet or Transaction Hash",
+          "placeholder": "Enter wallet or transaction hash",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dropstab:search-wallet",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "gas-tracker",
+      "title": "Ethereum Gas Tracker",
+      "description": "Ethereum gas prices, if DropsTab offers them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dropstab:gas-tracker",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "macro-view",
+      "title": "Macro View",
+      "description": "Market-wide figures, if DropsTab offers them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dropstab:macro-view",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "gainers-and-losers",
+      "title": "Gainers & Losers",
+      "description": "The coins that rose and fell the most",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.dropstab:gainers-and-losers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "exchange-search",
+      "title": "CEX Pairs Search",
+      "description": "Find the trading pairs of centralized exchanges",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.dropstab:exchange-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.dropstab",
+    "596f4d72-1102-48d8-959d-b06746bcbb3c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

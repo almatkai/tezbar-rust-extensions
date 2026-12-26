@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.coin-caster",
+  "slug": "coin-caster",
+  "name": "Coin Caster",
+  "version": "0.1.0",
+  "description": "Search crypto prices for any token, with market cap, volume, 24h change, price charts and a watchlist.",
+  "author": "chase_manning",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/coin-caster/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "token-prices",
+      "title": "Search Token Prices",
+      "subtitle": "Coin Caster",
+      "description": "Look up the price of a crypto token",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.coin-caster:token-prices",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.coin-caster",
+    "4a0bbd00-cdc5-49c4-8416-04801470d1d5"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

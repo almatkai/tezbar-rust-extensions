@@ -1,0 +1,204 @@
+[
+  {
+    "slug": "gitee",
+    "storeId": "5fe2b7d1-01fb-42cd-9b46-e66c168857f4",
+    "storeUrl": "https://www.raycast.com/koinzhang/gitee",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/gitee/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "my-issues": "view",
+      "my-repositories": "view",
+      "notifications": "view",
+      "search-repositories": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "quick-jump",
+    "storeId": "82290c4d-65e2-4931-a562-4173122860c3",
+    "storeUrl": "https://www.raycast.com/akadir/quick-jump",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/quick-jump/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "shopify-theme-resources",
+    "storeId": "be6f3995-68c0-49e4-a5cb-e395c821b1bc",
+    "storeUrl": "https://www.raycast.com/trpage_dev/shopify-theme-resources",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/shopify-theme-resources/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cookie-string-parser",
+    "storeId": "892c15cd-8577-4420-aea3-c359bc1d5604",
+    "storeUrl": "https://www.raycast.com/NicolasMontone/cookie-string-parser",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cookie-string-parser/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lyne",
+    "storeId": "06e4e0b6-94f6-4339-a69a-720f363224f3",
+    "storeUrl": "https://www.raycast.com/ruiaureliano/lyne",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lyne/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-horizontal-lines": "view",
+      "create-vertical-lines": "view",
+      "create-rectangle": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "windmill",
+    "storeId": "279a8216-5390-4af7-98a7-505f9e95d646",
+    "storeUrl": "https://www.raycast.com/emiliobool/windmill",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/windmill/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "viewFlows": "view",
+      "viewScripts": "view",
+      "viewApps": "view",
+      "manageWorkspaces": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sanity",
+    "storeId": "0353310f-3c05-4f49-955a-ba6fa229c97a",
+    "storeUrl": "https://www.raycast.com/marcusforsberg/sanity",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sanity/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "user-agent",
+    "storeId": "76204c52-7a3a-4335-a7f5-c318475eeada",
+    "storeUrl": "https://www.raycast.com/third774/user-agent",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/user-agent/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "parse-user-agent": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "deno-deploy",
+    "storeId": "7a1882d5-17a7-4c01-851e-e2137087836d",
+    "storeUrl": "https://www.raycast.com/j3lte/deno-deploy",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/deno-deploy/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-projects": "view",
+      "search-organizations": "view",
+      "create-playground": "view",
+      "create-playground-quick": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "get-organizations",
+      "get-projects",
+      "create-playground-snippet",
+      "open-project",
+      "delete-project",
+      "rename-project"
+    ]
+  },
+  {
+    "slug": "spring-initializr",
+    "storeId": "2a9e3571-198b-4e51-865c-a6f97f7c7048",
+    "storeUrl": "https://www.raycast.com/danvega/spring-initializr",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/spring-initializr/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "spring-initializr": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "strftime-cheatsheet",
+    "storeId": "bf7476e4-7eff-4c11-b486-53bdad8d8538",
+    "storeUrl": "https://www.raycast.com/antonengelhardt/strftime-cheatsheet",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/strftime-cheatsheet/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-format-codes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mongodb-objectid",
+    "storeId": "8394c0d5-d91a-41d1-b829-c230e79485b0",
+    "storeUrl": "https://www.raycast.com/tssujt/mongodb-objectid",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mongodb-objectid/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "convert-objectid-to-timestamp": "view",
+      "convert-timestamp-to-objectid": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "uk-bank-holidays",
+    "storeId": "9950c27d-b1f5-4aad-a560-b6f3a8400891",
+    "storeUrl": "https://www.raycast.com/kud/uk-bank-holidays",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/uk-bank-holidays/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "next-holiday": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

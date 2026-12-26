@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.voicenotes",
+  "slug": "voicenotes",
+  "name": "Voicenotes",
+  "version": "0.1.0",
+  "description": "Find your Voicenotes recordings by their words or tags, and read or copy the transcripts.",
+  "author": "parzival",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/voicenotes/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-notes",
+      "title": "Search Notes",
+      "description": "Find a recording by title, transcript or tag",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.voicenotes:search-notes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Voicenotes API Token",
+      "description": "On voicenotes.com under Settings > Integrations > Obsidian",
+      "placeholder": "Enter your token here"
+    }
+  ],
+  "replaces": [
+    "raycast.voicenotes",
+    "0de5e1a7-188a-4ef5-8804-15726d5c1bec"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

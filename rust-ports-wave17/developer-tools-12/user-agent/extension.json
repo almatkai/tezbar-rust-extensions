@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.user-agent",
+  "slug": "user-agent",
+  "name": "User-Agent Parser",
+  "version": "0.1.0",
+  "description": "Parse the User-Agent string in your selected text to see the browser, engine, OS, device and CPU, and copy it as JSON.",
+  "author": "third774",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/user-agent/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "parse-user-agent",
+      "title": "Parse User-Agent",
+      "description": "Parses the User-Agent of the selected text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.user-agent:parse-user-agent",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.user-agent",
+    "76204c52-7a3a-4335-a7f5-c318475eeada"
+  ],
+  "capabilities": ["clipboard.write", "selection.read", "window.visibility"],
+  "artifacts": {},
+  "files": {}
+}

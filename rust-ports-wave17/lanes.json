@@ -636,6 +636,45 @@
     "tembo",
     "storybook-launcher"
   ],
+  "other-05": [
+    "dropstab",
+    "zerion",
+    "coin-caster",
+    "bookstack",
+    "yomicast",
+    "ricescore",
+    "clipyai",
+    "svg-studio",
+    "swiss-ov",
+    "klu-ai",
+    "mempool",
+    "ios-resolution",
+    "china-ip-address"
+  ],
+  "productivity-15": [
+    "prisma-cli-commands",
+    "kimai",
+    "promptnote",
+    "esa-search",
+    "mound-for-pile",
+    "voicenotes",
+    "share-a-quote",
+    "advice-slip"
+  ],
+  "developer-tools-12": [
+    "gitee",
+    "quick-jump",
+    "shopify-theme-resources",
+    "cookie-string-parser",
+    "lyne",
+    "windmill",
+    "sanity",
+    "user-agent",
+    "spring-initializr",
+    "strftime-cheatsheet",
+    "mongodb-objectid",
+    "uk-bank-holidays"
+  ],
   "fun-04": [
     "fantasy-premier-league-rankings",
     "focus-flow",

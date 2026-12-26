@@ -1,0 +1,65 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.strftime-cheatsheet",
+  "slug": "strftime-cheatsheet",
+  "name": "Strftime Cheatsheet",
+  "version": "0.1.0",
+  "description": "Search strftime date and time format codes with their meanings and examples.",
+  "author": "antonengelhardt",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/strftime-cheatsheet/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-format-codes",
+      "title": "Search Format Codes",
+      "description": "Search strftime codes, meanings and examples",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "defaultAction",
+          "type": "dropdown",
+          "required": true,
+          "default": "copy",
+          "title": "Default Action",
+          "description": "What Enter does with a format code",
+          "data": [
+            {
+              "title": "Copy",
+              "value": "copy"
+            },
+            {
+              "title": "Paste",
+              "value": "paste"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.strftime-cheatsheet:search-format-codes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.strftime-cheatsheet",
+    "bf7476e4-7eff-4c11-b486-53bdad8d8538"
+  ],
+  "capabilities": ["clipboard.pasteText", "clipboard.write", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

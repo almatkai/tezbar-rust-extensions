@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.shopify-theme-resources",
+  "slug": "shopify-theme-resources",
+  "name": "Shopify Theme Resources",
+  "version": "0.1.0",
+  "description": "Search Shopify theme development references such as section and block input settings, fonts and more.",
+  "author": "trpage_dev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/shopify-theme-resources/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Shopify Theme Resources",
+      "subtitle": "Shopify Theme Development",
+      "description": "Look up input settings, fonts and other references for Shopify themes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.shopify-theme-resources:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.shopify-theme-resources",
+    "be6f3995-68c0-49e4-a5cb-e395c821b1bc"
+  ],
+  "capabilities": ["clipboard.write", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

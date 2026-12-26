@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.spring-initializr",
+  "slug": "spring-initializr",
+  "name": "Spring Initializr",
+  "version": "0.1.0",
+  "description": "Generate a new Spring Boot project with Spring Initializr, choosing Maven or Gradle, Java, Kotlin or Groovy and dependencies.",
+  "author": "danvega",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/spring-initializr/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "spring-initializr",
+      "title": "Spring Initializr",
+      "subtitle": "Create a new Spring Boot Application",
+      "description": "Create a new Spring Boot project",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.spring-initializr:spring-initializr",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "outputDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Output Directory",
+      "description": "The folder in which new projects are saved"
+    },
+    {
+      "name": "popToRootAfterGenerate",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Return to Root After Generation",
+      "label": "Pop to Root",
+      "description": "Go back to the start page when the project is saved"
+    },
+    {
+      "name": "openOutputDirectory",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Open Output Directory After Generation",
+      "label": "Open Directory",
+      "description": "Show the folder when the project is saved"
+    }
+  ],
+  "replaces": [
+    "raycast.spring-initializr",
+    "2a9e3571-198b-4e51-865c-a6f97f7c7048"
+  ],
+  "capabilities": ["navigation.popToRoot", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

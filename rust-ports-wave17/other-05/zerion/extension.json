@@ -1,0 +1,324 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zerion",
+  "slug": "zerion",
+  "name": "Zerion",
+  "version": "0.1.0",
+  "description": "Look at public crypto wallets by address or ENS name: tokens, DeFi positions, transactions and performance. Search tokens and keep the value of a wallet in the menu bar. It cannot sign or send anything.",
+  "author": "imqdee",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zerion/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "my-wallets",
+      "title": "My Wallets",
+      "subtitle": "Zerion",
+      "description": "The wallets you saved and what they are worth",
+      "mode": "view",
+      "keywords": [
+        "wallet",
+        "address",
+        "portfolio"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:my-wallets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "address-info",
+      "title": "Overview",
+      "subtitle": "Zerion",
+      "description": "Open a wallet by its address or ENS name",
+      "mode": "view",
+      "keywords": [
+        "address",
+        "crypto",
+        "0x",
+        "eth",
+        "lens"
+      ],
+      "arguments": [
+        {
+          "name": "account",
+          "placeholder": "Address or ENS",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:address-info",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "find-token-or-address",
+      "title": "Search Web3",
+      "subtitle": "Zerion",
+      "description": "Find a token, a wallet address or an ENS name",
+      "mode": "view",
+      "keywords": [
+        "address",
+        "wallet",
+        "crypto",
+        "asset",
+        "token"
+      ],
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search Query",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:find-token-or-address",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar-wallet",
+      "title": "Menu Bar Wallet",
+      "subtitle": "Zerion",
+      "description": "Keep the value of a saved wallet in the menu bar or notification area",
+      "mode": "menu-bar",
+      "interval": "5m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:menu-bar-wallet",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "collection",
+      "title": "View Collection",
+      "subtitle": "Zerion",
+      "description": "Open an NFT collection on Zerion",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "collection",
+          "placeholder": "Collection name",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:collection",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "favorites",
+      "title": "View Favorites",
+      "subtitle": "Zerion",
+      "description": "Open your favorites on Zerion",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:favorites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "top-gainers",
+      "title": "View Top Gainers",
+      "subtitle": "Zerion",
+      "description": "Open the tokens that rose the most today",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:top-gainers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "top-losers",
+      "title": "View Top Losers",
+      "subtitle": "Zerion",
+      "description": "Open the tokens that fell the most today",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:top-losers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "market",
+      "title": "View Market",
+      "subtitle": "Zerion",
+      "description": "Open the largest tokens on Zerion",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:market",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "top-movers",
+      "title": "View Top Movers",
+      "subtitle": "Zerion",
+      "description": "Open the tokens that moved the most today",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:top-movers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "trending-tokens",
+      "title": "View Trending Tokens",
+      "subtitle": "Zerion",
+      "description": "Open what others look at on Zerion now",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:trending-tokens",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stocks",
+      "title": "View Stocks",
+      "subtitle": "Zerion",
+      "description": "Open the tokenized stocks on Zerion",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:stocks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "perps",
+      "title": "View Perps",
+      "subtitle": "Zerion",
+      "description": "Open the perpetual futures on Zerion",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zerion:perps",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "Zerion API Key",
+      "description": "Needed for wallets, tokens and the menu bar; the commands that open the website work without it. Create a free key on dashboard.zerion.io. It is sent only to api.zerion.io.",
+      "placeholder": "zk_..."
+    }
+  ],
+  "replaces": [
+    "raycast.zerion",
+    "98b2daba-07c6-4e72-870c-a0fb35a00958"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

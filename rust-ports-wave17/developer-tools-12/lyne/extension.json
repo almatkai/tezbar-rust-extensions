@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lyne",
+  "slug": "lyne",
+  "name": "Lyne",
+  "version": "0.1.0",
+  "description": "Create on-screen horizontal and vertical guide lines and rectangles in the Lyne app for pixel-perfect design and coding.",
+  "author": "ruiaureliano",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lyne/",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "create-horizontal-lines",
+      "title": "Create Horizontal Lines",
+      "subtitle": "Lyne",
+      "description": "Draw horizontal guide lines on the screen with Lyne",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lyne:create-horizontal-lines",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-vertical-lines",
+      "title": "Create Vertical Lines",
+      "subtitle": "Lyne",
+      "description": "Draw vertical guide lines on the screen with Lyne",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lyne:create-vertical-lines",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-rectangle",
+      "title": "Create Rectangle",
+      "subtitle": "Lyne",
+      "description": "Draw a rectangle on the screen with Lyne",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lyne:create-rectangle",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.lyne",
+    "06e4e0b6-94f6-4339-a69a-720f363224f3"
+  ],
+  "capabilities": ["apps.list", "shell.open", "window.visibility"],
+  "artifacts": {},
+  "files": {}
+}

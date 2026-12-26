@@ -1,0 +1,214 @@
+[
+  {
+    "slug": "dropstab",
+    "storeId": "596f4d72-1102-48d8-959d-b06746bcbb3c",
+    "storeUrl": "https://www.raycast.com/nikolayqwerty/dropstab",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/dropstab/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-crypto": "view",
+      "search-wallet": "view",
+      "gas-tracker": "view",
+      "macro-view": "view",
+      "gainers-and-losers": "view",
+      "exchange-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zerion",
+    "storeId": "98b2daba-07c6-4e72-870c-a0fb35a00958",
+    "storeUrl": "https://www.raycast.com/imqdee/zerion",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zerion/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "my-wallets": "view",
+      "address-info": "view",
+      "find-token-or-address": "view",
+      "menu-bar-wallet": "menu-bar",
+      "collection": "no-view",
+      "favorites": "no-view",
+      "top-gainers": "no-view",
+      "top-losers": "no-view",
+      "market": "no-view",
+      "top-movers": "no-view",
+      "trending-tokens": "no-view",
+      "stocks": "no-view",
+      "perps": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "look-wallets",
+      "check-portfolio",
+      "look-token",
+      "search-blockchain",
+      "check-token-price-chart"
+    ]
+  },
+  {
+    "slug": "coin-caster",
+    "storeId": "4a0bbd00-cdc5-49c4-8416-04801470d1d5",
+    "storeUrl": "https://www.raycast.com/chase_manning/coin-caster",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/coin-caster/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "token-prices": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bookstack",
+    "storeId": "de3f4080-d106-48bf-91b7-a29b7f0214b8",
+    "storeUrl": "https://www.raycast.com/huskii/bookstack",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bookstack/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-command": "view",
+      "show-all-books": "view",
+      "show-all-shelves": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "yomicast",
+    "storeId": "4db6e646-934b-48c5-87dd-1a62668e386c",
+    "storeUrl": "https://www.raycast.com/matchai/yomicast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/yomicast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "translate": "view",
+      "update-dictionary": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ricescore",
+    "storeId": "52d71b7f-fbd5-4b1b-b9b6-f5e13abff1b4",
+    "storeUrl": "https://www.raycast.com/tonka3000/ricescore",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ricescore/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "clipyai",
+    "storeId": "273b7a0a-2cdb-4ba4-ae74-ea72502086b8",
+    "storeUrl": "https://www.raycast.com/strikeraryu/clipyai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/clipyai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "clipyai": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "svg-studio",
+    "storeId": "269665b5-9ae9-4a8e-9854-69e511a85af2",
+    "storeUrl": "https://www.raycast.com/gaosunhao/svg-studio",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/svg-studio/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "swiss-ov",
+    "storeId": "72324925-c42b-4aba-b69e-9ce3d62905fa",
+    "storeUrl": "https://www.raycast.com/Smoca/swiss-ov",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/swiss-ov/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-connection": "view",
+      "connection-history": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "klu-ai",
+    "storeId": "0a6e95b6-d635-4107-9ab6-645654fcdfef",
+    "storeUrl": "https://www.raycast.com/abielzulio/klu-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/klu-ai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-actions": "view",
+      "send-prompt": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mempool",
+    "storeId": "40d85b1e-792e-40d1-961e-3443ed492566",
+    "storeUrl": "https://www.raycast.com/dillionverma/mempool",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mempool/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ios-resolution",
+    "storeId": "db7ddc77-2661-4c9a-b5be-05f704f8e0ec",
+    "storeUrl": "https://www.raycast.com/ertem_biyik/ios-resolution",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ios-resolution/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "list-all-devices": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "china-ip-address",
+    "storeId": "390e4947-55e7-4775-bde0-35f05b1b5233",
+    "storeUrl": "https://www.raycast.com/ErlichLiu/china-ip-address",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/china-ip-address/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ip": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

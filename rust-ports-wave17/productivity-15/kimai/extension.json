@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.kimai",
+  "slug": "kimai",
+  "name": "Kimai",
+  "version": "0.1.0",
+  "description": "Track working time in your own Kimai: log it, stop the timer, correct entries and see the hours of today in the menu bar.",
+  "author": "marinsokol",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/kimai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "log-time",
+      "title": "Log Time",
+      "subtitle": "Kimai",
+      "description": "Save time for a project and an activity, or start a timer",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kimai:log-time",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "logged-hours",
+      "title": "Logged Hours Today",
+      "subtitle": "Kimai",
+      "description": "Keep the hours of today, this week and this month in the menu bar",
+      "mode": "menu-bar",
+      "interval": "15m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kimai:logged-hours",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-timer",
+      "title": "Stop Active Timer",
+      "subtitle": "Kimai",
+      "description": "End the timer that is running, after a question",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kimai:stop-timer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "timesheets",
+      "title": "Manage Timesheets",
+      "subtitle": "Kimai",
+      "description": "Look at the entries of the last two weeks, correct or delete them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.kimai:timesheets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "protocol",
+      "type": "dropdown",
+      "required": false,
+      "default": "https",
+      "title": "Request protocol",
+      "description": "Choose HTTP only for a server at home that has no HTTPS. Your token then travels unencrypted.",
+      "data": [
+        {
+          "title": "HTTPS",
+          "value": "https"
+        },
+        {
+          "title": "HTTP",
+          "value": "http"
+        }
+      ]
+    },
+    {
+      "name": "domain",
+      "type": "textfield",
+      "required": true,
+      "title": "Kimai Domain",
+      "description": "Address of your Kimai without https://",
+      "placeholder": "your-organization.kimai.cloud"
+    },
+    {
+      "name": "email",
+      "type": "textfield",
+      "required": false,
+      "title": "Email",
+      "description": "Only needed together with an API password"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": false,
+      "title": "API Password",
+      "description": "For older versions of Kimai. It is not your login password; you set it in your profile."
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": false,
+      "title": "API Token",
+      "description": "Made in your Kimai profile under API access. It is used instead of email and password."
+    },
+    {
+      "name": "duration",
+      "type": "textfield",
+      "required": false,
+      "title": "Default time log duration (in minutes)",
+      "description": "Whole minutes that a new time log starts with"
+    }
+  ],
+  "replaces": [
+    "raycast.kimai",
+    "abb97408-e860-4f29-b35b-208b811e5e3b"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

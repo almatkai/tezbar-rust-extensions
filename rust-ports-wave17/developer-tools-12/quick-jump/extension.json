@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.quick-jump",
+  "slug": "quick-jump",
+  "name": "Quick Jump",
+  "version": "0.1.0",
+  "description": "Search and open your team's Git repositories, dashboards, databases and internal tools from a shared config file of links.",
+  "author": "akadir",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/quick-jump/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search",
+      "subtitle": "Quick Jump",
+      "description": "Search and open your defined links.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.quick-jump:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "jsonFilePath",
+      "type": "file",
+      "required": true,
+      "title": "JSON File Path",
+      "description": "Path to the JSON file containing your URLs and groups.",
+      "placeholder": "e.g., /path/to/your/file.json"
+    },
+    {
+      "name": "showAllGroupUrls",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Show All Group URLs",
+      "label": "Display all group URLs on the main search page",
+      "description": "Shows the links of all groups in one list instead of the groups."
+    }
+  ],
+  "replaces": [
+    "raycast.quick-jump",
+    "82290c4d-65e2-4931-a562-4173122860c3"
+  ],
+  "capabilities": ["apps.list", "clipboard.write", "dialog.confirm", "navigation.popToRoot", "settings.open", "shell.open", "shell.openWithApp"],
+  "artifacts": {},
+  "files": {}
+}

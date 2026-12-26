@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.share-a-quote",
+  "slug": "share-a-quote",
+  "name": "Share a Quote",
+  "version": "0.1.0",
+  "description": "Quote a passage from a web page in Markdown, with the address of the page below it.",
+  "author": "alexi.build",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/share-a-quote/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "copy-selected-text-as-quote-with-link",
+      "title": "Copy Selected Text as Quote with Link",
+      "description": "Copy the selection as a quote with the address of its page",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.share-a-quote:copy-selected-text-as-quote-with-link",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.share-a-quote",
+    "b8058255-68a4-468e-8a52-32f4b6a1e53d"
+  ],
+  "capabilities": [
+    "selection.read",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

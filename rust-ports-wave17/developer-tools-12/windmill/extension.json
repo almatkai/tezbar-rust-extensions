@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.windmill",
+  "slug": "windmill",
+  "name": "Windmill",
+  "version": "0.1.0",
+  "description": "List and run Windmill flows, scripts and apps across your workspaces, and open past runs.",
+  "author": "emiliobool",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/windmill/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "viewFlows",
+      "title": "View Flows",
+      "description": "List Windmill Flows for the added workspaces",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 2000,
+      "launcher": {
+        "id": "extcmd:raycast.windmill:viewFlows",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewScripts",
+      "title": "View Scripts",
+      "description": "List Windmill Scripts for the added workspaces",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "refreshMs": 2000,
+      "launcher": {
+        "id": "extcmd:raycast.windmill:viewScripts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewApps",
+      "title": "View Apps",
+      "description": "List Windmill Apps for the added workspaces",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.windmill:viewApps",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manageWorkspaces",
+      "title": "Manage Workspaces",
+      "description": "Add, change and remove your Windmill workspaces",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.windmill:manageWorkspaces",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.windmill",
+    "279a8216-5390-4af7-98a7-505f9e95d646"
+  ],
+  "capabilities": ["clipboard.write", "dialog.confirm", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

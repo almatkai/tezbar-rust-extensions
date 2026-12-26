@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.yomicast",
+  "slug": "yomicast",
+  "name": "Yomicast – Offline Japanese-English Dictionary",
+  "version": "0.1.0",
+  "description": "A Japanese-English dictionary that works offline: search by kanji, kana or English. Its words come from JMdict (EDRDG, CC BY-SA 4.0), downloaded once, about 15 MB.",
+  "author": "matchai",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/yomicast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "translate",
+      "title": "Translate Japanese",
+      "subtitle": "Yomicast",
+      "description": "Look up a Japanese or an English word",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.yomicast:translate",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "update-dictionary",
+      "title": "Update Dictionary",
+      "subtitle": "Yomicast",
+      "description": "Download the newest edition of JMdict",
+      "mode": "no-view",
+      "interval": "7d",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.yomicast:update-dictionary",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.yomicast",
+    "4db6e646-934b-48c5-87dd-1a62668e386c"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,188 @@
+[
+  {
+    "slug": "prisma-cli-commands",
+    "storeId": "68216a8c-1fc5-4bcb-a838-51bb4bd727fa",
+    "storeUrl": "https://www.raycast.com/raj_asha/prisma-cli-commands",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/prisma-cli-commands/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "kimai",
+    "storeId": "abb97408-e860-4f29-b35b-208b811e5e3b",
+    "storeUrl": "https://www.raycast.com/marinsokol/kimai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/kimai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "log-time": "view",
+      "logged-hours": "menu-bar",
+      "stop-timer": "no-view",
+      "timesheets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "promptnote",
+    "storeId": "d6068b97-9af4-425a-995e-fbb454b41f0b",
+    "storeUrl": "https://www.raycast.com/dimpurr/promptnote",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/promptnote/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-notes": "view",
+      "create-note": "view",
+      "quick-capture": "view",
+      "browse-tags": "view",
+      "favorites": "view",
+      "archive": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "send-ai",
+    "storeId": "f8811a19-1cfa-4757-afd8-394d029eb3ef",
+    "storeUrl": "https://www.raycast.com/sendai/send-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/send-ai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "buy-token": "view",
+      "transfer-spl": "view",
+      "get-wallet": "view",
+      "sell-token": "view",
+      "get-token-overview": "view",
+      "get-trending-tokens": "view",
+      "get-portfolio": "view",
+      "create-dca": "view",
+      "create-limit-order": "view",
+      "show-limit-orders": "view",
+      "show-dca-orders": "view",
+      "launch-token": "view",
+      "transaction-history": "view"
+    },
+    "aiToolsNotPorted": [
+      "balance",
+      "buy-token",
+      "transfer",
+      "transfer-spl",
+      "get-wallet-address",
+      "get-token-balance",
+      "get-token-data-by-ticker",
+      "sell-token",
+      "fetch-price",
+      "get-token",
+      "get-trending-tokens",
+      "bridge",
+      "onramp",
+      "lulo-get-apy",
+      "get-portfolio",
+      "get-top-lst",
+      "sanctum-get-lst-apy",
+      "rugcheck",
+      "launch-meteora-token",
+      "get-sol-balance",
+      "lulo-lend",
+      "get-price-history",
+      "get-transaction-history"
+    ]
+  },
+  {
+    "slug": "esa-search",
+    "storeId": "228b17bf-91e4-4cf3-b82b-8230b4fb7424",
+    "storeUrl": "https://www.raycast.com/kawamataryo/esa-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/esa-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "searchPost": "view",
+      "createPost": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mound-for-pile",
+    "storeId": "78ee9b5e-f23d-4f18-bc59-629492e69c7e",
+    "storeUrl": "https://www.raycast.com/desmondsofua/mound-for-pile",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mound-for-pile/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "voicenotes",
+    "storeId": "0de5e1a7-188a-4ef5-8804-15726d5c1bec",
+    "storeUrl": "https://www.raycast.com/Parzival/voicenotes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/voicenotes/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-notes": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "share-a-quote",
+    "storeId": "b8058255-68a4-468e-8a52-32f4b6a1e53d",
+    "storeUrl": "https://www.raycast.com/alexi.build/share-a-quote",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/share-a-quote/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "copy-selected-text-as-quote-with-link": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "m3o",
+    "storeId": "51235045-2fac-48e2-b5bb-4c59aa87d0c4",
+    "storeUrl": "https://www.raycast.com/andreaselia/m3o",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/m3o/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "avatar": "view",
+      "dns": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "advice-slip",
+    "storeId": "85cbc5d8-a29f-4abb-9a36-b71fb7c7e25c",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/advice-slip",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/advice-slip/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-advice": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

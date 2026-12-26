@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ios-resolution",
+  "slug": "ios-resolution",
+  "name": "iOS Resolution",
+  "version": "0.1.0",
+  "description": "Look up screen resolutions, logical resolutions and scale factors for every iPhone, iPad, MacBook, iPod touch and Apple Watch.",
+  "author": "ertem_biyik",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ios-resolution/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-all-devices",
+      "title": "iOS Resolutions",
+      "description": "Find the screen size and scale of an Apple device",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ios-resolution:list-all-devices",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ios-resolution",
+    "db7ddc77-2661-4c9a-b5be-05f704f8e0ec"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

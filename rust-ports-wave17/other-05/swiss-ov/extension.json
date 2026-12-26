@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.swiss-ov",
+  "slug": "swiss-ov",
+  "name": "Swiss ÖV",
+  "version": "0.1.0",
+  "description": "Search Swiss public transport connections (SBB, ÖV) with transport.opendata.ch and view your connection history.",
+  "author": "Smoca",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/swiss-ov/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-connection",
+      "title": "Search Connection",
+      "description": "Find trains, trams, buses and boats between two places in Switzerland",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.swiss-ov:search-connection",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "connection-history",
+      "title": "Connection History",
+      "description": "Go back to a search you made before",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.swiss-ov:connection-history",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.swiss-ov",
+    "72324925-c42b-4aba-b69e-9ce3d62905fa"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}
