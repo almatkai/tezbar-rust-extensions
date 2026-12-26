@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.typora-note-creator",
+  "slug": "typora-note-creator",
+  "name": "Typora Note Creator",
+  "version": "0.1.0",
+  "description": "Create note folders and Markdown notes from templates for Typora or any Markdown editor, in a configurable root folder.",
+  "author": "mynameisny",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/typora-note-creator/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-note",
+      "title": "Create Note",
+      "description": "Make a folder with a new note, from a template if you like, and open it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.typora-note-creator:create-note",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "notesDir",
+      "type": "directory",
+      "required": true,
+      "title": "Notes Directory",
+      "description": "Every note gets a folder of its own in here. Templates go into the folder .note-templates inside it.",
+      "placeholder": "Choose a folder"
+    },
+    {
+      "name": "appPath",
+      "type": "appPicker",
+      "required": true,
+      "default": "Typora",
+      "title": "Note Application",
+      "description": "New notes are opened in this app.",
+      "placeholder": "Choose an app"
+    }
+  ],
+  "replaces": [
+    "raycast.typora-note-creator",
+    "4750e52e-d076-48cd-aca0-f4ec59305f92"
+  ],
+  "capabilities": [
+    "apps.list",
+    "shell.open",
+    "shell.openWithApp",
+    "shell.reveal",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

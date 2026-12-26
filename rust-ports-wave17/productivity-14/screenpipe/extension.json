@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.screenpipe",
+  "slug": "screenpipe",
+  "name": "Screenpipe",
+  "version": "0.1.0",
+  "description": "List the pipes (plugins) in your Screenpipe screen and audio recorder and enable or disable them.",
+  "author": "huzef44",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/screenpipe/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-pipes",
+      "title": "List Pipes",
+      "description": "See your pipes, open them and turn them on or off",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.screenpipe:list-pipes",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.screenpipe",
+    "b1f31ca2-e265-4e49-b474-cd4630294169"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

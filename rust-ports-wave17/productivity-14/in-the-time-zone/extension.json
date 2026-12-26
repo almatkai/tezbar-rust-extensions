@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.in-the-time-zone",
+  "slug": "in-the-time-zone",
+  "name": "In the Timezone",
+  "version": "0.1.0",
+  "description": "Compare times across multiple time zones on a visual timeline and scrub through the day to find a meeting time for distributed teams.",
+  "author": "i_idz",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/in-the-time-zone/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "in-the-time-zone",
+      "title": "In the Timezone",
+      "description": "See what time it is in your cities and move through the day",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "refreshMs": 5000,
+      "launcher": {
+        "id": "extcmd:raycast.in-the-time-zone:in-the-time-zone",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "timeFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": "system",
+      "title": "Time Format",
+      "description": "How the clocks are written.",
+      "data": [
+        {
+          "title": "System Default",
+          "value": "system"
+        },
+        {
+          "title": "12-hour",
+          "value": "12-hour"
+        },
+        {
+          "title": "24-hour",
+          "value": "24-hour"
+        }
+      ]
+    },
+    {
+      "name": "showLocalTimezone",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Local Time Zone",
+      "label": "Show my local time zone",
+      "description": "Adds a row for the place where you are when the base is a city in another time zone."
+    },
+    {
+      "name": "cityOrder",
+      "type": "dropdown",
+      "required": false,
+      "default": "offset-asc",
+      "title": "City Order",
+      "description": "With Custom you arrange the cities yourself, with the actions Move Up and Move Down.",
+      "data": [
+        {
+          "title": "GMT Offset (West → East)",
+          "value": "offset-asc"
+        },
+        {
+          "title": "GMT Offset (East → West)",
+          "value": "offset-desc"
+        },
+        {
+          "title": "Custom",
+          "value": "custom"
+        }
+      ]
+    },
+    {
+      "name": "defaultScrubMinutes",
+      "type": "dropdown",
+      "required": false,
+      "default": "60",
+      "title": "Large Step",
+      "description": "Cmd+B and Cmd+F (Ctrl on Windows) go back and forward by this much. With Shift they stop at round times.",
+      "data": [
+        {
+          "title": "5 Minutes",
+          "value": "5"
+        },
+        {
+          "title": "10 Minutes",
+          "value": "10"
+        },
+        {
+          "title": "15 Minutes",
+          "value": "15"
+        },
+        {
+          "title": "30 Minutes",
+          "value": "30"
+        },
+        {
+          "title": "60 Minutes",
+          "value": "60"
+        }
+      ]
+    },
+    {
+      "name": "optionScrubMinutes",
+      "type": "dropdown",
+      "required": false,
+      "default": "30",
+      "title": "Small Step",
+      "description": "Option+B and Option+F (Alt on Windows) go back and forward by this much. With Shift they stop at round times.",
+      "data": [
+        {
+          "title": "5 Minutes",
+          "value": "5"
+        },
+        {
+          "title": "10 Minutes",
+          "value": "10"
+        },
+        {
+          "title": "15 Minutes",
+          "value": "15"
+        },
+        {
+          "title": "30 Minutes",
+          "value": "30"
+        },
+        {
+          "title": "60 Minutes",
+          "value": "60"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.in-the-time-zone",
+    "fc65a503-f281-45d7-b6f1-073145cc68c7"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

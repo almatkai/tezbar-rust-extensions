@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.send-to-e-reader",
+  "slug": "send-to-e-reader",
+  "name": "Send to E-Reader",
+  "version": "0.1.0",
+  "description": "Send an ebook of up to 50 MB to your Kobo or Kindle through the public service bookdrop.cc, formerly send.djazz.se.",
+  "author": "AlanHuang",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/send-to-e-reader/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "send-book",
+      "title": "Send to E-Reader",
+      "description": "Upload an ebook for the e-reader that shows the key",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.send-to-e-reader:send-book",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.send-to-e-reader",
+    "86adbaae-ae2d-4894-aa23-378223a40dd0"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

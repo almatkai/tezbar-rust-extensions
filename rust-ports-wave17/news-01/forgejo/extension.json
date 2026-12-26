@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.forgejo",
+  "slug": "forgejo",
+  "name": "Forgejo",
+  "version": "0.1.0",
+  "description": "Search repositories and see unread notifications on a Forgejo server, such as Codeberg or your own.",
+  "author": "shichen437",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/forgejo/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "repo-search",
+      "title": "Search Repository",
+      "subtitle": "Forgejo",
+      "description": "Search the repositories of the server by name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.forgejo:repo-search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notifications",
+      "title": "Unread Notifications",
+      "subtitle": "Forgejo",
+      "description": "See your unread notifications from all repositories",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.forgejo:notifications",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "user-repo-search",
+      "title": "My Repository",
+      "subtitle": "Forgejo",
+      "description": "Search your own repositories and those you starred",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.forgejo:user-repo-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "serverUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Forgejo URL",
+      "description": "The address of your Forgejo server, with https:// in front. With http:// the token travels unprotected, so use that only in your own network.",
+      "placeholder": "https://codeberg.org"
+    },
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "Forgejo Access Token",
+      "description": "Create one on your Forgejo server under Settings, Applications. It needs to read repositories, notifications and the user.",
+      "placeholder": "Access Token"
+    }
+  ],
+  "replaces": [
+    "raycast.forgejo",
+    "d8d39ace-7c3e-4b66-a6b1-f99653525ecc"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

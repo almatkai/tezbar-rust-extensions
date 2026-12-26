@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.elixir",
+  "slug": "elixir",
+  "name": "Elixir",
+  "version": "0.1.0",
+  "description": "Search the functions, macros, types and callbacks of Elixir's standard library and read their documentation from hexdocs.pm.",
+  "author": "dinocosta",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/elixir/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-modules",
+      "title": "Search Modules",
+      "description": "Browse Elixir's standard library by module and read the documentation of an entry.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.elixir:search-modules",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-functions",
+      "title": "Search Functions",
+      "description": "Search all entries of Elixir's standard library and read their documentation.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.elixir:search-functions",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.elixir",
+    "370272fb-a673-4dd3-86fe-e007a1c37971"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "clipboard.pasteText"],
+  "artifacts": {},
+  "files": {}
+}

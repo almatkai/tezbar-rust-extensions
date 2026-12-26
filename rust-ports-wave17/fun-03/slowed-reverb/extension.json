@@ -1,0 +1,250 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.slowed-reverb",
+  "slug": "slowed-reverb",
+  "name": "Slowed + Reverb",
+  "version": "0.1.0",
+  "description": "Slow songs down, speed them up, add reverb or change their format with the free program SoX.",
+  "author": "0xdhrv",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/slowed-reverb/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-slowed",
+      "title": "Generate Slowed Version",
+      "description": "Slow down the selected audio files.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.slowed-reverb:generate-slowed",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-reverb",
+      "title": "Generate Reverb Version",
+      "description": "Add reverb to the selected audio files.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.slowed-reverb:generate-reverb",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-slowed-reverb",
+      "title": "Generate Slowed + Reverb Version",
+      "description": "Slow down the selected audio files and add reverb.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.slowed-reverb:generate-slowed-reverb",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-nightcore",
+      "title": "Generate Nightcore Version",
+      "description": "Speed up the selected audio files and raise their pitch.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.slowed-reverb:generate-nightcore",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "process-audio",
+      "title": "Process Audio",
+      "description": "Choose files, speed, reverb, format and output folder yourself.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.slowed-reverb:process-audio",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "customSoxPath",
+      "type": "textfield",
+      "required": false,
+      "title": "SoX Executable Path",
+      "description": "Only needed when SoX is in an unusual place. Enter the full path.",
+      "placeholder": "Path to sox or sox.exe"
+    },
+    {
+      "name": "defaultSlowedSpeed",
+      "type": "dropdown",
+      "required": false,
+      "default": "0.8",
+      "title": "Default Slowed Speed",
+      "description": "The speed of slowed versions; 1 is the original speed.",
+      "data": [
+        {
+          "title": "0.5",
+          "value": "0.5"
+        },
+        {
+          "title": "0.55",
+          "value": "0.55"
+        },
+        {
+          "title": "0.6",
+          "value": "0.6"
+        },
+        {
+          "title": "0.65",
+          "value": "0.65"
+        },
+        {
+          "title": "0.7",
+          "value": "0.7"
+        },
+        {
+          "title": "0.75",
+          "value": "0.75"
+        },
+        {
+          "title": "0.8",
+          "value": "0.8"
+        },
+        {
+          "title": "0.85",
+          "value": "0.85"
+        },
+        {
+          "title": "0.9",
+          "value": "0.9"
+        },
+        {
+          "title": "0.95",
+          "value": "0.95"
+        }
+      ]
+    },
+    {
+      "name": "defaultNightcoreSpeed",
+      "type": "dropdown",
+      "required": false,
+      "default": "1.2",
+      "title": "Default Nightcore Speed",
+      "description": "The speed of nightcore versions; 1 is the original speed.",
+      "data": [
+        {
+          "title": "1.1",
+          "value": "1.1"
+        },
+        {
+          "title": "1.15",
+          "value": "1.15"
+        },
+        {
+          "title": "1.2",
+          "value": "1.2"
+        },
+        {
+          "title": "1.25",
+          "value": "1.25"
+        },
+        {
+          "title": "1.3",
+          "value": "1.3"
+        },
+        {
+          "title": "1.35",
+          "value": "1.35"
+        },
+        {
+          "title": "1.4",
+          "value": "1.4"
+        },
+        {
+          "title": "1.45",
+          "value": "1.45"
+        },
+        {
+          "title": "1.5",
+          "value": "1.5"
+        }
+      ]
+    },
+    {
+      "name": "defaultOutputFormat",
+      "type": "dropdown",
+      "required": false,
+      "default": {
+        "macOS": "mp3",
+        "Windows": "wav"
+      },
+      "title": "Default Output Format",
+      "description": "The format of new files. SoX on Windows often cannot write MP3.",
+      "data": [
+        {
+          "title": "MP3",
+          "value": "mp3"
+        },
+        {
+          "title": "WAV",
+          "value": "wav"
+        },
+        {
+          "title": "FLAC",
+          "value": "flac"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.slowed-reverb",
+    "4d9bda78-ca52-494e-b535-b5e453d0ba9e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "selection.read",
+    "settings.open",
+    "shell.open",
+    "shell.reveal",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

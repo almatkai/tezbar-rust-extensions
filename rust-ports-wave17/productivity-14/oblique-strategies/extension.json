@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.oblique-strategies",
+  "slug": "oblique-strategies",
+  "name": "Oblique Strategies",
+  "version": "0.1.0",
+  "description": "Draw a random Oblique Strategies card by Brian Eno and Peter Schmidt, search all editions, or generate a new strategy with AI.",
+  "author": "dnnsmnstrr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/oblique-strategies/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "get-oblique-strategy",
+      "title": "Get Oblique Strategy",
+      "description": "Draw a card at random",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.oblique-strategies:get-oblique-strategy",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-oblique-strategies",
+      "title": "Search Oblique Strategies",
+      "description": "Search the cards of all editions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.oblique-strategies:search-oblique-strategies",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-new-oblique-strategy",
+      "title": "Generate New Oblique Strategy",
+      "description": "Have Tezbar AI write a new card",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.oblique-strategies:generate-new-oblique-strategy",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "displayMode",
+      "type": "dropdown",
+      "required": false,
+      "default": "box",
+      "title": "Display Mode",
+      "description": "How a card is shown.",
+      "data": [
+        {
+          "title": "Box Container",
+          "value": "box"
+        },
+        {
+          "title": "Basic Text",
+          "value": "basic"
+        },
+        {
+          "title": "Code",
+          "value": "code"
+        },
+        {
+          "title": "H1",
+          "value": "h1"
+        },
+        {
+          "title": "H2",
+          "value": "h2"
+        },
+        {
+          "title": "H3",
+          "value": "h3"
+        }
+      ]
+    },
+    {
+      "name": "italicise",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Italics",
+      "label": "Italicise Text",
+      "description": "Has no effect on cards of several lines or on the display mode Code."
+    }
+  ],
+  "replaces": [
+    "raycast.oblique-strategies",
+    "7625befa-066f-435f-b8cb-0b9941d607e6"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

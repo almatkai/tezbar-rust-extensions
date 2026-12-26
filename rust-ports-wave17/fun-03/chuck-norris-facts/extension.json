@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.chuck-norris-facts",
+  "slug": "chuck-norris-facts",
+  "name": "Chuck Norris Facts",
+  "version": "0.1.0",
+  "description": "Read a random Chuck Norris fact from chucknorris.io.",
+  "author": "jorgecortesdev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/chuck-norris-facts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "chuck-norris-facts",
+      "title": "Chuck Norris Facts",
+      "description": "Show a random fact, or the next one.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chuck-norris-facts:chuck-norris-facts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "category",
+      "type": "dropdown",
+      "required": false,
+      "title": "Category",
+      "description": "The kind of facts to show.",
+      "data": [
+        {
+          "title": "random",
+          "value": "random"
+        },
+        {
+          "title": "animal",
+          "value": "animal"
+        },
+        {
+          "title": "career",
+          "value": "career"
+        },
+        {
+          "title": "celebrity",
+          "value": "celebrity"
+        },
+        {
+          "title": "dev",
+          "value": "dev"
+        },
+        {
+          "title": "explicit",
+          "value": "explicit"
+        },
+        {
+          "title": "fashion",
+          "value": "fashion"
+        },
+        {
+          "title": "food",
+          "value": "food"
+        },
+        {
+          "title": "history",
+          "value": "history"
+        },
+        {
+          "title": "money",
+          "value": "money"
+        },
+        {
+          "title": "movie",
+          "value": "movie"
+        },
+        {
+          "title": "music",
+          "value": "music"
+        },
+        {
+          "title": "political",
+          "value": "political"
+        },
+        {
+          "title": "religion",
+          "value": "religion"
+        },
+        {
+          "title": "science",
+          "value": "science"
+        },
+        {
+          "title": "sport",
+          "value": "sport"
+        },
+        {
+          "title": "travel",
+          "value": "travel"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.chuck-norris-facts",
+    "083564d2-5358-4cc1-b12a-20bfcc126003"
+  ],
+  "capabilities": [
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

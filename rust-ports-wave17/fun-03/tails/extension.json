@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tails",
+  "slug": "tails",
+  "name": "Tails",
+  "version": "0.1.0",
+  "description": "Download videos, music and pictures from a link with your Tails account, and keep a history of them.",
+  "author": "iambtshft",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tails/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "download-media",
+      "title": "Download Media",
+      "subtitle": "Tails",
+      "description": "See every version behind a link and download the one you want.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "Paste URL…",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tails:download-media",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "download-history",
+      "title": "Download History",
+      "subtitle": "Tails",
+      "description": "Find, open or remove earlier downloads.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tails:download-history",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-download",
+      "title": "Quick Download",
+      "subtitle": "Tails",
+      "description": "Download the best version from a link you enter or copied.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "Paste URL…",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tails:quick-download",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Tails Menu Bar",
+      "subtitle": "Tails",
+      "description": "Keep your credits and quick actions at hand.",
+      "mode": "menu-bar",
+      "interval": "10m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.tails:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": false,
+      "title": "API Token",
+      "description": "Your own key from the Tails dashboard. Tails answers only with a key."
+    },
+    {
+      "name": "instanceUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://tails.surf",
+      "title": "Instance URL",
+      "description": "Change this only if you use another Tails server."
+    },
+    {
+      "name": "downloadDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Download Folder",
+      "description": "New files are saved in this folder."
+    }
+  ],
+  "replaces": [
+    "raycast.tails",
+    "37a5a5bc-b7c2-41ce-b9e4-f1d8c9ca2041"
+  ],
+  "capabilities": [
+    "background.release",
+    "background.retain",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.writeFiles",
+    "dialog.confirm",
+    "notifications.show",
+    "selection.read",
+    "settings.open",
+    "shell.open",
+    "shell.reveal",
+    "tray.remove",
+    "tray.set"
+  ],
+  "artifacts": {},
+  "files": {}
+}

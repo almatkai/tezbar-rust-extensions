@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.multi-force",
+  "slug": "multi-force",
+  "name": "MultiForce",
+  "version": "0.1.0",
+  "description": "Open your Salesforce orgs in the browser, log in to new ones and sort them into sections. It needs the Salesforce CLI (sf).",
+  "author": "brian_j_decoder22",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/multi-force/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Manage Salesforce Orgs",
+      "description": "Open, add and organize the Salesforce orgs that the Salesforce CLI is logged in to.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.multi-force:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.multi-force",
+    "0aa8c0d9-f1a0-43fa-ae3a-bf362f5a8e2c"
+  ],
+  "capabilities": ["shell.open", "dialog.confirm"],
+  "artifacts": {},
+  "files": {}
+}

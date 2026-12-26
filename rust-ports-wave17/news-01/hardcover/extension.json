@@ -1,0 +1,162 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hardcover",
+  "slug": "hardcover",
+  "name": "Hardcover",
+  "version": "0.1.0",
+  "description": "Search books on Hardcover, keep your reading status and ratings, and manage your book lists.",
+  "author": "hazelhedmine",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hardcover/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-books",
+      "title": "Search Books",
+      "subtitle": "Hardcover",
+      "description": "Search books, set their status and rating, and add them to your lists",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.hardcover:search-books",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "want-to-read-books",
+      "title": "Want to Read Books",
+      "subtitle": "Hardcover",
+      "description": "View your books with want to read status",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.hardcover:want-to-read-books",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "currently-reading-books",
+      "title": "Currently Reading Books",
+      "subtitle": "Hardcover",
+      "description": "View your books with currently reading status",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.hardcover:currently-reading-books",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "read-books",
+      "title": "Read Books",
+      "subtitle": "Hardcover",
+      "description": "View your books with read status",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.hardcover:read-books",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "did-not-finish-books",
+      "title": "Did Not Finish Books",
+      "subtitle": "Hardcover",
+      "description": "View your books with did not finish status",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.hardcover:did-not-finish-books",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-lists",
+      "title": "Manage Lists",
+      "subtitle": "Hardcover",
+      "description": "Manage your lists",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.hardcover:manage-lists",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-list",
+      "title": "Create List",
+      "subtitle": "Hardcover",
+      "description": "Create a new list",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.hardcover:create-list",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api_key",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "You find it in your account settings on hardcover.app, under Hardcover API."
+    }
+  ],
+  "replaces": [
+    "raycast.hardcover",
+    "08cd4087-e370-4640-8d7c-69340d50a986"
+  ],
+  "capabilities": ["shell.open", "dialog.confirm", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,164 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.miniflux",
+  "slug": "miniflux",
+  "name": "Miniflux",
+  "version": "0.1.0",
+  "description": "Read and search the entries of your Miniflux feeds, star them, save them to Readwise Reader, and subscribe to new feeds.",
+  "author": "SevicheCC",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/miniflux/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "add-subscription",
+      "title": "Subscribe to Feed",
+      "subtitle": "Miniflux",
+      "description": "Subscribe to a new feed",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.miniflux:add-subscription",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search",
+      "title": "Search Feeds",
+      "subtitle": "Miniflux",
+      "description": "Search entries in your subscribed feeds",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "searchLimit",
+          "type": "textfield",
+          "required": false,
+          "title": "Max search results",
+          "description": "High numbers could lead to worse performance",
+          "placeholder": "10"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.miniflux:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "read-recent-entries",
+      "title": "Read Recent Feed Entries",
+      "subtitle": "Miniflux",
+      "description": "Read the newest unread entries of your feeds",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "feedLimit",
+          "type": "textfield",
+          "required": false,
+          "title": "The latest feeds show on first page",
+          "description": "High numbers could lead to poor performance.",
+          "placeholder": "30"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.miniflux:read-recent-entries",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-miniflux",
+      "title": "Open Miniflux",
+      "subtitle": "Miniflux",
+      "description": "Open Miniflux RSS reader",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.miniflux:open-miniflux",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "refresh-all-feeds",
+      "title": "Refresh All Feeds",
+      "subtitle": "Miniflux",
+      "description": "Refresh all RSS feeds",
+      "mode": "no-view",
+      "interval": "1d",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 150000,
+      "launcher": {
+        "id": "extcmd:raycast.miniflux:refresh-all-feeds",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "baseUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Miniflux URL",
+      "description": "The address of your Miniflux server, with https:// in front. With http:// the API key travels unprotected, so use that only in your own network.",
+      "placeholder": "e.g. https://hosting.miniflux.app"
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your Miniflux API key from 'Settings > API Keys > Create a new API key' in Miniflux",
+      "placeholder": "Enter your Miniflux API Key."
+    },
+    {
+      "name": "readwiseToken",
+      "type": "password",
+      "required": false,
+      "title": "Readwise Access Token",
+      "description": "Generate a token at: https://readwise.io/access_token",
+      "placeholder": "Generate a token at: https://readwise.io/access_token"
+    }
+  ],
+  "replaces": [
+    "raycast.miniflux",
+    "b1dcd9ee-dc5d-428c-a5af-c5d0b1890aa0"
+  ],
+  "capabilities": ["shell.open", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

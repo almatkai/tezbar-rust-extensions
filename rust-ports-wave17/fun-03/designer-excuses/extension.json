@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.designer-excuses",
+  "slug": "designer-excuses",
+  "name": "Designer Excuses",
+  "version": "0.1.0",
+  "description": "Paste a random designer's excuse into the app you are using.",
+  "author": "shreeram",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/designer-excuses/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "designer-excuses",
+      "title": "Paste Random Designer Excuse",
+      "description": "Pick an excuse at random and paste it into the app in front.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.designer-excuses:designer-excuses",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.designer-excuses",
+    "edb4a435-4174-4e41-935d-9014b1ebf387"
+  ],
+  "capabilities": [
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

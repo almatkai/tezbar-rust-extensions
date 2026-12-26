@@ -560,5 +560,34 @@
     "storybook-search",
     "shadcn-vue",
     "asyncapi"
+  ],
+  "news-01": [
+    "miniflux",
+    "pitchfork",
+    "multi-force",
+    "elixir",
+    "hardcover",
+    "send-to-e-reader",
+    "webkit-developer-docs",
+    "forgejo"
+  ],
+  "productivity-14": [
+    "universal-inbox",
+    "super-productivity",
+    "tny",
+    "in-the-time-zone",
+    "fisher",
+    "typora-note-creator",
+    "oblique-strategies",
+    "screenpipe"
+  ],
+  "fun-03": [
+    "slowed-reverb",
+    "tails",
+    "chuck-norris-facts",
+    "ai-agency",
+    "claude-artifacts",
+    "learning-snacks",
+    "designer-excuses"
   ]
 }

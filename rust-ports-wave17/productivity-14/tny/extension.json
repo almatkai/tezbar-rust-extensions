@@ -1,0 +1,98 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tny",
+  "slug": "tny",
+  "name": "Tny",
+  "version": "0.1.0",
+  "description": "Shorten URLs with Tny by Chief Tools: shorten and copy or replace the selected URL, and manage your short links.",
+  "author": "stayallive",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tny/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "manage-links",
+      "title": "Manage Short Links",
+      "subtitle": "Tny",
+      "description": "Search, copy, open and delete your short links",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tny:manage-links",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shorten-selected-url-and-copy",
+      "title": "Shorten Selected URL and Copy to Clipboard",
+      "subtitle": "Tny",
+      "description": "Make a short link for the selected or copied address and copy it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tny:shorten-selected-url-and-copy",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shorten-selected-url-and-replace",
+      "title": "Shorten and Replace Selected URL",
+      "subtitle": "Tny",
+      "description": "Put a short link in the place of the selected address",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tny:shorten-selected-url-and-replace",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": true,
+      "title": "Access Token",
+      "description": "A personal access token with the scope tny:links:write. Create one at https://account.chief.app/api/tokens."
+    }
+  ],
+  "replaces": [
+    "raycast.tny",
+    "003cee92-da72-4f54-a5db-b80630d5dd8a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.universal-inbox",
+  "slug": "universal-inbox",
+  "name": "Universal Inbox",
+  "version": "0.1.0",
+  "description": "Manage notifications from GitHub, Linear, Slack, Gmail, Google Calendar and Todoist in Universal Inbox, and turn them into tasks.",
+  "author": "dax42",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/universal-inbox/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "List Notifications",
+      "description": "Go through your notifications and turn them into tasks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.universal-inbox:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Universal Inbox API Key",
+      "description": "Make one in your Universal Inbox profile. It is sent to the instance below and nowhere else.",
+      "placeholder": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxx"
+    },
+    {
+      "name": "universalInboxBaseUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Universal Inbox instance URL",
+      "description": "The address of your Universal Inbox server.",
+      "placeholder": "https://app.universal-inbox.com"
+    }
+  ],
+  "replaces": [
+    "raycast.universal-inbox",
+    "84306a85-61f5-4e7d-9a76-df4b5278ee85"
+  ],
+  "capabilities": [
+    "shell.open",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

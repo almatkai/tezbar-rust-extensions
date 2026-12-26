@@ -1,0 +1,146 @@
+[
+  {
+    "slug": "slowed-reverb",
+    "storeId": "4d9bda78-ca52-494e-b535-b5e453d0ba9e",
+    "storeUrl": "https://www.raycast.com/0xdhrv/slowed-reverb",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/slowed-reverb/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "generate-slowed": "no-view",
+      "generate-reverb": "no-view",
+      "generate-slowed-reverb": "no-view",
+      "generate-nightcore": "no-view",
+      "process-audio": "view"
+    },
+    "aiToolsNotPorted": [
+      "inspect-audio",
+      "render-audio"
+    ]
+  },
+  {
+    "slug": "rednote-viewer",
+    "storeId": "300297d7-3887-4aa3-b79c-0407687c1938",
+    "storeUrl": "https://www.raycast.com/orangelckc/rednote-viewer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rednote-viewer/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "view": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tails",
+    "storeId": "37a5a5bc-b7c2-41ce-b9e4-f1d8c9ca2041",
+    "storeUrl": "https://www.raycast.com/iambtshft/tails",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tails/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "download-media": "view",
+      "download-history": "view",
+      "quick-download": "no-view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "number-facts",
+    "storeId": "e08588df-a51b-4efd-89ad-35732b858016",
+    "storeUrl": "https://www.raycast.com/BossElijah/number-facts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/number-facts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "math": "view",
+      "trivia": "view",
+      "year": "view",
+      "date": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chuck-norris-facts",
+    "storeId": "083564d2-5358-4cc1-b12a-20bfcc126003",
+    "storeUrl": "https://www.raycast.com/jorgecortesdev/chuck-norris-facts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chuck-norris-facts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "chuck-norris-facts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ai-agency",
+    "storeId": "bf301b5f-642a-422a-97b5-129d291b7819",
+    "storeUrl": "https://www.raycast.com/marcin-91/ai-agency",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ai-agency/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "ai-agency": "view",
+      "refresh-agents": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "claude-artifacts",
+    "storeId": "ffaa2e09-1c79-4620-9f22-e15b72a4b71e",
+    "storeUrl": "https://www.raycast.com/chrismessina/claude-artifacts",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/claude-artifacts/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-artifacts": "view",
+      "doctor": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "learning-snacks",
+    "storeId": "bf100684-7a48-40cf-a8bf-7f0da308a1f5",
+    "storeUrl": "https://www.raycast.com/betty_van_aken/learning-snacks",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/learning-snacks/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "learning-snacks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "designer-excuses",
+    "storeId": "edb4a435-4174-4e41-935d-9014b1ebf387",
+    "storeUrl": "https://www.raycast.com/shreeram/designer-excuses",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/designer-excuses/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "designer-excuses": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

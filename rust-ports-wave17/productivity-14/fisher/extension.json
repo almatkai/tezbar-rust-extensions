@@ -1,0 +1,108 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fisher",
+  "slug": "fisher",
+  "name": "Fisher",
+  "version": "0.1.0",
+  "description": "Search, install, update and remove Fisher plugins for the Fish shell.",
+  "author": "matheuschein",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fisher/",
+  "platforms": [
+    "macOS"
+  ],
+  "commands": [
+    {
+      "name": "list-installed-plugins",
+      "title": "List Installed Plugins",
+      "subtitle": "Fisher",
+      "description": "See the plugins of your Fish shell",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.fisher:list-installed-plugins",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-plugins",
+      "title": "Search Plugins",
+      "subtitle": "Fisher",
+      "description": "Find known plugins and install them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.fisher:search-plugins",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "remove-plugin",
+      "title": "Remove Plugin",
+      "subtitle": "Fisher",
+      "description": "Choose a plugin and remove it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.fisher:remove-plugin",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "update-plugins",
+      "title": "Update Plugins",
+      "subtitle": "Fisher",
+      "description": "Update one plugin or all of them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.fisher:update-plugins",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "githubToken",
+      "type": "password",
+      "required": false,
+      "title": "GitHub API Token",
+      "description": "Optional. With a token, GitHub answers more questions per hour about stars and versions."
+    }
+  ],
+  "replaces": [
+    "raycast.fisher",
+    "5211ee2c-7035-4b23-8852-27a915847182"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,131 @@
+[
+  {
+    "slug": "universal-inbox",
+    "storeId": "84306a85-61f5-4e7d-9a76-df4b5278ee85",
+    "storeUrl": "https://www.raycast.com/dax42/universal-inbox",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/universal-inbox/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "super-productivity",
+    "storeId": "cf6f547e-5858-47da-a8f6-e063569160ba",
+    "storeUrl": "https://www.raycast.com/pvnkmnk/super-productivity",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/super-productivity/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "menu-bar": "menu-bar",
+      "view-tasks": "view",
+      "view-today": "view",
+      "create-task": "view",
+      "current-task": "view",
+      "quick-add": "view",
+      "view-scheduled": "view",
+      "view-archived": "view",
+      "view-tags": "view",
+      "view-projects": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tny",
+    "storeId": "003cee92-da72-4f54-a5db-b80630d5dd8a",
+    "storeUrl": "https://www.raycast.com/stayallive/tny",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tny/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "manage-links": "view",
+      "shorten-selected-url-and-copy": "no-view",
+      "shorten-selected-url-and-replace": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "in-the-time-zone",
+    "storeId": "fc65a503-f281-45d7-b6f1-073145cc68c7",
+    "storeUrl": "https://www.raycast.com/i_idz/in-the-time-zone",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/in-the-time-zone/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "in-the-time-zone": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fisher",
+    "storeId": "5211ee2c-7035-4b23-8852-27a915847182",
+    "storeUrl": "https://www.raycast.com/matheuschein/fisher",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fisher/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-installed-plugins": "view",
+      "search-plugins": "view",
+      "remove-plugin": "view",
+      "update-plugins": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "typora-note-creator",
+    "storeId": "4750e52e-d076-48cd-aca0-f4ec59305f92",
+    "storeUrl": "https://www.raycast.com/mynameisny/typora-note-creator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/typora-note-creator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-note": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "oblique-strategies",
+    "storeId": "7625befa-066f-435f-b8cb-0b9941d607e6",
+    "storeUrl": "https://www.raycast.com/dnnsmnstrr/oblique-strategies",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/oblique-strategies/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "get-oblique-strategy": "view",
+      "search-oblique-strategies": "view",
+      "generate-new-oblique-strategy": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "screenpipe",
+    "storeId": "b1f31ca2-e265-4e49-b474-cd4630294169",
+    "storeUrl": "https://www.raycast.com/huzef44/screenpipe",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/screenpipe/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-pipes": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

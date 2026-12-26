@@ -1,0 +1,171 @@
+[
+  {
+    "slug": "miniflux",
+    "storeId": "b1dcd9ee-dc5d-428c-a5af-c5d0b1890aa0",
+    "storeUrl": "https://www.raycast.com/SevicheCC/miniflux",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/miniflux/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "add-subscription": "view",
+      "search": "view",
+      "read-recent-entries": "view",
+      "open-miniflux": "no-view",
+      "refresh-all-feeds": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pitchfork",
+    "storeId": "d861431d-2e57-4bb4-8080-80f4bbf06f82",
+    "storeUrl": "https://www.raycast.com/koayon/pitchfork",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pitchfork/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "reviews": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "indiehackers",
+    "storeId": "baa95589-3ed3-4634-9e3f-53969c4295d6",
+    "storeUrl": "https://www.raycast.com/xmok/indiehackers",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/indiehackers/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "browse-posts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "google-finance",
+    "storeId": "a83a6f2b-f5e4-44c0-a5ac-f15c5f19775c",
+    "storeUrl": "https://www.raycast.com/kyle_samani/google-finance",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/google-finance/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "multi-force",
+    "storeId": "0aa8c0d9-f1a0-43fa-ae3a-bf362f5a8e2c",
+    "storeUrl": "https://www.raycast.com/brian_j_decoder22/multi-force",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/multi-force/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "elixir",
+    "storeId": "370272fb-a673-4dd3-86fe-e007a1c37971",
+    "storeUrl": "https://www.raycast.com/dinocosta/elixir",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/elixir/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-modules": "view",
+      "search-functions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hardcover",
+    "storeId": "08cd4087-e370-4640-8d7c-69340d50a986",
+    "storeUrl": "https://www.raycast.com/hazelhedmine/hardcover",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hardcover/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-books": "view",
+      "want-to-read-books": "view",
+      "currently-reading-books": "view",
+      "read-books": "view",
+      "did-not-finish-books": "view",
+      "manage-lists": "view",
+      "create-list": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "send-to-e-reader",
+    "storeId": "86adbaae-ae2d-4894-aa23-378223a40dd0",
+    "storeUrl": "https://www.raycast.com/AlanHuang/send-to-e-reader",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/send-to-e-reader/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "send-book": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "webkit-developer-docs",
+    "storeId": "bd55cc4b-a83b-4069-a8f0-e4a8305557af",
+    "storeUrl": "https://www.raycast.com/KevinBatdorf/webkit-developer-docs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/webkit-developer-docs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "forgejo",
+    "storeId": "d8d39ace-7c3e-4b66-a6b1-f99653525ecc",
+    "storeUrl": "https://www.raycast.com/shichen437/forgejo",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/forgejo/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "repo-search": "view",
+      "notifications": "view",
+      "user-repo-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zero",
+    "storeId": "a3a382c0-4980-4989-bbea-5c62960bae7a",
+    "storeUrl": "https://www.raycast.com/jlokos/zero",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zero/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "zero-assistant": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "draft-email"
+    ]
+  }
+]

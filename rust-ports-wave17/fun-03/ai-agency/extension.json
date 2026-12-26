@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ai-agency",
+  "slug": "ai-agency",
+  "name": "AI Agency",
+  "version": "0.1.0",
+  "description": "Browse, read and copy the prompts of the open agency-agents collection on GitHub.",
+  "author": "marcin-91",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ai-agency/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "ai-agency",
+      "title": "AI Agency",
+      "subtitle": "AI Agency agents browser",
+      "description": "Find an agent by its division, read its prompt and copy it.",
+      "mode": "view",
+      "keywords": [
+        "agents",
+        "prompts",
+        "github"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-agency:ai-agency",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "refresh-agents",
+      "title": "Refresh AI Agency Agents",
+      "subtitle": "Download latest agents from GitHub",
+      "description": "Replace the saved agents with the newest ones from GitHub.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.ai-agency:refresh-agents",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ai-agency",
+    "bf301b5f-642a-422a-97b5-129d291b7819"
+  ],
+  "capabilities": [
+    "apps.list",
+    "clipboard.write",
+    "shell.openWithApp",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

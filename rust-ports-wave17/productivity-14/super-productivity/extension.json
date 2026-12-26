@@ -1,0 +1,298 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.super-productivity",
+  "slug": "super-productivity",
+  "name": "Super Productivity",
+  "version": "0.1.0",
+  "description": "Manage Super Productivity tasks, projects and tags, quick add tasks in natural language, track time, and show the current task in the menu bar.",
+  "author": "pvnkmnk",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/super-productivity/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "menu-bar",
+      "title": "Show Task in Menu Bar",
+      "subtitle": "Super Productivity",
+      "description": "Keep the tracked task and its time of today in the menu bar",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.super-productivity:menu-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-tasks",
+      "title": "View Tasks",
+      "subtitle": "Super Productivity",
+      "description": "Search all active tasks and work with them",
+      "mode": "view",
+      "keywords": [
+        "tasks",
+        "list",
+        "search",
+        "manage",
+        "all",
+        "focus",
+        "pomodoro",
+        "auto-focus"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.super-productivity:view-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-today",
+      "title": "Today's Tasks",
+      "subtitle": "Super Productivity",
+      "description": "See what is planned for today",
+      "mode": "view",
+      "keywords": [
+        "today",
+        "daily",
+        "agenda",
+        "plan"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.super-productivity:view-today",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "subtitle": "Super Productivity",
+      "description": "Add a task with notes, project, tags, day and estimate",
+      "mode": "view",
+      "keywords": [
+        "new",
+        "add",
+        "todo",
+        "make"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.super-productivity:create-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "current-task",
+      "title": "Current Task",
+      "subtitle": "Super Productivity",
+      "description": "See the tracked task, stop it or start another one",
+      "mode": "view",
+      "keywords": [
+        "now",
+        "active",
+        "tracking",
+        "timer",
+        "stop",
+        "focus",
+        "pomodoro",
+        "auto-focus"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.super-productivity:current-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "quick-add",
+      "title": "Quick Add Task",
+      "subtitle": "Super Productivity",
+      "description": "Write a task in one line, such as: Buy milk +Shopping #groceries @tomorrow 30m",
+      "mode": "view",
+      "keywords": [
+        "add",
+        "new",
+        "create",
+        "fast",
+        "quick"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.super-productivity:quick-add",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-scheduled",
+      "title": "Scheduled Tasks",
+      "subtitle": "Super Productivity",
+      "description": "See your tasks in the order of their due days",
+      "mode": "view",
+      "keywords": [
+        "due",
+        "calendar",
+        "upcoming",
+        "deadline",
+        "schedule"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.super-productivity:view-scheduled",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-archived",
+      "title": "Archived Tasks",
+      "subtitle": "Super Productivity",
+      "description": "Restore archived tasks or delete them",
+      "mode": "view",
+      "keywords": [
+        "archive",
+        "restore",
+        "history",
+        "trash",
+        "recover"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.super-productivity:view-archived",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-tags",
+      "title": "Manage Tags",
+      "subtitle": "Super Productivity",
+      "description": "See, create and delete tags",
+      "mode": "view",
+      "keywords": [
+        "label",
+        "category",
+        "organize",
+        "hashtag"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.super-productivity:view-tags",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-projects",
+      "title": "Browse Projects",
+      "subtitle": "Super Productivity",
+      "description": "Open a project and see its tasks",
+      "mode": "view",
+      "keywords": [
+        "projects",
+        "browse",
+        "folder",
+        "backlog"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.super-productivity:view-projects",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiBaseUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "http://127.0.0.1:3876",
+      "title": "API Base URL",
+      "description": "Where the Local REST API answers. Turn it on in Super Productivity under Settings → Misc.",
+      "placeholder": "http://127.0.0.1:3876"
+    },
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": false,
+      "title": "Access Token",
+      "description": "Only needed if the REST API asks for one."
+    }
+  ],
+  "replaces": [
+    "raycast.super-productivity",
+    "cf6f547e-5858-47da-a8f6-e063569160ba"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "settings.open",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

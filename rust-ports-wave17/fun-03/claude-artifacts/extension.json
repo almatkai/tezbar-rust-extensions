@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.claude-artifacts",
+  "slug": "claude-artifacts",
+  "name": "Claude Artifacts",
+  "version": "0.1.0",
+  "description": "Find and open the artifacts you published with Claude Code, and check that new ones are recorded.",
+  "author": "chrismessina",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/claude-artifacts/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-artifacts",
+      "title": "Search Artifacts",
+      "subtitle": "Claude Artifacts",
+      "description": "Find an artifact by its title or project and open it on claude.ai.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.claude-artifacts:search-artifacts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "doctor",
+      "title": "Run Doctor",
+      "subtitle": "Claude Artifacts",
+      "description": "Test the hook that records artifacts and add the ones it missed.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.claude-artifacts:doctor",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.claude-artifacts",
+    "ffaa2e09-1c79-4620-9f22-e15b72a4b71e"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "shell.open",
+    "shell.reveal",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}
