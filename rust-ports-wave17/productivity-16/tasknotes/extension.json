@@ -1,0 +1,249 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.tasknotes",
+  "slug": "tasknotes",
+  "name": "TaskNotes",
+  "version": "0.1.0",
+  "description": "Create TaskNotes tasks in Obsidian from natural language, search tasks and see an agenda of tasks by due and scheduled date.",
+  "author": "robinradx",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/tasknotes/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "quick-add-task",
+      "title": "Quick Add Task",
+      "description": "Write a task in one line, with its day, tags and priority",
+      "mode": "no-view",
+      "keywords": [
+        "natural language",
+        "capture",
+        "inbox"
+      ],
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "Task, date, tags, ...",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tasknotes:quick-add-task",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "switch-default-vault",
+      "title": "Switch Default Vault",
+      "description": "Choose the vault in which new tasks are created",
+      "mode": "view",
+      "keywords": [
+        "vault",
+        "default",
+        "switch"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tasknotes:switch-default-vault",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-tasks",
+      "title": "Search Tasks",
+      "description": "Find the tasks of your vaults, open them or change their status",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tasknotes:search-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-agenda",
+      "title": "Show Agenda",
+      "description": "See which open tasks are late, for today or still to come",
+      "mode": "view",
+      "keywords": [
+        "agenda",
+        "today",
+        "due",
+        "scheduled"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tasknotes:show-agenda",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-task",
+      "title": "Create Task",
+      "description": "Fill in a form for a new task",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.tasknotes:create-task",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "vaultPath",
+      "type": "directory",
+      "required": true,
+      "title": "Obsidian Vault or Vaults Folder",
+      "description": "The folder of your vault, or the folder that holds all your vaults if Vault Mode is Multiple Vaults."
+    },
+    {
+      "name": "vaultMode",
+      "type": "dropdown",
+      "required": true,
+      "default": "single",
+      "title": "Vault Mode",
+      "description": "Whether the folder above is one vault or holds several.",
+      "data": [
+        {
+          "title": "Single Vault",
+          "value": "single"
+        },
+        {
+          "title": "Multiple Vaults",
+          "value": "multiple"
+        }
+      ]
+    },
+    {
+      "name": "tasksFolder",
+      "type": "textfield",
+      "required": true,
+      "default": "TaskNotes/Tasks",
+      "title": "Fallback Tasks Folder",
+      "description": "Counts only if the vault has no settings of the TaskNotes plugin."
+    },
+    {
+      "name": "storeTitleInFilename",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Fallback Store Title in Filename",
+      "label": "Omit the title frontmatter property for new tasks",
+      "description": "Counts only if the vault has no settings of the TaskNotes plugin."
+    },
+    {
+      "name": "filenameFormat",
+      "type": "dropdown",
+      "required": true,
+      "default": "title",
+      "title": "Fallback Filename Format",
+      "description": "Counts only if the vault has no settings of the TaskNotes plugin.",
+      "data": [
+        {
+          "title": "Title",
+          "value": "title"
+        },
+        {
+          "title": "Zettelkasten",
+          "value": "zettel"
+        },
+        {
+          "title": "Timestamp",
+          "value": "timestamp"
+        }
+      ]
+    },
+    {
+      "name": "taskTag",
+      "type": "textfield",
+      "required": true,
+      "default": "task",
+      "title": "Fallback Task Tag",
+      "description": "Counts only if the vault has no settings of the TaskNotes plugin."
+    },
+    {
+      "name": "taskPropertyName",
+      "type": "textfield",
+      "required": false,
+      "title": "Fallback Task Property Name",
+      "description": "Counts only if the vault has no settings of the TaskNotes plugin."
+    },
+    {
+      "name": "taskPropertyValue",
+      "type": "textfield",
+      "required": false,
+      "title": "Fallback Task Property Value",
+      "description": "Counts only if the vault has no settings of the TaskNotes plugin."
+    },
+    {
+      "name": "openStatus",
+      "type": "textfield",
+      "required": true,
+      "default": "open",
+      "title": "Fallback Open Status",
+      "description": "Counts only if the vault has no settings of the TaskNotes plugin."
+    },
+    {
+      "name": "doneStatus",
+      "type": "textfield",
+      "required": true,
+      "default": "done",
+      "title": "Fallback Done Status",
+      "description": "Counts only if the vault has no settings of the TaskNotes plugin."
+    },
+    {
+      "name": "showCompletedTasks",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show Completed Tasks",
+      "label": "Include completed tasks in search results",
+      "description": "Whether Search Tasks also lists what is done."
+    }
+  ],
+  "replaces": [
+    "raycast.tasknotes",
+    "8d6b8748-d25b-42ba-96ad-7f41e7fc59a6"
+  ],
+  "capabilities": ["shell.open", "shell.reveal", "clipboard.write", "dialog.confirm", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

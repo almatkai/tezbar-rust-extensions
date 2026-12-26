@@ -1,0 +1,217 @@
+[
+  {
+    "slug": "penflow-ai",
+    "storeId": "e6547db4-d57b-4194-97b0-72a09753b800",
+    "storeUrl": "https://www.raycast.com/Fchen/penflow-ai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/penflow-ai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pangu-for-raycast",
+    "storeId": "30a8e9bd-bdcd-4690-a0aa-05a8fd9773fd",
+    "storeUrl": "https://www.raycast.com/avengerbevis/pangu-for-raycast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pangu-for-raycast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "pangu": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "tasknotes",
+    "storeId": "8d6b8748-d25b-42ba-96ad-7f41e7fc59a6",
+    "storeUrl": "https://www.raycast.com/robinradx/tasknotes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/tasknotes/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "quick-add-task": "no-view",
+      "switch-default-vault": "view",
+      "search-tasks": "view",
+      "show-agenda": "view",
+      "create-task": "view"
+    },
+    "aiToolsNotPorted": [
+      "create-task-note"
+    ]
+  },
+  {
+    "slug": "raycast-translate-ge",
+    "storeId": "1a47e25d-6d48-4df7-a0ee-3de30f3c515c",
+    "storeUrl": "https://www.raycast.com/giokaxo/raycast-translate-ge",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/raycast-translate-ge/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "incident-io",
+    "storeId": "fade2d04-1947-4ee6-b422-eaab563f476a",
+    "storeUrl": "https://www.raycast.com/nkl/incident-io",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/incident-io/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "incident": "view",
+      "oncall": "view",
+      "live-incidents": "menu-bar",
+      "ai-incident-search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "heptabase",
+    "storeId": "8eea6346-1386-4140-9c59-7121aba22733",
+    "storeUrl": "https://www.raycast.com/ARui/heptabase",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/heptabase/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "append-to-journal": "view",
+      "create-heptabase-card": "view",
+      "search-heptabase": "view",
+      "get-journal-range": "view",
+      "search-whiteboards": "view",
+      "review-journals": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "readeck",
+    "storeId": "5d2121e4-19df-43c5-afd3-63e3d0850fa0",
+    "storeUrl": "https://www.raycast.com/shichen437/readeck",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/readeck/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "add": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "chronometer",
+    "storeId": "aaa3346c-a9bb-4232-9890-38994c0a22e5",
+    "storeUrl": "https://www.raycast.com/mandrade2/chronometer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/chronometer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "start-chrono": "no-view",
+      "stop-chrono": "no-view",
+      "lap-chrono": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "arabic-keyboard",
+    "storeId": "04bbfe85-7df9-4a04-a569-c9f2879aa08c",
+    "storeUrl": "https://www.raycast.com/mSarheed/arabic-keyboard",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/arabic-keyboard/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "beeminder",
+    "storeId": "0237dae5-9fc2-4c3a-b4f4-36de51b617f3",
+    "storeUrl": "https://www.raycast.com/vivgui/beeminder",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/beeminder/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "beeminder": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bibmanager",
+    "storeId": "954b55ff-c3ab-439d-b806-0e8d8eae04d3",
+    "storeUrl": "https://www.raycast.com/aaronschneider/bibmanager",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bibmanager/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "go-links",
+    "storeId": "f4f7a847-2920-44e0-a1bd-020a331af1f2",
+    "storeUrl": "https://www.raycast.com/boj/go-links",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/go-links/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "go": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "mail-to-self",
+    "storeId": "32230fb5-e832-4c7f-acaa-d140068bd4c3",
+    "storeUrl": "https://www.raycast.com/MrMage/mail-to-self",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mail-to-self/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "send-mail": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rabbit-hole",
+    "storeId": "87a5a18c-649f-4cf6-a8d9-0d8f876255b0",
+    "storeUrl": "https://www.raycast.com/Rob/rabbit-hole",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rabbit-hole/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "updateAccessToken": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

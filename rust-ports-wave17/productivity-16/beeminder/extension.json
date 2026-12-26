@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.beeminder",
+  "slug": "beeminder",
+  "name": "Beeminder",
+  "version": "0.1.0",
+  "description": "View your Beeminder goals, enter datapoints and open goals in Beeminder.",
+  "author": "vivgui",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/beeminder/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "beeminder",
+      "title": "Manage Beeminder Goals",
+      "description": "See your goals with their deadlines and send datapoints",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.beeminder:beeminder",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "beeminderApiToken",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "Personal Auth Token",
+      "description": "The token under Apps and API in the settings of your Beeminder account"
+    },
+    {
+      "name": "beeminderUsername",
+      "type": "textfield",
+      "required": true,
+      "default": "",
+      "title": "Beeminder Username",
+      "description": "The name of your Beeminder account",
+      "placeholder": "https://www.beeminder.com/settings/account"
+    },
+    {
+      "name": "colorProgression",
+      "type": "dropdown",
+      "required": false,
+      "default": "beeminder",
+      "title": "Color Progression",
+      "description": "Colors that show how close the deadline of a goal is.",
+      "data": [
+        {
+          "title": "Beeminder (🔴 🟠 🔵 🟢)",
+          "value": "beeminder"
+        },
+        {
+          "title": "Rainbow (🔴 🟠 🟡 🟢 🔵 🟣)",
+          "value": "rainbow"
+        }
+      ]
+    },
+    {
+      "name": "showDaysAboveLine",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Days Above Line",
+      "label": "Show days above the red line",
+      "description": "Show how many days the goal is above the red line."
+    },
+    {
+      "name": "sortByDaysAboveLine",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Sort by Days Above the Line",
+      "label": "Sort goals by # of days above the red line",
+      "description": "Sort goals by how many days they are above the red line."
+    }
+  ],
+  "replaces": [
+    "raycast.beeminder",
+    "0237dae5-9fc2-4c3a-b4f4-36de51b617f3"
+  ],
+  "capabilities": ["shell.open", "dialog.confirm", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

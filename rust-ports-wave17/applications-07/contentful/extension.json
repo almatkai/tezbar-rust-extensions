@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.contentful",
+  "slug": "contentful",
+  "name": "Contentful",
+  "version": "0.1.0",
+  "description": "Search Contentful content entries, media assets, users and roles in your space and open them in Contentful.",
+  "author": "ewgenius",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/contentful/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Content",
+      "subtitle": "Contentful",
+      "description": "Search Contentful content library",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.contentful:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-assets",
+      "title": "Search Assets",
+      "subtitle": "Contentful",
+      "description": "Search Contentful media library",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.contentful:search-assets",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-users",
+      "title": "Search Users or Roles",
+      "subtitle": "Contentful",
+      "description": "Search Contentful users or roles",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "type",
+          "type": "dropdown",
+          "required": true,
+          "placeholder": "Users or Roles",
+          "data": [
+            {
+              "title": "Users",
+              "value": "user"
+            },
+            {
+              "title": "Roles",
+              "value": "role"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.contentful:search-users",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "space",
+      "type": "textfield",
+      "required": true,
+      "title": "Contentful Space ID",
+      "description": "Contentful Space ID",
+      "placeholder": "xxxxxxxxxxxx"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Contentful Management Token",
+      "description": "Contentful Management Token",
+      "placeholder": "CFPAT-Xxx...XXx"
+    },
+    {
+      "name": "environment",
+      "type": "textfield",
+      "required": false,
+      "default": "master",
+      "title": "Contentful Environment",
+      "description": "The environment to search. If empty, it is master.",
+      "placeholder": "master"
+    }
+  ],
+  "replaces": [
+    "raycast.contentful",
+    "6dcea0e4-1329-446a-9e89-41930f98419a"
+  ],
+  "capabilities": [
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

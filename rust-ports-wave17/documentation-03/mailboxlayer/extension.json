@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mailboxlayer",
+  "slug": "mailboxlayer",
+  "name": "mailboxlayer",
+  "version": "0.1.0",
+  "description": "Find out with your mailboxlayer account whether an email address can receive mail.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mailboxlayer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "validate-email-address",
+      "title": "Validate Email Address",
+      "subtitle": "mailboxlayer",
+      "description": "Test the form, the domain and the mail server of an address",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "email",
+          "placeholder": "email@example.com",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.mailboxlayer:validate-email-address",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "access_key",
+      "type": "password",
+      "required": true,
+      "title": "Access Key",
+      "description": "The key from the dashboard of your mailboxlayer account"
+    },
+    {
+      "name": "smtp_check",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "SMTP Check",
+      "description": "Also ask the mail server behind the address. This takes longer"
+    }
+  ],
+  "replaces": [
+    "raycast.mailboxlayer",
+    "97f259f0-a6aa-40c6-902c-0acb8adbe2a6"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

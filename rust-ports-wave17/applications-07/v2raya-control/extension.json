@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.v2raya-control",
+  "slug": "v2raya-control",
+  "name": "V2RayA Control",
+  "version": "0.1.0",
+  "description": "Toggle the V2RayA proxy connection on or off and check its status.",
+  "author": "masoud_hamidzadeh",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/v2raya-control/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "toggle",
+      "title": "Toggle Connection",
+      "subtitle": "V2RayA Control",
+      "description": "Toggle V2RayA Connection",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.v2raya-control:toggle",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "status",
+      "title": "Check Status",
+      "subtitle": "V2RayA Control",
+      "description": "Check V2RayA Status",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.v2raya-control:status",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "v2rayaHost",
+      "type": "textfield",
+      "required": true,
+      "default": "http://127.0.0.1:2017",
+      "title": "V2RayA Host",
+      "description": "V2RayA API host address (e.g., http://127.0.0.1:2017)"
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "V2RayA username"
+    },
+    {
+      "name": "password",
+      "type": "password",
+      "required": true,
+      "title": "Password",
+      "description": "V2RayA password"
+    }
+  ],
+  "replaces": [
+    "raycast.v2raya-control",
+    "77239dff-c374-4163-8683-74f11c7ffe96"
+  ],
+  "capabilities": [],
+  "artifacts": {},
+  "files": {}
+}

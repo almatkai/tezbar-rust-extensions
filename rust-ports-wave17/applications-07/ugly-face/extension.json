@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ugly-face",
+  "slug": "ugly-face",
+  "name": "Ugly Face",
+  "version": "0.1.0",
+  "description": "Generate random ugly face avatars, pick hair and background colors and size, and copy the face as a PNG.",
+  "author": "Lemon",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ugly-face/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Ugly Face",
+      "description": "Generate ugly face",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.ugly-face:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ugly-face",
+    "fb4932e3-68d6-488d-bdcf-16b58b7a25c6"
+  ],
+  "capabilities": [
+    "clipboard.writeImage"
+  ],
+  "artifacts": {},
+  "files": {}
+}

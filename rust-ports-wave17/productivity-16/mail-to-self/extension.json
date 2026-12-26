@@ -1,0 +1,119 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mail-to-self",
+  "slug": "mail-to-self",
+  "name": "Mail to Self",
+  "version": "0.1.0",
+  "description": "Send a quick email note to yourself over SMTP, with a subject and body, to capture ideas and tasks in your inbox.",
+  "author": "MrMage",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mail-to-self/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "send-mail",
+      "title": "Mail to Self",
+      "description": "Write a short mail to one of your own addresses",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.mail-to-self:send-mail",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "smtpHost",
+      "type": "textfield",
+      "required": true,
+      "title": "SMTP Host",
+      "description": "Name of the mail server that sends your messages. It needs a valid certificate.",
+      "placeholder": "smtp.example.com"
+    },
+    {
+      "name": "smtpPort",
+      "type": "textfield",
+      "required": true,
+      "default": "465",
+      "title": "SMTP Port",
+      "description": "Port for your SMTP server (usually 465 or 587)."
+    },
+    {
+      "name": "encryption",
+      "type": "dropdown",
+      "required": true,
+      "default": "ssl_tls",
+      "title": "Encryption",
+      "description": "Port 465 usually needs SSL / TLS, port 587 STARTTLS.",
+      "data": [
+        {
+          "title": "SSL / TLS (Implicit)",
+          "value": "ssl_tls"
+        },
+        {
+          "title": "STARTTLS",
+          "value": "starttls"
+        }
+      ]
+    },
+    {
+      "name": "smtpUsername",
+      "type": "textfield",
+      "required": false,
+      "title": "SMTP Username",
+      "description": "Leave empty if your server does not require authentication.",
+      "placeholder": "user@example.com"
+    },
+    {
+      "name": "smtpPassword",
+      "type": "password",
+      "required": false,
+      "title": "SMTP Password",
+      "description": "It is sent only to the server above, over the encrypted connection. Many mail services want an app password here."
+    },
+    {
+      "name": "senderEmail",
+      "type": "textfield",
+      "required": true,
+      "title": "Sender Email",
+      "description": "The From address used when sending notes.",
+      "placeholder": "me@example.com"
+    },
+    {
+      "name": "senderName",
+      "type": "textfield",
+      "required": false,
+      "default": "Mail to Self",
+      "title": "Sender Name",
+      "description": "Readable display name for messages."
+    },
+    {
+      "name": "recipientList",
+      "type": "textfield",
+      "required": true,
+      "title": "Recipients",
+      "description": "Comma-separated list of recipients. Optional labels like Jane <jane@example.com> are supported.",
+      "placeholder": "inbox@example.com, idea@example.com"
+    }
+  ],
+  "replaces": [
+    "raycast.mail-to-self",
+    "32230fb5-e832-4c7f-acaa-d140068bd4c3"
+  ],
+  "capabilities": ["dialog.confirm", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.penflow-ai",
+  "slug": "penflow-ai",
+  "name": "Penflow AI",
+  "version": "0.1.0",
+  "description": "Write in English with AI help when it's not your first language: mix in Chinese, get word completion, translation and polishing suggestions.",
+  "author": "Fchen",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/penflow-ai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Penflow AI",
+      "description": "Type English or Chinese and get words, translations and better wordings",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.penflow-ai:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.penflow-ai",
+    "e6547db4-d57b-4194-97b0-72a09753b800"
+  ],
+  "capabilities": ["ai.ask", "clipboard.write", "clipboard.pasteText", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

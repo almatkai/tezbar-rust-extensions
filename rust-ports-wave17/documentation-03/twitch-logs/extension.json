@@ -1,0 +1,71 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.twitch-logs",
+  "slug": "twitch-logs",
+  "name": "Twitch Logs",
+  "version": "0.1.0",
+  "description": "Read what one person wrote in the chat of one Twitch channel during a month, from logs.ivr.fi.",
+  "author": "Aayush9029",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/twitch-logs/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Twitch Logs",
+      "description": "Chat messages of one person in one channel",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "channel",
+          "title": "Channel",
+          "description": "Name of the channel",
+          "placeholder": "Channel",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "user",
+          "title": "User",
+          "description": "Name of the person who wrote the messages",
+          "placeholder": "User",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "month",
+          "title": "Month",
+          "description": "A month of this year as a number. Empty means this month",
+          "placeholder": "Month (1-12)",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.twitch-logs:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.twitch-logs",
+    "281b7a01-0d84-4522-bbd2-08fdfd95d1e9"
+  ],
+  "capabilities": ["clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

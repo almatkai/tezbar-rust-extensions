@@ -685,5 +685,41 @@
     "nano-games",
     "cocktail-db",
     "public-bug-bounty-and-vulnerability-disclosure-programs"
+  ],
+  "productivity-16": [
+    "penflow-ai",
+    "pangu-for-raycast",
+    "tasknotes",
+    "raycast-translate-ge",
+    "incident-io",
+    "heptabase",
+    "readeck",
+    "chronometer",
+    "arabic-keyboard",
+    "beeminder",
+    "bibmanager",
+    "go-links",
+    "mail-to-self"
+  ],
+  "applications-07": [
+    "leafcast",
+    "openhue",
+    "multiviewer",
+    "v2raya-control",
+    "contentful",
+    "windows-screenshot",
+    "bird",
+    "purpleair",
+    "ugly-face",
+    "pretty-pr-link"
+  ],
+  "documentation-03": [
+    "scrapbox-search",
+    "zeabur",
+    "whisper",
+    "farcaster",
+    "awork",
+    "mailboxlayer",
+    "twitch-logs"
   ]
 }

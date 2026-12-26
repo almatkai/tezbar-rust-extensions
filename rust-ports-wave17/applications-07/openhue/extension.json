@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.openhue",
+  "slug": "openhue",
+  "name": "OpenHue",
+  "version": "0.1.0",
+  "description": "Control Philips Hue lights and rooms: turn lights on or off, adjust brightness and activate scenes via your Hue Bridge.",
+  "author": "thibauult",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/openhue/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "lights",
+      "title": "Control Lights",
+      "description": "View and control individual Hue lights",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.openhue:lights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "rooms",
+      "title": "Control Rooms",
+      "description": "View and control Hue rooms",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.openhue:rooms",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "scenes",
+      "title": "Activate Scenes",
+      "description": "Browse and activate Hue scenes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.openhue:scenes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "setup",
+      "title": "Setup Hue Bridge",
+      "description": "Connect to your Philips Hue Bridge",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.openhue:setup",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "bridgeIP",
+      "type": "textfield",
+      "required": false,
+      "title": "Bridge IP Address",
+      "description": "IP address of your Hue Bridge. Not needed after the Setup Hue Bridge command."
+    },
+    {
+      "name": "applicationKey",
+      "type": "password",
+      "required": false,
+      "title": "Application Key",
+      "description": "A Hue application key you already have. Setup Hue Bridge gets a key by itself and keeps it encrypted."
+    }
+  ],
+  "replaces": [
+    "raycast.openhue",
+    "6879cd64-91cc-49eb-a5be-da74624131e9"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,8 @@
+Pangu for Raycast for Tezbar is an independent Rust implementation.
+Command identifiers and behaviour follow the MIT-licensed extension at
+https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pangu-for-raycast/
+by avengerbevis. See licenses/RAYCAST-LICENSE.
+The spacing rules and their test cases are those of pangu.js 4.0.7,
+https://github.com/vinta/pangu.js, Copyright (c) 2013 Vinta, MIT License.
+See licenses/PANGU-LICENSE.
+Product names belong to their owners; no affiliation is implied.

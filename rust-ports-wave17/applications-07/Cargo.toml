@@ -1,0 +1,64 @@
+[package]
+name = "tezbar-w17-applications-07"
+version = "0.1.0"
+edition = "2021"
+publish = false
+license = "MIT"
+
+[workspace]
+
+[features]
+fixture-network = ["tezbar-port-kit/fixture-network"]
+
+[profile.dev]
+debug = 0
+strip = "symbols"
+incremental = false
+
+# Drawing a face without any optimisation takes a minute instead of a second.
+[profile.dev.package.resvg]
+opt-level = 3
+
+[profile.dev.package.tiny-skia]
+opt-level = 3
+
+[profile.dev.package.tiny-skia-path]
+opt-level = 3
+
+[profile.test]
+debug = 0
+incremental = false
+
+[profile.release]
+debug = 0
+strip = "symbols"
+incremental = false
+
+[dependencies]
+tezbar-port-kit = { path = "../../rust-ports-wave13/common" }
+tezbar-extension-sdk = { git = "https://github.com/almatkai/tezbar-extension-sdk-rust", rev = "413d0cc6923023d14188315ba405b40b49f68fd1" }
+serde = { version = "1.0.228", features = ["derive"] }
+serde_json = "=1.0.145"
+serde_yaml = "=0.9.34"
+tokio = { version = "=1.48.0", features = ["rt-multi-thread", "macros", "sync", "time", "process", "io-util", "net", "fs"] }
+reqwest = { version = "=0.12.28", default-features = false, features = ["rustls-tls", "json", "multipart", "stream"] }
+rustls = { version = "0.23", default-features = false, features = ["ring", "std", "tls12"] }
+url = "=2.5.8"
+chrono = { version = "=0.4.42", default-features = false, features = ["clock", "std"] }
+base64 = "=0.22.1"
+dirs = "=6.0.0"
+tempfile = "=3.27.0"
+getrandom = "=0.4.4"
+ring = "=0.17.14"
+resvg = { version = "=0.47.0", default-features = false }
+
+[target.'cfg(windows)'.dependencies]
+png = "=0.18.1"
+windows = { version = "=0.61.3", features = ["Foundation", "Foundation_Collections", "Globalization", "Graphics_Imaging", "Media_Ocr", "Storage", "Storage_Streams", "Win32_Foundation", "Win32_System_Com", "Win32_System_Threading", "Win32_UI_Accessibility", "Win32_UI_WindowsAndMessaging"] }
+windows-sys = { version = "=0.61.2", features = ["Win32_Foundation", "Win32_Graphics_Dwm", "Win32_Graphics_Gdi", "Win32_Security_Cryptography", "Win32_Storage_Xps", "Win32_System_LibraryLoader", "Win32_System_Threading", "Win32_UI_HiDpi", "Win32_UI_Input_KeyboardAndMouse", "Win32_UI_WindowsAndMessaging"] }
+
+[target.'cfg(not(windows))'.dependencies]
+aes-gcm = "=0.10.3"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+security-framework = "=3.7.0"

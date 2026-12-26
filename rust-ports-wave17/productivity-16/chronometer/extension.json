@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.chronometer",
+  "slug": "chronometer",
+  "name": "Chronometer",
+  "version": "0.1.0",
+  "description": "Run a stopwatch: start, stop and record lap times, and see elapsed time and laps.",
+  "author": "mandrade2",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/chronometer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Chronometer Status",
+      "description": "See the time and the laps, and start, stop or reset the stopwatch",
+      "mode": "view",
+      "refreshMs": 500,
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chronometer:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "start-chrono",
+      "title": "Start Chronometer",
+      "description": "Start the stopwatch, or let it go on",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chronometer:start-chrono",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop-chrono",
+      "title": "Stop Chronometer",
+      "description": "Stop the stopwatch and keep its time",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chronometer:stop-chrono",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "lap-chrono",
+      "title": "Lap Chronometer",
+      "description": "Note the time of this lap while the stopwatch runs",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.chronometer:lap-chrono",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.chronometer",
+    "aaa3346c-a9bb-4232-9890-38994c0a22e5"
+  ],
+  "capabilities": ["clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

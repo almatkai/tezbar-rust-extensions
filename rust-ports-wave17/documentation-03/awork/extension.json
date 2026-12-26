@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.awork",
+  "slug": "awork",
+  "name": "awork",
+  "version": "0.1.0",
+  "description": "Find projects and tasks in awork, create and change tasks, log your time, and ask the awork assistant.",
+  "author": "hypercode-dev",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/awork/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "projects",
+      "title": "Search Projects",
+      "subtitle": "awork",
+      "description": "Find a project, open it, log time on it or add a task. You also sign in here",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.awork:projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tasks",
+      "title": "Search Tasks",
+      "subtitle": "awork",
+      "description": "Find a task in any project, open it or change it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.awork:tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "newTasks",
+      "title": "New Tasks",
+      "subtitle": "awork",
+      "description": "Open tasks that became yours during the last seven days",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.awork:newTasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "myTasks",
+      "title": "My Tasks",
+      "subtitle": "awork",
+      "description": "All open tasks that are assigned to you",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.awork:myTasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "privateTasks",
+      "title": "Private Tasks",
+      "subtitle": "awork",
+      "description": "Your open tasks that belong to no project",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.awork:privateTasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "logTime",
+      "title": "Log Time",
+      "subtitle": "awork",
+      "description": "Write down how long you worked on a project or a task",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.awork:logTime",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "createTask",
+      "title": "Create Task",
+      "subtitle": "awork",
+      "description": "Add a task to a project, or a private one",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.awork:createTask",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "newAiThread",
+      "title": "New AI Thread",
+      "subtitle": "awork",
+      "description": "Go to the assistant of your awork workspace in the browser, with a question if you like",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "prompt",
+          "type": "text",
+          "placeholder": "Prompt (optional)",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.awork:newAiThread",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": true,
+      "title": "Client ID",
+      "description": "From a client application that you make in awork under Settings > Integrations",
+      "placeholder": "my-client-id"
+    },
+    {
+      "name": "clientSecret",
+      "type": "password",
+      "required": true,
+      "title": "Client Secret",
+      "description": "The secret of the same client application"
+    },
+    {
+      "name": "redirectUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "http://localhost/awork",
+      "title": "Redirect URL",
+      "description": "Enter the same address as redirect in the client application. Nothing has to answer there: you copy it from the browser when you sign in"
+    },
+    {
+      "name": "showDoneTasks",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Preferences",
+      "label": "Show done tasks",
+      "description": "Also list tasks that are finished"
+    },
+    {
+      "name": "showDoneProjects",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "label": "Show closed projects",
+      "description": "Also list projects that are closed"
+    }
+  ],
+  "replaces": [
+    "raycast.awork",
+    "650b3842-f7df-4bd0-89b1-7dac6c8a0916"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open", "navigation.popToRoot"],
+  "artifacts": {},
+  "files": {}
+}

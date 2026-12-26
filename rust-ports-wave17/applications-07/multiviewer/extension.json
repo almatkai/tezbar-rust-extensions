@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.multiviewer",
+  "slug": "multiviewer",
+  "name": "Multi Viewer",
+  "version": "0.1.0",
+  "description": "Control MultiViewer for F1: play or pause all players and manage individual Formula 1 stream players, locally or on a remote machine.",
+  "author": "secustor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/multiviewer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "start-stop",
+      "title": "Start / Stop",
+      "description": "Toggle the play/pause for all players",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.multiviewer:start-stop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-players",
+      "title": "Manage Players",
+      "description": "Allows to interact with MultiViewer players",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.multiviewer:manage-players",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "graphql-endpoint",
+      "type": "textfield",
+      "required": false,
+      "default": "http://localhost:10101/api/graphql",
+      "title": "GraphQL URI",
+      "description": "URL to the API. Change this if you want to control the setup on another machine"
+    }
+  ],
+  "replaces": [
+    "raycast.multiviewer",
+    "1882e9b4-c874-486f-828a-999a81d3b923"
+  ],
+  "capabilities": [
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

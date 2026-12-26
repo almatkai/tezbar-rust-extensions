@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.windows-screenshot",
+  "slug": "windows-screenshot",
+  "name": "Windows Screenshot",
+  "version": "0.1.0",
+  "description": "Take screenshots on Windows 10 and 11: capture the full screen, a window or a region, and extract text from images with local Windows OCR.",
+  "author": "afaan_mushtaq",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/windows-screenshot/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "capture-screen",
+      "title": "Capture Screen",
+      "description": "Capture a screenshot of the entire screen",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-screenshot:capture-screen",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "capture-window",
+      "title": "Capture Window",
+      "description": "Select and capture a window",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-screenshot:capture-window",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "capture-region",
+      "title": "Capture Region",
+      "description": "Select an area of the screen to capture",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-screenshot:capture-region",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "extract-text",
+      "title": "Extract Text",
+      "description": "Extract text from an image using native local Windows OCR and copy to clipboard",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.windows-screenshot:extract-text",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "output",
+      "type": "dropdown",
+      "required": false,
+      "default": "save-and-copy",
+      "title": "Screenshot Output",
+      "description": "Choose what happens after a screenshot is captured",
+      "data": [
+        {
+          "title": "Save + Copy",
+          "value": "save-and-copy"
+        },
+        {
+          "title": "Save",
+          "value": "save"
+        },
+        {
+          "title": "Copy",
+          "value": "copy"
+        }
+      ]
+    },
+    {
+      "name": "saveLocation",
+      "type": "directory",
+      "required": false,
+      "default": "~/Pictures/Screenshots",
+      "title": "Screenshot Save Location",
+      "description": "Directory where screenshots are saved"
+    },
+    {
+      "name": "showMagnifier",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Show Magnifier",
+      "label": "Show cursor magnifying glass in Region mode",
+      "description": "Show a magnified pixel preview and crosshair guides around cursor during Region capture"
+    }
+  ],
+  "replaces": [
+    "raycast.windows-screenshot",
+    "efe599b4-6adb-439d-9cf0-5cac26b3650d"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.writeImage",
+    "navigation.popToRoot",
+    "window.visibility"
+  ],
+  "artifacts": {},
+  "files": {}
+}

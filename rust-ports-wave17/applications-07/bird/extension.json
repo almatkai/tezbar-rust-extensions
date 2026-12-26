@@ -1,0 +1,114 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bird",
+  "slug": "bird",
+  "name": "Bird",
+  "version": "0.1.0",
+  "description": "View your X (Twitter) bookmarks and likes and check your account info using the bird CLI.",
+  "author": "mrmartineau",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bird/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "bookmarks",
+      "title": "View Bookmarks",
+      "subtitle": "Bird",
+      "description": "View your X/Twitter bookmarks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bird:bookmarks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "likes",
+      "title": "View Likes",
+      "subtitle": "Bird",
+      "description": "View your X/Twitter likes",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bird:likes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "whoami",
+      "title": "Who Am I",
+      "subtitle": "Bird",
+      "description": "Show your X/Twitter account info",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bird:whoami",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "check",
+      "title": "Check Credentials",
+      "subtitle": "Bird",
+      "description": "Check Twitter cookie/credential availability",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.bird:check",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "birdPath",
+      "type": "textfield",
+      "required": false,
+      "title": "Bird CLI Path",
+      "description": "Full path of the bird program, if Tezbar does not find it by itself. On a Mac, 'which bird' in the Terminal prints it.",
+      "placeholder": "/opt/homebrew/bin/bird"
+    }
+  ],
+  "replaces": [
+    "raycast.bird",
+    "670b43b2-0741-44df-8762-31eb56f46e51"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

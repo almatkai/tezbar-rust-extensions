@@ -1,0 +1,192 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.leafcast",
+  "slug": "leafcast",
+  "name": "Leafcast",
+  "version": "0.1.0",
+  "description": "Control Nanoleaf light panels: toggle power, set brightness, colors and effects or scenes, and cycle through effects.",
+  "author": "syropian",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/leafcast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "pair-device",
+      "title": "Pair Device",
+      "subtitle": "Leafcast",
+      "description": "Pair a Nanoleaf device in your home network with Tezbar",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.leafcast:pair-device",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "control-lights",
+      "title": "Control Lights",
+      "subtitle": "Leafcast",
+      "description": "Control various aspects of your Nanoleaf light panels",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.leafcast:control-lights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "identify",
+      "title": "Identify Device",
+      "subtitle": "Leafcast",
+      "description": "Briefly flash the paired Nanoleaf panels to confirm which device is paired",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.leafcast:identify",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-power",
+      "title": "Toggle Power",
+      "subtitle": "Leafcast",
+      "description": "Toggle the Nanoleaf panels on or off",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.leafcast:toggle-power",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "next-effect",
+      "title": "Next Effect",
+      "subtitle": "Leafcast",
+      "description": "Cycle to the next effect in your Nanoleaf device's list",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.leafcast:next-effect",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "previous-effect",
+      "title": "Previous Effect",
+      "subtitle": "Leafcast",
+      "description": "Cycle to the previous effect in your Nanoleaf device's list",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.leafcast:previous-effect",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "brightness-up",
+      "title": "Brightness Up",
+      "subtitle": "Leafcast",
+      "description": "Raise the Nanoleaf brightness by 10%",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.leafcast:brightness-up",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "brightness-down",
+      "title": "Brightness Down",
+      "subtitle": "Leafcast",
+      "description": "Lower the Nanoleaf brightness by 10%",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.leafcast:brightness-down",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "deviceAddress",
+      "type": "textfield",
+      "required": false,
+      "title": "Device IP",
+      "description": "The IP address of your Nanoleaf device",
+      "placeholder": "(Optional)"
+    },
+    {
+      "name": "maintainBrightnessOnColorChange",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Maintain brightness when changing colors",
+      "description": "Maintains brightness when setting the panels to a solid color. Useful for having a consistent brightness level on camera."
+    }
+  ],
+  "replaces": [
+    "raycast.leafcast",
+    "1760857a-1c0f-49b1-bcd3-20799eb43819"
+  ],
+  "capabilities": [
+    "dialog.confirm",
+    "window.launchCommand"
+  ],
+  "artifacts": {},
+  "files": {}
+}

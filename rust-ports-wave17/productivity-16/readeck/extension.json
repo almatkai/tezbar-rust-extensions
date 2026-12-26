@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.readeck",
+  "slug": "readeck",
+  "name": "Readeck",
+  "version": "0.1.0",
+  "description": "Search your Readeck bookmarks and save new links to Readeck to read later.",
+  "author": "shichen437",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/readeck/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Bookmarks",
+      "subtitle": "Readeck",
+      "description": "Find, open and delete your bookmarks",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.readeck:search",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add",
+      "title": "Add a Link",
+      "subtitle": "Readeck",
+      "description": "Save a web page to read later",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.readeck:add",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "serverUrl",
+      "type": "textfield",
+      "required": true,
+      "title": "Readeck URL",
+      "description": "The address of your Readeck server",
+      "placeholder": "https://readeck.com"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "Readeck API Token",
+      "description": "A token from the API Tokens page of your Readeck profile, with access to bookmarks",
+      "placeholder": "API Token"
+    }
+  ],
+  "replaces": [
+    "raycast.readeck",
+    "5d2121e4-19df-43c5-afd3-63e3d0850fa0"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "dialog.confirm", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

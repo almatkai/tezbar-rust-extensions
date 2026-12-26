@@ -1,0 +1,194 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.whisper",
+  "slug": "whisper",
+  "name": "Whisper - Share Secrets",
+  "version": "0.1.0",
+  "description": "Send a password or a note as an end-to-end encrypted link that runs out by itself, and open such links.",
+  "author": "quentinved",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/whisper/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "whisper",
+      "title": "Whisper",
+      "subtitle": "Whisper",
+      "description": "Turn what you type into a secret link with your usual settings",
+      "mode": "no-view",
+      "keywords": [
+        "secret",
+        "password",
+        "encrypt",
+        "share",
+        "link",
+        "secure"
+      ],
+      "arguments": [
+        {
+          "name": "secret",
+          "placeholder": "Secret",
+          "type": "password",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.whisper:whisper",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "whisper-form",
+      "title": "Create Secret",
+      "subtitle": "Whisper",
+      "description": "Make a secret link from a longer text or from several named values",
+      "mode": "view",
+      "keywords": [
+        "secret",
+        "password",
+        "encrypt",
+        "share",
+        "link",
+        "secure"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.whisper:whisper-form",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "whisper-selection",
+      "title": "Whisper Selected Text",
+      "subtitle": "Whisper",
+      "description": "Turn the selected text, or else the copied text, into a secret link",
+      "mode": "no-view",
+      "keywords": [
+        "secret",
+        "password",
+        "encrypt",
+        "share",
+        "link",
+        "secure",
+        "selection",
+        "clipboard"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.whisper:whisper-selection",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "retrieve-secret",
+      "title": "Retrieve Secret",
+      "subtitle": "Whisper",
+      "description": "Fetch the secret behind a Whisper link and decrypt it on this computer",
+      "mode": "view",
+      "keywords": [
+        "secret",
+        "retrieve",
+        "decrypt",
+        "open",
+        "reveal",
+        "link"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.whisper:retrieve-secret",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "serverUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "https://whisper.quentinvedrenne.com",
+      "title": "Whisper Server URL",
+      "description": "Address of the server that keeps the encrypted secrets. Change it if you run your own"
+    },
+    {
+      "name": "defaultDuration",
+      "type": "dropdown",
+      "required": false,
+      "default": "1h",
+      "title": "Default Expiration",
+      "description": "How long a link works. The form starts with this, and the commands without a form use it",
+      "data": [
+        {
+          "title": "30 Minutes",
+          "value": "30m"
+        },
+        {
+          "title": "1 Hour",
+          "value": "1h"
+        },
+        {
+          "title": "24 Hours",
+          "value": "24h"
+        },
+        {
+          "title": "7 Days",
+          "value": "7d"
+        }
+      ]
+    },
+    {
+      "name": "defaultSelfDestruct",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Default Self-Destruct",
+      "label": "Delete secrets after the first view",
+      "description": "Whether a link works only once. The form starts with this, and the commands without a form use it"
+    }
+  ],
+  "replaces": [
+    "raycast.whisper",
+    "284f38e9-9b6a-4243-b68a-664e11d4d8c7"
+  ],
+  "capabilities": [
+    "clipboard.read",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "selection.read",
+    "dialog.confirm",
+    "settings.open",
+    "navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

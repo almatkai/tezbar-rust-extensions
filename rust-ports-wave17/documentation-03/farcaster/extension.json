@@ -1,0 +1,89 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.farcaster",
+  "slug": "farcaster",
+  "name": "Farcaster",
+  "version": "0.1.0",
+  "description": "See what is trending on Farcaster and find people there, through your own Neynar account.",
+  "author": "artivilla",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/farcaster/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-trending-casts",
+      "title": "Search Trending Casts",
+      "description": "Popular casts of the last hours, which you can narrow by words",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.farcaster:search-trending-casts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-profiles",
+      "title": "Search Profiles",
+      "description": "Find people by name or number (FID) and read their casts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.farcaster:search-profiles",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Neynar API Key",
+      "description": "The key from the dashboard of your account at dev.neynar.com",
+      "placeholder": "Enter your API key"
+    },
+    {
+      "name": "walletAddressClient",
+      "type": "dropdown",
+      "required": true,
+      "default": "etherscan",
+      "title": "Account Viewer",
+      "description": "The site on which Ethereum addresses open",
+      "data": [
+        {
+          "title": "Etherscan",
+          "value": "etherscan"
+        },
+        {
+          "title": "Zapper",
+          "value": "zapper"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.farcaster",
+    "90cd909d-153a-4c2c-95c8-1995ec713724"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

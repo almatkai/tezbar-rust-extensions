@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.raycast-translate-ge",
+  "slug": "raycast-translate-ge",
+  "name": "Translate.ge",
+  "version": "0.1.0",
+  "description": "Translate Georgian words to English and English to Georgian with the Translate.ge dictionary.",
+  "author": "giokaxo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/raycast-translate-ge/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Translate Word",
+      "description": "Look up a Georgian or English word",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.raycast-translate-ge:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.raycast-translate-ge",
+    "1a47e25d-6d48-4df7-a0ee-3de30f3c515c"
+  ],
+  "capabilities": ["clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

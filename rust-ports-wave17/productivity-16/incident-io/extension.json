@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.incident-io",
+  "slug": "incident-io",
+  "name": "Incident.io",
+  "version": "0.1.0",
+  "description": "View incident.io incidents, see who is on call, search incidents in natural language with AI, and show live incidents in the menu bar.",
+  "author": "nkl",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/incident-io/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "incident",
+      "title": "Show All Incidents",
+      "subtitle": "Incident.io",
+      "description": "List your incidents, the newest first",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.incident-io:incident",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "oncall",
+      "title": "Show Who Is Currently On-Call",
+      "description": "See who is on call in every schedule",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.incident-io:oncall",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "live-incidents",
+      "title": "Active Incidents",
+      "subtitle": "Incident.io",
+      "description": "Keep the live incidents in the menu bar",
+      "mode": "menu-bar",
+      "interval": "1m",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.incident-io:live-incidents",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "ai-incident-search",
+      "title": "Search Incidents with AI",
+      "subtitle": "Incident.io",
+      "description": "Describe an incident in your own words and let the AI set the filters",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.incident-io:ai-incident-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Incident.io API Key",
+      "description": "A key from the API keys page of your incident.io settings that may view incidents and schedules",
+      "placeholder": "Enter your Incident.io API key"
+    }
+  ],
+  "replaces": [
+    "raycast.incident-io",
+    "fade2d04-1947-4ee6-b422-eaab563f476a"
+  ],
+  "capabilities": ["ai.ask", "shell.open", "clipboard.write", "settings.open", "tray.set", "tray.remove", "background.retain", "background.release"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.arabic-keyboard",
+  "slug": "arabic-keyboard",
+  "name": "Arabic Keyboard",
+  "version": "0.1.0",
+  "description": "Type Arabic letters and numbers from an on-screen Arabic keyboard grid and copy the text.",
+  "author": "mSarheed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/arabic-keyboard/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Arabic Keyboard",
+      "description": "Pick Arabic letters and digits from a grid and copy the text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.arabic-keyboard:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.arabic-keyboard",
+    "04bbfe85-7df9-4a04-a569-c9f2879aa08c"
+  ],
+  "capabilities": ["clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

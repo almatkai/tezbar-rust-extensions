@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.heptabase",
+  "slug": "heptabase",
+  "name": "Heptabase",
+  "version": "0.1.0",
+  "description": "Search your Heptabase cards, PDFs, journals and whiteboards, add to today's journal, save note cards and look back on past days.",
+  "author": "ARui",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/heptabase/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "append-to-journal",
+      "title": "Append to Journal",
+      "subtitle": "Heptabase",
+      "description": "Write something into the journal of today",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "content",
+          "placeholder": "Journal content",
+          "type": "text",
+          "required": false
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.heptabase:append-to-journal",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-heptabase-card",
+      "title": "Save to Note Card",
+      "subtitle": "Heptabase",
+      "description": "Write a new note card",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.heptabase:create-heptabase-card",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-heptabase",
+      "title": "Search Knowledge Base",
+      "subtitle": "Heptabase",
+      "description": "Find cards, PDFs, journals and highlights by their meaning",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.heptabase:search-heptabase",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "get-journal-range",
+      "title": "Get Journal Range",
+      "subtitle": "Heptabase",
+      "description": "Read the journals between two days",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.heptabase:get-journal-range",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-whiteboards",
+      "title": "Search Whiteboards",
+      "subtitle": "Heptabase",
+      "description": "Find a whiteboard by words and see what is on it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.heptabase:search-whiteboards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "review-journals",
+      "title": "Review Journals",
+      "subtitle": "Heptabase",
+      "description": "Read the journals of the last week, the last month or other days as one text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.heptabase:review-journals",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "spaceId",
+      "type": "textfield",
+      "required": false,
+      "title": "Heptabase Space ID",
+      "description": "Needed only for links to the web app. It is the part after app.heptabase.com/ in the address of your space.",
+      "placeholder": "xxxxxxxx-xxxx-xxxx-xxxx-xxxxxxxxxxxx"
+    }
+  ],
+  "replaces": [
+    "raycast.heptabase",
+    "8eea6346-1386-4140-9c59-7121aba22733"
+  ],
+  "capabilities": ["window.suppressBlur", "shell.open", "clipboard.read", "clipboard.write", "dialog.confirm"],
+  "artifacts": {},
+  "files": {}
+}

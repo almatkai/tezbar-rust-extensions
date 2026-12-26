@@ -1,0 +1,152 @@
+[
+  {
+    "slug": "scrapbox-search",
+    "storeId": "87c75533-8ec1-4e8b-8504-1e9f7debc49d",
+    "storeUrl": "https://www.raycast.com/zett-8/scrapbox-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/scrapbox-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zeabur",
+    "storeId": "471300ae-6965-4883-a594-121407862ddb",
+    "storeUrl": "https://www.raycast.com/ridemountainpig/zeabur",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zeabur/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-documentation": "view",
+      "search-templates": "view",
+      "manage-projects": "view",
+      "manage-servers": "view",
+      "deploy-project": "view",
+      "menu-bar-projects": "menu-bar",
+      "menu-bar-deployment": "menu-bar",
+      "ai-hub": "view",
+      "send-email": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "whisper",
+    "storeId": "284f38e9-9b6a-4243-b68a-664e11d4d8c7",
+    "storeUrl": "https://www.raycast.com/quentinved/whisper",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/whisper/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "whisper": "no-view",
+      "whisper-form": "view",
+      "whisper-selection": "no-view",
+      "retrieve-secret": "view"
+    },
+    "aiToolsNotPorted": [
+      "create-secret"
+    ]
+  },
+  {
+    "slug": "farcaster",
+    "storeId": "90cd909d-153a-4c2c-95c8-1995ec713724",
+    "storeUrl": "https://www.raycast.com/artivilla/farcaster",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/farcaster/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-trending-casts": "view",
+      "search-profiles": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "deta-space",
+    "storeId": "e3157e74-9944-4540-9995-ebfc0e5fa3e2",
+    "storeUrl": "https://www.raycast.com/detahq/deta-space",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/deta-space/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-discovery": "view",
+      "search-canvas": "view",
+      "search-projects": "view",
+      "search-collections": "view",
+      "search-docs": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "awork",
+    "storeId": "650b3842-f7df-4bd0-89b1-7dac6c8a0916",
+    "storeUrl": "https://www.raycast.com/hypercode/awork",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/awork/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "projects": "view",
+      "tasks": "view",
+      "newTasks": "view",
+      "myTasks": "view",
+      "privateTasks": "view",
+      "logTime": "view",
+      "createTask": "view",
+      "newAiThread": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "get-projects",
+      "get-tasks",
+      "get-types-of-work",
+      "get-task-lists",
+      "get-task-statuses",
+      "get-project-members",
+      "create-task",
+      "edit-task",
+      "log-time"
+    ]
+  },
+  {
+    "slug": "mailboxlayer",
+    "storeId": "97f259f0-a6aa-40c6-902c-0acb8adbe2a6",
+    "storeUrl": "https://www.raycast.com/xmok/mailboxlayer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mailboxlayer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "validate-email-address": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "twitch-logs",
+    "storeId": "281b7a01-0d84-4522-bbd2-08fdfd95d1e9",
+    "storeUrl": "https://www.raycast.com/Aayush9029/twitch-logs",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/twitch-logs/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

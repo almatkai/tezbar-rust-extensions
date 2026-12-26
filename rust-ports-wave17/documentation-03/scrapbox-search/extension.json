@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.scrapbox-search",
+  "slug": "scrapbox-search",
+  "name": "Scrapbox Search",
+  "version": "0.1.0",
+  "description": "Find pages of a Scrapbox (Cosense) project, public or private, and open them in the browser.",
+  "author": "zett-8",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/scrapbox-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Scrapbox",
+      "subtitle": "Scrapbox",
+      "description": "Look through titles and texts of the pages of your project",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "projectName",
+          "type": "textfield",
+          "required": true,
+          "title": "Project Name",
+          "description": "The part after scrapbox.io/ in the address of your project"
+        },
+        {
+          "name": "token",
+          "type": "password",
+          "required": false,
+          "title": "Auth Token",
+          "description": "Only for a private project: the value of the cookie connect.sid from a browser in which you are signed in to scrapbox.io. It is sent only there"
+        },
+        {
+          "name": "defaultPage",
+          "type": "textfield",
+          "required": false,
+          "title": "Default Page",
+          "description": "Title of the page that is offered before you type. Without it, the project itself"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.scrapbox-search:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.scrapbox-search",
+    "87c75533-8ec1-4e8b-8504-1e9f7debc49d"
+  ],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

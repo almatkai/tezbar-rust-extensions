@@ -1,0 +1,200 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zeabur",
+  "slug": "zeabur",
+  "name": "Zeabur",
+  "version": "0.1.0",
+  "description": "Look after your projects, services and servers at Zeabur, upload a project, find templates and documentation, and send mail with Zeabur Email.",
+  "author": "ridemountainpig",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zeabur/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-documentation",
+      "title": "Search Documentation",
+      "subtitle": "Zeabur",
+      "description": "Find a page of the Zeabur documentation in your language",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zeabur:search-documentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-templates",
+      "title": "Search Templates",
+      "subtitle": "Zeabur",
+      "description": "Find a ready-made project and deploy it in the browser",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zeabur:search-templates",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-projects",
+      "title": "Manage Projects",
+      "subtitle": "Zeabur",
+      "description": "Your projects with their services and deployments",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.zeabur:manage-projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-servers",
+      "title": "Manage Servers",
+      "subtitle": "Zeabur",
+      "description": "Your own servers, how busy they are and what runs on them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.zeabur:manage-servers",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "deploy-project",
+      "title": "Deploy Project",
+      "subtitle": "Zeabur",
+      "description": "Upload a folder of this computer as a new project",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.zeabur:deploy-project",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar-projects",
+      "title": "Menu Bar Projects",
+      "subtitle": "Zeabur",
+      "description": "Keep your projects and services one click away",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zeabur:menu-bar-projects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar-deployment",
+      "title": "Menu Bar Deployment",
+      "subtitle": "Zeabur",
+      "description": "Keep an eye on the newest deployments of all projects",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.zeabur:menu-bar-deployment",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send-email",
+      "title": "Send Email",
+      "subtitle": "Zeabur",
+      "description": "Write a mail and send it with Zeabur Email, now or later",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "zeaburEmailApiKey",
+          "type": "password",
+          "required": true,
+          "title": "Email API Key",
+          "description": "A key made in Zeabur Email. It starts with zs_"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.zeabur:send-email",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "zeaburToken",
+      "type": "password",
+      "required": false,
+      "title": "Zeabur Token",
+      "description": "An API key from the settings of your Zeabur account, for everything about projects and servers"
+    }
+  ],
+  "replaces": [
+    "raycast.zeabur",
+    "471300ae-6965-4883-a594-121407862ddb"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "selection.read",
+    "dialog.confirm",
+    "settings.open",
+    "navigation.popToRoot",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

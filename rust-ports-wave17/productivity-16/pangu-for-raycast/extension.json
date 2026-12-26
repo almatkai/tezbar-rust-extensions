@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pangu-for-raycast",
+  "slug": "pangu-for-raycast",
+  "name": "Pangu for Raycast",
+  "version": "0.1.0",
+  "description": "Add spaces between Chinese characters and English words, numbers or symbols in the selected text, by the rules of pangu.js.",
+  "author": "avengerbevis",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pangu-for-raycast/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "pangu",
+      "title": "Format with Pangu Spaces",
+      "description": "Put the missing spaces into the selected or copied text and paste it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.pangu-for-raycast:pangu",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.pangu-for-raycast",
+    "30a8e9bd-bdcd-4690-a0aa-05a8fd9773fd"
+  ],
+  "capabilities": ["selection.read", "clipboard.read", "clipboard.pasteText"],
+  "artifacts": {},
+  "files": {}
+}

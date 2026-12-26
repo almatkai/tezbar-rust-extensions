@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pretty-pr-link",
+  "slug": "pretty-pr-link",
+  "name": "Pretty PR Link",
+  "version": "0.1.0",
+  "description": "Copy the GitHub pull request open in your browser as a Markdown link with its title, optionally marked urgent, to request reviews.",
+  "author": "jopcmelo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pretty-pr-link/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "copy-formatted-link",
+      "title": "Copy Formatted Link",
+      "description": "Copy the formatted link without urgency indicator",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.pretty-pr-link:copy-formatted-link",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-formatted-urgent-link",
+      "title": "Copy Formatted Urgent Link",
+      "description": "Copy the formatted link with urgency indicator",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.pretty-pr-link:copy-formatted-urgent-link",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "nonUrgentPrefix",
+      "type": "textfield",
+      "required": false,
+      "default": "📝",
+      "title": "Non Urgent Prefix",
+      "description": "The prefix to use when copying a non urgent pull request link"
+    },
+    {
+      "name": "urgentPrefix",
+      "type": "textfield",
+      "required": false,
+      "default": "🚨",
+      "title": "Urgent Prefix",
+      "description": "The prefix to use when copying a urgent pull request link"
+    }
+  ],
+  "replaces": [
+    "raycast.pretty-pr-link",
+    "c4160843-9304-43ec-b6bb-dcf8075f9840"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

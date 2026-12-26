@@ -1,0 +1,198 @@
+[
+  {
+    "slug": "leafcast",
+    "storeId": "1760857a-1c0f-49b1-bcd3-20799eb43819",
+    "storeUrl": "https://www.raycast.com/syropian/leafcast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/leafcast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "pair-device": "view",
+      "control-lights": "view",
+      "identify": "no-view",
+      "toggle-power": "no-view",
+      "next-effect": "no-view",
+      "previous-effect": "no-view",
+      "brightness-up": "no-view",
+      "brightness-down": "no-view"
+    },
+    "aiToolsNotPorted": [
+      "set-power",
+      "set-brightness",
+      "set-color",
+      "set-effect",
+      "list-effects",
+      "get-state",
+      "identify"
+    ]
+  },
+  {
+    "slug": "openhue",
+    "storeId": "6879cd64-91cc-49eb-a5be-da74624131e9",
+    "storeUrl": "https://www.raycast.com/thibauult/openhue",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/openhue/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "lights": "view",
+      "rooms": "view",
+      "scenes": "view",
+      "setup": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "multiviewer",
+    "storeId": "1882e9b4-c874-486f-828a-999a81d3b923",
+    "storeUrl": "https://www.raycast.com/secustor/multiviewer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/multiviewer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "start-stop": "no-view",
+      "manage-players": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "v2raya-control",
+    "storeId": "77239dff-c374-4163-8683-74f11c7ffe96",
+    "storeUrl": "https://www.raycast.com/masoud_hamidzadeh/v2raya-control",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/v2raya-control/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "toggle": "no-view",
+      "status": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "contentful",
+    "storeId": "6dcea0e4-1329-446a-9e89-41930f98419a",
+    "storeUrl": "https://www.raycast.com/ewgenius/contentful",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/contentful/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view",
+      "search-assets": "view",
+      "search-users": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bmw",
+    "storeId": "7ad3305f-ef5f-4354-b52b-76678e7e9df5",
+    "storeUrl": "https://www.raycast.com/aesign/bmw",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bmw/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view-car": "view",
+      "door-unlock": "view",
+      "door-lock": "view",
+      "climate-now": "view",
+      "horn-blow": "view",
+      "light-flash": "view",
+      "charge-start": "view",
+      "charge-stop": "view",
+      "tires": "view",
+      "services": "view",
+      "change-image": "view",
+      "car-overview": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "windows-screenshot",
+    "storeId": "efe599b4-6adb-439d-9cf0-5cac26b3650d",
+    "storeUrl": "https://www.raycast.com/afaan_mushtaq/windows-screenshot",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/windows-screenshot/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "capture-screen": "no-view",
+      "capture-window": "no-view",
+      "capture-region": "no-view",
+      "extract-text": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bird",
+    "storeId": "670b43b2-0741-44df-8762-31eb56f46e51",
+    "storeUrl": "https://www.raycast.com/mrmartineau/bird",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bird/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "bookmarks": "view",
+      "likes": "view",
+      "whoami": "view",
+      "check": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "purpleair",
+    "storeId": "e1d309d2-abe7-472a-b8ba-638572b009c4",
+    "storeUrl": "https://www.raycast.com/omarshahine/purpleair",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/purpleair/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "ugly-face",
+    "storeId": "fb4932e3-68d6-488d-bdcf-16b58b7a25c6",
+    "storeUrl": "https://www.raycast.com/Lemon/ugly-face",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ugly-face/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "pretty-pr-link",
+    "storeId": "c4160843-9304-43ec-b6bb-dcf8075f9840",
+    "storeUrl": "https://www.raycast.com/jopcmelo/pretty-pr-link",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pretty-pr-link/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "copy-formatted-link": "no-view",
+      "copy-formatted-urgent-link": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]
