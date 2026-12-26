@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.worktrees",
+  "slug": "worktrees",
+  "name": "Git Worktrees",
+  "version": "0.1.0",
+  "description": "View and remove Git worktrees across your repos, and add new worktrees on a new branch from any starting branch.",
+  "author": "canac",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/worktrees/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "view",
+      "title": "View Worktrees",
+      "description": "See the worktrees of your repositories, open them or remove them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.worktrees:view",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add",
+      "title": "Add Worktree",
+      "description": "Start a new branch in a folder of its own.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.worktrees:add",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "rootDir",
+      "type": "textfield",
+      "required": true,
+      "title": "Git repo directory",
+      "description": "The folder that holds your repositories."
+    },
+    {
+      "name": "editorApp",
+      "type": "appPicker",
+      "required": true,
+      "default": "Code",
+      "title": "Preferred editor",
+      "description": "Opens a worktree, and every new one."
+    },
+    {
+      "name": "terminalApp",
+      "type": "appPicker",
+      "required": true,
+      "default": "Terminal",
+      "title": "Preferred terminal",
+      "description": "Opens a worktree for commands."
+    }
+  ],
+  "replaces": [
+    "raycast.worktrees",
+    "edb1a605-9178-4ab0-8265-e9e202714a7b"
+  ],
+  "capabilities": ["apps.list", "clipboard.write", "dialog.confirm", "navigation.popToRoot","settings.open", "shell.open", "shell.openWithApp"],
+  "artifacts": {},
+  "files": {}
+}

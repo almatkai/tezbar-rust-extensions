@@ -395,6 +395,19 @@
     "fathom-analytics",
     "papersize"
   ],
+  "productivity-09": [
+    "ray-boop",
+    "excel-formula-beautifier",
+    "u301-url-shortener",
+    "evaluate-math-expression",
+    "smart-reply",
+    "figlet",
+    "intention-clarifier",
+    "markdown-slides",
+    "nowledge-mem",
+    "savvycal",
+    "open-latest-url-from-clipboard"
+  ],
   "other-03": [
     "mlb-scores",
     "mood",
@@ -416,6 +429,27 @@
     "control-d",
     "ntfy"
   ],
+  "web-02": [
+    "myanimelist-search",
+    "jetpack-commands",
+    "jules-agents",
+    "skyscanner-flights",
+    "rateyourmusic-search",
+    "clippyx",
+    "lgtmeow"
+  ],
+  "productivity-11": [
+    "pipedrive",
+    "attio",
+    "mochi",
+    "rebrandly",
+    "cloudflare-email-routing",
+    "yourls",
+    "split-video-scenes",
+    "zendesk",
+    "translate-send-webpage-to-reader",
+    "escape-regexp-characters"
+  ],
   "data-03": [
     "5devs",
     "cardpointers",
@@ -423,11 +457,59 @@
     "keeper-security",
     "cuid2-generator"
   ],
+  "productivity-12": [
+    "one-tab-group",
+    "daily-sites",
+    "rize-io-sessions",
+    "vmware-vcenter",
+    "yr-weather-forecast",
+    "distraction-tracker",
+    "masscode",
+    "wrike",
+    "snapask"
+  ],
+  "other-04": [
+    "pubme",
+    "simpread",
+    "bazinga-tools",
+    "plexus",
+    "solana-explorer",
+    "hashnode",
+    "moji",
+    "debank",
+    "bambu-lab",
+    "aleph",
+    "worktrees"
+  ],
   "developer-tools-08": [
     "atlassian-data-center",
     "context7",
     "quick-git",
     "project-companion",
     "quicksnip"
+  ],
+  "security-02": [
+    "aegis",
+    "cryptgeon",
+    "yopass",
+    "fathom",
+    "glossary",
+    "musicbrainz",
+    "yasb",
+    "cache-control-builder",
+    "braid",
+    "lichess-org"
+  ],
+  "design-tools-02": [
+    "wordpress-icon-finder",
+    "remix-icon",
+    "hugeicons-ui",
+    "pinch-svg",
+    "wp-cli-command-explorer",
+    "speedcubing",
+    "lotus-mtg-companion",
+    "thingiverse",
+    "sitespeakai",
+    "risk-reward-calculator"
   ]
 }

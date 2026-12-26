@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.aleph",
+  "slug": "aleph",
+  "name": "Aleph Tools",
+  "version": "0.1.0",
+  "description": "Hebrew text tools: remove niqqud, reverse text, and convert selected text between Hebrew and Latin characters.",
+  "author": "d7mtg",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/aleph/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "remove",
+      "title": "Remove Niqqud",
+      "description": "Removes the niqqud from the selected text.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.aleph:remove",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "reverse",
+      "title": "Reverse Text",
+      "description": "Turns the letters of the selected text around.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.aleph:reverse",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "to-hebrew",
+      "title": "To Hebrew",
+      "description": "Rewrites selected text that was typed with the English keyboard in Hebrew letters.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.aleph:to-hebrew",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "to-latin",
+      "title": "To Latin",
+      "description": "Rewrites selected text that was typed with the Hebrew keyboard in Latin letters.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.aleph:to-latin",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.aleph",
+    "46dfb43a-415d-4630-b0d3-e24af46a0302"
+  ],
+  "capabilities": ["clipboard.pasteText", "clipboard.write", "selection.read"],
+  "artifacts": {},
+  "files": {}
+}

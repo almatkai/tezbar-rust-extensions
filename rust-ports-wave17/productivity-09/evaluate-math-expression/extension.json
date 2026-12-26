@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.evaluate-math-expression",
+  "slug": "evaluate-math-expression",
+  "name": "Evaluate Math Expression",
+  "version": "0.1.0",
+  "description": "Works out the calculation you have selected in any app and puts the result in its place, copies it or shows it.",
+  "author": "Dervex",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/evaluate-math-expression/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "evaluate-math-expression",
+      "title": "Evaluate Math Expression from Selection",
+      "description": "Calculates the selected text, such as 2*(3+4)^2 or sin(30). The settings say what happens with the result",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "maxDecimals",
+          "type": "textfield",
+          "required": true,
+          "default": "3",
+          "title": "Max Decimals",
+          "description": "Results are rounded to this many places after the point",
+          "placeholder": "3"
+        },
+        {
+          "name": "replaceSelection",
+          "type": "checkbox",
+          "required": true,
+          "default": true,
+          "title": "Output Options",
+          "label": "Replace Selection",
+          "description": "Writes the result over the selected text"
+        },
+        {
+          "name": "copyToClipboard",
+          "type": "checkbox",
+          "required": true,
+          "default": false,
+          "label": "Copy To Clipboard",
+          "description": "Puts the result into the clipboard"
+        },
+        {
+          "name": "displayResult",
+          "type": "checkbox",
+          "required": true,
+          "default": false,
+          "label": "Display Result",
+          "description": "Shows the result in a notice"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.evaluate-math-expression:evaluate-math-expression",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.evaluate-math-expression",
+    "b8a06905-6b51-4256-8528-6c07d42e1ae2"
+  ],
+  "capabilities": ["clipboard.pasteText", "clipboard.write", "selection.read"],
+  "artifacts": {},
+  "files": {}
+}

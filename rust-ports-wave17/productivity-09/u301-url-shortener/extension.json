@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.u301-url-shortener",
+  "slug": "u301-url-shortener",
+  "name": "U301 URL Shortener",
+  "version": "0.1.0",
+  "description": "Makes short links with u301.com from copied, selected or typed addresses, also under your own domain. An AI can choose the short name.",
+  "author": "shiny",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/u301-url-shortener/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "shorten-url-from-clipboard",
+      "title": "Shorten URL Using Clipboard",
+      "subtitle": "U301.com",
+      "description": "Makes a short link for every web address in the text you copied",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.u301-url-shortener:shorten-url-from-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shorten-selected-text",
+      "title": "Shorten URL Using Selected Text",
+      "subtitle": "U301.com",
+      "description": "Makes a short link for the selected web address and copies it",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.u301-url-shortener:shorten-selected-text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "index",
+      "title": "Shorten URL",
+      "subtitle": "U301.com",
+      "description": "Makes a short link for an address, with a name and a note of your choice",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "url",
+          "placeholder": "URL",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "key",
+          "placeholder": "Key",
+          "type": "text"
+        },
+        {
+          "name": "comment",
+          "placeholder": "Comment",
+          "type": "text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.u301-url-shortener:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessToken",
+      "type": "password",
+      "required": false,
+      "default": "",
+      "title": "API Key",
+      "description": "A key of your account at u301.com. Short links can also be made without one",
+      "placeholder": "Leave empty to use as an anonymous user"
+    },
+    {
+      "name": "domainName",
+      "type": "textfield",
+      "required": false,
+      "default": "u301.co",
+      "title": "Custom Domain Name",
+      "description": "The domain of the short links. Your own domain needs an API key",
+      "placeholder": "Leave empty to use default domain"
+    },
+    {
+      "name": "workspaceId",
+      "type": "textfield",
+      "required": false,
+      "default": "",
+      "title": "Workspace ID",
+      "description": "The workspace that new short links go to",
+      "placeholder": "Leave empty to use your default workspace"
+    },
+    {
+      "name": "generateShortKeyByAI",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "AI (Experimental)",
+      "label": "Generate default short key by AI",
+      "description": "Asks the AI of Tezbar for a name that fits the address. This takes longer"
+    },
+    {
+      "name": "ShortKeyPrompt",
+      "type": "textfield",
+      "required": true,
+      "default": "Generate a key for shorten URL. The key should be meaningful and easy to remember, only contain letters and numbers, prefer lowercase and can't be too long. ",
+      "title": "Prompt for Short Key Generation",
+      "label": "prompt for short key generation",
+      "description": "What the AI is told about the style of the name"
+    }
+  ],
+  "replaces": [
+    "raycast.u301-url-shortener",
+    "e5a67e8b-7316-40b5-a9e0-9523864bde46"
+  ],
+  "capabilities": ["ai.ask", "clipboard.read", "clipboard.write", "selection.read", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

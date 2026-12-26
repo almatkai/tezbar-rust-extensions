@@ -1,0 +1,173 @@
+[
+  {
+    "slug": "ray-boop",
+    "storeId": "54bebce3-3320-4784-8a57-cb8b2083c5bc",
+    "storeUrl": "https://www.raycast.com/nathan_schwermann/ray-boop",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/ray-boop/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "boop-scripts": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "excel-formula-beautifier",
+    "storeId": "d0032b18-34dd-4a58-af89-21cc35b5e844",
+    "storeUrl": "https://www.raycast.com/oliverde8/excel-formula-beautifier",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/excel-formula-beautifier/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "excel-beautifier-clipboard": "view",
+      "excel-beautifier-form": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "u301-url-shortener",
+    "storeId": "e5a67e8b-7316-40b5-a9e0-9523864bde46",
+    "storeUrl": "https://www.raycast.com/shiny/u301-url-shortener",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/u301-url-shortener/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "shorten-url-from-clipboard": "view",
+      "shorten-selected-text": "no-view",
+      "index": "view"
+    },
+    "aiToolsNotPorted": [
+      "create-short-link"
+    ]
+  },
+  {
+    "slug": "evaluate-math-expression",
+    "storeId": "b8a06905-6b51-4256-8528-6c07d42e1ae2",
+    "storeUrl": "https://www.raycast.com/Dervex/evaluate-math-expression",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/evaluate-math-expression/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "evaluate-math-expression": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "smart-reply",
+    "storeId": "04407832-bfe2-4bf2-9d1c-9cdb4ee88cf2",
+    "storeUrl": "https://www.raycast.com/kawamataryo/smart-reply",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/smart-reply/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "generate-reply": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "figlet",
+    "storeId": "2f74b662-2c10-4fed-abab-ce9766c04216",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/figlet",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/figlet/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "copy-figlet": "no-view",
+      "paste-figlet": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "intention-clarifier",
+    "storeId": "04349df0-eeaa-4445-8df2-571f55bf163d",
+    "storeUrl": "https://www.raycast.com/skyline-123/intention-clarifier",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/intention-clarifier/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "clarify-intention": "view",
+      "select-moods": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "markdown-slides",
+    "storeId": "b594df08-8ab7-4db6-a88f-8c30c45813f7",
+    "storeUrl": "https://www.raycast.com/dnnsmnstrr/markdown-slides",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/markdown-slides/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "preview-markdown-slides": "view",
+      "select-markdown-presentation": "view",
+      "create-markdown-presentation": "view",
+      "generate-markdown-slides": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "nowledge-mem",
+    "storeId": "447505cc-1cf6-429b-8283-8187c7f6be3d",
+    "storeUrl": "https://www.raycast.com/wey-gu/nowledge-mem",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/nowledge-mem/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-memories": "view",
+      "add-memory": "view",
+      "working-memory": "view",
+      "edit-working-memory": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "savvycal",
+    "storeId": "fd6bb33d-f1c4-46e3-96be-246521256086",
+    "storeUrl": "https://www.raycast.com/laurynas/savvycal",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/savvycal/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "listSchedulingLinks": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "open-latest-url-from-clipboard",
+    "storeId": "36dcee17-9be6-4a4d-8a1d-dd2c33368964",
+    "storeUrl": "https://www.raycast.com/pernielsentikaer/open-latest-url-from-clipboard",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/open-latest-url-from-clipboard/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "open-latest-url-from-clipboard": "no-view",
+      "open-selected-url": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

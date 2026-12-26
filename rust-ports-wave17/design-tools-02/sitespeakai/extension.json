@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.sitespeakai",
+  "slug": "sitespeakai",
+  "name": "SiteSpeakAI",
+  "version": "0.1.0",
+  "description": "Ask questions to your SiteSpeakAI chatbot trained on your website or documentation and get answers.",
+  "author": "hermanschutte",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/sitespeakai/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "query",
+      "title": "Query",
+      "description": "Submit a query to SiteSpeakAI and get an answer.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "question",
+          "placeholder": "Question",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.sitespeakai:query",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API token",
+      "description": "The API token of your SiteSpeakAI account",
+      "placeholder": "API key"
+    },
+    {
+      "name": "chabotId",
+      "type": "textfield",
+      "required": true,
+      "title": "Chatbot ID",
+      "description": "ID of the chatbot to query"
+    },
+    {
+      "name": "visitorId",
+      "type": "textfield",
+      "required": true,
+      "title": "Visitor ID",
+      "description": "Any name. SiteSpeakAI puts questions with the same name into one conversation"
+    }
+  ],
+  "replaces": [
+    "raycast.sitespeakai",
+    "013465da-e588-4f51-b485-9d3ed123a585"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.aegis",
+  "slug": "aegis",
+  "name": "Aegis Authenticator",
+  "version": "0.1.0",
+  "description": "Search an export of the Aegis Authenticator app and copy or type its 2FA codes. The export is opened on this computer only.",
+  "author": "bfayers",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/aegis/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-aegis-otp",
+      "title": "Search Token",
+      "subtitle": "Aegis - Android 2FA App",
+      "description": "Find an account in your Aegis export and use its current code",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "refreshMs": 1000,
+      "launcher": {
+        "id": "extcmd:raycast.aegis:search-aegis-otp",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "aegisDbPath",
+      "type": "file",
+      "required": true,
+      "title": "Aegis Database Path",
+      "description": "The vault you exported from Aegis (Settings, Import & Export, Aegis format)",
+      "placeholder": "aegis-export.json"
+    },
+    {
+      "name": "aegisPassword",
+      "type": "password",
+      "required": true,
+      "title": "Aegis Password",
+      "description": "The password of the export. For an export without encryption any text works.",
+      "placeholder": "Password"
+    },
+    {
+      "name": "excludeNames",
+      "type": "textfield",
+      "required": false,
+      "title": "Exclude Names",
+      "description": "Accounts to leave out of the list, separated by commas",
+      "placeholder": "Old account, Test"
+    },
+    {
+      "name": "primaryActionIsCopy",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Primary Action",
+      "label": "Copy the code first",
+      "description": "On: Enter copies the code. Off: Enter types it into the app in front."
+    },
+    {
+      "name": "recentlyUsedOrder",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Order",
+      "label": "Recently used accounts first",
+      "description": "Off: the order of the export"
+    },
+    {
+      "name": "fallbackIconColor",
+      "type": "dropdown",
+      "required": false,
+      "default": "blue",
+      "title": "Fallback Icon Color",
+      "description": "Color of the letter shown for accounts without an icon",
+      "data": [
+        {
+          "value": "black",
+          "title": "Black"
+        },
+        {
+          "value": "blue",
+          "title": "Blue"
+        },
+        {
+          "value": "green",
+          "title": "Green"
+        },
+        {
+          "value": "orange",
+          "title": "Orange"
+        },
+        {
+          "value": "purple",
+          "title": "Purple"
+        },
+        {
+          "value": "red",
+          "title": "Red"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.aegis",
+    "1dc9d6f5-8810-4513-b6ae-46757d594479"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

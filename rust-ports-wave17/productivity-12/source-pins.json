@@ -1,0 +1,144 @@
+[
+  {
+    "slug": "one-tab-group",
+    "storeId": "d50742dd-56a4-4438-be5f-22184b4046f7",
+    "storeUrl": "https://www.raycast.com/xiaoluoboding/one-tab-group",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/one-tab-group/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "daily-sites",
+    "storeId": "05d8870d-075a-4118-a7c1-ec73809c342e",
+    "storeUrl": "https://www.raycast.com/dubsdotla/daily-sites",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/daily-sites/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "dailysites": "view",
+      "addsite": "view",
+      "importsites": "view",
+      "exportsites": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rize-io-sessions",
+    "storeId": "60cb85f0-f5c3-4abc-ac3e-afd806b8772e",
+    "storeUrl": "https://www.raycast.com/sdquinn/rize-io-sessions",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rize-io-sessions/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "start-session": "view",
+      "stop-session": "no-view",
+      "extend-session": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "vmware-vcenter",
+    "storeId": "3731419b-5b27-4ed2-a425-fb571db0be0d",
+    "storeUrl": "https://www.raycast.com/massimiliano_pasquini/vmware-vcenter",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/vmware-vcenter/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "vm": "view",
+      "host": "view",
+      "network": "view",
+      "datastore": "view"
+    },
+    "aiToolsNotPorted": [
+      "vm-list",
+      "vm-get-info",
+      "vm-open-console",
+      "vm-guest-power",
+      "vm-power"
+    ]
+  },
+  {
+    "slug": "yr-weather-forecast",
+    "storeId": "b44f67a5-fb28-48a8-a72f-a29ab6268268",
+    "storeUrl": "https://www.raycast.com/kakaoduft/yr-weather-forecast",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/yr-weather-forecast/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "yr": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "distraction-tracker",
+    "storeId": "5cab94fc-7853-4252-88d4-33b44abfad6b",
+    "storeUrl": "https://www.raycast.com/danieldeichfuss/distraction-tracker",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/distraction-tracker/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "track-distraction": "view",
+      "list-distractions": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "masscode",
+    "storeId": "bfb02d3c-4d54-4114-8b03-e696c3d3a462",
+    "storeUrl": "https://www.raycast.com/antonreshetov/masscode",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/masscode/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wrike",
+    "storeId": "593409c8-5eb8-4344-967f-dbc3a0e00eaa",
+    "storeUrl": "https://www.raycast.com/Slus/wrike",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wrike/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "snapask",
+    "storeId": "54b70162-aab1-490c-be99-9b87c3063ea4",
+    "storeUrl": "https://www.raycast.com/renzo/snapask",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/snapask/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "snap-ask": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

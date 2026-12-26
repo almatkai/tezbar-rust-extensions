@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.yopass",
+  "slug": "yopass",
+  "name": "Yopass",
+  "version": "0.1.0",
+  "description": "Encrypt a message on this computer, store it on yopass.se or your own Yopass server and share a link that expires.",
+  "author": "ricoberger",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/yopass/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "encryptmessage",
+      "title": "Encrypt Message",
+      "description": "Encrypt a message and copy the link to it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.yopass:encryptmessage",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "url",
+      "type": "textfield",
+      "required": true,
+      "default": "https://share.yopass.se",
+      "title": "Yopass URL",
+      "description": "Address of the page that opens the links"
+    },
+    {
+      "name": "apiUrl",
+      "type": "textfield",
+      "required": true,
+      "default": "https://api2.yopass.se",
+      "title": "Yopass API URL",
+      "description": "Address of the server that keeps the encrypted messages"
+    }
+  ],
+  "replaces": [
+    "raycast.yopass",
+    "8852c501-2dd9-4231-9fa8-051778fc4155"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

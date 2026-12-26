@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wrike",
+  "slug": "wrike",
+  "name": "Wrike",
+  "version": "0.1.0",
+  "description": "Find Wrike tasks by their title, read them, and open or copy their links.",
+  "author": "Slus",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wrike/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search Tasks",
+      "subtitle": "Wrike",
+      "description": "Find a task by its title.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.wrike:search", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "Wrike Permanent Token",
+      "description": "Make a permanent token at https://www.wrike.com/frontend/apps/index.html#/api"
+    }
+  ],
+  "replaces": ["raycast.wrike", "593409c8-5eb8-4344-967f-dbc3a0e00eaa"],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

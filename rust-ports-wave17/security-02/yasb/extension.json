@@ -1,0 +1,285 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.yasb",
+  "slug": "yasb",
+  "name": "YASB",
+  "version": "0.1.0",
+  "description": "Control the YASB status bar for Windows: start, stop and reload it, show or hide the bar and its widgets, and choose whether it starts with Windows.",
+  "author": "Deviljin112",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/yasb/",
+  "platforms": [
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "start",
+      "title": "Start",
+      "subtitle": "YASB",
+      "description": "Start YASB",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:start",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "stop",
+      "title": "Stop",
+      "subtitle": "YASB",
+      "description": "Stop YASB",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:stop",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "reload",
+      "title": "Reload",
+      "subtitle": "YASB",
+      "description": "Restart YASB with its current configuration",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:reload",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "update",
+      "title": "Update",
+      "subtitle": "YASB",
+      "description": "Look for a new version and open its download page",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:update",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "version",
+      "title": "Version",
+      "subtitle": "YASB",
+      "description": "Show which version of YASB is installed",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:version",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "enable-autostart",
+      "title": "Enable Autostart",
+      "subtitle": "YASB",
+      "description": "Start YASB together with Windows",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:enable-autostart",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "disable-autostart",
+      "title": "Disable Autostart",
+      "subtitle": "YASB",
+      "description": "No longer start YASB together with Windows",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:disable-autostart",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "show-bar",
+      "title": "Show Bar",
+      "subtitle": "YASB",
+      "description": "Show the bar on all screens or on one",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "screen",
+          "type": "text",
+          "placeholder": "Screen Name"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:show-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "hide-bar",
+      "title": "Hide Bar",
+      "subtitle": "YASB",
+      "description": "Hide the bar on all screens or on one",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "screen",
+          "type": "text",
+          "placeholder": "Screen Name"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:hide-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-bar",
+      "title": "Toggle Bar",
+      "subtitle": "YASB",
+      "description": "Show the bar when it is hidden, hide it when it is shown",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "screen",
+          "type": "text",
+          "placeholder": "Screen Name"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:toggle-bar",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "toggle-widget",
+      "title": "Toggle Widget",
+      "subtitle": "YASB",
+      "description": "Show or hide one widget. Only some versions of YASB can do this.",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "widget",
+          "type": "text",
+          "placeholder": "Widget Name",
+          "required": true
+        },
+        {
+          "name": "screen",
+          "type": "text",
+          "placeholder": "Screen Name"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:toggle-widget",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "monitor-information",
+      "title": "Monitor Information",
+      "subtitle": "YASB",
+      "description": "Show what YASB knows about the connected monitors",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "display",
+          "type": "dropdown",
+          "placeholder": "How to display output",
+          "data": [
+            {
+              "title": "Text",
+              "value": "text"
+            },
+            {
+              "title": "Table",
+              "value": "table"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 30000,
+      "launcher": {
+        "id": "extcmd:raycast.yasb:monitor-information",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.yasb",
+    "1a9b04f5-259d-4a65-a2bc-549cbcdb3a36"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

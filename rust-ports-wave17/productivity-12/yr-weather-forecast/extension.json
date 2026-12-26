@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.yr-weather-forecast",
+  "slug": "yr-weather-forecast",
+  "name": "Weather Forecast",
+  "version": "0.1.0",
+  "description": "See the weather of the next nine days anywhere, as a graph or a table, with data from the Norwegian Meteorological Institute, and keep your favorite places at hand.",
+  "author": "kakaoduft",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/yr-weather-forecast/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "yr",
+      "title": "Show Weather Forecast",
+      "subtitle": "Yr",
+      "description": "Find a place and see its weather.",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "units",
+          "type": "dropdown",
+          "required": false,
+          "default": "metric",
+          "title": "Units",
+          "label": "Units",
+          "description": "Units for temperature, wind and precipitation",
+          "data": [
+            { "title": "Metric (°C, m/s, mm)", "value": "metric" },
+            { "title": "Imperial (°F, mph, in)", "value": "imperial" }
+          ]
+        },
+        {
+          "name": "showWindDirection",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Show Wind Direction",
+          "label": "Show Wind Direction",
+          "description": "Say where the wind comes from, in the list and in the tables"
+        },
+        {
+          "name": "showSunTimes",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Show Sunrise/Sunset",
+          "label": "Show Sunrise/Sunset",
+          "description": "Show when the sun rises and sets"
+        },
+        {
+          "name": "clockFormat",
+          "type": "dropdown",
+          "required": false,
+          "default": "24h",
+          "title": "Clock Format",
+          "label": "Clock Format",
+          "description": "How times are written",
+          "data": [
+            { "title": "24-Hour (14:30)", "value": "24h" },
+            { "title": "12-Hour (2:30 PM)", "value": "12h" }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.yr-weather-forecast:yr", "recommendation": 0 }
+    }
+  ],
+  "preferences": [],
+  "replaces": ["raycast.yr-weather-forecast", "b44f67a5-fb28-48a8-a72f-a29ab6268268"],
+  "capabilities": ["settings.open", "dialog.confirm"],
+  "artifacts": {},
+  "files": {}
+}

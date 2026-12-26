@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.speedcubing",
+  "slug": "speedcubing",
+  "name": "Speedcubing",
+  "version": "0.1.0",
+  "description": "Look up Rubik's cube speedcubing algorithms for 4LLL, OLL and PLL, and learn cube notation.",
+  "author": "samuelkraft",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/speedcubing/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "four-look-last-layer",
+      "title": "4LLL",
+      "subtitle": "Algorithms",
+      "description": "Show algorithms for solving the cube with 4 Look Last Layer (4LLL)",
+      "mode": "view",
+      "keywords": [
+        "4LLL",
+        "four look last layer",
+        "algorithms"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.speedcubing:four-look-last-layer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "orientation-of-the-last-layer",
+      "title": "OLL",
+      "subtitle": "Algorithms",
+      "description": "Show algorithms for solving the cube with Orientation of the Last Layer (OLL)",
+      "mode": "view",
+      "keywords": [
+        "OLL",
+        "algorithms"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.speedcubing:orientation-of-the-last-layer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "permutation-of-the-last-layer",
+      "title": "PLL",
+      "subtitle": "Algorithms",
+      "description": "Show algorithms for solving the cube with Permutation of the Last Layer (PLL)",
+      "mode": "view",
+      "keywords": [
+        "PLL",
+        "algorithms"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.speedcubing:permutation-of-the-last-layer",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notation",
+      "title": "Notation",
+      "subtitle": "Speedcubing",
+      "description": "Show the notation for solving the cube",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.speedcubing:notation",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.speedcubing",
+    "b0a8d952-8613-4354-93fc-e106d2020ce3"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

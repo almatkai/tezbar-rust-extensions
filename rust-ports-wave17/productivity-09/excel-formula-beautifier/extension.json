@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.excel-formula-beautifier",
+  "slug": "excel-formula-beautifier",
+  "name": "Excel Formula Beautifier",
+  "version": "0.1.0",
+  "description": "Spreads a long Excel formula over several indented lines, so that you can follow it, and explains the functions in it.",
+  "author": "oliverde8",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/excel-formula-beautifier/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "excel-beautifier-clipboard",
+      "title": "Excel Beautifier from Clipboard",
+      "description": "Lays out the formula you copied and explains its functions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.excel-formula-beautifier:excel-beautifier-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "excel-beautifier-form",
+      "title": "Excel Beautifier with Form Input",
+      "description": "Lays out a formula that you type or paste",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.excel-formula-beautifier:excel-beautifier-form",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.excel-formula-beautifier",
+    "d0032b18-34dd-4a58-af89-21cc35b5e844"
+  ],
+  "capabilities": ["clipboard.read", "clipboard.write"],
+  "artifacts": {},
+  "files": {}
+}

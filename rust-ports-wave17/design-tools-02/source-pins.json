@@ -1,0 +1,155 @@
+[
+  {
+    "slug": "wordpress-icon-finder",
+    "storeId": "c2c22565-a913-4034-90c2-65be4b615f33",
+    "storeUrl": "https://www.raycast.com/javierarce/wordpress-icon-finder",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wordpress-icon-finder/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "remix-icon",
+    "storeId": "24bb9527-a798-4821-bcb9-773fadd2d504",
+    "storeUrl": "https://www.raycast.com/tristan_heinig/remix-icon",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/remix-icon/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hugeicons-ui",
+    "storeId": "7203e43a-cece-4a41-9cc4-ada1192c7b66",
+    "storeUrl": "https://www.raycast.com/adnan_tresnjo/hugeicons-ui",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hugeicons-ui/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "browse-hugeicons": "view",
+      "bookmarks": "view",
+      "preferences": "view",
+      "create-folder": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-hugeicons",
+      "get-hugeicon-details",
+      "get-hugeicon-code"
+    ]
+  },
+  {
+    "slug": "pinch-svg",
+    "storeId": "2ec6c904-f49b-4de8-bbe4-8f971bf4e2f2",
+    "storeUrl": "https://www.raycast.com/connorforsyth/pinch-svg",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pinch-svg/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "grid": "view",
+      "custom-rectangle": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "wp-cli-command-explorer",
+    "storeId": "9cff0ec8-d3c9-4aec-8773-6ee3fb10dacc",
+    "storeUrl": "https://www.raycast.com/aslamdoctor/wp-cli-command-explorer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/wp-cli-command-explorer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "wpcli": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "speedcubing",
+    "storeId": "b0a8d952-8613-4354-93fc-e106d2020ce3",
+    "storeUrl": "https://www.raycast.com/samuelkraft/speedcubing",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/speedcubing/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "four-look-last-layer": "view",
+      "orientation-of-the-last-layer": "view",
+      "permutation-of-the-last-layer": "view",
+      "notation": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lotus-mtg-companion",
+    "storeId": "1882b23a-8618-4d9b-ac85-84cab9a8aba4",
+    "storeUrl": "https://www.raycast.com/madmaxmckinney/lotus-mtg-companion",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lotus-mtg-companion/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "searchCards": "view",
+      "viewRandomCard": "view",
+      "searchSets": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "thingiverse",
+    "storeId": "f771f8be-84c5-45e8-955a-c59177bcaa3a",
+    "storeUrl": "https://www.raycast.com/mSarheed/thingiverse",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/thingiverse/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-things": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "sitespeakai",
+    "storeId": "013465da-e588-4f51-b485-9d3ed123a585",
+    "storeUrl": "https://www.raycast.com/hermanschutte/sitespeakai",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/sitespeakai/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "query": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "risk-reward-calculator",
+    "storeId": "d045d1bc-88b5-48c5-b0b3-e5ce22e7cf20",
+    "storeUrl": "https://www.raycast.com/demirtarik/risk-reward-calculator",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/risk-reward-calculator/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

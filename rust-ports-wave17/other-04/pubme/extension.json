@@ -1,0 +1,151 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pubme",
+  "slug": "pubme",
+  "name": "PubMe Search",
+  "version": "0.1.0",
+  "description": "Search PubMed medical and life science research articles, and see trending articles from the National Library of Medicine.",
+  "author": "spacedog",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pubme/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "PubMe",
+      "description": "Search PubMed and read abstracts.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pubme:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "refreshInterval",
+      "type": "dropdown",
+      "required": false,
+      "default": "86400000",
+      "title": "Refresh Interval",
+      "description": "How long the trending articles stay as they are before they are loaded again.",
+      "data": [
+        {
+          "title": "always",
+          "value": "0"
+        },
+        {
+          "title": "every 1 minute",
+          "value": "60000"
+        },
+        {
+          "title": "every 5 minutes",
+          "value": "300000"
+        },
+        {
+          "title": "every 10 minutes",
+          "value": "600000"
+        },
+        {
+          "title": "every 15 minutes",
+          "value": "900000"
+        },
+        {
+          "title": "every 30 minutes",
+          "value": "1800000"
+        },
+        {
+          "title": "hourly",
+          "value": "3600000"
+        },
+        {
+          "title": "every 3 hours",
+          "value": "10800000"
+        },
+        {
+          "title": "every 12 hours",
+          "value": "43200000"
+        },
+        {
+          "title": "daily",
+          "value": "86400000"
+        }
+      ]
+    },
+    {
+      "name": "historyItemsNumber",
+      "type": "dropdown",
+      "required": false,
+      "default": "3",
+      "title": "Number of history items on the home page",
+      "description": "How many of the articles you opened last are kept and shown.",
+      "data": [
+        {
+          "title": "history turned off",
+          "value": "0"
+        },
+        {
+          "title": "3",
+          "value": "3"
+        },
+        {
+          "title": "5",
+          "value": "5"
+        },
+        {
+          "title": "10",
+          "value": "10"
+        },
+        {
+          "title": "15",
+          "value": "15"
+        },
+        {
+          "title": "20",
+          "value": "20"
+        },
+        {
+          "title": "25",
+          "value": "25"
+        }
+      ]
+    },
+    {
+      "name": "retmax",
+      "type": "textfield",
+      "required": true,
+      "default": "20",
+      "title": "RetMax",
+      "description": "How many articles a search finds at most, from 1 to 1000.",
+      "placeholder": "20"
+    },
+    {
+      "name": "apikey",
+      "type": "password",
+      "required": true,
+      "title": "NIH API Key",
+      "description": "Enter 0 to search without a key. With one from your NCBI account, PubMed answers more requests in a second.",
+      "placeholder": "0"
+    }
+  ],
+  "replaces": [
+    "raycast.pubme",
+    "096e0c2d-bcd6-40d2-8ea3-ed1f3d901c2d"
+  ],
+  "capabilities": ["clipboard.write", "dialog.confirm", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

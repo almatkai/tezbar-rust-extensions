@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.nowledge-mem",
+  "slug": "nowledge-mem",
+  "name": "Nowledge Mem",
+  "version": "0.1.0",
+  "description": "Finds what you have stored in Nowledge Mem, takes down new memories, and shows the Working Memory of the day.",
+  "author": "wey-gu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/nowledge-mem/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-memories",
+      "title": "Search Memories",
+      "subtitle": "Nowledge Mem",
+      "description": "Finds memories by their meaning, not only by their words",
+      "mode": "view",
+      "keywords": [
+        "memory",
+        "knowledge",
+        "recall",
+        "nowledge"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.nowledge-mem:search-memories",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-memory",
+      "title": "Add Memory",
+      "subtitle": "Nowledge Mem",
+      "description": "Stores a new memory in Nowledge Mem",
+      "mode": "view",
+      "keywords": [
+        "remember",
+        "save",
+        "note"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.nowledge-mem:add-memory",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "working-memory",
+      "title": "Read Working Memory",
+      "subtitle": "Nowledge Mem",
+      "description": "Shows the Working Memory of today",
+      "mode": "view",
+      "keywords": [
+        "briefing",
+        "today",
+        "focus"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.nowledge-mem:working-memory",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "edit-working-memory",
+      "title": "Edit Working Memory",
+      "subtitle": "Nowledge Mem",
+      "description": "Opens the file of the Working Memory in your text editor",
+      "mode": "no-view",
+      "keywords": [
+        "edit",
+        "briefing",
+        "ai-now"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.nowledge-mem:edit-working-memory",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "serverUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "http://127.0.0.1:14242",
+      "title": "Server URL",
+      "description": "Where your Nowledge Mem answers"
+    },
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": false,
+      "title": "API Key",
+      "description": "Only needed for a server on another computer. Such keys start with nmem_"
+    },
+    {
+      "name": "space",
+      "type": "textfield",
+      "required": false,
+      "title": "Space",
+      "description": "The space to work in. Without a name it is the one in the settings of nmem, or else Default"
+    }
+  ],
+  "replaces": [
+    "raycast.nowledge-mem",
+    "447505cc-1cf6-429b-8283-8187c7f6be3d"
+  ],
+  "capabilities": ["clipboard.write", "dialog.confirm", "navigation.popToRoot", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.escape-regexp-characters",
+  "slug": "escape-regexp-characters",
+  "name": "Escape RegExp Characters",
+  "version": "0.1.0",
+  "description": "Escape special characters in a string so it can be used in a regular expression (RegExp).",
+  "author": "HerbertLu",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/escape-regexp-characters/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "escape-regexp-characters",
+      "title": "Escape RegExp Characters",
+      "description": "Escape RegExp special characters.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.escape-regexp-characters:escape-regexp-characters",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.escape-regexp-characters",
+    "9f0b5e91-9dbb-47b7-a2be-4666a0ffad19"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

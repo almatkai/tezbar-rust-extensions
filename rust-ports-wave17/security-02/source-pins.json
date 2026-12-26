@@ -1,0 +1,181 @@
+[
+  {
+    "slug": "aegis",
+    "storeId": "1dc9d6f5-8810-4513-b6ae-46757d594479",
+    "storeUrl": "https://www.raycast.com/bfayers/aegis",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/aegis/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-aegis-otp": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cryptgeon",
+    "storeId": "116e2f26-df4d-4da9-82aa-b470d09db5f4",
+    "storeUrl": "https://www.raycast.com/cupcakearmy/cryptgeon",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cryptgeon/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "create-note": "view",
+      "send-encrypted-text": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "yopass",
+    "storeId": "8852c501-2dd9-4231-9fa8-051778fc4155",
+    "storeUrl": "https://www.raycast.com/ricoberger/yopass",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/yopass/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "encryptmessage": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fathom",
+    "storeId": "0006f5d8-cc39-4c65-a834-e6b2abbaaaa6",
+    "storeUrl": "https://www.raycast.com/chrismessina/fathom",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fathom/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-meetings": "view",
+      "search-team-members": "view"
+    },
+    "aiToolsNotPorted": [
+      "list-meetings",
+      "get-meeting-details",
+      "list-team-members"
+    ]
+  },
+  {
+    "slug": "glossary",
+    "storeId": "78928547-b023-4ad9-b2f9-d2ea750a848f",
+    "storeUrl": "https://www.raycast.com/javierarce/glossary",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/glossary/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-in-the-glossary": "view",
+      "insert-term": "view",
+      "import-terms": "view",
+      "export-terms": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "musicbrainz",
+    "storeId": "3ae76b4f-922f-436a-82a4-16800d5301bd",
+    "storeUrl": "https://www.raycast.com/mike182uk/musicbrainz",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/musicbrainz/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "yasb",
+    "storeId": "1a9b04f5-259d-4a65-a2bc-549cbcdb3a36",
+    "storeUrl": "https://www.raycast.com/Deviljin112/yasb",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/yasb/",
+    "upstreamPlatforms": [
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "start": "no-view",
+      "stop": "no-view",
+      "reload": "no-view",
+      "update": "no-view",
+      "version": "view",
+      "enable-autostart": "no-view",
+      "disable-autostart": "no-view",
+      "show-bar": "no-view",
+      "hide-bar": "no-view",
+      "toggle-bar": "no-view",
+      "toggle-widget": "no-view",
+      "monitor-information": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cache-control-builder",
+    "storeId": "a2f9f78d-f347-4f31-8a5b-2e917d08acac",
+    "storeUrl": "https://www.raycast.com/rkusa/cache-control-builder",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cache-control-builder/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "openfortivpn",
+    "storeId": "28818422-dfda-4c22-b866-dc3dd3c3d699",
+    "storeUrl": "https://www.raycast.com/rafalpetryka/openfortivpn",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/openfortivpn/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "connect": "view",
+      "disconnect": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "braid",
+    "storeId": "af001de2-6cda-4134-aa14-93f8d661baa3",
+    "storeUrl": "https://www.raycast.com/felixhabib/braid",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/braid/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-docs": "view",
+      "search-iconography": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lichess-org",
+    "storeId": "82c163b9-9118-4516-9687-9adc31833265",
+    "storeUrl": "https://www.raycast.com/ftonato/lichess-org",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lichess-org/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "no-view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

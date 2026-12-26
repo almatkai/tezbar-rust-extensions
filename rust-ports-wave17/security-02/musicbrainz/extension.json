@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.musicbrainz",
+  "slug": "musicbrainz",
+  "name": "MusicBrainz",
+  "version": "0.1.0",
+  "description": "Look up artists, releases, recordings, labels and works in the open music encyclopedia MusicBrainz, with track lists, covers and ids to copy.",
+  "author": "mike182uk",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/musicbrainz/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search",
+      "title": "Search MusicBrainz",
+      "description": "Search by name, or paste a MusicBrainz address or id",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.musicbrainz:search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.musicbrainz",
+    "3ae76b4f-922f-436a-82a4-16800d5301bd"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

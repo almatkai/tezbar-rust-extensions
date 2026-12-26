@@ -1,0 +1,159 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.smart-reply",
+  "slug": "smart-reply",
+  "name": "Smart Reply - AI-Powered Multilingual Response Generator",
+  "version": "0.1.0",
+  "description": "Translates the message you have selected and writes an answer to it in the same language, in the tone and with the points you ask for. Works with your OpenAI key.",
+  "author": "kawamataryo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/smart-reply/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "generate-reply",
+      "title": "Generate Reply",
+      "description": "Writes an answer to the message you have selected",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.smart-reply:generate-reply",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "openAIApiKey",
+      "type": "password",
+      "required": true,
+      "title": "OpenAI API Key",
+      "description": "A key from platform.openai.com. It pays for the translations and answers"
+    },
+    {
+      "name": "targetLanguage",
+      "type": "dropdown",
+      "required": true,
+      "default": "ja",
+      "title": "Target Language",
+      "description": "Your own language: messages are translated into it",
+      "data": [
+        {
+          "title": "🇯🇵 Japanese",
+          "value": "ja"
+        },
+        {
+          "title": "🇺🇸 English",
+          "value": "en"
+        },
+        {
+          "title": "🇫🇷 French",
+          "value": "fr"
+        },
+        {
+          "title": "🇪🇸 Spanish",
+          "value": "es"
+        },
+        {
+          "title": "🇩🇪 German",
+          "value": "de"
+        },
+        {
+          "title": "🇮🇹 Italian",
+          "value": "it"
+        },
+        {
+          "title": "🇨🇳 Chinese",
+          "value": "zh"
+        },
+        {
+          "title": "🇰🇷 Korean",
+          "value": "ko"
+        },
+        {
+          "title": "🇵🇹 Portuguese",
+          "value": "pt"
+        },
+        {
+          "title": "🇷🇺 Russian",
+          "value": "ru"
+        },
+        {
+          "title": "🇳🇱 Dutch",
+          "value": "nl"
+        },
+        {
+          "title": "🇻🇳 Vietnamese",
+          "value": "vi"
+        },
+        {
+          "title": "🇹🇭 Thai",
+          "value": "th"
+        },
+        {
+          "title": "🇮🇩 Indonesian",
+          "value": "id"
+        }
+      ]
+    },
+    {
+      "name": "defaultTone",
+      "type": "dropdown",
+      "required": false,
+      "default": "formal",
+      "title": "Default Tone",
+      "description": "Set the default tone for replies",
+      "data": [
+        {
+          "title": "🎩 Formal",
+          "value": "formal"
+        },
+        {
+          "title": "😊 Casual",
+          "value": "casual"
+        }
+      ]
+    },
+    {
+      "name": "defaultStyle",
+      "type": "dropdown",
+      "required": false,
+      "default": "natural",
+      "title": "Default Translation Style",
+      "description": "Set the default translation style",
+      "data": [
+        {
+          "title": "🌿 Natural",
+          "value": "natural"
+        },
+        {
+          "title": "📝 Literal",
+          "value": "literal"
+        },
+        {
+          "title": "💫 Simple",
+          "value": "simple"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.smart-reply",
+    "04407832-bfe2-4bf2-9d1c-9cdb4ee88cf2"
+  ],
+  "capabilities": ["clipboard.write", "navigation.popToRoot", "selection.read", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

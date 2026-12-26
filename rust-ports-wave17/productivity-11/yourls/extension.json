@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.yourls",
+  "slug": "yourls",
+  "name": "YOURLS Link Shortener",
+  "version": "0.1.0",
+  "description": "Create short links with your self-hosted YOURLS shortener and list your links with click stats.",
+  "author": "firhan_ramadhan",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/yourls/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-links",
+      "title": "List Shortened Links",
+      "subtitle": "YOURLS",
+      "description": "List all your shortened links with stats",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.yourls:list-links",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "shorten-link",
+      "title": "Create Shortened Link",
+      "subtitle": "YOURLS",
+      "description": "Create a shortened link",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.yourls:shorten-link",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "api",
+      "type": "textfield",
+      "required": true,
+      "title": "YOURLS API URL",
+      "description": "The full address of yourls-api.php on your server. With http:// instead of https:// the signature travels unprotected.",
+      "placeholder": "https://example.com/yourls-api.php"
+    },
+    {
+      "name": "signature",
+      "type": "password",
+      "required": true,
+      "title": "YOURLS Signature",
+      "description": "The secret signature token from the Tools page of your YOURLS server",
+      "placeholder": "Paste your signature token"
+    }
+  ],
+  "replaces": [
+    "raycast.yourls",
+    "607b94fd-312a-4b65-8c91-8b85b53a655b"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

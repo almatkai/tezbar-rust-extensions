@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.mochi",
+  "slug": "mochi",
+  "name": "Mochi",
+  "version": "0.1.0",
+  "description": "Create Mochi flashcards in any of your Mochi decks, filling in each deck's card fields.",
+  "author": "kawamataryo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/mochi/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "createCard",
+      "title": "Create Card",
+      "subtitle": "Mochi",
+      "description": "Create flashcard",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.mochi:createCard",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "Your API key from the account settings of Mochi. Mochi offers the API to paying accounts.",
+      "placeholder": "Paste your API key"
+    }
+  ],
+  "replaces": [
+    "raycast.mochi",
+    "a490b5f1-c450-4cd4-9b8e-0894b636e393"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rize-io-sessions",
+  "slug": "rize-io-sessions",
+  "name": "Rize.io Sessions",
+  "version": "0.1.0",
+  "description": "Start a focus, meeting or break session in Rize, make it longer or end it.",
+  "author": "sdquinn",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rize-io-sessions/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "start-session",
+      "title": "Start Session",
+      "subtitle": "Rize.io",
+      "description": "Choose a kind of session and how long it takes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.rize-io-sessions:start-session", "recommendation": 0 }
+    },
+    {
+      "name": "stop-session",
+      "title": "Stop Session",
+      "subtitle": "Rize.io",
+      "description": "End the session that is running.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.rize-io-sessions:stop-session", "recommendation": 0 }
+    },
+    {
+      "name": "extend-session",
+      "title": "Extend Session",
+      "subtitle": "Rize.io",
+      "description": "Give the running session more time.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.rize-io-sessions:extend-session", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "Rize.io API Key",
+      "description": "Make one in Rize under Settings > API."
+    }
+  ],
+  "replaces": ["raycast.rize-io-sessions", "60cb85f0-f5c3-4abc-ac3e-afd806b8772e"],
+  "capabilities": ["shell.open", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lgtmeow",
+  "slug": "lgtmeow",
+  "name": "LGTMeow",
+  "version": "0.1.0",
+  "description": "Approve code reviews with a cat: copy an LGTM picture as Markdown.",
+  "author": "snaka",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lgtmeow/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "choose-lgtm-image",
+      "title": "Search LGTMeow Images",
+      "description": "Pick a cat picture and copy it as Markdown",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.lgtmeow:choose-lgtm-image",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.lgtmeow",
+    "5a435464-d3ed-4eba-83ee-18c7dd7f21ef"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

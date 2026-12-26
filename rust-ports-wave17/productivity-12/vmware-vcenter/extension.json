@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.vmware-vcenter",
+  "slug": "vmware-vcenter",
+  "name": "VMware VCenter",
+  "version": "0.1.0",
+  "description": "See the machines, hosts, networks and datastores of your vCenter servers, switch machines on and off, and open their console or remote desktop.",
+  "author": "massimiliano_pasquini",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/vmware-vcenter/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "vm",
+      "title": "Virtual Machines",
+      "subtitle": "vCenter",
+      "description": "Find a machine, see its details and control its power.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.vmware-vcenter:vm", "recommendation": 0 }
+    },
+    {
+      "name": "host",
+      "title": "Hosts",
+      "subtitle": "vCenter",
+      "description": "See the hosts and whether they are on.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.vmware-vcenter:host", "recommendation": 0 }
+    },
+    {
+      "name": "network",
+      "title": "Networks",
+      "subtitle": "vCenter",
+      "description": "See the networks of your servers.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.vmware-vcenter:network", "recommendation": 0 }
+    },
+    {
+      "name": "datastore",
+      "title": "Datastores",
+      "subtitle": "vCenter",
+      "description": "See the datastores and how much space is left.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.vmware-vcenter:datastore", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "certificate",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "label": "Check Server Certificates",
+      "description": "Keep this on. When it is off, any certificate is accepted from the vCenter servers you added, so somebody in between could pose as the server and read your password."
+    }
+  ],
+  "replaces": ["raycast.vmware-vcenter", "3731419b-5b27-4ed2-a425-fb571db0be0d"],
+  "capabilities": ["shell.open", "clipboard.write", "dialog.confirm", "settings.open", "apps.list"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cryptgeon",
+  "slug": "cryptgeon",
+  "name": "cryptgeon",
+  "version": "0.1.0",
+  "description": "Encrypt a text or files on this computer, store them on a Cryptgeon server and share a link that stops working after a number of views or minutes.",
+  "author": "cupcakearmy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cryptgeon/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "create-note",
+      "title": "Create Note",
+      "subtitle": "cryptgeon",
+      "description": "Encrypt a text or files and copy the link",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.cryptgeon:create-note",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "send-encrypted-text",
+      "title": "Send Encrypted Text",
+      "subtitle": "cryptgeon",
+      "description": "Encrypt a text that can be opened once and copy the link",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "text",
+          "placeholder": "Text",
+          "type": "text",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.cryptgeon:send-encrypted-text",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "server",
+      "type": "textfield",
+      "required": true,
+      "default": "https://cryptgeon.org",
+      "title": "Server",
+      "description": "Address of the Cryptgeon server (version 2) that keeps the encrypted notes"
+    }
+  ],
+  "replaces": [
+    "raycast.cryptgeon",
+    "116e2f26-df4d-4da9-82aa-b470d09db5f4"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

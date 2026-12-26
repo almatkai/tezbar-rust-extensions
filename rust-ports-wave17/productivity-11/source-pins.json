@@ -1,0 +1,165 @@
+[
+  {
+    "slug": "pipedrive",
+    "storeId": "9620b937-3535-40f6-a333-873f08e494b5",
+    "storeUrl": "https://www.raycast.com/ahp/pipedrive",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pipedrive/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "add-contact": "view",
+      "add-deal": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "attio",
+    "storeId": "813826ae-cca5-48e3-bcd6-ac08ea55dbe2",
+    "storeUrl": "https://www.raycast.com/xmok/attio",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/attio/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "lists": "view",
+      "members-and-teams": "view",
+      "notes": "view",
+      "objects": "view",
+      "people": "view",
+      "companies": "view",
+      "deals": "view",
+      "create-person": "view",
+      "create-company": "view",
+      "create-deal": "view",
+      "tasks": "view",
+      "my-tasks": "view",
+      "webhooks": "view"
+    },
+    "aiToolsNotPorted": [
+      "search-records",
+      "create-person",
+      "create-company",
+      "create-deal"
+    ]
+  },
+  {
+    "slug": "mochi",
+    "storeId": "a490b5f1-c450-4cd4-9b8e-0894b636e393",
+    "storeUrl": "https://www.raycast.com/kawamataryo/mochi",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/mochi/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "createCard": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rebrandly",
+    "storeId": "d5e1a70a-328e-4b39-91b3-8bf4420dabda",
+    "storeUrl": "https://www.raycast.com/grikomsn/rebrandly",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rebrandly/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "rebrandly": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "cloudflare-email-routing",
+    "storeId": "18ba3f00-8383-4903-848c-0901ca33e352",
+    "storeUrl": "https://www.raycast.com/erayack/cloudflare-email-routing",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/cloudflare-email-routing/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-aliases": "view",
+      "create-alias": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "yourls",
+    "storeId": "607b94fd-312a-4b65-8c91-8b85b53a655b",
+    "storeUrl": "https://www.raycast.com/firhan_ramadhan/yourls",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/yourls/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "list-links": "view",
+      "shorten-link": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "split-video-scenes",
+    "storeId": "006d6511-31dd-41eb-ac7b-2f3306b8eeec",
+    "storeUrl": "https://www.raycast.com/xmorse/split-video-scenes",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/split-video-scenes/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "zendesk",
+    "storeId": "7f3d16ef-8e78-4509-86fc-62c5500e255f",
+    "storeUrl": "https://www.raycast.com/cpenned/zendesk",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/zendesk/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "search-zendesk-support-center": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "translate-send-webpage-to-reader",
+    "storeId": "6e7eef68-0215-4228-a892-2aaea52337e0",
+    "storeUrl": "https://www.raycast.com/jasonjiong/translate-send-webpage-to-reader",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/translate-send-webpage-to-reader/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "translate-send-webpage-to-Reader": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "escape-regexp-characters",
+    "storeId": "9f0b5e91-9dbb-47b7-a2be-4666a0ffad19",
+    "storeUrl": "https://www.raycast.com/HerbertLu/escape-regexp-characters",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/escape-regexp-characters/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "escape-regexp-characters": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

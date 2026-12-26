@@ -1,0 +1,1040 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jetpack-commands",
+  "slug": "jetpack-commands",
+  "name": "Jetpack Commands",
+  "version": "0.1.0",
+  "description": "Jump to any page of your WordPress.com and Jetpack sites, clear caches and manage SSH access.",
+  "author": "Automattic_Inc",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/jetpack-commands/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "add-new-site",
+      "title": "Add New Site",
+      "subtitle": "Jetpack Commands",
+      "description": "Start a WordPress.com site",
+      "mode": "no-view",
+      "keywords": [
+        "create site"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:add-new-site",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import-site",
+      "title": "Import Site",
+      "subtitle": "Jetpack Commands",
+      "description": "Move a WordPress site to WordPress.com",
+      "mode": "no-view",
+      "keywords": [
+        "migrate site"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:import-site",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-my-profile",
+      "title": "Open My Profile",
+      "subtitle": "Jetpack Commands",
+      "description": "Open your WordPress.com profile",
+      "mode": "no-view",
+      "keywords": [
+        "account",
+        "profile",
+        "display name"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-my-profile",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-reader",
+      "title": "Open Reader",
+      "subtitle": "Jetpack Commands",
+      "description": "Read the blogs you follow",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-reader",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-account-settings",
+      "title": "Open Account Settings",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the settings of your WordPress.com account",
+      "mode": "no-view",
+      "keywords": [
+        "profile",
+        "email",
+        "language",
+        "color scheme"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-account-settings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-my-purchases",
+      "title": "View My Purchases",
+      "subtitle": "Jetpack Commands",
+      "description": "See your plans and purchases",
+      "mode": "no-view",
+      "keywords": [
+        "manage purchases",
+        "billing history",
+        "credit card",
+        "payment methods",
+        "subscriptions",
+        "upgrades"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:view-my-purchases",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-my-sites",
+      "title": "View My Sites",
+      "subtitle": "Jetpack Commands",
+      "description": "See all your sites",
+      "mode": "no-view",
+      "keywords": [
+        "manage sites",
+        "sites dashboard"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:view-my-sites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-jetpack",
+      "title": "Add Jetpack To Self-Hosted Site",
+      "subtitle": "Jetpack Commands",
+      "description": "Link a site you host yourself",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:add-jetpack",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-domains",
+      "title": "Manage Domains",
+      "subtitle": "Jetpack Commands",
+      "description": "See and set up your domains",
+      "mode": "no-view",
+      "keywords": [
+        "dns",
+        "domain mapping",
+        "domain registration",
+        "domain transfer",
+        "email forwarding",
+        "nameservers",
+        "subdomains",
+        "whois"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-domains",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-dns-records",
+      "title": "Manage DNS Records",
+      "subtitle": "Jetpack Commands",
+      "description": "Edit the DNS records of a site",
+      "mode": "view",
+      "keywords": [
+        "cname",
+        "mx",
+        "txt"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-dns-records",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-site-dashboard",
+      "title": "Open Site Dashboard",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the dashboard of a site",
+      "mode": "view",
+      "keywords": [
+        "admin",
+        "wp-admin"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-site-dashboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-stats",
+      "title": "Open Jetpack Stats",
+      "subtitle": "Jetpack Commands",
+      "description": "See the visitors of a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-stats",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "register-domain",
+      "title": "Register Domain",
+      "subtitle": "Jetpack Commands",
+      "description": "Find and buy a domain",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:register-domain",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-activity-log",
+      "title": "Open Activity Log",
+      "subtitle": "Jetpack Commands",
+      "description": "See what happened on a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-activity-log",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-backups",
+      "title": "Open Jetpack Backup",
+      "subtitle": "Jetpack Commands",
+      "description": "See the backups of a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-backups",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-jetpack-scan",
+      "title": "Open Jetpack Scan",
+      "subtitle": "Jetpack Commands",
+      "description": "See the security scan of a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-jetpack-scan",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-jetpack-social",
+      "title": "Open Jetpack Social",
+      "subtitle": "Jetpack Commands",
+      "description": "See where a site shares its posts",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-jetpack-social",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-site-monitoring-metrics",
+      "title": "Open Site Monitoring Metrics",
+      "subtitle": "Jetpack Commands",
+      "description": "See how fast a site answers",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-site-monitoring-metrics",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-php-logs",
+      "title": "Open PHP Logs",
+      "subtitle": "Jetpack Commands",
+      "description": "See the PHP messages of a site",
+      "mode": "view",
+      "keywords": [
+        "error logs",
+        "fatal errors",
+        "php errors",
+        "php warnings"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-php-logs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-phpmyadmin",
+      "title": "Open Database in PhpMyAdmin",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the database of a site",
+      "mode": "view",
+      "keywords": [
+        "database",
+        "mysql",
+        "phpMyAdmin"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-phpmyadmin",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-web-server-logs",
+      "title": "Open Web Server Logs",
+      "subtitle": "Jetpack Commands",
+      "description": "See the requests a site received",
+      "mode": "view",
+      "keywords": [
+        "access logs",
+        "apache logs",
+        "nginx logs",
+        "request logs"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-web-server-logs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-hosting-configuration",
+      "title": "Manage Hosting Configuration",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the hosting settings of a site",
+      "mode": "view",
+      "keywords": [
+        "admin interface style",
+        "cache",
+        "database",
+        "global edge cache",
+        "hosting",
+        "mysql",
+        "phpMyAdmin",
+        "php version",
+        "sftp/ssh credentials",
+        "staging sites",
+        "wp-cli"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-hosting-configuration",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-staging-sites",
+      "title": "Manage Staging Sites",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the test copies of a site",
+      "mode": "view",
+      "keywords": [
+        "add staging site",
+        "create staging site",
+        "delete staging site",
+        "sync staging site"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-staging-sites",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "change-php-version",
+      "title": "Change PHP Version",
+      "subtitle": "Jetpack Commands",
+      "description": "Choose the PHP version of a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:change-php-version",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-cache-settings",
+      "title": "Manage Cache Settings",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the cache settings of a site",
+      "mode": "view",
+      "keywords": [
+        "clear cache",
+        "disable cache",
+        "enable cache",
+        "global edge cache",
+        "purge cache"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-cache-settings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "change-admin-interface-style",
+      "title": "Change Admin Interface Style",
+      "subtitle": "Jetpack Commands",
+      "description": "Choose how the admin pages of a site look",
+      "mode": "view",
+      "keywords": [
+        "wp-admin"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:change-admin-interface-style",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-ssh-credentials",
+      "title": "Open SFTP/SSH Credentials",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the page with the SFTP and SSH access of a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-ssh-credentials",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "copy-ssh-connection",
+      "title": "Copy SSH/SFTP Connection String",
+      "subtitle": "Jetpack Commands",
+      "description": "Copy the user and server for an SSH connection to a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:copy-ssh-connection",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "reset-ssh-password",
+      "title": "Reset SSH/SFTP Password",
+      "subtitle": "Jetpack Commands",
+      "description": "Get a new SSH and SFTP password for a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:reset-ssh-password",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-posts",
+      "title": "Manage Posts",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the posts of a site",
+      "mode": "view",
+      "keywords": [
+        "edit posts",
+        "delete posts"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-posts",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-pages",
+      "title": "Manage Pages",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the pages of a site",
+      "mode": "view",
+      "keywords": [
+        "edit pages",
+        "delete pages"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-pages",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-comments",
+      "title": "Manage Comments",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the comments of a site",
+      "mode": "view",
+      "keywords": [
+        "edit comments",
+        "delete comments"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-comments",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "view-media-uploads",
+      "title": "View Media Uploads",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the media library of a site",
+      "mode": "view",
+      "keywords": [
+        "manage uploads"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:view-media-uploads",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "upload-media",
+      "title": "Upload Media",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the page to add pictures and files to a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:upload-media",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-themes",
+      "title": "Manage Themes",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the themes of a site",
+      "mode": "view",
+      "keywords": [
+        "activate theme",
+        "delete theme",
+        "install theme"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-themes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "install-theme",
+      "title": "Install Theme",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the page to add a theme to a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:install-theme",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-plugins",
+      "title": "Manage Plugins",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the plugins of a site",
+      "mode": "view",
+      "keywords": [
+        "activate plugin",
+        "deactivate plugin",
+        "delete plugin",
+        "install plugin",
+        "update plugin"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-plugins",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "install-plugin",
+      "title": "Install Plugin",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the page to add a plugin to a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:install-plugin",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-users",
+      "title": "Manage Users",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the users of a site",
+      "mode": "view",
+      "keywords": [
+        "add user",
+        "delete user",
+        "edit user",
+        "remove user",
+        "update user"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:manage-users",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-general-settings",
+      "title": "Open General Settings",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the general settings of a site",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:open-general-settings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-new-post",
+      "title": "Add New Post",
+      "subtitle": "Jetpack Commands",
+      "description": "Write a post for a site",
+      "mode": "view",
+      "keywords": [
+        "create post",
+        "write post"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:add-new-post",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-new-page",
+      "title": "Add New Page",
+      "subtitle": "Jetpack Commands",
+      "description": "Write a page for a site",
+      "mode": "view",
+      "keywords": [
+        "create page",
+        "write page"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:add-new-page",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-new-user",
+      "title": "Add New User",
+      "subtitle": "Jetpack Commands",
+      "description": "Open the page to add a user to a site",
+      "mode": "view",
+      "keywords": [
+        "create user",
+        "invite user"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:add-new-user",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "disable-global-edge-cache",
+      "title": "Disable Edge Cache",
+      "subtitle": "Jetpack Commands",
+      "description": "Turn off the edge cache of a site",
+      "mode": "view",
+      "keywords": [
+        "disable cache",
+        "disable edge cache"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:disable-global-edge-cache",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "enable-global-edge-cache",
+      "title": "Enable Edge Cache",
+      "subtitle": "Jetpack Commands",
+      "description": "Turn on the edge cache of a site",
+      "mode": "view",
+      "keywords": [
+        "enable cache",
+        "enable edge cache"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:enable-global-edge-cache",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "clear-cache",
+      "title": "Clear Cache",
+      "subtitle": "Jetpack Commands",
+      "description": "Empty the cache of a site",
+      "mode": "view",
+      "keywords": [
+        "clear edge cache",
+        "purge edge cache",
+        "purge cache"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.jetpack-commands:clear-cache",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": false,
+      "title": "Client ID",
+      "description": "Client ID of an application you register at developer.wordpress.com/apps. The commands that list your sites need it.",
+      "placeholder": "Client ID"
+    },
+    {
+      "name": "clientSecret",
+      "type": "password",
+      "required": false,
+      "title": "Client Secret",
+      "description": "Client secret of the same application",
+      "placeholder": "Client secret"
+    },
+    {
+      "name": "redirectUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "http://localhost/callback",
+      "title": "Redirect Address",
+      "description": "The redirect URL you entered for the application. After the sign-in you copy the address of the page from the browser.",
+      "placeholder": "http://localhost/callback"
+    }
+  ],
+  "replaces": [
+    "raycast.jetpack-commands",
+    "d4ad5936-5055-4f57-aff2-1eec456c9f22"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

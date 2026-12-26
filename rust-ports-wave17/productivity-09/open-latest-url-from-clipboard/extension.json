@@ -1,0 +1,100 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.open-latest-url-from-clipboard",
+  "slug": "open-latest-url-from-clipboard",
+  "name": "Open Latest URL from Clipboard",
+  "version": "0.1.0",
+  "description": "Opens the web address you copied last, or the one you have selected, in your browser.",
+  "author": "pernielsentikaer",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/open-latest-url-from-clipboard/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "open-latest-url-from-clipboard",
+      "title": "Open Latest URL from Clipboard",
+      "description": "Opens the web address in the text you copied last",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "allowHttp",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Protocols to open",
+          "label": "HTTP",
+          "description": "Opens addresses that start with http://"
+        },
+        {
+          "name": "allowHttps",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "HTTPS",
+          "description": "Opens addresses that start with https://"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.open-latest-url-from-clipboard:open-latest-url-from-clipboard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "open-selected-url",
+      "title": "Open Selected URL",
+      "description": "Opens the web address you have selected in the app in front",
+      "mode": "no-view",
+      "preferences": [
+        {
+          "name": "allowHttp",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Protocols to open",
+          "label": "HTTP",
+          "description": "Opens addresses that start with http://"
+        },
+        {
+          "name": "allowHttps",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "label": "HTTPS",
+          "description": "Opens addresses that start with https://"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.open-latest-url-from-clipboard:open-selected-url",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.open-latest-url-from-clipboard",
+    "36dcee17-9be6-4a4d-8a1d-dd2c33368964"
+  ],
+  "capabilities": ["clipboard.read", "selection.read", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "slug": "myanimelist-search",
+    "storeId": "6875a9df-8b45-4db7-acd7-323ddef136e4",
+    "storeUrl": "https://www.raycast.com/luknl/myanimelist-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/myanimelist-search/",
+    "upstreamPlatforms": [
+      "Windows",
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view",
+      "manage-watchlist": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jetpack-commands",
+    "storeId": "d4ad5936-5055-4f57-aff2-1eec456c9f22",
+    "storeUrl": "https://www.raycast.com/Automattic_Inc/jetpack-commands",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jetpack-commands/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "add-new-site": "no-view",
+      "import-site": "no-view",
+      "open-my-profile": "no-view",
+      "open-reader": "no-view",
+      "open-account-settings": "no-view",
+      "view-my-purchases": "no-view",
+      "view-my-sites": "no-view",
+      "add-jetpack": "no-view",
+      "manage-domains": "no-view",
+      "manage-dns-records": "view",
+      "open-site-dashboard": "view",
+      "open-stats": "view",
+      "register-domain": "no-view",
+      "open-activity-log": "view",
+      "open-backups": "view",
+      "open-jetpack-scan": "view",
+      "open-jetpack-social": "view",
+      "open-site-monitoring-metrics": "view",
+      "open-php-logs": "view",
+      "open-phpmyadmin": "view",
+      "open-web-server-logs": "view",
+      "manage-hosting-configuration": "view",
+      "manage-staging-sites": "view",
+      "change-php-version": "view",
+      "manage-cache-settings": "view",
+      "change-admin-interface-style": "view",
+      "open-ssh-credentials": "view",
+      "copy-ssh-connection": "view",
+      "reset-ssh-password": "view",
+      "manage-posts": "view",
+      "manage-pages": "view",
+      "manage-comments": "view",
+      "view-media-uploads": "view",
+      "upload-media": "view",
+      "manage-themes": "view",
+      "install-theme": "view",
+      "manage-plugins": "view",
+      "install-plugin": "view",
+      "manage-users": "view",
+      "open-general-settings": "view",
+      "add-new-post": "view",
+      "add-new-page": "view",
+      "add-new-user": "view",
+      "disable-global-edge-cache": "view",
+      "enable-global-edge-cache": "view",
+      "clear-cache": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "jules-agents",
+    "storeId": "1453bd1c-66ba-4953-b968-97be6abfc19a",
+    "storeUrl": "https://www.raycast.com/iHildy/jules-agents",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/jules-agents/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "launch-session": "view",
+      "list-sessions": "view",
+      "list-sources": "view",
+      "menu-bar": "menu-bar"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "skyscanner-flights",
+    "storeId": "b4d6ed4e-ab73-4d1b-ad53-4c13cbbbd1ed",
+    "storeUrl": "https://www.raycast.com/ayushtom/skyscanner-flights",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/skyscanner-flights/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search-flights": "view",
+      "search-flights-manual": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "fmhy-search",
+    "storeId": "626ef38e-1e63-4bcf-9b23-7e7802665073",
+    "storeUrl": "https://www.raycast.com/akshit_mehta/fmhy-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/fmhy-search/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "search": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "rateyourmusic-search",
+    "storeId": "e64a933c-5d24-478d-9e6e-9ef0cec12d0e",
+    "storeUrl": "https://www.raycast.com/leepyd/rateyourmusic-search",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/rateyourmusic-search/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "rym-search": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "clippyx",
+    "storeId": "9e3fdf5e-b590-40b9-9bc3-d2c1b8bbf7ab",
+    "storeUrl": "https://www.raycast.com/0ssamaak0/clippyx",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/clippyx/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "caption": "view",
+      "text": "view",
+      "similar": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "lgtmeow",
+    "storeId": "5a435464-d3ed-4eba-83ee-18c7dd7f21ef",
+    "storeUrl": "https://www.raycast.com/snaka/lgtmeow",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/lgtmeow/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "choose-lgtm-image": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.translate-send-webpage-to-reader",
+  "slug": "translate-send-webpage-to-reader",
+  "name": "Translate and Send Webpage to Reader",
+  "version": "0.1.0",
+  "description": "Translate the web page in your browser with the AI of Tezbar and save the article to Readwise Reader.",
+  "author": "jasonjiong",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/translate-send-webpage-to-reader/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "translate-send-webpage-to-Reader",
+      "title": "Translate and Send Webpage to Reader",
+      "description": "Read the page in the front browser window, translate it, and save it to Later in Reader",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.translate-send-webpage-to-reader:translate-send-webpage-to-Reader",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "readwiseToken",
+      "type": "password",
+      "required": true,
+      "title": "Readwise Token",
+      "description": "Your access token from readwise.io/access_token",
+      "placeholder": "Paste your access token"
+    },
+    {
+      "name": "autoTranslate",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Translate Webpage",
+      "label": "Auto translate to target language",
+      "description": "Whether to automatically translate webpage content"
+    },
+    {
+      "name": "targetLanguage",
+      "type": "textfield",
+      "required": false,
+      "default": "Chinese",
+      "title": "Target Language",
+      "description": "The target language to translate to (e.g., Chinese, French)",
+      "placeholder": "Chinese"
+    }
+  ],
+  "replaces": [
+    "raycast.translate-send-webpage-to-reader",
+    "6e7eef68-0215-4228-a892-2aaea52337e0"
+  ],
+  "capabilities": [
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

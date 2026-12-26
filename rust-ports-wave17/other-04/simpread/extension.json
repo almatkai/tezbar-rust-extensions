@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.simpread",
+  "slug": "simpread",
+  "name": "SimpRead",
+  "version": "0.1.0",
+  "description": "Search and open your saved articles in SimpRead Unreader.",
+  "author": "kenshin",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/simpread/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "sr",
+      "title": "Browse Posts",
+      "subtitle": "SimpRead",
+      "description": "Look through the articles you saved, with your notes.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.simpread:sr",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "path",
+      "type": "textfield",
+      "required": true,
+      "title": "SimpRead Config Path",
+      "description": "Where your simpread_config.json is. The file is only read."
+    }
+  ],
+  "replaces": [
+    "raycast.simpread",
+    "d41f9987-38db-4cdb-a421-79d3e168b450"
+  ],
+  "capabilities": ["settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

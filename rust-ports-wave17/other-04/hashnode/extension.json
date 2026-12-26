@@ -1,0 +1,135 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.hashnode",
+  "slug": "hashnode",
+  "name": "Hashnode",
+  "version": "0.1.0",
+  "description": "Read recent Hashnode stories, search your own stories, and open a new draft story.",
+  "author": "dpnick",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/hashnode/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "featured",
+      "title": "Read Featured",
+      "subtitle": "Hashnode",
+      "description": "Open the feed of Hashnode, which no longer offers its featured posts to other apps.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hashnode:featured",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "best",
+      "title": "Read Relevant",
+      "subtitle": "Hashnode",
+      "description": "Open the feed of Hashnode, which no longer offers its relevant posts to other apps.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hashnode:best",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "new",
+      "title": "Read Recent",
+      "subtitle": "Hashnode",
+      "description": "See the newest posts on Hashnode.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hashnode:new",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "new_story",
+      "title": "Create Draft Story",
+      "subtitle": "Hashnode",
+      "description": "Start a new post in the browser.",
+      "mode": "no-view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hashnode:new_story",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my_stories",
+      "title": "Get My Stories",
+      "subtitle": "Hashnode",
+      "description": "See the posts you published.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.hashnode:my_stories",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "token",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Create a personal access token in the developer settings of Hashnode. Hashnode may ask for its Pro plan.",
+      "placeholder": "Enter your Hashnode token."
+    },
+    {
+      "name": "username",
+      "type": "textfield",
+      "required": true,
+      "title": "Username",
+      "description": "Your name on Hashnode, without the @. It finds your own posts.",
+      "placeholder": "Enter your Hashnode username."
+    }
+  ],
+  "replaces": [
+    "raycast.hashnode",
+    "de8340e1-5c59-4706-94f6-bcaf29ad4f85"
+  ],
+  "capabilities": ["clipboard.write", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

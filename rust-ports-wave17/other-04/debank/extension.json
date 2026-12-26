@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.debank",
+  "slug": "debank",
+  "name": "debank",
+  "version": "0.1.0",
+  "description": "Look up crypto wallet balances, tokens and protocols for any address with the DeBank API, and save favorite addresses.",
+  "author": "Yukai",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/debank/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Show Account Balances",
+      "subtitle": "DeBank",
+      "description": "See what a public wallet address holds.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.debank:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "accessKey",
+      "type": "password",
+      "required": true,
+      "title": "DeBank Access Key",
+      "description": "Create one in DeBank Cloud (cloud.debank.com). It only reads public data."
+    }
+  ],
+  "replaces": [
+    "raycast.debank",
+    "5059d911-a1b0-4d40-aca0-47b3e6147fae"
+  ],
+  "capabilities": ["dialog.confirm", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

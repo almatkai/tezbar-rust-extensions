@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.masscode",
+  "slug": "masscode",
+  "name": "massCode",
+  "version": "0.1.0",
+  "description": "Search the snippets of the massCode app on this computer, look at their code and copy it.",
+  "author": "antonreshetov",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/masscode/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "index",
+      "title": "MassCode Assistant",
+      "description": "Find a snippet and copy it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.masscode:index", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "port",
+      "type": "textfield",
+      "required": false,
+      "default": "4321",
+      "title": "massCode API Port",
+      "description": "The port shown in massCode under Preferences > API.",
+      "placeholder": "4321"
+    },
+    {
+      "name": "token",
+      "type": "password",
+      "required": false,
+      "title": "massCode API Token",
+      "description": "Turn on API integrations in massCode under Preferences > API and make a token there.",
+      "placeholder": "mc_..."
+    },
+    {
+      "name": "enableMockData",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Enable Mock Data",
+      "label": "Show example snippets instead of your own",
+      "description": "Lets you look around without the massCode app."
+    }
+  ],
+  "replaces": ["raycast.masscode", "bfb02d3c-4d54-4114-8b03-e696c3d3a462"],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

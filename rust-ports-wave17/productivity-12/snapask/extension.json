@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.snapask",
+  "slug": "snapask",
+  "name": "SnapAsk",
+  "version": "0.1.0",
+  "description": "Ask one question and get a short answer from OpenAI, or from any service that works the same way, with your own key.",
+  "author": "renzo",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/snapask/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "snap-ask",
+      "title": "SnapAsk",
+      "description": "Ask an AI model one question.",
+      "mode": "view",
+      "arguments": [
+        { "name": "query", "type": "text", "description": "Your question", "placeholder": "Ask Anything..." }
+      ],
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.snapask:snap-ask", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "The key of your AI service. It is sent only to the base URL below."
+    },
+    {
+      "name": "baseURL",
+      "type": "textfield",
+      "required": false,
+      "title": "Base URL",
+      "description": "Where your AI service answers. Leave it empty for OpenAI.",
+      "placeholder": "https://api.openai.com/v1/"
+    },
+    {
+      "name": "model",
+      "type": "textfield",
+      "required": true,
+      "default": "gpt-6-luna",
+      "title": "LLM Model",
+      "description": "The name of the model, as your AI service writes it."
+    }
+  ],
+  "replaces": ["raycast.snapask", "54b70162-aab1-490c-be99-9b87c3063ea4"],
+  "capabilities": ["shell.open", "clipboard.write", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,56 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.ray-boop",
+  "slug": "ray-boop",
+  "name": "Ray Boop",
+  "version": "0.1.0",
+  "description": "A hundred small tools for text, after the scripts of Boop: format JSON, decode Base64, sort lines, change the case and more. They work on the selected text or the clipboard.",
+  "author": "nathan_schwermann",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/ray-boop/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "boop-scripts",
+      "title": "Ray Boop",
+      "description": "Pick a script for the selected text, or for the text you copied",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "showPreview",
+          "type": "checkbox",
+          "required": false,
+          "default": true,
+          "title": "Show Preview",
+          "label": "Show Preview",
+          "description": "Shows beside every script what it makes of your text"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.ray-boop:boop-scripts",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.ray-boop",
+    "54bebce3-3320-4784-8a57-cb8b2083c5bc"
+  ],
+  "capabilities": ["clipboard.pasteText", "clipboard.read", "clipboard.write", "navigation.popToRoot", "selection.read"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wordpress-icon-finder",
+  "slug": "wordpress-icon-finder",
+  "name": "WordPress Icon Finder",
+  "version": "0.1.0",
+  "description": "Search icons from the WordPress Icons library and copy them.",
+  "author": "javierarce",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wordpress-icon-finder/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Icons",
+      "description": "Search WordPress Icons",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 100000,
+      "launcher": {
+        "id": "extcmd:raycast.wordpress-icon-finder:index",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.wordpress-icon-finder",
+    "c2c22565-a913-4034-90c2-65be4b615f33"
+  ],
+  "capabilities": [
+    "clipboard.write"
+  ],
+  "artifacts": {},
+  "files": {}
+}

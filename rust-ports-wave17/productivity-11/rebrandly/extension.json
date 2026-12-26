@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rebrandly",
+  "slug": "rebrandly",
+  "name": "Rebrandly",
+  "version": "0.1.0",
+  "description": "Browse, create, change and delete Rebrandly branded short links.",
+  "author": "grikomsn",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rebrandly/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "rebrandly",
+      "title": "Browse Shortlinks",
+      "subtitle": "Rebrandly",
+      "description": "Browse Rebrandly shortlinks, create new and delete old",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.rebrandly:rebrandly",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "apiKey",
+      "type": "password",
+      "required": true,
+      "title": "API Key",
+      "description": "An API key of your Rebrandly account, made there under API",
+      "placeholder": "Paste your API key"
+    }
+  ],
+  "replaces": [
+    "raycast.rebrandly",
+    "d5e1a70a-328e-4b39-91b3-8bf4420dabda"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

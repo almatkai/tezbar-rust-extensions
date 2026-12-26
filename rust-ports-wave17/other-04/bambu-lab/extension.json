@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.bambu-lab",
+  "slug": "bambu-lab",
+  "name": "Bambu Lab Controller",
+  "version": "0.1.0",
+  "description": "Control your Bambu Lab 3D printer: monitor print status and temperatures, control print jobs, and send .gcode or .3mf files to print.",
+  "author": "johancvl",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/bambu-lab/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "bambulab-control",
+      "title": "Manage Printer",
+      "subtitle": "Bambu Lab",
+      "description": "See what your printers do, and pause, stop, light or heat them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.bambu-lab:bambulab-control",
+        "recommendation": 0
+      },
+      "refreshMs": 30000
+    },
+    {
+      "name": "bambulab-print",
+      "title": "Print File",
+      "subtitle": "SD Card",
+      "description": "Send a .gcode or .3mf file to a printer in your network and print it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.bambu-lab:bambulab-print",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "ipAddress",
+      "type": "textfield",
+      "required": false,
+      "title": "Legacy IP Address",
+      "description": "Address of a printer entered here instead of in the list. All three legacy fields are needed.",
+      "placeholder": "192.168.1.50"
+    },
+    {
+      "name": "accessCode",
+      "type": "password",
+      "required": false,
+      "title": "Legacy Access Code",
+      "description": "Its access code, from the LAN settings on the printer.",
+      "placeholder": "12345678"
+    },
+    {
+      "name": "serialNumber",
+      "type": "textfield",
+      "required": false,
+      "title": "Legacy Serial Number",
+      "description": "Its serial number.",
+      "placeholder": "00M00A1B2C3D"
+    },
+    {
+      "name": "useAmsDefault",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Use AMS on Legacy Printer",
+      "label": "Automatic Material System",
+      "description": "Whether it prints with the AMS unless you choose otherwise."
+    }
+  ],
+  "replaces": [
+    "raycast.bambu-lab",
+    "d6c5e631-7d2c-48f5-9660-1fa519385176"
+  ],
+  "capabilities": ["clipboard.write", "dialog.confirm", "selection.read"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.myanimelist-search",
+  "slug": "myanimelist-search",
+  "name": "Myanimelist Search",
+  "version": "0.1.0",
+  "description": "Find anime on MyAnimeList and keep track of the episodes you watched.",
+  "author": "luknl",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/myanimelist-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Animes",
+      "subtitle": "Myanimelist",
+      "description": "Find an anime by its name",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.myanimelist-search:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "manage-watchlist",
+      "title": "Manage Watchlist",
+      "subtitle": "Myanimelist",
+      "description": "See and change what you are watching",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.myanimelist-search:manage-watchlist",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "view",
+      "type": "dropdown",
+      "required": true,
+      "default": "list",
+      "title": "View",
+      "description": "How anime are shown",
+      "data": [
+        {
+          "title": "List (simple)",
+          "value": "list-simple"
+        },
+        {
+          "title": "List (detailed)",
+          "value": "list-detailed"
+        },
+        {
+          "title": "Grid",
+          "value": "grid"
+        }
+      ]
+    },
+    {
+      "name": "hide_nsfw",
+      "type": "checkbox",
+      "required": true,
+      "default": true,
+      "title": "Hide NSFW animes",
+      "label": "Hide",
+      "description": "Leave out anime for adults"
+    },
+    {
+      "name": "clientId",
+      "type": "textfield",
+      "required": false,
+      "title": "Client ID",
+      "description": "Client ID of an application you register at myanimelist.net/apiconfig",
+      "placeholder": "Client ID"
+    },
+    {
+      "name": "clientSecret",
+      "type": "password",
+      "required": false,
+      "title": "Client Secret",
+      "description": "Only for an application that has a client secret",
+      "placeholder": "Client secret"
+    },
+    {
+      "name": "redirectUrl",
+      "type": "textfield",
+      "required": false,
+      "default": "http://localhost/callback",
+      "title": "Redirect Address",
+      "description": "The app redirect URL you entered for the application. After the sign-in you copy the address of the page from the browser.",
+      "placeholder": "http://localhost/callback"
+    }
+  ],
+  "replaces": [
+    "raycast.myanimelist-search",
+    "6875a9df-8b45-4db7-acd7-323ddef136e4"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

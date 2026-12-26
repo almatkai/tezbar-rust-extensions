@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.plexus",
+  "slug": "plexus",
+  "name": "Plexus - Localhost Search",
+  "version": "0.1.0",
+  "description": "Find and manage all localhost web servers running on your machine (Node, PHP, Python and more), with framework detection and WSL support.",
+  "author": "RensHoogendam",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/plexus/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "plexus",
+      "title": "Search Localhost",
+      "subtitle": "Plexus",
+      "description": "Find the web servers running on this computer, open them or end them.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.plexus:plexus",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "browserApp",
+      "type": "appPicker",
+      "required": false,
+      "title": "Browser",
+      "description": "Opens the pages. Without a choice, the default browser does."
+    }
+  ],
+  "replaces": [
+    "raycast.plexus",
+    "0a48a1bf-c53b-48f4-8050-27faff5260ae"
+  ],
+  "capabilities": ["apps.list", "clipboard.write", "dialog.confirm", "shell.open", "shell.openWithApp"],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.cloudflare-email-routing",
+  "slug": "cloudflare-email-routing",
+  "name": "Cloudflare Email Routing",
+  "version": "0.1.0",
+  "description": "Create random Cloudflare Email Routing aliases that forward to your inbox, and list, search, relabel, copy or delete them.",
+  "author": "erayack",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/cloudflare-email-routing/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "list-aliases",
+      "title": "List Email Aliases",
+      "subtitle": "Cloudflare Email Routing",
+      "description": "List all your Cloudflare email aliases with search and management actions.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare-email-routing:list-aliases",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-alias",
+      "title": "Create Email Alias",
+      "subtitle": "Cloudflare Email Routing",
+      "description": "Create a new random email alias that forwards to your real inbox.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.cloudflare-email-routing:create-alias",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "cloudflareApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Cloudflare API Token",
+      "description": "An API token with the permissions Email Routing Rules: Edit and Zone: Read for your domain",
+      "placeholder": "Paste your API token"
+    },
+    {
+      "name": "cloudflareZoneId",
+      "type": "textfield",
+      "required": true,
+      "title": "Zone ID",
+      "description": "The Zone ID from the overview page of your domain in Cloudflare",
+      "placeholder": "32 letters and digits"
+    },
+    {
+      "name": "destinationEmail",
+      "type": "textfield",
+      "required": true,
+      "title": "Destination Email Address",
+      "description": "The mailbox that aliases forward to. It has to be verified in Cloudflare Email Routing.",
+      "placeholder": "name@example.com"
+    },
+    {
+      "name": "aliasPreface",
+      "type": "textfield",
+      "required": false,
+      "title": "Alias Preface (Optional)",
+      "description": "Prefix new aliases with a preface, \"-\" separator is automatically added (e.g. preface-slug)",
+      "placeholder": "preface"
+    },
+    {
+      "name": "defaultLabel",
+      "type": "textfield",
+      "required": false,
+      "title": "Default Alias Label",
+      "description": "Default label applied to newly created aliases",
+      "placeholder": "work"
+    },
+    {
+      "name": "preAllocatePool",
+      "type": "checkbox",
+      "required": false,
+      "default": false,
+      "title": "Pre-allocate Alias Pool",
+      "label": "Enable Pre-allocation",
+      "description": "Pre-create unused aliases for faster alias generation (uses more rules)"
+    }
+  ],
+  "replaces": [
+    "raycast.cloudflare-email-routing",
+    "18ba3f00-8383-4903-848c-0901ca33e352"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

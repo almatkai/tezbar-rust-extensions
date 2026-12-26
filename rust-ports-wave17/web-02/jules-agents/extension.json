@@ -1,0 +1,160 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.jules-agents",
+  "slug": "jules-agents",
+  "name": "Jules Agents",
+  "version": "0.1.0",
+  "description": "Give work to Jules, the coding agent of Google, follow it and review the changes.",
+  "author": "ihildy",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/jules-agents/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "launch-session",
+      "title": "Launch Session",
+      "description": "Give Jules a task",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.jules-agents:launch-session",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-sessions",
+      "title": "List Sessions",
+      "description": "Follow, answer and review your sessions",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.jules-agents:list-sessions",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "list-sources",
+      "title": "List Sources",
+      "description": "See the repositories Jules can work on",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.jules-agents:list-sources",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "menu-bar",
+      "title": "Menu Bar Overview",
+      "description": "Keep the sessions of this week in the menu bar",
+      "mode": "menu-bar",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.jules-agents:menu-bar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "julesApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Jules API Key",
+      "description": "A key from jules.google.com/settings/api",
+      "placeholder": "API key"
+    },
+    {
+      "name": "requirePlanApproval",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Launch Options",
+      "label": "Require plan approval",
+      "description": "A new session waits until you approve its plan"
+    },
+    {
+      "name": "autoCreatePR",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "",
+      "label": "Automatically create a PR",
+      "description": "A new session opens a pull request when it is finished"
+    },
+    {
+      "name": "defaultActivityFilter",
+      "type": "dropdown",
+      "required": false,
+      "default": "all",
+      "title": "Default Activity Filter",
+      "description": "What the list of activities shows first",
+      "data": [
+        {
+          "title": "All Activities",
+          "value": "all"
+        },
+        {
+          "title": "Conversation Only",
+          "value": "messages"
+        },
+        {
+          "title": "Results & Files Only",
+          "value": "artifacts"
+        },
+        {
+          "title": "Milestones Only",
+          "value": "hide-progress"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.jules-agents",
+    "1453bd1c-66ba-4953-b968-97be6abfc19a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open",
+    "ai.ask",
+    "tray.set",
+    "tray.remove",
+    "background.retain",
+    "background.release"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.lotus-mtg-companion",
+  "slug": "lotus-mtg-companion",
+  "name": "Lotus - MTG Companion",
+  "version": "0.1.0",
+  "description": "Search Magic: The Gathering cards with Scryfall syntax, browse MTG sets and their cards, and view random cards with rulings.",
+  "author": "madmaxmckinney",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/lotus-mtg-companion/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "searchCards",
+      "title": "Search Cards",
+      "description": "Search for MTG cards, supports Scryfall syntax.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lotus-mtg-companion:searchCards",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "viewRandomCard",
+      "title": "View Random Card",
+      "description": "View a random MTG card.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lotus-mtg-companion:viewRandomCard",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "searchSets",
+      "title": "Search Sets",
+      "description": "Search and view all MTG sets, and view all the cards in a set.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.lotus-mtg-companion:searchSets",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.lotus-mtg-companion",
+    "1882b23a-8618-4d9b-ac85-84cab9a8aba4"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

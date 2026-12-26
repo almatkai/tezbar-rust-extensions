@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.one-tab-group",
+  "slug": "one-tab-group",
+  "name": "One Tab Group",
+  "version": "0.1.0",
+  "description": "Find the tabs, tab groups and sessions that the browser extension One Tab Group (now Tab Deck) has synced, and open them.",
+  "author": "xiaoluoboding",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/one-tab-group/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Browser Tabs & Groups",
+      "subtitle": "One Tab Group",
+      "description": "Search your synced tabs and tab groups.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": { "id": "extcmd:raycast.one-tab-group:index", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "licenseKey",
+      "type": "password",
+      "required": true,
+      "title": "License key",
+      "description": "The key of your Pro or Lifetime license. It is sent only to tabdeck.so, the service behind the browser extension.",
+      "placeholder": "Pro or Lifetime license key"
+    }
+  ],
+  "replaces": ["raycast.one-tab-group", "d50742dd-56a4-4438-be5f-22184b4046f7"],
+  "capabilities": ["shell.open", "settings.open"],
+  "artifacts": {},
+  "files": {}
+}

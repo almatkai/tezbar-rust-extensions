@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.fathom",
+  "slug": "fathom",
+  "name": "Fathom",
+  "version": "0.1.0",
+  "description": "Search the meetings that Fathom recorded, read, copy and export their summaries, transcripts and action items, download recordings and look up your team.",
+  "author": "chrismessina",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/fathom/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-meetings",
+      "title": "Search Meetings",
+      "description": "Find a meeting by its title, summary or transcript",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom:search-meetings",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-team-members",
+      "title": "Search Team Members",
+      "description": "Find people of your teams, their meetings and addresses",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.fathom:search-team-members",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "fathomApiKey",
+      "type": "password",
+      "required": true,
+      "title": "Fathom API Key",
+      "description": "Fathom makes a key in its settings under API Access"
+    },
+    {
+      "name": "exportDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "~/Downloads",
+      "title": "Export Directory",
+      "description": "Folder for exported texts, contacts and recordings"
+    },
+    {
+      "name": "openMeetingsIn",
+      "type": "dropdown",
+      "required": false,
+      "default": "desktop",
+      "title": "Open Meetings In",
+      "description": "Without the desktop app, meetings open in the browser.",
+      "data": [
+        {
+          "title": "Fathom Desktop",
+          "value": "desktop"
+        },
+        {
+          "title": "Fathom Web",
+          "value": "web"
+        }
+      ]
+    },
+    {
+      "name": "notifyOnDownloadFinish",
+      "type": "checkbox",
+      "required": false,
+      "default": true,
+      "title": "Download Notifications",
+      "label": "Notify when a download finishes",
+      "description": "Shows a system notification when a recording is saved"
+    }
+  ],
+  "replaces": [
+    "raycast.fathom",
+    "0006f5d8-cc39-4c65-a834-e6b2abbaaaa6"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "notifications.show",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

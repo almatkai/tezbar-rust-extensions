@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.wp-cli-command-explorer",
+  "slug": "wp-cli-command-explorer",
+  "name": "WordPress WP-CLI Commands Explorer",
+  "version": "0.1.0",
+  "description": "Browse and search WordPress WP-CLI commands and subcommands with descriptions, and copy them to the clipboard.",
+  "author": "aslamdoctor",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/wp-cli-command-explorer/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "wpcli",
+      "title": "WordPress WP-CLI Commands",
+      "description": "Browse and search WP-CLI commands",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 100000,
+      "launcher": {
+        "id": "extcmd:raycast.wp-cli-command-explorer:wpcli",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.wp-cli-command-explorer",
+    "9cff0ec8-d3c9-4aec-8773-6ee3fb10dacc"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

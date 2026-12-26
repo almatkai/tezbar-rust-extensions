@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.braid",
+  "slug": "braid",
+  "name": "Braid Design System",
+  "version": "0.1.0",
+  "description": "Search the documentation and the icons of the Braid Design System, open their pages and paste icons as JSX.",
+  "author": "felixhabib",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/braid/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-docs",
+      "title": "Search Docs",
+      "description": "Find a page of the Braid documentation and open it",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.braid:search-docs",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-iconography",
+      "title": "Search Iconography",
+      "description": "Find a Braid icon, paste it as JSX or open its page",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.braid:search-iconography",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.braid",
+    "af001de2-6cda-4134-aa14-93f8d661baa3"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText"
+  ],
+  "artifacts": {},
+  "files": {}
+}

@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.clippyx",
+  "slug": "clippyx",
+  "name": "CLIPPyX",
+  "version": "0.1.0",
+  "description": "Find pictures on your computer by what they show, through your own CLIPPyX server.",
+  "author": "0ssamaak0",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/clippyx/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "caption",
+      "title": "Caption Search",
+      "subtitle": "CLIPPyX",
+      "description": "Find pictures by a description",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "threshold",
+          "type": "textfield",
+          "required": true,
+          "default": "0.2",
+          "title": "Threshold",
+          "description": "How well a picture has to fit, from 0 to 1",
+          "placeholder": "0.2"
+        },
+        {
+          "name": "topK",
+          "type": "textfield",
+          "required": true,
+          "default": "5",
+          "title": "Top K",
+          "description": "How many pictures to show, from 1 to 99",
+          "placeholder": "5"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.clippyx:caption",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "text",
+      "title": "Text Content Search",
+      "subtitle": "CLIPPyX",
+      "description": "Find pictures by the words in them",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "threshold",
+          "type": "textfield",
+          "required": true,
+          "default": "0.2",
+          "title": "Threshold",
+          "description": "How well a picture has to fit, from 0 to 1",
+          "placeholder": "0.2"
+        },
+        {
+          "name": "topK",
+          "type": "textfield",
+          "required": true,
+          "default": "5",
+          "title": "Top K",
+          "description": "How many pictures to show, from 1 to 99",
+          "placeholder": "5"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.clippyx:text",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "similar",
+      "title": "Similar Image Search",
+      "subtitle": "CLIPPyX",
+      "description": "Find pictures that look like a file or an address",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "threshold",
+          "type": "textfield",
+          "required": true,
+          "default": "0.2",
+          "title": "Threshold",
+          "description": "How well a picture has to fit, from 0 to 1",
+          "placeholder": "0.2"
+        },
+        {
+          "name": "topK",
+          "type": "textfield",
+          "required": true,
+          "default": "5",
+          "title": "Top K",
+          "description": "How many pictures to show, from 1 to 99",
+          "placeholder": "5"
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.clippyx:similar",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "serverAddress",
+      "type": "textfield",
+      "required": false,
+      "default": "http://localhost:23107",
+      "title": "Server Address",
+      "description": "Where your CLIPPyX server listens",
+      "placeholder": "http://localhost:23107"
+    }
+  ],
+  "replaces": [
+    "raycast.clippyx",
+    "9e3fdf5e-b590-40b9-9bc3-d2c1b8bbf7ab"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

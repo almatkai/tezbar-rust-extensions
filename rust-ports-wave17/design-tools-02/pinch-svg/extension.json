@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pinch-svg",
+  "slug": "pinch-svg",
+  "name": "Pinch SVG",
+  "version": "0.1.0",
+  "description": "Copy spacing blocks on a grid of 8 or 5 pixels, or a rectangle of any size, as SVG for tools like Figma and Miro.",
+  "author": "connorforsyth",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pinch-svg/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "grid",
+      "title": "Copy SVG Spacing Increment",
+      "description": "Copy selectable SVGs at different sizes, based on an 8px grid system.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.pinch-svg:grid",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "custom-rectangle",
+      "title": "Create SVG rectangle using pixels",
+      "description": "Create SVG Rectangle based on pixel values.",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "width",
+          "type": "text",
+          "placeholder": "width",
+          "required": true
+        },
+        {
+          "name": "height",
+          "type": "text",
+          "placeholder": "height",
+          "required": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.pinch-svg:custom-rectangle",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.pinch-svg",
+    "2ec6c904-f49b-4de8-bbe4-8f971bf4e2f2"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "navigation.popToRoot"
+  ],
+  "artifacts": {},
+  "files": {}
+}

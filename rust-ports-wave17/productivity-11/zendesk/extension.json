@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.zendesk",
+  "slug": "zendesk",
+  "name": "Zendesk — Search Support Center",
+  "version": "0.1.0",
+  "description": "Search the articles of any Zendesk help center (support center) and open them.",
+  "author": "cpenned",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/zendesk/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-zendesk-support-center",
+      "title": "Search Support Center",
+      "subtitle": "Zendesk",
+      "description": "Search any Zendesk support center.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 90000,
+      "launcher": {
+        "id": "extcmd:raycast.zendesk:search-zendesk-support-center",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "supportCenter",
+      "type": "textfield",
+      "required": true,
+      "title": "Support center base URL",
+      "description": "The domain of the help center: what stands between https:// and /hc/ in the address of any of its articles",
+      "placeholder": "support.mycompany.com"
+    }
+  ],
+  "replaces": [
+    "raycast.zendesk",
+    "7f3d16ef-8e78-4509-86fc-62c5500e255f"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "clipboard.pasteText",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

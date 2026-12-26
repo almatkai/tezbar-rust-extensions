@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.rateyourmusic-search",
+  "slug": "rateyourmusic-search",
+  "name": "Rate Your Music Search",
+  "version": "0.1.0",
+  "description": "Look up music on Rate Your Music in your browser.",
+  "author": "leepyd",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/rateyourmusic-search/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "rym-search",
+      "title": "Search on Rate Your Music",
+      "description": "Open the results for an artist, genre or release",
+      "mode": "no-view",
+      "arguments": [
+        {
+          "name": "query",
+          "placeholder": "Search for...",
+          "type": "text",
+          "required": true
+        },
+        {
+          "name": "category",
+          "type": "dropdown",
+          "placeholder": "Everything",
+          "data": [
+            {
+              "title": "Artist",
+              "value": "artist"
+            },
+            {
+              "title": "Genre",
+              "value": "genre"
+            },
+            {
+              "title": "Release",
+              "value": "release"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.rateyourmusic-search:rym-search",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.rateyourmusic-search",
+    "e64a933c-5d24-478d-9e6e-9ef0cec12d0e"
+  ],
+  "capabilities": [
+    "shell.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

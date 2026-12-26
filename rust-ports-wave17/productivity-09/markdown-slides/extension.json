@@ -1,0 +1,150 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.markdown-slides",
+  "slug": "markdown-slides",
+  "name": "Markdown Slides",
+  "version": "0.1.0",
+  "description": "Keeps presentations as Markdown files: write them, page through the slides, turn them into a web page, or let the AI of Tezbar draft one.",
+  "author": "dnnsmnstrr",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/markdown-slides/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "preview-markdown-slides",
+      "title": "Preview Markdown Slides",
+      "description": "Shows the presentation you chose last, slide by slide",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-slides:preview-markdown-slides",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "select-markdown-presentation",
+      "title": "Select Markdown Presentation",
+      "description": "Lists the presentations in your slides folder to open, edit or delete them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-slides:select-markdown-presentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-markdown-presentation",
+      "title": "Create Markdown Presentation",
+      "description": "Starts a new presentation in your slides folder",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-slides:create-markdown-presentation",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "generate-markdown-slides",
+      "title": "Generate Markdown Slides",
+      "description": "Lets the AI draft a presentation about a topic",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "topic",
+          "type": "text",
+          "placeholder": "Topic",
+          "required": true
+        },
+        {
+          "name": "creativity",
+          "type": "dropdown",
+          "placeholder": "Creativity",
+          "data": [
+            {
+              "title": "Low Creativity",
+              "value": "0"
+            },
+            {
+              "title": "Default Creativity",
+              "value": "1"
+            },
+            {
+              "title": "High Creativity",
+              "value": "2"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.markdown-slides:generate-markdown-slides",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "slidesDirectory",
+      "type": "directory",
+      "required": false,
+      "default": "~/slides",
+      "title": "Slides Directory",
+      "description": "The folder with your presentations"
+    },
+    {
+      "name": "pageSeparator",
+      "type": "dropdown",
+      "required": false,
+      "default": "---",
+      "title": "Page Separator",
+      "description": "What stands between two slides in a file",
+      "data": [
+        {
+          "title": "Horizontal Ruler (---)",
+          "value": "ruler"
+        },
+        {
+          "title": "New lines (\\n\\n\\n)",
+          "value": "newline"
+        }
+      ]
+    }
+  ],
+  "replaces": [
+    "raycast.markdown-slides",
+    "b594df08-8ab7-4db6-a88f-8c30c45813f7"
+  ],
+  "capabilities": ["ai.ask", "apps.list", "clipboard.write", "dialog.confirm", "navigation.popToRoot", "settings.open", "shell.open", "shell.openWithApp", "shell.reveal"],
+  "artifacts": {},
+  "files": {}
+}

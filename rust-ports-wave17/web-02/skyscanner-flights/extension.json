@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.skyscanner-flights",
+  "slug": "skyscanner-flights",
+  "name": "Flight Search",
+  "version": "0.1.0",
+  "description": "Describe a trip in a sentence or fill in a form, and see its flights on Skyscanner.",
+  "author": "ayushtom",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/skyscanner-flights/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-flights",
+      "title": "Search",
+      "subtitle": "Flight Search",
+      "description": "Find flights from a sentence",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.skyscanner-flights:search-flights",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "search-flights-manual",
+      "title": "Form Search",
+      "subtitle": "Flight Search",
+      "description": "Find flights with a form",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 120000,
+      "launcher": {
+        "id": "extcmd:raycast.skyscanner-flights:search-flights-manual",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.skyscanner-flights",
+    "b4d6ed4e-ab73-4d1b-ad53-4c13cbbbd1ed"
+  ],
+  "capabilities": [
+    "shell.open",
+    "ai.ask"
+  ],
+  "artifacts": {},
+  "files": {}
+}

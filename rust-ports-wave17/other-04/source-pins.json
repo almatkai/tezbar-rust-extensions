@@ -1,0 +1,199 @@
+[
+  {
+    "slug": "pubme",
+    "storeId": "096e0c2d-bcd6-40d2-8ea3-ed1f3d901c2d",
+    "storeUrl": "https://www.raycast.com/spacedog/pubme",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/pubme/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "simpread",
+    "storeId": "d41f9987-38db-4cdb-a421-79d3e168b450",
+    "storeUrl": "https://www.raycast.com/kenshin/simpread",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/simpread/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "sr": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "switch-game-play-history",
+    "storeId": "0ac27419-6a03-40ed-816a-84e494bad54a",
+    "storeUrl": "https://www.raycast.com/kvdo2/switch-game-play-history",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/switch-game-play-history/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "playHistories": "view",
+      "recentPlayHistories": "view",
+      "getSessionToken": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bazinga-tools",
+    "storeId": "be6aec8c-68f0-4a11-9cbb-ba7ba5bb90d1",
+    "storeUrl": "https://www.raycast.com/luin/bazinga-tools",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bazinga-tools/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "bazinga": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "plexus",
+    "storeId": "0a48a1bf-c53b-48f4-8050-27faff5260ae",
+    "storeUrl": "https://www.raycast.com/RensHoogendam/plexus",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/plexus/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "plexus": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "solana-explorer",
+    "storeId": "a2236891-3e04-44ed-bef7-402e2210bfeb",
+    "storeUrl": "https://www.raycast.com/darklong/solana-explorer",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/solana-explorer/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "mainnet": "view",
+      "testnet": "view",
+      "devnet": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "hashnode",
+    "storeId": "de8340e1-5c59-4706-94f6-bcaf29ad4f85",
+    "storeUrl": "https://www.raycast.com/dpnick/hashnode",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/hashnode/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "featured": "view",
+      "best": "view",
+      "new": "view",
+      "new_story": "no-view",
+      "my_stories": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "moji",
+    "storeId": "df62a9e4-834f-4582-96a6-f8f3cc46a081",
+    "storeUrl": "https://www.raycast.com/Kasper/moji",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/moji/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "debank",
+    "storeId": "5059d911-a1b0-4d40-aca0-47b3e6147fae",
+    "storeUrl": "https://www.raycast.com/Yukai/debank",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/debank/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "bambu-lab",
+    "storeId": "d6c5e631-7d2c-48f5-9660-1fa519385176",
+    "storeUrl": "https://www.raycast.com/johancvl/bambu-lab",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/bambu-lab/",
+    "upstreamPlatforms": [
+      "macOS",
+      "Windows"
+    ],
+    "ordinaryModes": {
+      "bambulab-control": "view",
+      "bambulab-print": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "aleph",
+    "storeId": "46dfb43a-415d-4630-b0d3-e24af46a0302",
+    "storeUrl": "https://www.raycast.com/d7mtg/aleph",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/aleph/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "remove": "no-view",
+      "reverse": "no-view",
+      "to-hebrew": "no-view",
+      "to-latin": "no-view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "worktrees",
+    "storeId": "edb1a605-9178-4ab0-8265-e9e202714a7b",
+    "storeUrl": "https://www.raycast.com/canac/worktrees",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/worktrees/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "view": "view",
+      "add": "view"
+    },
+    "aiToolsNotPorted": []
+  },
+  {
+    "slug": "crawldoc",
+    "storeId": "f3911f09-96c3-4a2b-a97f-e7b7c578aa3f",
+    "storeUrl": "https://www.raycast.com/johan-perso/crawldoc",
+    "sourceCommit": "e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778",
+    "sourcePath": "extensions/crawldoc/",
+    "upstreamPlatforms": [
+      "macOS"
+    ],
+    "ordinaryModes": {
+      "index": "view"
+    },
+    "aiToolsNotPorted": []
+  }
+]

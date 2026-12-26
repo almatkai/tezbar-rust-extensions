@@ -1,0 +1,222 @@
+# Basic
+SUM | Adds up numbers | number1, [number2], ... | B2:B20
+AVERAGE | The mean of numbers | number1, [number2], ... | C2:C20
+COUNT | How many cells hold a number | value1, [value2], ... | A2:A50
+COUNTA | How many cells are not empty | value1, [value2], ... | A2:A50
+MAX | The largest number | number1, [number2], ... | D2:D20
+MIN | The smallest number | number1, [number2], ... | D2:D20
+# Conditional
+IF | Picks one of two values, depending on a test | logical_test, [value_if_true], [value_if_false] | B2>50, "Pass", "Fail"
+IFERROR | Shows another value instead of an error | value, value_if_error | B2/C2, 0
+IFS | Goes through several tests and takes the value of the first true one | logical_test1, value_if_true1, [logical_test2, value_if_true2], ... | B2>90, "A", B2>70, "B", TRUE, "C"
+IFNA | Shows another value instead of #N/A | value, value_if_na | MATCH(E2, A:A, 0), "None"
+# Lookup
+VLOOKUP | Searches the first column of a table and returns a cell of the row it finds | lookup_value, table_array, col_index_num, [range_lookup] | E2, A2:C50, 3, FALSE
+HLOOKUP | Searches the first row of a table and returns a cell of the column it finds | lookup_value, table_array, row_index_num, [range_lookup] | "Price", A1:F5, 2, FALSE
+XLOOKUP | Searches one range and returns the matching part of another | lookup_value, lookup_array, return_array, [if_not_found], [match_mode], [search_mode] | E2, A2:A50, C2:C50
+LOOKUP | Searches a sorted range and returns the matching part of another | lookup_value, lookup_vector, [result_vector] | E2, A2:A50, B2:B50
+INDEX | The cell at a row and column of a range | array, row_num, [column_num] | A2:C50, 4, 2
+MATCH | The position of a value in a range | lookup_value, lookup_array, [match_type] | "Pears", A2:A50, 0
+CHOOSE | Picks a value from a list by its number | index_num, value1, [value2], ... | 3, "Mon", "Tue", "Wed"
+INDIRECT | Turns text into a reference | ref_text, [a1] | "B" & 7
+OFFSET | A range moved away from a starting cell | reference, rows, cols, [height], [width] | B2, 3, 0, 5, 1
+ROW | The number of a row | [reference] | C7
+COLUMN | The number of a column | [reference] | C7
+ROWS | How many rows a range has | array | A2:A50
+COLUMNS | How many columns a range has | array | A1:F1
+# Text
+CONCATENATE | Joins texts | text1, [text2], ... | A2, "-", B2
+CONCAT | Joins texts and whole ranges | text1, [text2], ... | A2:C2
+TEXTJOIN | Joins texts with something in between | delimiter, ignore_empty, text1, [text2], ... | "; ", TRUE, A2:A9
+LEFT | The first characters of a text | text, [num_chars] | A2, 4
+RIGHT | The last characters of a text | text, [num_chars] | A2, 4
+MID | Characters from the middle of a text | text, start_num, num_chars | A2, 3, 5
+LEN | How many characters a text has | text | A2
+FIND | Where one text starts inside another, with exact capitals | find_text, within_text, [start_num] | "@", A2
+SEARCH | Where one text starts inside another, whatever the capitals | find_text, within_text, [start_num] | "total", A2
+SUBSTITUTE | Replaces one text by another | text, old_text, new_text, [instance_num] | A2, "-", "/"
+REPLACE | Replaces characters at a position | old_text, start_num, num_chars, new_text | A2, 1, 3, "***"
+UPPER | Writes a text in capitals | text | A2
+LOWER | Writes a text in small letters | text | A2
+PROPER | Starts every word with a capital | text | A2
+TRIM | Removes blanks that are not needed | text | A2
+CLEAN | Removes characters that cannot be printed | text | A2
+VALUE | Reads a number out of a text | text | "42.5"
+TEXT | Writes a number in a given format | value, format_text | B2, "0.00"
+CHAR | The character with a code | number | 10
+CODE | The code of the first character | text | A2
+EXACT | Whether two texts are the same, capitals included | text1, text2 | A2, B2
+# Math
+SUMIF | Adds up the cells that meet a condition | range, criteria, [sum_range] | A2:A50, "Rent", C2:C50
+SUMIFS | Adds up the cells that meet several conditions | sum_range, criteria_range1, criteria1, [criteria_range2, criteria2], ... | C2:C50, A2:A50, "Rent", B2:B50, ">10"
+SUMPRODUCT | Multiplies ranges cell by cell and adds up the products | array1, [array2], ... | B2:B9, C2:C9
+AVERAGEIF | The mean of the cells that meet a condition | range, criteria, [average_range] | A2:A50, "Rent", C2:C50
+AVERAGEIFS | The mean of the cells that meet several conditions | average_range, criteria_range1, criteria1, [criteria_range2, criteria2], ... | C2:C50, A2:A50, "Rent", B2:B50, ">10"
+AVERAGEA | The mean, with texts as 0 and TRUE as 1 | value1, [value2], ... | A2:A20
+COUNTBLANK | How many cells are empty | range | A2:A50
+COUNTIF | How many cells meet a condition | range, criteria | B2:B50, ">=18"
+COUNTIFS | How many rows meet several conditions | criteria_range1, criteria1, [criteria_range2, criteria2], ... | A2:A50, "Yes", B2:B50, ">=18"
+COUNTUNIQUE | How many different values there are (Google Sheets) | value1, [value2], ... | A2:A50
+MAXA | The largest value, with TRUE as 1 and texts as 0 | value1, [value2], ... | A2:A20
+MINA | The smallest value, with TRUE as 1 and texts as 0 | value1, [value2], ... | A2:A20
+MEDIAN | The value in the middle | number1, [number2], ... | B2:B20
+MODE | The most frequent number | number1, [number2], ... | B2:B20
+STDEV | The standard deviation, estimated from a sample | number1, [number2], ... | B2:B20
+VAR | The variance, estimated from a sample | number1, [number2], ... | B2:B20
+ROUND | Rounds to a number of digits | number, num_digits | B2, 2
+ROUNDUP | Rounds away from zero | number, num_digits | B2, 1
+ROUNDDOWN | Rounds towards zero | number, num_digits | B2, 1
+CEILING | Rounds up to a multiple | number, significance | B2, 0.05
+FLOOR | Rounds down to a multiple | number, significance | B2, 0.05
+TRUNC | Cuts off digits without rounding | number, [num_digits] | B2, 1
+INT | The next whole number below | number | B2
+ABS | The number without its sign | number | B2-C2
+SQRT | The square root | number | 81
+POWER | A number raised to a power | number, power | B2, 3
+EXP | e raised to a power | number | 2
+LN | The natural logarithm | number | B2
+LOG | The logarithm to any base, 10 if none is given | number, [base] | 32, 2
+LOG10 | The logarithm to base 10 | number | 500
+MOD | The rest of a division | number, divisor | B2, 7
+RAND | A random number between 0 and 1 | |
+RANDBETWEEN | A random whole number between two limits | bottom, top | 1, 6
+PRODUCT | Multiplies numbers | number1, [number2], ... | B2:B5
+SUMSQ | Adds up the squares of numbers | number1, [number2], ... | B2:B5
+SUMX2MY2 | Adds up the differences of the squares of two ranges | array_x, array_y | B2:B9, C2:C9
+SUMX2PY2 | Adds up the sums of the squares of two ranges | array_x, array_y | B2:B9, C2:C9
+SUMXMY2 | Adds up the squares of the differences of two ranges | array_x, array_y | B2:B9, C2:C9
+COMBIN | How many groups can be picked, whatever the order | number, number_chosen | 49, 6
+PERMUT | How many ordered groups can be picked | number, number_chosen | 8, 3
+AGGREGATE | A choice of totals that can skip errors and hidden rows | function_num, options, ref1, [k] | 14, 6, B2:B50, 1
+SUBTOTAL | A choice of totals that skips the rows a filter hides | function_num, ref1, [ref2], ... | 109, B2:B50
+MINVERSE | The inverse of a matrix | array | A1:C3
+MMULT | The product of two matrices | array1, array2 | A1:C3, E1:G3
+MDETERM | The determinant of a matrix | array | A1:C3
+# Date
+TODAY | The date of today | |
+NOW | The date and time of this moment | |
+DATE | Makes a date of year, month and day | year, month, day | 2030, 1, 31
+TIME | Makes a time of hours, minutes and seconds | hour, minute, second | 8, 15, 0
+YEAR | The year of a date | serial_number | A2
+MONTH | The month of a date | serial_number | A2
+DAY | The day of the month | serial_number | A2
+HOUR | The hour of a time | serial_number | A2
+MINUTE | The minute of a time | serial_number | A2
+SECOND | The second of a time | serial_number | A2
+WEEKDAY | The day of the week as a number | serial_number, [return_type] | A2, 2
+WEEKNUM | The number of the week in the year | serial_number, [return_type] | A2, 21
+WORKDAY | The date a number of working days away | start_date, days, [holidays] | A2, 10
+NETWORKDAYS | How many working days lie between two dates | start_date, end_date, [holidays] | A2, B2
+EDATE | The same day some months away | start_date, months | A2, 6
+EOMONTH | The last day of a month | start_date, months | A2, 0
+DATEDIF | The time between two dates in years, months or days | start_date, end_date, unit | A2, B2, "M"
+DATEVALUE | Reads a date out of a text | date_text | "2030-01-31"
+TIMEVALUE | Reads a time out of a text | time_text | "08:15"
+# Logical
+AND | True when every condition is true | logical1, [logical2], ... | B2>0, C2>0
+OR | True when at least one condition is true | logical1, [logical2], ... | B2="x", C2="x"
+NOT | Turns true into false and back | logical | B2="x"
+ISERROR | Whether a value is an error | value | B2/C2
+ISNA | Whether a value is #N/A | value | MATCH(E2, A:A, 0)
+ISBLANK | Whether a cell is empty | value | B2
+ISNUMBER | Whether a value is a number | value | B2
+ISTEXT | Whether a value is a text | value | B2
+SWITCH | Compares one value with several and takes what belongs to the match | expression, value1, result1, [value2, result2], ..., [default] | B2, 1, "Low", 2, "High", "?"
+# Financial
+PMT | The payment per period of a loan | rate, nper, pv, [fv], [type] | 4%/12, 240, 150000
+PV | What future payments are worth today | rate, nper, pmt, [fv], [type] | 5%, 20, -500
+FV | What an investment is worth in the end | rate, nper, pmt, [pv], [type] | 5%, 20, -500
+RATE | The interest rate per period | nper, pmt, pv, [fv], [type], [guess] | 48, -250, 10000
+NPER | How many periods a loan takes | rate, pmt, pv, [fv], [type] | 1%, -250, 10000
+NPV | The present value of a series of payments | rate, value1, [value2], ... | 8%, B2:B10
+IRR | The rate at which an investment pays off | values, [guess] | B2:B10
+XIRR | The same for payments on any dates | values, dates, [guess] | B2:B10, A2:A10
+XNPV | The present value of payments on any dates | rate, values, dates | 8%, B2:B10, A2:A10
+# Database
+DSUM | Adds up a column of the records that match | database, field, criteria | A1:D50, "Cost", F1:F2
+DAVERAGE | The mean of a column of the records that match | database, field, criteria | A1:D50, "Cost", F1:F2
+DCOUNT | How many numbers a column of the matching records has | database, field, criteria | A1:D50, "Cost", F1:F2
+DCOUNTA | How many cells in a column of the matching records are not empty | database, field, criteria | A1:D50, "City", F1:F2
+DMAX | The largest number of the records that match | database, field, criteria | A1:D50, "Cost", F1:F2
+DMIN | The smallest number of the records that match | database, field, criteria | A1:D50, "Cost", F1:F2
+# Engineering
+CONVERT | Converts between units | number, from_unit, to_unit | 26, "mi", "km"
+# Array
+FILTER | The rows that meet a condition | array, include, [if_empty] | A2:C50, C2:C50>0
+SORT | Sorts a range | array, [sort_index], [sort_order], [by_col] | A2:C50, 2, -1
+SORTBY | Sorts a range by the values of another | array, by_array1, [sort_order1], ... | A2:A50, C2:C50
+UNIQUE | Every different value once | array, [by_col], [exactly_once] | A2:A50
+SEQUENCE | A series of numbers | rows, [columns], [start], [step] | 12, 1, 0, 5
+TRANSPOSE | Swaps rows and columns | array | A1:F2
+MAKEARRAY | Fills a table by a formula | rows, cols, lambda | 9, 9, LAMBDA(r, c, r*c)
+MAP | Changes every value by a formula | array1, [array2], ..., lambda | B2:B9, LAMBDA(v, v/2)
+REDUCE | Works through values to one result | [initial_value], array, lambda | 0, B2:B9, LAMBDA(sum, v, sum+v)
+SCAN | Works through values and keeps every step | [initial_value], array, lambda | 0, B2:B9, LAMBDA(sum, v, sum+v)
+BYROW | One result for every row | array, lambda | B2:E9, LAMBDA(row, MAX(row))
+BYCOL | One result for every column | array, lambda | B2:E9, LAMBDA(col, MAX(col))
+RANDARRAY | A table of random numbers | [rows], [columns], [min], [max], [whole_number] | 5, 2, 1, 6, TRUE
+# Advanced
+LAMBDA | A function of your own | [parameter1, parameter2, ...], calculation | net, net*1.2
+LET | Gives names to parts of a formula | name1, name_value1, [name2, name_value2], ..., calculation | total, SUM(B2:B9), total/2
+# Statistical
+FORECAST | Predicts a value on a straight line | x, known_y's, known_x's | 13, B2:B13, A2:A13
+TREND | Values on the straight line through known ones | known_y's, [known_x's], [new_x's], [const] | B2:B13, A2:A13, A14:A16
+GROWTH | Values on the growth curve through known ones | known_y's, [known_x's], [new_x's], [const] | B2:B13, A2:A13, A14:A16
+LINEST | The numbers that describe a straight line through data | known_y's, [known_x's], [const], [stats] | B2:B13, A2:A13
+LOGEST | The numbers that describe a growth curve through data | known_y's, [known_x's], [const], [stats] | B2:B13, A2:A13
+PERCENTILE | The value below which a share of the data lies | array, k | B2:B50, 0.9
+QUARTILE | The limit of a quarter of the data | array, quart | B2:B50, 1
+RANK | The place of a number in a list | number, ref, [order] | B2, B2:B50
+PERCENTRANK | The place of a number in a list as a share | array, x, [significance] | B2:B50, B2
+SKEW | How lopsided the data is | number1, [number2], ... | B2:B50
+KURT | How pointed the data is | number1, [number2], ... | B2:B50
+COVAR | How two ranges vary together | array1, array2 | B2:B50, C2:C50
+CORREL | How closely two ranges are related | array1, array2 | B2:B50, C2:C50
+RSQ | How well a straight line fits the data | known_y's, known_x's | B2:B50, A2:A50
+INTERCEPT | Where the line through the data crosses the axis | known_y's, known_x's | B2:B50, A2:A50
+SLOPE | How steep the line through the data is | known_y's, known_x's | B2:B50, A2:A50
+STANDARDIZE | The distance from the mean in standard deviations | x, mean, standard_dev | 82, 70, 8
+PROB | The probability that a value lies between two limits | x_range, prob_range, lower_limit, [upper_limit] | A2:A7, B2:B7, 2, 4
+POISSON | The Poisson distribution | x, mean, cumulative | 3, 4.2, TRUE
+BINOMIAL | The binomial distribution | number_s, trials, probability_s, cumulative | 4, 12, 0.3, TRUE
+HYPGEOM | The hypergeometric distribution | sample_s, number_sample, population_s, number_pop | 2, 5, 8, 40
+LOGNORM | The log-normal distribution | x, mean, standard_dev, [cumulative] | 3, 1, 0.4
+WEIBULL | The Weibull distribution | x, alpha, beta, cumulative | 30, 2, 40, TRUE
+GAMMA | The gamma distribution | x, alpha, beta, [cumulative] | 6, 3, 2
+BETA | The beta distribution | x, alpha, beta, [a], [b] | 0.4, 3, 5
+GEOMEAN | The geometric mean | number1, [number2], ... | B2:B20
+HARMEAN | The harmonic mean | number1, [number2], ... | B2:B20
+TRIMMEAN | The mean without the extreme values | array, percent | B2:B50, 0.1
+SMALL | The smallest number but some | array, k | B2:B50, 3
+LARGE | The largest number but some | array, k | B2:B50, 3
+CONFIDENCE | The confidence interval of a mean | alpha, standard_dev, size | 0.05, 4, 100
+DEVSQ | Adds up the squares of the distances from the mean | number1, [number2], ... | B2:B20
+AVEDEV | The mean distance from the mean | number1, [number2], ... | B2:B20
+STDEVP | The standard deviation of all the data | number1, [number2], ... | B2:B20
+STDEVS | The standard deviation, estimated from a sample | number1, [number2], ... | B2:B20
+VARP | The variance of all the data | number1, [number2], ... | B2:B20
+VARS | The variance, estimated from a sample | number1, [number2], ... | B2:B20
+TTEST | The probability of Student's t-test | array1, array2, tails, type | B2:B20, C2:C20, 2, 3
+T.TEST | The probability of Student's t-test | array1, array2, tails, type | B2:B20, C2:C20, 2, 3
+FTEST | The probability that two ranges vary equally | array1, array2 | B2:B20, C2:C20
+F.TEST | The probability that two ranges vary equally | array1, array2 | B2:B20, C2:C20
+CHITEST | The probability of the chi-squared test | actual_range, expected_range | B2:C5, E2:F5
+CHI.TEST | The probability of the chi-squared test | actual_range, expected_range | B2:C5, E2:F5
+ZTEST | The probability of a z-test | array, x, [sigma] | B2:B20, 12
+Z.TEST | The probability of a z-test | array, x, [sigma] | B2:B20, 12
+CHIINV | The limit of the chi-squared distribution for a probability | probability, deg_freedom | 0.01, 4
+INVERSE.LOI.KHIDEUX | The limit of the chi-squared distribution for a probability | probability, deg_freedom | 0.01, 4
+TDIST | Student's t-distribution | x, deg_freedom, tails | 2.1, 24, 2
+LOI.T | Student's t-distribution | x, deg_freedom, tails | 2.1, 24, 2
+TINV | The limit of Student's t-distribution for a probability | probability, deg_freedom | 0.01, 24
+INVERSE.LOI.T | The limit of Student's t-distribution for a probability | probability, deg_freedom | 0.01, 24
+FDIST | The F-distribution | x, deg_freedom1, deg_freedom2 | 3.2, 4, 20
+LOI.F | The F-distribution | x, deg_freedom1, deg_freedom2 | 3.2, 4, 20
+FINV | The limit of the F-distribution for a probability | probability, deg_freedom1, deg_freedom2 | 0.01, 4, 20
+INVERSE.LOI.F | The limit of the F-distribution for a probability | probability, deg_freedom1, deg_freedom2 | 0.01, 4, 20
+NORMSDIST | The standard normal distribution | z | 1.96
+LOI.NORMALE.STANDARD | The standard normal distribution | z | 1.96
+NORMSINV | The limit of the standard normal distribution for a probability | probability | 0.9
+LOI.NORMALE.STANDARD.INVERSE | The limit of the standard normal distribution for a probability | probability | 0.9
+NORMINV | The limit of a normal distribution for a probability | probability, mean, standard_dev | 0.9, 100, 15
+LOI.NORMALE.INVERSE | The limit of a normal distribution for a probability | probability, mean, standard_dev | 0.9, 100, 15

@@ -1,0 +1,113 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.pipedrive",
+  "slug": "pipedrive",
+  "name": "Pipedrive Search",
+  "version": "0.1.0",
+  "description": "Search Pipedrive deals, people and organizations, and add contacts or create deals in your Pipedrive CRM.",
+  "author": "ahp",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/pipedrive/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "index",
+      "title": "Search Pipedrive",
+      "subtitle": "Pipedrive",
+      "description": "Search Pipedrive deals, people and organizations",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pipedrive:index",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-contact",
+      "title": "Add Contact",
+      "subtitle": "Pipedrive",
+      "description": "Add a new contact",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pipedrive:add-contact",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "add-deal",
+      "title": "Create Deal",
+      "subtitle": "Pipedrive",
+      "description": "Create a new deal",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.pipedrive:add-deal",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "domain",
+      "type": "textfield",
+      "required": true,
+      "title": "Pipedrive Domain",
+      "description": "The address at which your company opens Pipedrive. It has to end with .pipedrive.com.",
+      "placeholder": "yourcompany.pipedrive.com"
+    },
+    {
+      "name": "apiToken",
+      "type": "password",
+      "required": true,
+      "title": "API Token",
+      "description": "Your personal API token, found in Pipedrive under Personal Preferences, API.",
+      "placeholder": "Paste your API token"
+    },
+    {
+      "name": "limit",
+      "type": "textfield",
+      "required": false,
+      "default": "20",
+      "title": "Result Limit",
+      "description": "The most results of a search, from 1 to 100",
+      "placeholder": "20"
+    }
+  ],
+  "replaces": [
+    "raycast.pipedrive",
+    "9620b937-3535-40f6-a333-873f08e494b5"
+  ],
+  "capabilities": [
+    "shell.open",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

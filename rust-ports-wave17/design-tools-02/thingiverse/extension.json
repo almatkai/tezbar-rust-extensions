@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.thingiverse",
+  "slug": "thingiverse",
+  "name": "Thingiverse",
+  "version": "0.1.0",
+  "description": "Search Thingiverse for things to 3D print and see their pictures and details, with your own App Token.",
+  "author": "mSarheed",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/thingiverse/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-things",
+      "title": "Search Thingiverse",
+      "description": "Search for things on Thingiverse",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 60000,
+      "launcher": {
+        "id": "extcmd:raycast.thingiverse:search-things",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "appToken",
+      "type": "password",
+      "required": true,
+      "title": "Thingiverse App Token",
+      "description": "The App Token of an app that you create at https://www.thingiverse.com/apps/create",
+      "placeholder": "API key"
+    }
+  ],
+  "replaces": [
+    "raycast.thingiverse",
+    "f771f8be-84c5-45e8-955a-c59177bcaa3a"
+  ],
+  "capabilities": [
+    "shell.open",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

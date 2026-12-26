@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.savvycal",
+  "slug": "savvycal",
+  "name": "SavvyCal",
+  "version": "0.1.0",
+  "description": "Shows the links with which others book time with you at SavvyCal. Copy, paste or open them, and switch them on or off.",
+  "author": "laurynas",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/savvycal/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "listSchedulingLinks",
+      "title": "List Scheduling Links",
+      "subtitle": "SavvyCal",
+      "description": "Shows all your scheduling links",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 300000,
+      "launcher": {
+        "id": "extcmd:raycast.savvycal:listSchedulingLinks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "SavvycalToken",
+      "type": "password",
+      "required": true,
+      "default": "",
+      "title": "Personal Access Token",
+      "description": "A token from the developer settings of your SavvyCal account"
+    }
+  ],
+  "replaces": [
+    "raycast.savvycal",
+    "fd6bb33d-f1c4-46e3-96be-246521256086"
+  ],
+  "capabilities": ["clipboard.pasteText", "clipboard.write", "dialog.confirm", "settings.open", "shell.open"],
+  "artifacts": {},
+  "files": {}
+}

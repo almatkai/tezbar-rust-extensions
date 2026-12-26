@@ -1,0 +1,321 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.attio",
+  "slug": "attio",
+  "name": "Attio",
+  "version": "0.1.0",
+  "description": "Search and edit Attio CRM people, companies and deals, create records, and browse lists, notes, tasks, members and webhooks.",
+  "author": "xmok",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/attio/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "lists",
+      "title": "Search Lists",
+      "description": "Browse the Lists in your workspace",
+      "mode": "view",
+      "keywords": [
+        "crm",
+        "attio"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:lists",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "members-and-teams",
+      "title": "Members and Teams",
+      "description": "Browse workspace members and their access levels",
+      "mode": "view",
+      "keywords": [
+        "team"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:members-and-teams",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "notes",
+      "title": "Search Notes",
+      "description": "List Workspace Notes",
+      "mode": "view",
+      "keywords": [
+        "crm",
+        "note"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:notes",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "objects",
+      "title": "View Objects",
+      "description": "List Workspace Objects",
+      "mode": "view",
+      "keywords": [
+        "crm",
+        "records",
+        "companies",
+        "people",
+        "deals"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:objects",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "people",
+      "title": "Search People",
+      "description": "Browse and edit People in your workspace",
+      "mode": "view",
+      "keywords": [
+        "crm",
+        "contacts"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:people",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "companies",
+      "title": "Search Companies",
+      "description": "Browse and edit Companies in your workspace",
+      "mode": "view",
+      "keywords": [
+        "crm",
+        "orgs"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:companies",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "deals",
+      "title": "Search Deals",
+      "description": "Browse and edit Deals in your workspace",
+      "mode": "view",
+      "keywords": [
+        "crm",
+        "pipeline"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:deals",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-person",
+      "title": "Create Person",
+      "description": "Add a new person to your workspace",
+      "mode": "view",
+      "keywords": [
+        "crm",
+        "new",
+        "contact"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:create-person",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-company",
+      "title": "Create Company",
+      "description": "Add a new company to your workspace",
+      "mode": "view",
+      "keywords": [
+        "crm",
+        "new",
+        "org"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:create-company",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "create-deal",
+      "title": "Create Deal",
+      "description": "Add a new deal to your pipeline",
+      "mode": "view",
+      "keywords": [
+        "crm",
+        "new",
+        "pipeline"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:create-deal",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "tasks",
+      "title": "Search Tasks",
+      "description": "List Workspace Tasks",
+      "mode": "view",
+      "keywords": [
+        "todo",
+        "crm"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "my-tasks",
+      "title": "My Tasks",
+      "description": "Browse tasks assigned to you",
+      "mode": "view",
+      "keywords": [
+        "todo",
+        "mine",
+        "assigned"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:my-tasks",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "webhooks",
+      "title": "Manage Webhooks",
+      "description": "Configure webhooks and webhook events",
+      "mode": "view",
+      "keywords": [
+        "integrations"
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 180000,
+      "launcher": {
+        "id": "extcmd:raycast.attio:webhooks",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "access_token",
+      "type": "password",
+      "required": true,
+      "title": "Access Token",
+      "description": "Create one in Attio under Workspace Settings, Developers. Each command says which access it needs if the token lacks it.",
+      "placeholder": "Paste your access token"
+    }
+  ],
+  "replaces": [
+    "raycast.attio",
+    "813826ae-cca5-48e3-bcd6-ac08ea55dbe2"
+  ],
+  "capabilities": [
+    "shell.open",
+    "shell.reveal",
+    "clipboard.write",
+    "dialog.confirm",
+    "settings.open"
+  ],
+  "artifacts": {},
+  "files": {}
+}

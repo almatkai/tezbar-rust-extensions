@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.glossary",
+  "slug": "glossary",
+  "name": "Glossary",
+  "version": "0.1.0",
+  "description": "Keep your own glossary on this computer: add, find, edit and paste terms, and import or export them as CSV.",
+  "author": "javierarce",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/glossary/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "search-in-the-glossary",
+      "title": "Search Term",
+      "subtitle": "Glossary",
+      "description": "Find a term and copy, paste or edit it",
+      "mode": "view",
+      "arguments": [
+        {
+          "name": "term",
+          "type": "text",
+          "placeholder": "term",
+          "optional": true
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.glossary:search-in-the-glossary",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "insert-term",
+      "title": "Insert Term",
+      "subtitle": "Glossary",
+      "description": "Add a new term to your glossary",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.glossary:insert-term",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "import-terms",
+      "title": "Import Terms",
+      "subtitle": "Glossary",
+      "description": "Add terms from CSV text and see what changes before it is saved",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.glossary:import-terms",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "export-terms",
+      "title": "Export Terms",
+      "subtitle": "Glossary",
+      "description": "Copy the whole glossary as CSV text",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 200000,
+      "launcher": {
+        "id": "extcmd:raycast.glossary:export-terms",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "primaryAction",
+      "type": "dropdown",
+      "required": true,
+      "default": "copy",
+      "title": "Primary Action",
+      "description": "What Enter does with a term",
+      "data": [
+        {
+          "title": "Copy to Clipboard",
+          "value": "copy"
+        },
+        {
+          "title": "Paste to Active App",
+          "value": "paste"
+        }
+      ]
+    },
+    {
+      "name": "primaryActionTarget",
+      "type": "dropdown",
+      "required": true,
+      "default": "definition",
+      "title": "Primary Action Target",
+      "description": "Which part of the entry Enter uses",
+      "data": [
+        {
+          "title": "Definition",
+          "value": "definition"
+        },
+        {
+          "title": "Term",
+          "value": "term"
+        },
+        {
+          "title": "Term and Definition",
+          "value": "both"
+        }
+      ]
+    },
+    {
+      "name": "pasteFormat",
+      "type": "textfield",
+      "required": false,
+      "title": "Custom Paste Format",
+      "description": "How a term and its definition are put together. {term} and {definition} stand for the two parts.",
+      "placeholder": "{term}: {definition}"
+    }
+  ],
+  "replaces": [
+    "raycast.glossary",
+    "78928547-b023-4ad9-b2f9-d2ea750a848f"
+  ],
+  "capabilities": [
+    "clipboard.write",
+    "clipboard.pasteText",
+    "dialog.confirm"
+  ],
+  "artifacts": {},
+  "files": {}
+}

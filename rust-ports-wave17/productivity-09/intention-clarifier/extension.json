@@ -1,0 +1,90 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.intention-clarifier",
+  "slug": "intention-clarifier",
+  "name": "Intention Clarifier",
+  "version": "0.1.0",
+  "description": "Helps you put into one sentence what you are about to do, in which mood and why, and copies or pastes it.",
+  "author": "skyline-123",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/intention-clarifier/",
+  "platforms": [
+    "macOS",
+    "Windows"
+  ],
+  "commands": [
+    {
+      "name": "clarify-intention",
+      "title": "Clarify Intention",
+      "description": "Asks for your task, your mood and your reason, and makes one sentence of them",
+      "mode": "view",
+      "preferences": [
+        {
+          "name": "customMoods",
+          "type": "textfield",
+          "required": true,
+          "title": "Custom Mood Tags",
+          "description": "Moods to choose from, with commas between them",
+          "placeholder": "Enter your custom mood tags separated by commas."
+        },
+        {
+          "name": "defaultAction",
+          "type": "dropdown",
+          "required": false,
+          "default": "copy",
+          "title": "Default Action",
+          "description": "What the first button of the form does",
+          "data": [
+            {
+              "value": "copy",
+              "title": "Copy to Clipboard"
+            },
+            {
+              "value": "paste",
+              "title": "Paste Intention"
+            }
+          ]
+        }
+      ],
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.intention-clarifier:clarify-intention",
+        "recommendation": 0
+      }
+    },
+    {
+      "name": "select-moods",
+      "title": "Select Moods",
+      "description": "Copies the moods you pick, with commas between them",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": [
+        "macOS",
+        "Windows"
+      ],
+      "concurrency": "serialize",
+      "timeoutMs": 20000,
+      "launcher": {
+        "id": "extcmd:raycast.intention-clarifier:select-moods",
+        "recommendation": 0
+      }
+    }
+  ],
+  "preferences": [],
+  "replaces": [
+    "raycast.intention-clarifier",
+    "04349df0-eeaa-4445-8df2-571f55bf163d"
+  ],
+  "capabilities": ["clipboard.pasteText", "clipboard.write", "navigation.popToRoot"],
+  "artifacts": {},
+  "files": {}
+}

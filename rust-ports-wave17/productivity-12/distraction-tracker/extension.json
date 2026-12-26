@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.distraction-tracker",
+  "slug": "distraction-tracker",
+  "name": "Distraction Tracker",
+  "version": "0.1.0",
+  "description": "Note what distracted you, what set it off and how you felt before it, then look back to find the causes. Your notes stay on this computer.",
+  "author": "danieldeichfuss",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/distraction-tracker/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "track-distraction",
+      "title": "Track Distraction",
+      "description": "Note a distraction and what came before it.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.distraction-tracker:track-distraction", "recommendation": 0 }
+    },
+    {
+      "name": "list-distractions",
+      "title": "List Distractions",
+      "description": "Look back at what pulled you off course.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.distraction-tracker:list-distractions", "recommendation": 0 }
+    }
+  ],
+  "preferences": [],
+  "replaces": ["raycast.distraction-tracker", "5cab94fc-7853-4252-88d4-33b44abfad6b"],
+  "capabilities": ["dialog.confirm"],
+  "artifacts": {},
+  "files": {}
+}

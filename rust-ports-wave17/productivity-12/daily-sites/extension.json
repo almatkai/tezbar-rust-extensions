@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 3,
+  "id": "com.tezbar.native.daily-sites",
+  "slug": "daily-sites",
+  "name": "Daily Sites - Site Launcher",
+  "version": "0.1.0",
+  "description": "Keep the sites you visit often in one list with categories, open one or all of them, and move the list between computers as an XML file.",
+  "author": "dubsdotla",
+  "icon": "resources/icon.png",
+  "runtime": "rust",
+  "execution": "process",
+  "protocolVersion": 1,
+  "repository": "https://github.com/raycast/extensions/tree/e9f67c6b2c1a25a834ea6a3d2779f6bd25f12778/extensions/daily-sites/",
+  "platforms": ["macOS", "Windows"],
+  "commands": [
+    {
+      "name": "dailysites",
+      "title": "Site Launcher",
+      "subtitle": "Daily Sites",
+      "description": "Find a saved site and open it in your browser.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.daily-sites:dailysites", "recommendation": 0 }
+    },
+    {
+      "name": "addsite",
+      "title": "Add Site",
+      "subtitle": "Daily Sites",
+      "description": "Save a web address with a name and a category.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.daily-sites:addsite", "recommendation": 0 }
+    },
+    {
+      "name": "importsites",
+      "title": "Import Sites",
+      "subtitle": "Daily Sites",
+      "description": "Add the new sites of an XML file to your list.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.daily-sites:importsites", "recommendation": 0 }
+    },
+    {
+      "name": "exportsites",
+      "title": "Export Sites",
+      "subtitle": "Daily Sites",
+      "description": "Write your list to an XML file.",
+      "mode": "view",
+      "runtime": "rust",
+      "platforms": ["macOS", "Windows"],
+      "concurrency": "serialize",
+      "timeoutMs": 240000,
+      "launcher": { "id": "extcmd:raycast.daily-sites:exportsites", "recommendation": 0 }
+    }
+  ],
+  "preferences": [
+    {
+      "name": "xmlFolder",
+      "type": "directory",
+      "required": true,
+      "default": "~/Documents",
+      "title": "XML Folder",
+      "description": "The folder that Export Sites suggests."
+    }
+  ],
+  "replaces": ["raycast.daily-sites", "05d8870d-075a-4118-a7c1-ec73809c342e"],
+  "capabilities": ["shell.open", "clipboard.write", "dialog.confirm"],
+  "artifacts": {},
+  "files": {}
+}
